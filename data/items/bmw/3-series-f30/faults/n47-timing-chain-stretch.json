@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/bmw/engines/n47d20",
+  "category": "fault",
+  "evidence": "A UK buyer guide",
+  "name": "N47 diesel timing chain stretch",
+  "notes": "The guide puts a specialist repair at GBP 2,500 to 3,500 and says there is no recall for it.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://carhealth.co.uk/blog/bmw-3-series-f30-buyers-guide"
+    }
+  ],
+  "symptoms": [
+    "Rattle on cold start"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/phase/pre-lci",
+    "items/bmw/3-series-f30/variant/316d-85kw",
+    "items/bmw/3-series-f30/variant/318d-105kw",
+    "items/bmw/3-series-f30/variant/318d-110kw",
+    "items/bmw/3-series-f30/variant/320d-135kw",
+    "items/bmw/3-series-f30/variant/320d-140kw",
+    "items/bmw/3-series-f30/variant/320d-efficientdynamics-120kw",
+    "items/bmw/3-series-f30/variant/325d-160kw",
+    "items/bmw/3-series-f30/variant/325d-165kw"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "documented",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/buses/most",
+    "device": "items/bmw/head-units/nbt-evo-id5-id6"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sohu.com/a/142908745_275353"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-f30"
+  ]
+}

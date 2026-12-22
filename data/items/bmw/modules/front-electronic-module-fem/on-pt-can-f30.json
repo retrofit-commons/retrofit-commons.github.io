@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "vendor-claim",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/bmw/buses/pt-can",
+    "device": "items/bmw/modules/front-electronic-module-fem"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://motortronics.co.uk/bmw-front-electronic-module-fem/"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-f30"
+  ]
+}

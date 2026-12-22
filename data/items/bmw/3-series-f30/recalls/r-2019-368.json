@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 53,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The engine counterbalance shaft bearing bushing into the crankcase may be out of specification"
+  ],
+  "code": "R/2019/368",
+  "date": "2019-12-09",
+  "name": "The pressing force of the bearing bushing into the crankcase may be out of specification",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0011370500.",
+  "remedy": "Replace the engine of affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-03-11",
+      "of": "items/bmw/3-series-f30/built",
+      "to": "2019-07-09"
+    }
+  ]
+}

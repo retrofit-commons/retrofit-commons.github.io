@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "Another listing of the seller says a 3 Series with NBT or NBT Evo iD4 takes this kit.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/3-series-f30",
+    "part": "items/aftermarket/integrated-automotive/800-302-nbt-carplay"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://integratedautomotive.co.uk/product/2016-2019-bmw-3-series-nbt-evo-id4-id5-id6-all-body-shapes-f30-f31-f34-and-f80-carplay-and-android-auto-retrofit-kit/"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/head-units/nbt",
+    "items/bmw/head-units/nbt-evo-id4"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "8B33",
+  "drivetrain": "RWD",
+  "engineAsStated": "B58M",
+  "identifies": "items/bmw/3-series-f30/configurations/saloon-lci-340i-240kw-b58m",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "340i",
+  "name": "8B33",
+  "powerKw": 240,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

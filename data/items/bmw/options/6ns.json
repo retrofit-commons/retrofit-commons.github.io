@@ -6,12 +6,17 @@
   "name": "Two telephones or audio players paired at once",
   "notes": "A retrofit code from 6NH.",
   "recordedFor": [
-    "items/bmw/5-series-f10"
+    "items/bmw/5-series-f10",
+    "items/bmw/3-series-f30"
   ],
   "sources": [
     {
       "retrieved": "2026-12-22",
       "url": "https://bmwspecialistreading.co.uk/bmw-f10-coding/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10154755-9999.pdf"
     }
   ],
   "type": "item"

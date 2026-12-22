@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The propshaft slide joint may not have been lubricated during manufacture"
+  ],
+  "code": "R/2015/240",
+  "date": "2015-12-02",
+  "name": "Driveshaft may fail",
+  "notes": "DVSA names the model as \"M3\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0026260100.",
+  "remedy": "On affected vehicles check propshaft and hwere necessary replace propshaft",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/body/m3",
+    {
+      "from": "2015-05-09",
+      "of": "items/bmw/3-series-f30/built",
+      "to": "2015-09-11"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "An independent specialist article (Canada)",
+  "name": "Intake valve carbon build-up on direct injection petrol engines",
+  "notes": "The article names no engine codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://foreignautomotive.ca/blogs/news/bmw-f30-common-problems"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/phase/pre-lci"
+  ]
+}

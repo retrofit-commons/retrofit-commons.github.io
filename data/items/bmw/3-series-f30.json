@@ -1,0 +1,1332 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "F30",
+    "F31",
+    "F34",
+    "F35",
+    "F80"
+  ],
+  "body": {
+    "gran-turismo": {
+      "code": "F34",
+      "name": "Gran Turismo",
+      "notes": "Unveiled March 2013, facelifted mid-2016, discontinued 2020; built at Dingolfing.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "long-wheelbase": {
+      "code": "F35",
+      "name": "Long-wheelbase saloon (China)",
+      "notes": "Built at Shenyang. Models 316Li, 320Li, 328Li, 328Li xDrive and 335Li.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "m3": {
+      "code": "F80",
+      "name": "M3 saloon",
+      "notes": "Production 2014 to October 2018.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_M3"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "F30",
+      "name": "Saloon",
+      "notes": "Production from 28 October 2011; the sources give 2018 or 2019 for its end.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "touring": {
+      "code": "F31",
+      "name": "Touring",
+      "notes": "Unveiled 2012; final build June 2019.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "lci-318d-110kw-b47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/318d-110kw",
+        "items/bmw/engines/b47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-318i-100kw-b38b15": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/318i-100kw",
+        "items/bmw/engines/b38b15"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-320d-140kw-b47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320d-140kw",
+        "items/bmw/engines/b47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-320i-135kw-b48b20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-135kw",
+        "items/bmw/engines/b48b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-325d-165kw-b47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/325d-165kw",
+        "items/bmw/engines/b47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-330e-iperformance-185kw-b48b20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330e-iperformance-185kw",
+        "items/bmw/engines/b48b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-330i-185kw-b48b20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330i-185kw",
+        "items/bmw/engines/b48b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "lci-340i-240kw-b58b30m0": {
+      "of": [
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/340i-240kw",
+        "items/bmw/engines/b58b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "m3-m3-317kw-s55b30t0": {
+      "of": [
+        "items/bmw/3-series-f30/body/m3",
+        "items/bmw/3-series-f30/variant/m3-317kw",
+        "items/bmw/engines/s55b30t0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_M3"
+        }
+      ]
+    },
+    "pre-lci-316d-85kw-n47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/316d-85kw",
+        "items/bmw/engines/n47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-316i-100kw-n13b16": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/316i-100kw",
+        "items/bmw/engines/n13b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-318d-105kw-n47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/318d-105kw",
+        "items/bmw/engines/n47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-320d-135kw-n47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/320d-135kw",
+        "items/bmw/engines/n47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-320d-efficientdynamics-120kw-n47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/320d-efficientdynamics-120kw",
+        "items/bmw/engines/n47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-320i-135kw-n20b20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/320i-135kw",
+        "items/bmw/engines/n20b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-320i-efficientdynamics-125kw-n13b16": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/320i-efficientdynamics-125kw",
+        "items/bmw/engines/n13b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-325d-160kw-n47d20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/325d-160kw",
+        "items/bmw/engines/n47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-328i-180kw-n20b20": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/328i-180kw",
+        "items/bmw/engines/n20b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-330d-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/330d-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-335d-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/335d-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-335i-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/335i-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "pre-lci-activehybrid-3-250kw-n55b30hp": {
+      "of": [
+        "items/bmw/3-series-f30/phase/pre-lci",
+        "items/bmw/3-series-f30/variant/activehybrid-3-250kw",
+        "items/bmw/engines/n55b30hp"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "saloon-lci-316d-85kw-b47d20k0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/316d-85kw",
+        "items/bmw/engines/b47d20k0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-316i-100kw-n13": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/316i-100kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318d-110kw-b47u": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/318d-110kw",
+        "items/bmw/engines/b47u"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318d-nbsp-xdrive-110kw-b47u": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/318d-nbsp-xdrive-110kw",
+        "items/bmw/engines/b47u"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318i-100kw-b38m": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/318i-100kw",
+        "items/bmw/engines/b38m"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320d-135kw-n47t": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320d-135kw",
+        "items/bmw/engines/n47t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320d-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320d-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320d-140kw-b47o": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320d-140kw",
+        "items/bmw/engines/b47o"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320d-nbsp-efficientdynamics-nbsp-edition-120kw-b47d20o0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320d-nbsp-efficientdynamics-nbsp-edition-120kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320d-nbsp-xdrive-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320d-nbsp-xdrive-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-135kw-b48b20m0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-135kw",
+        "items/bmw/engines/b48b20m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-135kw-n20": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-135kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-nbsp-efficientdynamics-nbsp-edition-125kw-n13": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-nbsp-efficientdynamics-nbsp-edition-125kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-nbsp-xdrive-135kw-b48b20m0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-nbsp-xdrive-135kw",
+        "items/bmw/engines/b48b20m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-nbsp-xdrive-135kw-n20": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-nbsp-xdrive-135kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-nbsp-xdrive-nbsp-nbsp-nbsp-135kw-n20": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/320i-nbsp-xdrive-nbsp-nbsp-nbsp-135kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-325d-160kw-n47t": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/325d-160kw",
+        "items/bmw/engines/n47t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-328d-135kw-n47t": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/328d-135kw",
+        "items/bmw/engines/n47t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-328d-nbsp-xdrive-135kw-n47t": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/328d-nbsp-xdrive-135kw",
+        "items/bmw/engines/n47t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-328i-180kw-n20": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/328i-180kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-328i-180kw-n26": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/328i-180kw",
+        "items/bmw/engines/n26"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-328i-nbsp-xdrive-180kw-n20": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/328i-nbsp-xdrive-180kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-328i-nbsp-xdrive-180kw-n26": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/328i-nbsp-xdrive-180kw",
+        "items/bmw/engines/n26"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330d-190kw-n57t": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330d-190kw",
+        "items/bmw/engines/n57t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330d-nbsp-xdrive-190kw-n57t": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330d-nbsp-xdrive-190kw",
+        "items/bmw/engines/n57t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330e-185kw-xb1141m0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330e-185kw",
+        "items/bmw/engines/xb1141m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330i-185kw-b48o": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330i-185kw",
+        "items/bmw/engines/b48o"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330i-nbsp-xdrive-185kw-b48o": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/330i-nbsp-xdrive-185kw",
+        "items/bmw/engines/b48o"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-335d-nbsp-xdrive-230kw-n57z": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/335d-nbsp-xdrive-230kw",
+        "items/bmw/engines/n57z"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-340i-225kw-b58m": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/340i-225kw",
+        "items/bmw/engines/b58m"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-340i-240kw-b58b30m0": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/340i-240kw",
+        "items/bmw/engines/b58b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-340i-240kw-b58m": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/340i-240kw",
+        "items/bmw/engines/b58m"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-340i-nbsp-xdrive-240kw-b58m": {
+      "of": [
+        "items/bmw/3-series-f30/body/saloon",
+        "items/bmw/3-series-f30/phase/lci",
+        "items/bmw/3-series-f30/variant/340i-nbsp-xdrive-240kw",
+        "items/bmw/engines/b58m"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/bmw",
+  "name": "3 Series (F30)",
+  "phase": {
+    "lci": {
+      "from": "2015",
+      "name": "LCI (facelift)",
+      "notes": "The Gran Turismo was facelifted in mid-2016, a year after the other bodies.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://jcxsupplies.com/blog/pre-lci-vs-lci-which-bmw-do-you-have"
+        }
+      ]
+    },
+    "pre-lci": {
+      "from": "2011-10",
+      "name": "Pre-LCI (pre-facelift)",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://jcxsupplies.com/blog/pre-lci-vs-lci-which-bmw-do-you-have"
+        }
+      ],
+      "to": "2015"
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "316d-85kw": {
+      "drivetrain": "RWD",
+      "name": "316d",
+      "powerHp": 114,
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "316i-100kw": {
+      "drivetrain": "RWD",
+      "name": "316i",
+      "powerHp": 134,
+      "powerKw": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "318d-105kw": {
+      "name": "318d",
+      "powerHp": 141,
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "318d-110kw": {
+      "drivetrain": "RWD",
+      "name": "318d",
+      "powerHp": 148,
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "318d-nbsp-xdrive-110kw": {
+      "drivetrain": "AWD",
+      "name": "318d&nbsp;xDrive",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "318i-100kw": {
+      "drivetrain": "RWD",
+      "name": "318i",
+      "powerHp": 134,
+      "powerKw": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320d-135kw": {
+      "drivetrain": "RWD",
+      "name": "320d",
+      "powerHp": 181,
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320d-140kw": {
+      "drivetrain": "RWD",
+      "name": "320d",
+      "powerHp": 188,
+      "powerKw": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320d-efficientdynamics-120kw": {
+      "name": "320d EfficientDynamics",
+      "powerHp": 161,
+      "powerKw": 120,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "320d-nbsp-efficientdynamics-nbsp-edition-120kw": {
+      "drivetrain": "RWD",
+      "name": "320d&nbsp;EfficientDynamics&nbsp;Edition",
+      "powerKw": 120,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320d-nbsp-xdrive-140kw": {
+      "drivetrain": "AWD",
+      "name": "320d&nbsp;xDrive",
+      "powerKw": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320i-135kw": {
+      "drivetrain": "RWD",
+      "name": "320i",
+      "powerHp": 181,
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320i-efficientdynamics-125kw": {
+      "name": "320i EfficientDynamics",
+      "powerHp": 168,
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "320i-nbsp-efficientdynamics-nbsp-edition-125kw": {
+      "drivetrain": "RWD",
+      "name": "320i&nbsp;EfficientDynamics&nbsp;Edition",
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320i-nbsp-xdrive-135kw": {
+      "drivetrain": "AWD",
+      "name": "320i&nbsp;xDrive",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "320i-nbsp-xdrive-nbsp-nbsp-nbsp-135kw": {
+      "drivetrain": "AWD",
+      "name": "320i&nbsp;xDrive&nbsp; &nbsp; &nbsp;",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "325d-160kw": {
+      "drivetrain": "RWD",
+      "from": "2013",
+      "name": "325d",
+      "powerHp": 215,
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ],
+      "to": "2015"
+    },
+    "325d-165kw": {
+      "name": "325d",
+      "powerHp": 221,
+      "powerKw": 165,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "328d-135kw": {
+      "drivetrain": "RWD",
+      "name": "328d",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "328d-nbsp-xdrive-135kw": {
+      "drivetrain": "AWD",
+      "name": "328d&nbsp;xDrive",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "328i-180kw": {
+      "drivetrain": "RWD",
+      "name": "328i",
+      "powerHp": 241,
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "328i-nbsp-xdrive-180kw": {
+      "drivetrain": "AWD",
+      "name": "328i&nbsp;xDrive",
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "330d-190kw": {
+      "drivetrain": "RWD",
+      "name": "330d",
+      "powerHp": 255,
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "330d-nbsp-xdrive-190kw": {
+      "drivetrain": "AWD",
+      "name": "330d&nbsp;xDrive",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "330e-185kw": {
+      "drivetrain": "RWD",
+      "name": "330e",
+      "powerKw": 185,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "330e-iperformance-185kw": {
+      "from": "2015",
+      "name": "330e iPerformance",
+      "powerHp": 248,
+      "powerKw": 185,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ],
+      "to": "2018"
+    },
+    "330i-185kw": {
+      "drivetrain": "RWD",
+      "name": "330i",
+      "powerHp": 248,
+      "powerKw": 185,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "330i-nbsp-xdrive-185kw": {
+      "drivetrain": "AWD",
+      "name": "330i&nbsp;xDrive",
+      "powerKw": 185,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "335d-230kw": {
+      "from": "2013",
+      "name": "335d",
+      "powerHp": 308,
+      "powerKw": 230,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ],
+      "to": "2019"
+    },
+    "335d-nbsp-xdrive-230kw": {
+      "drivetrain": "AWD",
+      "name": "335d&nbsp;xDrive",
+      "powerKw": 230,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "335i-225kw": {
+      "name": "335i",
+      "powerHp": 302,
+      "powerKw": 225,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ]
+    },
+    "340i-225kw": {
+      "drivetrain": "RWD",
+      "name": "340i",
+      "powerKw": 225,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "340i-240kw": {
+      "drivetrain": "RWD",
+      "name": "340i",
+      "powerHp": 322,
+      "powerKw": 240,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "340i-nbsp-xdrive-240kw": {
+      "drivetrain": "AWD",
+      "name": "340i&nbsp;xDrive",
+      "powerKw": 240,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+        }
+      ]
+    },
+    "activehybrid-3-250kw": {
+      "from": "2012",
+      "name": "ActiveHybrid 3",
+      "powerHp": 335,
+      "powerKw": 250,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+        }
+      ],
+      "to": "2015"
+    },
+    "m3-317kw": {
+      "from": "2014",
+      "name": "M3",
+      "powerKw": 317,
+      "powerPs": 431,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_M3"
+        }
+      ],
+      "to": "2018-10"
+    }
+  }
+}

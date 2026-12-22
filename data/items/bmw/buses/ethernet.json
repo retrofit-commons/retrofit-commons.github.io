@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/bus.schema.json",
+  "kbitPerSecond": 100000,
+  "kind": "kinds/bus",
+  "name": "Ethernet",
+  "notes": "Programming interface and navigation data updates; replaced the MOST programming interface.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sohu.com/a/142908745_275353"
+    }
+  ],
+  "type": "item"
+}

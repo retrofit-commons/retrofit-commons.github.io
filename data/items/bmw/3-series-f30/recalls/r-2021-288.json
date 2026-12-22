@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The fault involves the tandem vacuum/oil pump fitted to the engine. On affected vehicles it is possible that the engine rotates in the opposite direction than it is meant to on start-up causing the tandem pump to fail"
+  ],
+  "code": "R/2021/288",
+  "date": "2021-08-09",
+  "name": "The tandam vacuum/oil pump may fail",
+  "notes": "DVSA names the model as \"3 SERIES SALOON\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0012650500.",
+  "remedy": "On the affected vehicles the control unit (DME) will be programmed to prevent the failure from occuring",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/body/saloon",
+    {
+      "from": "2019-04-13",
+      "of": "items/bmw/3-series-f30/built",
+      "to": "2019-04-13"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "Listed for F30, F31, F34 and F80, supplied and fitted.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/3-series-f30",
+    "part": "items/aftermarket/car-communications/f30-nbt-evo-id5-id6-navigation"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.carcommunications.co.uk/bmw-3-series-f30-f31-f34-f80-navigation-retrofits-nbt-evo-id5-id6-navigation-retrofit"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-f30/body/saloon",
+    "items/bmw/3-series-f30/body/touring",
+    "items/bmw/3-series-f30/body/gran-turismo",
+    "items/bmw/3-series-f30/body/m3"
+  ]
+}

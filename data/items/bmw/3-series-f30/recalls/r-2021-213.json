@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 18330,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The Exhaust Gas Recirculation (EGR) Module could leak over time�and cause thermal incident"
+  ],
+  "code": "R/2021/213",
+  "date": "2021-06-14",
+  "name": "The exhaust gas recirculation module could leak over time",
+  "notes": "DVSA names the model as \"3 SERIES TOURING\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0011130600.",
+  "remedy": "The EGR cooler will be internally inspected with an endoscope and replaced if evidence of leaking is found",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/body/touring",
+    {
+      "from": "2017-03-10",
+      "of": "items/bmw/3-series-f30/built",
+      "to": "2018-10-01"
+    }
+  ]
+}
