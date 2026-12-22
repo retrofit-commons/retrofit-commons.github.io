@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 264,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Cuts have been observed on isolated Continental tyres fitted to vehicles. The cuts (1-5 cm in length) are of varying severity and can lead to a loss of tyre pressure. This can destroy the tyre if the vehicle continues to be driven"
+  ],
+  "code": "R/2001/146",
+  "date": "2001-11-09",
+  "name": "Tyres may have cuts in side walls",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "Recall affected vehicles examine all tyres and replace any found with cuts in the sidewalls",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2001-09-28",
+      "of": "items/bmw/3-series-e46/built",
+      "to": "2001-10-24"
+    }
+  ]
+}

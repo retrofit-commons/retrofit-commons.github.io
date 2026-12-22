@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EL51",
+  "drivetrain": "RWD",
+  "engineAsStated": "M74D20U0",
+  "from": "2001-10",
+  "identifies": "items/bmw/3-series-e46/configurations/touring-lci-318d-85kw-m74d20u0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318d",
+  "name": "EL51",
+  "powerKw": 85,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2003-03",
+  "type": "item"
+}

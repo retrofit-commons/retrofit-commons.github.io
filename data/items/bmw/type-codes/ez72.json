@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EZ72",
+  "drivetrain": "RWD",
+  "engineAsStated": "N46",
+  "from": "2003-10",
+  "identifies": "items/bmw/3-series-e46/configurations/compact-318ti-105kw-n46",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318ti",
+  "name": "EZ72",
+  "powerKw": 105,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2004-12",
+  "type": "item"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BS51",
+  "drivetrain": "RWD",
+  "engineAsStated": "M54",
+  "from": "1999-12",
+  "identifies": "items/bmw/3-series-e46/configurations/convertible-330ci-170kw-m54",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "330Ci",
+  "name": "BS51",
+  "powerKw": 170,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2003-03",
+  "type": "item"
+}

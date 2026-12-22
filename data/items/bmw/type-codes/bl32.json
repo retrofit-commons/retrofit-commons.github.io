@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BL32",
+  "drivetrain": "RWD",
+  "engineAsStated": "M43/TU",
+  "from": "1999-03",
+  "identifies": "items/bmw/3-series-e46/configurations/coupe-318ci-87kw-m43-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318Ci",
+  "name": "BL32",
+  "powerKw": 87,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2001-08",
+  "type": "item"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EZ31",
+  "drivetrain": "RWD",
+  "engineAsStated": "N45B16O1",
+  "from": "2003-10",
+  "identifies": "items/bmw/3-series-e46/configurations/compact-316ti-85kw-n45b16o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "316ti",
+  "name": "EZ31",
+  "powerKw": 85,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2004-12",
+  "type": "item"
+}

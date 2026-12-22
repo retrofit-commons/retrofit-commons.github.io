@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "SPMFT",
+  "address": "0x9b",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Mirror Memory: Driver (E46)",
+  "notes": "The address table lists it for: E46.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

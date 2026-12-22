@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EY32",
+  "drivetrain": "RWD",
+  "engineAsStated": "N46B18O0",
+  "from": "2003-09",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-316i-85kw-n46b18o0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "316i",
+  "name": "EY32",
+  "powerKw": 85,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2004-12",
+  "type": "item"
+}

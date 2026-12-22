@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AR52",
+  "drivetrain": "RWD",
+  "engineAsStated": "M52/TU",
+  "from": "1998-06",
+  "identifies": "items/bmw/3-series-e46/configurations/touring-328i-142kw-m52-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "328i",
+  "name": "AR52",
+  "powerKw": 142,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2000-05",
+  "type": "item"
+}

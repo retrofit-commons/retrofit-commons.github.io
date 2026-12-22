@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AP71",
+  "drivetrain": "RWD",
+  "engineAsStated": "M47D20O1",
+  "from": "1998-06",
+  "identifies": "items/bmw/3-series-e46/configurations/touring-lci-320d-110kw-m47d20o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "320d",
+  "name": "AP71",
+  "powerKw": 110,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2005-07",
+  "type": "item"
+}

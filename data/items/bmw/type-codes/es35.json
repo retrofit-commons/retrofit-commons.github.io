@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "ES35",
+  "drivetrain": "RWD",
+  "engineAsStated": "M52/TU",
+  "from": "2001-09",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-323i-135kw-m52-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Thailand",
+  "model": "323i",
+  "name": "ES35",
+  "powerKw": 135,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2003-04",
+  "type": "item"
+}

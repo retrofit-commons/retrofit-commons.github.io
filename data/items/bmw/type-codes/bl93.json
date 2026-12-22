@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BL93",
+  "drivetrain": "RWD",
+  "engineAsStated": "S54",
+  "from": "2000-01",
+  "identifies": "items/bmw/3-series-e46/configurations/coupe-m3-252kw-s54",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "M3",
+  "name": "BL93",
+  "powerKw": 252,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2006-05",
+  "type": "item"
+}

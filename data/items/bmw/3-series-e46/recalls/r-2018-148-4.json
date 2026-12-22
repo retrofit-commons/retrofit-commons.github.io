@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 279104,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Over time irregularities in the crimp connection in conjunction with relative movements of the tin coated connector at the end of the wiring harness which connects to the tin coated blower regulator pin could lead to frictional corrosion. In combination with very high current flow which would occur which could lead to a temperature increase. As a result the blower regulator wiring could be damaged and could lead to partial contact of individual wire strands. this could result in an irregular current flow further overheating and increase the risk of fire"
+  ],
+  "code": "R/2018/148",
+  "date": "2018-06-27",
+  "name": "Variation to electrical resistance in the blower regulator wiring harness connector",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0061660400 - BMW.",
+  "remedy": "The blower regulator wiring harness will be inspected and a new part will be installed",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2006-11-28",
+      "of": "items/bmw/3-series-e46/built",
+      "to": "2011-05-27"
+    }
+  ]
+}

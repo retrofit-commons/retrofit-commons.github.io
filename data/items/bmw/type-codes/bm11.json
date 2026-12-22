@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BM11",
+  "drivetrain": "RWD",
+  "engineAsStated": "M52/TU",
+  "from": "1998-11",
+  "identifies": "items/bmw/3-series-e46/configurations/coupe-320ci-110kw-m52-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "320Ci",
+  "name": "BM11",
+  "powerKw": 110,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2001-08",
+  "type": "item"
+}

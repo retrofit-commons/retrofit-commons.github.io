@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BW53",
+  "drivetrain": "RWD",
+  "engineAsStated": "M54",
+  "from": "2002-09",
+  "identifies": "items/bmw/3-series-e46/configurations/convertible-lci-330ci-170kw-m54",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "330Ci",
+  "name": "BW53",
+  "powerKw": 170,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2006-08",
+  "type": "item"
+}

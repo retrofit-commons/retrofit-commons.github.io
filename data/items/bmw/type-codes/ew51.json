@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EW51",
+  "drivetrain": "AWD",
+  "engineAsStated": "M54",
+  "from": "2001-03",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-330xi-170kw-m54",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "330xi",
+  "name": "EW51",
+  "powerKw": 170,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2004-12",
+  "type": "item"
+}

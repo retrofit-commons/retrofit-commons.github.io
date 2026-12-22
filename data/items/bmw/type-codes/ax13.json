@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AX13",
+  "drivetrain": "RWD",
+  "engineAsStated": "M56",
+  "from": "2001-12",
+  "identifies": "items/bmw/3-series-e46/configurations/touring-lci-325i-132kw-m56",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "325i",
+  "name": "AX13",
+  "powerKw": 132,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2005-01",
+  "type": "item"
+}

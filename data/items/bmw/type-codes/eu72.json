@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EU72",
+  "drivetrain": "RWD",
+  "engineAsStated": "M47D20U1",
+  "from": "2003-09",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-318d-85kw-m47d20u1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318d",
+  "name": "EU72",
+  "powerKw": 85,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2005-01",
+  "type": "item"
+}

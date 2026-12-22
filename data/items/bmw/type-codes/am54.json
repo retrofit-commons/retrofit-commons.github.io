@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AM54",
+  "drivetrain": "RWD",
+  "engineAsStated": "M52/TU",
+  "from": "1999-07",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-328i-142kw-m52-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Malaysia",
+  "model": "328i",
+  "name": "AM54",
+  "powerKw": 142,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2000-05",
+  "type": "item"
+}
