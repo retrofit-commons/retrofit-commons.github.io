@@ -12,7 +12,6 @@
     "phase": {
       "fields": {
         "from": {
-          "required": true,
           "type": "period"
         },
         "to": {
@@ -30,7 +29,6 @@
           "type": "text"
         },
         "from": {
-          "required": true,
           "type": "period"
         },
         "powerHp": {

@@ -122,7 +122,7 @@ Any field a kind or relationship declares, and an issue's `symptoms`, `causes`, 
 
 ### A variant
 
-A car's bodies, phases and variants are dimension values inside the car, and each `configurations` entry names in `of` what occurs together, engine and gearbox included. Set `configurationsPartial` when the list is not complete. `from` and `to` are a year, `YYYY-MM` or `YYYY-MM-DD`. Two variants may share a name when another field tells them apart.
+A car's bodies, phases and variants are dimension values inside the car, and each `configurations` entry names in `of` what occurs together, engine and gearbox included. Set `configurationsPartial` when the list is not complete. `from` and `to` are a year, `YYYY-MM` or `YYYY-MM-DD`; leave them out when no source gives them. Two variants may share a name when another field tells them apart.
 
 `data/items/acme/roadster.json`
 
