@@ -165,8 +165,20 @@ interface World {
   either: Set<string>
 }
 
+const configurations = new WeakMap<Model, Map<string | undefined, Node[]>>()
+
+/** Grouped once for each model, which must not change afterwards: this is asked of every statement on every page. */
 function configurationsOf(model: Model, owner: string): Node[] {
-  return [...model.nodes.values()].filter((node) => node.type === "configuration" && node.owner === owner)
+  let grouping = configurations.get(model)
+  if (grouping === undefined) {
+    grouping = Map.groupBy(
+      [...model.nodes.values()].filter((node) => node.type === "configuration"),
+      (node) => node.owner,
+    )
+    configurations.set(model, grouping)
+  }
+
+  return grouping.get(owner) ?? []
 }
 
 /** What a configuration lists, as the paths it names. */
