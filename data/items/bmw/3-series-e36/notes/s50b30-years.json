@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Years of the S50B30 M3 engine",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+    }
+  ],
+  "text": "Two sources give different first years.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+          }
+        ],
+        "value": "1992 to 1995"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+          }
+        ],
+        "value": "1993 to 1995"
+      }
+    ]
+  },
+  "when": [
+    "items/bmw/3-series-e36"
+  ]
+}

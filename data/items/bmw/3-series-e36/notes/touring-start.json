@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "When Touring production started",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+    }
+  ],
+  "text": "The article gives two dates, and the earliest Touring production codes in the model archive are earlier than both.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+          }
+        ],
+        "value": "November 1994"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+          }
+        ],
+        "value": "May 1994 (earliest archive production code)"
+      }
+    ]
+  },
+  "when": [
+    "items/bmw/3-series-e36/body/touring"
+  ]
+}

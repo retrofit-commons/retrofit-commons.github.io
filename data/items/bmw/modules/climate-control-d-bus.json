@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "IHKA",
+  "address": "0x59",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Automatic heating and air conditioning, D-Bus address",
+  "notes": "The address table lists it for E31 and E36.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

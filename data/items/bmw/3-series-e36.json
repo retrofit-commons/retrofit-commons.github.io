@@ -1,0 +1,889 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "E36"
+  ],
+  "body": {
+    "compact": {
+      "name": "Compact",
+      "notes": "Production 1994 to 2000.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "convertible": {
+      "name": "Convertible",
+      "notes": "Production 1993 to 1999. A four-door Baur Top Cabriolet conversion was also made.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "coupe": {
+      "name": "Coupe",
+      "notes": "Production 1990 to 1999. Some versions were sold as the 325is and 328is in the US.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Production 1990 to 1998.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "touring": {
+      "code": "E36 (3)",
+      "name": "Touring",
+      "notes": "Production 1994 to 1999.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "316i-73kw-m40b16": {
+      "of": [
+        "items/bmw/3-series-e36/variant/316i-73kw",
+        "items/bmw/engines/m40b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "316i-75kw-m43b16": {
+      "of": [
+        "items/bmw/3-series-e36/variant/316i-75kw",
+        "items/bmw/engines/m43b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318i-83kw-m40b18": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318i-83kw",
+        "items/bmw/engines/m40b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318i-85kw-m43b18": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318i-85kw",
+        "items/bmw/engines/m43b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318i-m44b19": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318i",
+        "items/bmw/engines/m44b19"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318is-103kw-m42b18": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318is-103kw",
+        "items/bmw/engines/m42b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318tds-66kw-m41d17": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318tds-66kw",
+        "items/bmw/engines/m41d17"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318ti-103kw-m42b18": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318ti-103kw",
+        "items/bmw/engines/m42b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318ti-83kw-m40b18": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318ti-83kw",
+        "items/bmw/engines/m40b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "318ti-85kw-m43b18": {
+      "of": [
+        "items/bmw/3-series-e36/variant/318ti-85kw",
+        "items/bmw/engines/m43b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "320i-110kw-m50b20": {
+      "of": [
+        "items/bmw/3-series-e36/variant/320i-110kw",
+        "items/bmw/engines/m50b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "320i-m52b20": {
+      "of": [
+        "items/bmw/3-series-e36/variant/320i",
+        "items/bmw/engines/m52b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "323i-125kw-m52b25": {
+      "of": [
+        "items/bmw/3-series-e36/variant/323i-125kw",
+        "items/bmw/engines/m52b25"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "323ti-125kw-m52b25": {
+      "of": [
+        "items/bmw/3-series-e36/variant/323ti-125kw",
+        "items/bmw/engines/m52b25"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "325i-141kw-m50b25": {
+      "of": [
+        "items/bmw/3-series-e36/variant/325i-141kw",
+        "items/bmw/engines/m50b25"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "325i-m50b25tu": {
+      "of": [
+        "items/bmw/3-series-e36/variant/325i",
+        "items/bmw/engines/m50b25tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "325td-85kw-m51d25-ul": {
+      "of": [
+        "items/bmw/3-series-e36/variant/325td-85kw",
+        "items/bmw/engines/m51d25-ul"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "325td-85kw-m51d25tu-ul": {
+      "of": [
+        "items/bmw/3-series-e36/variant/325td-85kw",
+        "items/bmw/engines/m51d25tu-ul"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "325tds-105kw-m51d25-ol": {
+      "of": [
+        "items/bmw/3-series-e36/variant/325tds-105kw",
+        "items/bmw/engines/m51d25-ol"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "325tds-105kw-m51d25tu-ol": {
+      "of": [
+        "items/bmw/3-series-e36/variant/325tds-105kw",
+        "items/bmw/engines/m51d25tu-ol"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "328i-142kw-m52b28": {
+      "of": [
+        "items/bmw/3-series-e36/variant/328i-142kw",
+        "items/bmw/engines/m52b28"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "m3-179kw-s50b30us": {
+      "of": [
+        "items/bmw/3-series-e36/variant/m3-179kw",
+        "items/bmw/engines/s50b30us"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "m3-210kw-s50b30": {
+      "of": [
+        "items/bmw/3-series-e36/variant/m3-210kw",
+        "items/bmw/engines/s50b30"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+        }
+      ]
+    },
+    "m3-236kw-s50b32": {
+      "of": [
+        "items/bmw/3-series-e36/variant/m3-236kw",
+        "items/bmw/engines/s50b32"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+        }
+      ]
+    },
+    "m3-s52b32": {
+      "of": [
+        "items/bmw/3-series-e36/variant/m3",
+        "items/bmw/engines/s52b32"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ]
+    },
+    "touring-316i-75kw-m43": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/316i-75kw",
+        "items/bmw/engines/m43"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-318i-85kw-m43": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/318i-85kw",
+        "items/bmw/engines/m43"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-318tds-66kw-m41": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/318tds-66kw",
+        "items/bmw/engines/m41"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-320i-110kw-m52": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/320i-110kw",
+        "items/bmw/engines/m52"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-323i-125kw-m52": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/323i-125kw",
+        "items/bmw/engines/m52"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-325tds-105kw-m51": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/325tds-105kw",
+        "items/bmw/engines/m51"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-325tds-105kw-m51d25-ol": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/325tds-105kw",
+        "items/bmw/engines/m51d25-ol"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    },
+    "touring-328i-142kw-m52": {
+      "of": [
+        "items/bmw/3-series-e36/body/touring",
+        "items/bmw/3-series-e36/variant/328i-142kw",
+        "items/bmw/engines/m52"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/bmw",
+  "name": "3 Series (E36)",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "316i-73kw": {
+      "from": "1990",
+      "name": "316i",
+      "powerHp": 100,
+      "powerKw": 73,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1994",
+      "torqueNm": 141,
+      "torqueRpm": "4250"
+    },
+    "316i-75kw": {
+      "drivetrain": "RWD",
+      "from": "1993",
+      "name": "316i",
+      "powerHp": 102,
+      "powerKw": 75,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "1999-05",
+      "torqueNm": 150,
+      "torqueRpm": "3900"
+    },
+    "318i": {
+      "from": "1996",
+      "name": "318i",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1998",
+      "torqueNm": 181,
+      "torqueRpm": "4300"
+    },
+    "318i-83kw": {
+      "from": "1990",
+      "name": "318i",
+      "powerHp": 113,
+      "powerKw": 83,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1993",
+      "torqueNm": 162,
+      "torqueRpm": "4250"
+    },
+    "318i-85kw": {
+      "drivetrain": "RWD",
+      "from": "1993",
+      "name": "318i",
+      "powerHp": 115,
+      "powerKw": 85,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "1999-05",
+      "torqueNm": 168,
+      "torqueRpm": "3900"
+    },
+    "318is-103kw": {
+      "from": "1992",
+      "name": "318is",
+      "powerHp": 140,
+      "powerKw": 103,
+      "powerRpm": "6000",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1995",
+      "torqueNm": 175,
+      "torqueRpm": "4500"
+    },
+    "318tds-66kw": {
+      "drivetrain": "RWD",
+      "from": "1994",
+      "name": "318tds",
+      "powerHp": 90,
+      "powerKw": 66,
+      "powerRpm": "4400",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "2000",
+      "torqueNm": 190,
+      "torqueRpm": "1900"
+    },
+    "318ti-103kw": {
+      "from": "1992",
+      "name": "318ti",
+      "powerHp": 140,
+      "powerKw": 103,
+      "powerRpm": "6000",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1995",
+      "torqueNm": 175,
+      "torqueRpm": "4500"
+    },
+    "318ti-83kw": {
+      "from": "1990",
+      "name": "318ti",
+      "powerHp": 113,
+      "powerKw": 83,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1993",
+      "torqueNm": 162,
+      "torqueRpm": "4250"
+    },
+    "318ti-85kw": {
+      "from": "1993",
+      "name": "318ti",
+      "powerHp": 115,
+      "powerKw": 85,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1998",
+      "torqueNm": 168,
+      "torqueRpm": "3900"
+    },
+    "320i": {
+      "from": "1993",
+      "name": "320i",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1998",
+      "torqueNm": 190,
+      "torqueRpm": "4200"
+    },
+    "320i-110kw": {
+      "drivetrain": "RWD",
+      "from": "1991",
+      "name": "320i",
+      "powerHp": 150,
+      "powerKw": 110,
+      "powerRpm": "5900",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "1999-05",
+      "torqueNm": 190,
+      "torqueRpm": "4700"
+    },
+    "323i-125kw": {
+      "drivetrain": "RWD",
+      "from": "1995",
+      "name": "323i",
+      "powerHp": 170,
+      "powerKw": 125,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "1999-05",
+      "torqueNm": 245,
+      "torqueRpm": "3950"
+    },
+    "323ti-125kw": {
+      "from": "1995",
+      "name": "323ti",
+      "powerHp": 170,
+      "powerKw": 125,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1998",
+      "torqueNm": 245,
+      "torqueRpm": "3950"
+    },
+    "325i": {
+      "from": "1993",
+      "name": "325i",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1995",
+      "torqueNm": 245,
+      "torqueRpm": "4200"
+    },
+    "325i-141kw": {
+      "from": "1991",
+      "name": "325i",
+      "powerHp": 192,
+      "powerKw": 141,
+      "powerRpm": "5900",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1992",
+      "torqueNm": 245,
+      "torqueRpm": "4700"
+    },
+    "325td-85kw": {
+      "from": "1991",
+      "name": "325td",
+      "powerHp": 115,
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1998",
+      "torqueRpm": "2000"
+    },
+    "325tds-105kw": {
+      "drivetrain": "RWD",
+      "from": "1993",
+      "name": "325tds",
+      "powerHp": 143,
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "1999-05",
+      "torqueRpm": "2200"
+    },
+    "328i-142kw": {
+      "drivetrain": "RWD",
+      "from": "1994-10",
+      "name": "328i",
+      "powerHp": 193,
+      "powerKw": 142,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+        }
+      ],
+      "to": "1999-05",
+      "torqueNm": 280,
+      "torqueRpm": "3950"
+    },
+    "m3": {
+      "from": "1996",
+      "name": "M3",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1999",
+      "torqueNm": 320,
+      "torqueRpm": "3800"
+    },
+    "m3-179kw": {
+      "from": "1995",
+      "name": "M3",
+      "powerHp": 240,
+      "powerKw": 179,
+      "powerRpm": "6000",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        }
+      ],
+      "to": "1995",
+      "torqueNm": 305,
+      "torqueRpm": "4250"
+    },
+    "m3-210kw": {
+      "from": "1992",
+      "name": "M3",
+      "powerHp": 286,
+      "powerKw": 210,
+      "powerRpm": "7000",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+        }
+      ],
+      "to": "1995",
+      "torqueNm": 320,
+      "torqueRpm": "3600"
+    },
+    "m3-236kw": {
+      "from": "1995",
+      "name": "M3",
+      "powerHp": 321,
+      "powerKw": 236,
+      "powerRpm": "7400",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+        }
+      ],
+      "to": "1998",
+      "torqueNm": 350,
+      "torqueRpm": "3250"
+    }
+  }
+}

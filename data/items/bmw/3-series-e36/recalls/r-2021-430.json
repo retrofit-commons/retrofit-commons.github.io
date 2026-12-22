@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 66,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Excessive increase of cooling system temperature could (in a worst case) lead to a bursting of the heater matrix radiator"
+  ],
+  "code": "R/2021/430",
+  "date": "2021-12-13",
+  "name": "Excessive increase of cooling system temperature could lead to a bursting of the heater matrix radiator",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0017010300.",
+  "remedy": "Fitting an additional thermostat and modified hoses into the heating system to bypass the heat exchanger if overheating was to occur",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1987-03-01",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "1992-05-01"
+    }
+  ]
+}

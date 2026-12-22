@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "Getrag 420G 6-speed manual",
+  "notes": "Listed for: M3 (1996-1999, except US).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    }
+  ],
+  "speeds": 6,
+  "transmissionType": "manual",
+  "type": "item"
+}

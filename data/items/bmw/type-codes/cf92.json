@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "CF92",
+  "drivetrain": "RWD",
+  "engineAsStated": "M51D25 OL",
+  "from": "1995-09",
+  "identifies": "items/bmw/3-series-e36/configurations/touring-325tds-105kw-m51d25-ol",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "325tds",
+  "name": "CF92",
+  "powerKw": 105,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+    }
+  ],
+  "steering": "right",
+  "to": "1999-05",
+  "type": "item"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "address": "0x16",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Thermal level oil sensor",
+  "notes": "The address table lists it for E36.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

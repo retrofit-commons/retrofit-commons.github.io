@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 285722,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to the long term effects of corrosion the above vehicles are being recalled. The corrosion is an age related problem and this recall action will target the oldest cars first in groups of 15000 to 20000. It is believed that as long as the vehicle has a current MOT and is serviced correctly any possible corrosion problems with the shaft will be highlighted as a matter of course. If customers are concerned they can visit any BMW dealer to have the shaft checked"
+  ],
+  "code": "R/2000/135",
+  "date": "2001-02-26",
+  "name": "Lower steering shaft may fail",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "DEFECT (cont.) If the component is safe the car will not be repaired at this stage but will be recalled at a later date as originally planned. REMEDY Recall affected vehicles and fit modified lower steering shaft",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1991-01-01",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "1998-12-31"
+    }
+  ]
+}

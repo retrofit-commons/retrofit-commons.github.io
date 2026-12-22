@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "CE71",
+  "drivetrain": "RWD",
+  "engineAsStated": "M52",
+  "from": "1995-07",
+  "identifies": "items/bmw/3-series-e36/configurations/touring-323i-125kw-m52",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "323i",
+  "name": "CE71",
+  "powerKw": 125,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+    }
+  ],
+  "steering": "left",
+  "to": "1999-05",
+  "type": "item"
+}

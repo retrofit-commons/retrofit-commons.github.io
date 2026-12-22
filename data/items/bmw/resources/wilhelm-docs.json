@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "wilhelm-docs: BMW I-Bus, K-Bus and D-Bus device tables",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "resource",
+  "url": "https://github.com/piersholt/wilhelm-docs",
+  "when": [
+    "items/bmw/3-series-e36"
+  ]
+}

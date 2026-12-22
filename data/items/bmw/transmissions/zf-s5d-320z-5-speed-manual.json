@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "ZF S5D 320Z 5-speed manual",
+  "notes": "Listed for: M3 (US, 1996-1999).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    }
+  ],
+  "speeds": 5,
+  "transmissionType": "manual",
+  "type": "item"
+}

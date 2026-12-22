@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 152,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to production tolerances at the halfshaft splines the rear wheel bearings may not have been correctly pre-loaded during assembly. This could lead to bearing damage and premature failure"
+  ],
+  "code": "R/1995/030",
+  "date": "1995-04-07",
+  "name": "Possible damage to wheel bearings",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "Recall the affected vehicles and check the halfshaft flange connection. Where this is outside prescribed tolerances the halfshaft and roller bearing will be replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1995-02-07",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "1995-03-20"
+    }
+  ]
+}

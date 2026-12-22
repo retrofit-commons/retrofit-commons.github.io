@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/bmw/transmissions/getrag-420g-6-speed-manual",
+    "host": "items/bmw/3-series-e36"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-e36/variant/m3",
+    "items/bmw/3-series-e36/variant/m3-179kw",
+    "items/bmw/3-series-e36/variant/m3-210kw",
+    "items/bmw/3-series-e36/variant/m3-236kw"
+  ]
+}

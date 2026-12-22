@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2222,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The control cam of the steering lock may break. This is most likely to occur as the vehicle is started or parked. However the possibility of this occurring whilst the vehicle is in motion cannot be ruled out. In this event the steering lock could engage with the effect that it would no longer be possible to steer the vehicle"
+  ],
+  "code": "R/2006/199",
+  "date": "2006-12-22",
+  "name": "Steering lock may inadvertently engage",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "Recall affected vehicles check manufacturer of lock and if necessary replace steering lock",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1995-11-01",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "1996-11-01"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "CVM",
+  "address": "0x9b",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Convertible soft top module",
+  "notes": "The address table lists it for E36. The same K-Bus address is listed for the E46 driver mirror memory.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

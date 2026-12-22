@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "CF51",
+  "drivetrain": "RWD",
+  "engineAsStated": "M41",
+  "from": "1994-10",
+  "identifies": "items/bmw/3-series-e36/configurations/touring-318tds-66kw-m41",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318tds",
+  "name": "CF51",
+  "powerKw": 66,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+    }
+  ],
+  "steering": "left",
+  "to": "1999-05",
+  "type": "item"
+}
