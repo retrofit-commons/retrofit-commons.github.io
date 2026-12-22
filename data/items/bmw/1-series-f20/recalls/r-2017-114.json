@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 36410,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It is possible that the connection between the B+ cable and the Power Distribution Box can become damaged by wear and heat which is caused by high current flow and high contact resistance. Normally this will result in a non-start situation after parking the vehicle. However it is possible that this could in extreme cases occur whilst the vehicle is in motion. The driver should be made aware of the issue by flickering of the instrument cluster (dash) or an engine mis-fire; but if the driver does not then the engine could cut-out without warning"
+  ],
+  "code": "R/2017/114",
+  "date": "2017-04-10",
+  "name": "Plug in contact cable may malfunction",
+  "notes": "DVSA names the model as \"1 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0061390400/0061400400.",
+  "remedy": "Recall all affected vehicles with petrol engines and replace the cable/connection with a more robust item",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2009-12-01",
+      "of": "items/bmw/1-series-f20/built",
+      "to": "2011-10-13"
+    }
+  ]
+}

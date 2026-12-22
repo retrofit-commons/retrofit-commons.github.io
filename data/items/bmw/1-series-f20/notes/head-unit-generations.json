@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Years of the head unit generations",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmer-tech.net/blog/item/54-bmw-cic-nbt-nbtevo"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://icodebmw.co.uk/how-to-identify-whether-your-bmw-has-a-cic-nbt-or-nbt-evo-head-unit/"
+    }
+  ],
+  "text": "A supplier's build-date table and another supplier's generation overview give different years for NBT Evo ID4.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://www.bimmer-tech.net/blog/item/54-bmw-cic-nbt-nbtevo"
+          }
+        ],
+        "value": "NBT Evo ID4 on the F20 from 03/2015 to 06/2016"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://icodebmw.co.uk/how-to-identify-whether-your-bmw-has-a-cic-nbt-or-nbt-evo-head-unit/"
+          }
+        ],
+        "value": "NBT Evo ID4 2016 to 2017"
+      }
+    ]
+  },
+  "when": [
+    "items/bmw/1-series-f20"
+  ]
+}

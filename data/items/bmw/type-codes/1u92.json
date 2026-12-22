@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "1U92",
+  "drivetrain": "RWD",
+  "engineAsStated": "N20B20M0",
+  "identifies": "items/bmw/1-series-f20/configurations/five-door-lci-125i-160kw-n20b20m0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "125i",
+  "name": "1U92",
+  "powerKw": 160,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

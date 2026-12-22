@@ -1,0 +1,56 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "When the M135i LCI ended",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_M135i"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_N55"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "text": "Sources give different last years.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://en.wikipedia.org/wiki/BMW_M135i"
+          }
+        ],
+        "value": "2016, replaced by the M140i"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://en.wikipedia.org/wiki/BMW_N55"
+          }
+        ],
+        "value": "2015 to 2016"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+          }
+        ],
+        "value": "2015 to 2018, the chassis listing"
+      }
+    ]
+  },
+  "when": [
+    "items/bmw/1-series-f20/variant/m135i-240kw"
+  ]
+}

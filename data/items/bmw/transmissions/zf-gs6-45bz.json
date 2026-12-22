@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "6-speed manual ZF GS6-45BZ",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+    }
+  ],
+  "speeds": 6,
+  "transmissionType": "manual",
+  "type": "item"
+}

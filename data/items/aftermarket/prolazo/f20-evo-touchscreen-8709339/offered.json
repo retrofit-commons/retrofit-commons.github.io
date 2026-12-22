@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "availability": "Backorder",
+  "currency": "EUR",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "price": 450,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/prolazo/f20-evo-touchscreen-8709339",
+    "seller": "organisations/prolazo"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.prolazo.com/chassis/f10"
+    }
+  ],
+  "type": "claim"
+}

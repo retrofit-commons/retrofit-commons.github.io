@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "1T11",
+  "drivetrain": "AWD",
+  "engineAsStated": "B47O",
+  "identifies": "items/bmw/1-series-f20/configurations/five-door-lci-120d-nbsp-xdrive-140kw-b47o",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "120d&nbsp;xDrive",
+  "name": "1T11",
+  "powerKw": 140,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

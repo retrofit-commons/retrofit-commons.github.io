@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "1A14",
+  "drivetrain": "RWD",
+  "engineAsStated": "N13B16U0",
+  "identifies": "items/bmw/1-series-f20/configurations/five-door-116i-100kw-n13b16u0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Thailand",
+  "model": "116i",
+  "name": "1A14",
+  "powerKw": 100,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

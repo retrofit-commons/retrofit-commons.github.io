@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 21744,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Affected vehicles may be fitted with a drivers airbag which may deploy with too much explosive force causing sharp metal fragments to be released into the cabin. It has the potential to fatally or seriously injure vehicle occupants"
+  ],
+  "code": "R/2025/327",
+  "date": "2026-01-12",
+  "name": "Replace the Driver’s Airbag – Takata PSDI-5",
+  "notes": "DVSA names the model as \"1 SERIES 3 DOOR HATCH\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: BMW - 0032730300.",
+  "remedy": "Affected vehicles will have the airbag replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/1-series-f20/body/three-door",
+    {
+      "from": "2006-11-17",
+      "of": "items/bmw/1-series-f20/built",
+      "to": "2011-12-15"
+    }
+  ]
+}

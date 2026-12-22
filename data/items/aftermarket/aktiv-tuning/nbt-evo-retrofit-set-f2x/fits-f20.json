@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The seller lists F20 and F21 and says CarPlay activation is supported.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/aktiv-tuning/nbt-evo-retrofit-set-f2x"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.aktivtuning.com/products/nbt-evo-retrofit-f2x"
+    }
+  ],
+  "type": "claim"
+}

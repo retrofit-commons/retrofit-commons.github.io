@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "2R90",
+  "drivetrain": "RWD",
+  "engineAsStated": "N20",
+  "identifies": "items/bmw/1-series-f20/configurations/five-door-lci-125i-160kw-n20",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Brazil",
+  "model": "125i",
+  "name": "2R90",
+  "powerKw": 160,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}
