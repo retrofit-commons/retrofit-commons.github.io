@@ -1,0 +1,26 @@
+{
+  "field": "when",
+  "inherited": true,
+  "inverse": "covered by",
+  "label": "applies to",
+  "object": "thing",
+  "roles": {
+    "statement": {
+      "into": [
+        "claim",
+        "issue",
+        "note",
+        "resource"
+      ]
+    },
+    "thing": {
+      "into": [
+        "item",
+        "dimension",
+        "configuration"
+      ]
+    }
+  },
+  "subject": "statement",
+  "type": "relation"
+}

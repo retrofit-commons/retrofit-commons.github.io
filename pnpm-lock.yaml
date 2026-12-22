@@ -181,6 +181,12 @@ importers:
       '@exadev/eslint-config':
         specifier: 4.1.2
         version: 4.1.2(@eslint/json@2.1.2)(eslint-plugin-turbo@2.11.14(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(turbo@2.11.14))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript-eslint@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(typescript@6.0.3)
+      '@lucide/vue':
+        specifier: 1.92.0
+        version: 1.92.0(vue@3.5.47(typescript@6.0.3))
+      '@tanstack/vue-table':
+        specifier: 9.3.1
+        version: 9.3.1(vue@3.5.47(typescript@6.0.3))
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -217,6 +223,9 @@ importers:
       sharp:
         specifier: 0.35.6
         version: 0.35.6(@types/node@26.6.12)
+      trilean:
+        specifier: 3.9.4
+        version: 3.9.4(zod@4.6.7)
       turbo:
         specifier: 2.11.14
         version: 2.11.14
@@ -1415,6 +1424,11 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
+  '@lucide/vue@1.92.0':
+    resolution: {integrity: sha512-g37eh1FB/kEze7/wMzWtlugd/sbYkFN2mvSMARAP+ecpo0PdzA2MnazH/9VoE1kp01nedh4Nc5OYnbMGSO689Q==}
+    peerDependencies:
+      vue: '>=3.0.1'
+
   '@microsoft/tsdoc-config@0.18.3':
     resolution: {integrity: sha512-0I0rGXo1eJziw3EEErkDS9p/0RzBcyOiV+zbSDqOZTeURmhtut+WIvpih0LM5g+ZpZ9SyFxDfkhAcl/r8e2zGw==}
 
@@ -2007,6 +2021,19 @@ packages:
         optional: true
       oxlint:
         optional: true
+
+  '@tanstack/store@0.11.3':
+    resolution: {integrity: sha512-/Mt3h2Qe67HmRMc5SJ+8jM2Fp7O4fBbwOlS0ujUvx34KgAvkvdLSHrJatv0PJG5fbvlDsACTawMMY4ptCpVI8w==}
+
+  '@tanstack/table-core@9.3.1':
+    resolution: {integrity: sha512-zQvlxSNi2qGM3L4jh85Z6hqMfdIR5qOfD9KHOU32nuKFJGN0RlJ7UvV1lsPb1fPVhpFYI0VP3jJGxLdLDpTKjQ==}
+    engines: {node: '>=20'}
+
+  '@tanstack/vue-table@9.3.1':
+    resolution: {integrity: sha512-7z7nS4UP91rLZ01suGxQBT611ogfBrs7/E+lsKeYS9XdHSRUAzclFvQ4B10F0bC/Q8BrzgXiNH3QzumK7b0Tow==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      vue: '>=3.2'
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     resolution: {integrity: sha512-/67zpWDBLV+oYAEL682s1ktXL0HgqX76f6gaVGkGnVZlBbm1zd0v4Bz8MFF2GGhoX9rvfq3KSQHubFHwa6w6/Q==}
@@ -4372,6 +4399,20 @@ packages:
     resolution: {integrity: sha512-aXJDbk6SnumuaZSANd21XAo15ucCDE38H4fkqiGsc3MhCK+wOlZvLP9cB/TvpHT0mOyWgC4Z8EwRlzqYSUzdsA==}
     engines: {node: '>= 0.4'}
 
+  trilean-regex@2.0.24:
+    resolution: {integrity: sha512-ny+U5fFU6+I8blYEensUB+25a7LZR1w5NahZH0V83YOBSpGGTyQI9r+xo94j9wc1CjLUEJ4HXcZyDgxYyjz8fA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
+  trilean@3.9.4:
+    resolution: {integrity: sha512-5VF2t/S87F85ajGItRDW2n5ONFEEqN61zPA2gbDxG+HkkaSV/MvxNyjXk2LOo4ShWTiwYHbGPrwnz9flY0lStw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      zod: ^4.2.0
+    peerDependenciesMeta:
+      zod:
+        optional: true
+
   trim-lines@3.0.1:
     resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==}
 
@@ -6052,6 +6093,10 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
+  '@lucide/vue@1.92.0(vue@3.5.47(typescript@6.0.3))':
+    dependencies:
+      vue: 3.5.47(typescript@6.0.3)
+
   '@microsoft/tsdoc-config@0.18.3':
     dependencies:
       '@microsoft/tsdoc': 0.17.1
@@ -6552,6 +6597,18 @@ snapshots:
       picomatch: 4.0.7
     optionalDependencies:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@7.2.0)
+
+  '@tanstack/store@0.11.3': {}
+
+  '@tanstack/table-core@9.3.1':
+    dependencies:
+      '@tanstack/store': 0.11.3
+
+  '@tanstack/vue-table@9.3.1(vue@3.5.47(typescript@6.0.3))':
+    dependencies:
+      '@tanstack/store': 0.11.3
+      '@tanstack/table-core': 9.3.1
+      vue: 3.5.47(typescript@6.0.3)
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     dependencies:
@@ -9156,6 +9213,14 @@ snapshots:
       reserved-identifiers: 1.2.0
 
   traverse@0.6.8: {}
+
+  trilean-regex@2.0.24: {}
+
+  trilean@3.9.4(zod@4.6.7):
+    dependencies:
+      trilean-regex: 2.0.24
+    optionalDependencies:
+      zod: 4.6.7
 
   trim-lines@3.0.1: {}
 

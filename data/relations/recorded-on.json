@@ -1,0 +1,24 @@
+{
+  "conditional": true,
+  "field": "recordedFor",
+  "inverse": "has option",
+  "label": "recorded on",
+  "object": "host",
+  "roles": {
+    "host": {
+      "into": [
+        "kinds/car"
+      ]
+    },
+    "option": {
+      "into": [
+        "kinds/option"
+      ],
+      "per": {
+        "min": 1
+      }
+    }
+  },
+  "subject": "option",
+  "type": "relation"
+}

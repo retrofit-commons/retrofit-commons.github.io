@@ -1,0 +1,30 @@
+{
+  "field": "concerns",
+  "inverse": "concerned by",
+  "label": "concerns",
+  "object": "equipment",
+  "roles": {
+    "equipment": {
+      "into": [
+        "kinds/option"
+      ]
+    },
+    "part": {
+      "into": [
+        "kinds/cable",
+        "kinds/connector",
+        "kinds/control-board",
+        "kinds/display",
+        "kinds/fascia",
+        "kinds/glass",
+        "kinds/head-unit",
+        "kinds/interface",
+        "kinds/lighting",
+        "kinds/telephone",
+        "kinds/trim"
+      ]
+    }
+  },
+  "subject": "part",
+  "type": "relation"
+}

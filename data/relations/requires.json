@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "allowed": [
+      "fitted",
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "tested": [
+      "fitted"
+    ]
+  },
+  "inverse": "required by",
+  "label": "requires",
+  "object": "needed",
+  "roles": {
+    "dependent": {
+      "into": [
+        "item"
+      ]
+    },
+    "needed": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "dependent",
+  "type": "relation"
+}

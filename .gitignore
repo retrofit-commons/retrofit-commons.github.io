@@ -1,5 +1,7 @@
 node_modules/
+*.timestamp-*.mjs
 .vitepress/cache/
+.vitepress/.temp/
 .vitepress/dist/
 .DS_Store
 !AGENTS.md

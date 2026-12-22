@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "drivetrain": {
+      "type": "text"
+    },
+    "engineAsStated": {
+      "type": "text"
+    },
+    "from": {
+      "type": "period"
+    },
+    "market": {
+      "type": "text"
+    },
+    "model": {
+      "type": "text"
+    },
+    "powerKw": {
+      "type": "number"
+    },
+    "steering": {
+      "choices": [
+        "left",
+        "right"
+      ],
+      "type": "choice"
+    },
+    "to": {
+      "type": "period"
+    }
+  },
+  "name": "Type code",
+  "sourced": true,
+  "type": "kind"
+}

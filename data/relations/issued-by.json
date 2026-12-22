@@ -1,0 +1,20 @@
+{
+  "field": "authority",
+  "inverse": "issued",
+  "label": "issued by",
+  "object": "authority",
+  "roles": {
+    "authority": {
+      "into": [
+        "organisation"
+      ]
+    },
+    "issue": {
+      "into": [
+        "issue"
+      ]
+    }
+  },
+  "subject": "issue",
+  "type": "relation"
+}

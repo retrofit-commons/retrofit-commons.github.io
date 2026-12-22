@@ -1,0 +1,20 @@
+{
+  "field": "suppliesFor",
+  "inverse": "parts supplied by",
+  "label": "supplies parts for",
+  "object": "maker",
+  "roles": {
+    "maker": {
+      "into": [
+        "organisation"
+      ]
+    },
+    "supplier": {
+      "into": [
+        "organisation"
+      ]
+    }
+  },
+  "subject": "supplier",
+  "type": "relation"
+}

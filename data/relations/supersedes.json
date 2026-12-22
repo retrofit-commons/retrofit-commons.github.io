@@ -1,0 +1,20 @@
+{
+  "acyclic": true,
+  "inverse": "superseded by",
+  "label": "supersedes",
+  "object": "older",
+  "roles": {
+    "newer": {
+      "into": [
+        "item"
+      ]
+    },
+    "older": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "newer",
+  "type": "relation"
+}

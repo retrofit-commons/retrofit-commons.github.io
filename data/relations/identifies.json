@@ -1,0 +1,22 @@
+{
+  "field": "identifies",
+  "inverse": "identified by",
+  "label": "identifies",
+  "object": "thing",
+  "roles": {
+    "code": {
+      "into": [
+        "kinds/type-code"
+      ]
+    },
+    "thing": {
+      "into": [
+        "item",
+        "dimension",
+        "configuration"
+      ]
+    }
+  },
+  "subject": "code",
+  "type": "relation"
+}

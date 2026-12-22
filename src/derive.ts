@@ -1,0 +1,359 @@
+import { z } from "zod"
+import { disputedEntries, nameKey, range, type Source, type SourceEntry, sources as sourcesSchema, type When, when as whenSchema } from "./definitions.ts"
+import type { Edge, Model, Node } from "./model.ts"
+import { isObject } from "./tree.ts"
+import { type Applies, anchorOf, applicability, isHost, measureOf, members, notStated, ownerOf, paths, predicate } from "./when.ts"
+
+export interface Link {
+  text: string
+  link: string
+}
+
+/** Text and links in reading order. */
+export type Phrase = (Link | string)[]
+
+export interface Row {
+  record: Link
+  applies: Applies
+  /** The others the statement is about. */
+  involves: Link[]
+  only: Phrase
+  /** A claim's attributes, such as its result and evidence, by name. */
+  says: Record<string, string>
+  /** Dimensions of the host that the record says nothing about. */
+  notStated: string[]
+}
+
+export interface Page {
+  id: string
+  title: string
+  /** What sort of thing it is, such as a kind's name. */
+  type: string
+  /** A fact whose sources disagree lists each value with who says it, and picks none. */
+  facts: { label: string; value: string; disputed?: { value: string; sources: Source[] }[] }[]
+  only: Phrase
+  warning: string
+  checks: string[]
+  notes: string
+  url: string
+  sources: Source[]
+  links: { heading: string; items: Link[] }[]
+  tables: { heading: string; rows: Row[] }[]
+}
+
+export interface NavigationItem {
+  text: string
+  link?: string
+  items?: NavigationItem[]
+}
+
+const compare = (first: string, second: string): number => first.localeCompare(second, "en-GB", { numeric: true })
+const capitalised = (words: string): string => words.charAt(0).toUpperCase() + words.slice(1).replaceAll("-", " ")
+
+const read = z.object({
+  when: whenSchema.optional(),
+  code: z.string().optional(),
+  warning: z.string().optional(),
+  checks: z.array(z.string()).optional(),
+  notes: z.string().optional(),
+  url: z.string().optional(),
+  sources: sourcesSchema.optional(),
+})
+
+/** The object of the grouping relation, such as an item's maker. */
+function groupOf(model: Model, id: string): Node | undefined {
+  for (const edge of model.edges) {
+    const relation = model.relations.get(edge.relation)
+    if (relation?.groups !== true || edge.roles[relation.subject]?.includes(id) !== true) continue
+
+    return model.nodes.get(edge.roles[relation.object]?.[0] ?? "")
+  }
+
+  return undefined
+}
+
+const claimEdge = (model: Model, id: string): Edge | undefined => model.edges.find((edge) => edge.claim && edge.source === id)
+
+/** A dimension value's or configuration's name, with what tells it from another of the same name. */
+function valueName(model: Model, node: Node): string {
+  const shared = [...model.nodes.values()].some((other) => other.id !== node.id && other.owner === node.owner && other.dimension === node.dimension && nameKey(other.name) === nameKey(node.name))
+  if (!shared) return node.name
+  const { code, from, to } = node.data
+  const window = typeof from !== "number" && typeof from !== "string" ? "" : (typeof to === "number" || typeof to === "string" ? `${String(from)} to ${String(to)}` : `from ${String(from)}`)
+  const told = [typeof code === "string" ? code : "", window].filter((word) => word !== "")
+
+  return `${node.name} (${told.length === 0 ? node.id.slice(node.id.lastIndexOf("/") + 1) : told.join(", ")})`
+}
+
+function title(model: Model, id: string): string {
+  const node = model.nodes.get(id)
+  if (node === undefined) return id
+  if (node.owner !== undefined) return `${title(model, node.owner)}: ${valueName(model, node)}`
+  const { code } = read.parse(node.data)
+  if (node.type === "item") {
+    const maker = groupOf(model, id)?.name
+
+    return maker === undefined || node.name.startsWith(maker) ? node.name : `${maker} ${node.name}`
+  }
+  if (node.type === "claim") {
+    const edge = claimEdge(model, id)
+    const relation = model.relations.get(edge?.relation ?? "")
+    if (node.name !== "" || edge === undefined || relation === undefined) return node.name
+    const names = (role: string): string => (edge.roles[role] ?? []).map((value) => title(model, value)).join(" and ")
+
+    return `${names(relation.subject)} ${relation.label} ${names(relation.object)}`
+  }
+
+  return code === undefined ? node.name : `${code}: ${node.name}`
+}
+
+function link(model: Model, id: string): Link {
+  return { text: title(model, id), link: `/${id}` }
+}
+
+const sorted = (model: Model, ids: Readonly<Iterable<string>>): Link[] => [...new Set(ids)].map((id) => link(model, id)).sort((first, second) => compare(first.text, second.text))
+
+const comparisons: Readonly<Record<string, string>> = { gt: "after", gte: "from", lt: "before", lte: "up to", eq: "is", neq: "is not" }
+
+/** A window of a measure, or one bound of it, in words. */
+function bounded(model: Model, path: string, words: string): Phrase {
+  return [`${measureOf(model, path)?.name ?? path} ${words}`]
+}
+
+/** A condition as words and links, so that no part of it is dropped or turned round. */
+function phrase(model: Model, when: unknown): Phrase {
+  const joined = (parts: readonly Phrase[], word: string): Phrase => parts.flatMap((part, index) => (index === 0 ? part : [word, ...part]))
+  if (Array.isArray(when)) return joined(when.map((path) => phrase(model, path)), ", ")
+  // Within its own item, a value or configuration needs no more than its name.
+  if (typeof when === "string") return [{ text: model.nodes.get(when)?.name ?? when, link: `/${when}` }]
+  if (!isObject(when)) return []
+  const window = range.safeParse(when)
+  if (window.success) {
+    const { of, from, to } = window.data
+    if (from === undefined) return bounded(model, of, `up to ${String(to)}`)
+
+    return bounded(model, of, to === undefined ? `from ${String(from)}` : `${String(from)} to ${String(to)}`)
+  }
+  if (when.kind === "compare" && isObject(when.left) && typeof when.left.key === "string") {
+    const { key } = when.left
+    if (measureOf(model, key) === undefined) return phrase(model, key)
+    const right = isObject(when.right) ? String(when.right.value) : ""
+
+    return bounded(model, key, `${comparisons[String(when.op)] ?? String(when.op)} ${right.replace("T00:00:00Z", "")}`)
+  }
+  if (when.kind === "not") return ["not ", ...phrase(model, when.operand)]
+  if (when.kind === "and" || when.kind === "or") return ["(", ...joined([phrase(model, when.left), phrase(model, when.right)], ` ${when.kind} `), ")"]
+
+  return ["see the record"]
+}
+
+/** What limits a statement: its own "when", and for a claim the value of its relation's scope. */
+function limits(model: Model, id: string): { scope: string[]; when: When | undefined; values: string[] } {
+  const { when } = read.parse(model.nodes.get(id)?.data ?? {})
+  const edge = claimEdge(model, id)
+  const role = model.relations.get(edge?.relation ?? "")?.scope
+
+  return { scope: role === undefined ? [] : (edge?.roles[role] ?? []), when, values: Object.values(edge?.roles ?? {}).flat() }
+}
+
+function effective(model: Model, scope: readonly string[], when: When | undefined): When | undefined {
+  if (scope.length === 0) return when
+  if (when === undefined) return [...scope]
+
+  return { kind: "and", left: predicate(model, [...scope]), right: predicate(model, when) }
+}
+
+const own = new Set(["type", "relation", "roles", "when", "name", "notes", "sources", "tested"])
+
+const cite = (entries: readonly SourceEntry[]): Source[] => entries.map((entry) => (typeof entry === "string" ? { url: entry } : entry))
+
+const written = (value: unknown): string => (Array.isArray(value) ? value : [value]).map(String).join(", ")
+
+/** A value as words; a disputed one gives each value and picks none. */
+function said(value: unknown): string {
+  const found = disputedEntries.safeParse(value)
+
+  return found.success ? `disputed: ${found.data.disputed.map((entry) => written(entry.value)).join(" or ")}` : written(value)
+}
+
+/** A claim's attributes, as words. */
+function says(node: Node): Record<string, string> {
+  if (node.type === "note") return { Kind: capitalised(String(node.data.noteType)) }
+  if (node.type !== "claim") return {}
+
+  return Object.fromEntries(Object.entries(node.data).flatMap(([key, value]): [string, string][] => (own.has(key) ? [] : [[capitalised(key), said(value)]])))
+}
+
+/** What a thing and its dimension values and configurations can be said to include: everything a page about it covers. */
+function covered(model: Model, host: string): Set<string> {
+  const values = [...model.nodes.values()].filter((node) => node.owner === host)
+
+  return new Set([host, ...values.map(({ id }) => id), ...values.flatMap((node) => (node.type === "configuration" ? members(node) : []))])
+}
+
+function tables(model: Model, id: string): Page["tables"] {
+  const target = model.nodes.get(id)
+  if (target === undefined || (target.type !== "item" && target.owner === undefined)) return []
+  const place = target.owner !== undefined || isHost(model, id)
+  const relevant = place ? covered(model, ownerOf(model, id)) : new Set([id])
+  const headed = [...model.records.values()].flatMap((record): { heading: string; row: Row }[] => {
+    if (record.type !== "claim" && record.type !== "issue" && record.type !== "resource" && record.type !== "note") return []
+    const { scope, when, values } = limits(model, record.id)
+    const condition = effective(model, scope, when)
+    const named = condition === undefined ? [] : paths(condition)
+    if (![...named.map((path) => anchorOf(model, path)), ...values].some((path) => relevant.has(path))) return []
+    const stated = condition === undefined ? "yes" : applicability(model, condition, id)
+    // A page that is not about a place lists what names it, whatever else the record needs.
+    const applies = !place && values.includes(id) ? "yes" : stated
+    if (applies === "no") return []
+    const edge = claimEdge(model, record.id)
+    const relation = model.relations.get(edge?.relation ?? "")
+    let heading = { claim: "", issue: "Issues", resource: "Resources", note: "Research notes" }[record.type]
+    if (relation !== undefined) heading = capitalised((edge?.roles[relation.object] ?? []).some((value) => relevant.has(value)) ? relation.inverse : relation.label)
+    const involves = sorted(
+      model,
+      values.filter((value) => value !== id && !scope.includes(value)),
+    )
+
+    return [{ heading, row: { record: link(model, record.id), applies, involves, only: phrase(model, when ?? []), says: says(record), notStated: place ? notStated(model, condition ?? [], id) : [] } }]
+  })
+
+  return [...Map.groupBy(headed, ({ heading }) => heading)]
+    .sort(([first], [second]) => compare(first, second))
+    .map(([heading, entries]) => ({ heading, rows: entries.map(({ row }) => row).sort((first, second) => compare(first.record.text, second.record.text)) }))
+}
+
+/** The other ends of every statement about `id`, under what each is to it. Claims on a thing are in its tables instead. */
+function links(model: Model, id: string): Page["links"] {
+  const found = new Map<string, string[]>()
+  const add = (heading: string, others: readonly string[]): void => {
+    if (others.length > 0) found.set(heading, [...(found.get(heading) ?? []), ...others])
+  }
+  for (const edge of model.edges) {
+    const relation = model.relations.get(edge.relation)
+    if (relation === undefined || relation.field === "when") continue
+    if (edge.claim) {
+      // A claim's own page leads to each thing it is about.
+      if (edge.source === id) for (const [role, values] of Object.entries(edge.roles)) add(capitalised(role), values)
+      continue
+    }
+    for (const [role, values] of Object.entries(edge.roles)) {
+      if (!values.includes(id)) continue
+      add(capitalised(role === relation.subject ? relation.label : relation.inverse), Object.entries(edge.roles).flatMap(([other, list]) => (other === role ? [] : list)))
+    }
+  }
+  const node = model.nodes.get(id)
+  if (node?.owner !== undefined) add("Part of", [node.owner])
+  for (const type of ["dimension", "configuration"] as const) {
+    const values = [...model.nodes.values()].filter((each) => each.owner === id && each.type === type)
+    const kind = model.kinds.get(node?.kind ?? "")
+    for (const value of values) add(type === "configuration" ? "Configurations" : (kind?.dimensions?.[value.dimension ?? ""]?.name ?? ""), [value.id])
+  }
+
+  return [...found].sort(([first], [second]) => compare(first, second)).map(([heading, ids]) => ({ heading, items: sorted(model, ids) }))
+}
+
+const described = new Set(["type", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested"])
+
+function facts(model: Model, node: Node): Page["facts"] {
+  const dimensions = model.kinds.get(node.kind ?? "")?.dimensions ?? {}
+  const linked = new Set([...model.relations.values()].map(({ field }) => field?.replace("configurations.*.", "")))
+
+  return Object.entries(node.data)
+    .filter(([key]) => !described.has(key) && !linked.has(key) && !Object.hasOwn(dimensions, key))
+    .map(([key, value]) => {
+      const label = capitalised(key.replaceAll(/([A-Z])/g, " $1").toLowerCase())
+      const found = disputedEntries.safeParse(value)
+      if (!found.success) return { label, value: written(value) }
+
+      return { label, value: "Sources disagree", disputed: found.data.disputed.map((entry) => ({ value: written(entry.value), sources: cite(entry.sources) })) }
+    })
+}
+
+function typeName(model: Model, node: Node): string {
+  if (node.owner !== undefined) {
+    const kind = model.kinds.get(model.nodes.get(node.owner)?.kind ?? "")
+
+    return node.dimension === undefined ? "Configuration" : (kind?.dimensions?.[node.dimension]?.name ?? node.dimension)
+  }
+  if (node.type === "item") return model.kinds.get(node.kind ?? "")?.name ?? "Item"
+  if (node.type === "claim") return `Claim: ${model.relations.get(claimEdge(model, node.id)?.relation ?? "")?.label ?? ""}`
+
+  return capitalised(node.type)
+}
+
+export function pageModel(model: Model, id: string): Page {
+  const node = model.nodes.get(id)
+  if (node === undefined) throw new Error(`unknown reference ${id}`)
+  const data = read.parse(node.data)
+
+  return {
+    id,
+    title: title(model, id),
+    type: typeName(model, node),
+    facts: facts(model, node),
+    only: phrase(model, data.when ?? []),
+    warning: data.warning ?? "",
+    checks: data.checks ?? [],
+    notes: data.notes ?? "",
+    url: data.url ?? "",
+    sources: cite(data.sources ?? []),
+    links: links(model, id),
+    tables: tables(model, id),
+  }
+}
+
+/** A page for every record, dimension value and configuration, by its path. */
+export function pages(model: Model): Map<string, Page> {
+  return new Map([...model.nodes.keys()].map((id) => [id, pageModel(model, id)]))
+}
+
+const byText = (items: readonly NavigationItem[]): NavigationItem[] => [...items].sort((first, second) => compare(first.text, second.text))
+
+/** Items by kind, then by what the grouping relation puts them under, then by name, each with the guides filed in its folder. */
+export function navigation(model: Model): NavigationItem[] {
+  const items = [...model.records.values()].filter((node) => node.type === "item")
+  const relation = [...model.relations.values()].find(({ groups }) => groups === true)
+  const ungrouped = `${capitalised(relation?.object ?? "")} not recorded`
+  const leaf = (node: Node): NavigationItem => {
+    const guides = [...model.documents.keys()].filter((id) => id.startsWith(`${node.id}/`))
+    const item = { text: node.name, link: `/${node.id}` }
+
+    return guides.length === 0 ? item : { ...item, items: byText(guides.map((id) => ({ text: model.nodes.get(id)?.name ?? id, link: `/${id}` }))) }
+  }
+
+  return byText(
+    [...Map.groupBy(items, (node) => model.kinds.get(node.kind ?? "")?.name ?? "")].map(([text, kin]) => {
+      if (relation === undefined) return { text, items: byText(kin.map((node) => leaf(node))) }
+      const groups = [...Map.groupBy(kin, (node) => groupOf(model, node.id)?.name ?? ungrouped)].map(([name, list]) => ({ text: name, items: byText(list.map((node) => leaf(node))) }))
+
+      return { text, items: [...byText(groups.filter((group) => group.text !== ungrouped)), ...groups.filter((group) => group.text === ungrouped)] }
+    }),
+  )
+}
+
+export interface Entry {
+  record: Link
+  /** A kind's name, or what sort of record it is. */
+  type: string
+  /** What the grouping relation puts an item under. */
+  group: string
+  involves: Link[]
+  only: Phrase
+  says: Record<string, string>
+}
+
+/** Every record of one type, with what a list of them shows. */
+export function listing(model: Model, type: Node["type"]): Entry[] {
+  return [...model.records.values()]
+    .filter((node) => node.type === type)
+    .map((node) => ({
+      record: link(model, node.id),
+      type: typeName(model, node),
+      group: groupOf(model, node.id)?.name ?? "",
+      involves: sorted(model, Object.values(claimEdge(model, node.id)?.roles ?? {}).flat()),
+      only: phrase(model, read.parse(node.data).when ?? []),
+      says: says(node),
+    }))
+    .sort((first, second) => compare(first.record.text, second.record.text))
+}

@@ -1,0 +1,30 @@
+{
+  "distinct": [
+    {
+      "fields": [
+        "reference"
+      ]
+    }
+  ],
+  "field": "publisher",
+  "inverse": "publishes",
+  "label": "published by",
+  "object": "publisher",
+  "roles": {
+    "publisher": {
+      "into": [
+        "organisation"
+      ]
+    },
+    "resource": {
+      "into": [
+        "resource"
+      ],
+      "per": {
+        "max": 1
+      }
+    }
+  },
+  "subject": "resource",
+  "type": "relation"
+}

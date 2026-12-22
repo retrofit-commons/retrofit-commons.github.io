@@ -1,0 +1,27 @@
+{
+  "field": "affects",
+  "inverse": "affected by",
+  "label": "affects",
+  "object": "part",
+  "roles": {
+    "issue": {
+      "into": [
+        "issue"
+      ]
+    },
+    "part": {
+      "into": [
+        "kinds/control-board",
+        "kinds/display",
+        "kinds/engine",
+        "kinds/head-unit",
+        "kinds/interface",
+        "kinds/module",
+        "kinds/telephone",
+        "kinds/transmission"
+      ]
+    }
+  },
+  "subject": "issue",
+  "type": "relation"
+}

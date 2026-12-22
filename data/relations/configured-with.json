@@ -1,0 +1,21 @@
+{
+  "field": "configurations.*.of",
+  "inverse": "part of",
+  "label": "includes",
+  "object": "member",
+  "roles": {
+    "configuration": {
+      "into": [
+        "configuration"
+      ]
+    },
+    "member": {
+      "into": [
+        "item",
+        "dimension"
+      ]
+    }
+  },
+  "subject": "configuration",
+  "type": "relation"
+}

@@ -1,0 +1,20 @@
+{
+  "inverse": "is incompatible with",
+  "label": "is incompatible with",
+  "object": "second",
+  "roles": {
+    "first": {
+      "into": [
+        "item"
+      ]
+    },
+    "second": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "first",
+  "symmetric": true,
+  "type": "relation"
+}
