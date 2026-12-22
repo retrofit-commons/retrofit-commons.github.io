@@ -1,13 +1,18 @@
 import { execFileSync } from "node:child_process"
 import { existsSync, lstatSync, readFileSync } from "node:fs"
+import { unfitted } from "./configurations.ts"
 import { jsonSchemas } from "./json-schema.ts"
 import { loadModel } from "./model.ts"
 import { privacyProblems } from "./privacy.ts"
 import { manifest } from "./pwa.ts"
 import { publishedSchemas, schemaProblems } from "./schema-lines.ts"
 
-// Validates every record, and that every schema can be published, before the file scans.
-const published = publishedSchemas(jsonSchemas(loadModel(process.cwd())))
+/* Validates every record, and that every schema can be published, before the file scans.
+   Loading rejects a configuration that contradicts itself. */
+const model = loadModel(process.cwd())
+const published = publishedSchemas(jsonSchemas(model))
+// Reported and not failed: a list of configurations may be partial.
+for (const { host, thing } of unfitted(model)) console.log(`${thing} fits no recorded configuration of ${host}`)
 
 const files = execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { encoding: "utf8" })
   .split("\0")
