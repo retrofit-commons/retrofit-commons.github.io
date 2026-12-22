@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 import { defineConfig } from "vitepress"
 import { z } from "zod"
-import { fitmentSchema, partSchema } from "../src/schema.ts"
+import { documentSchema, fitmentSchema, partSchema } from "../src/schema.ts"
 
 const repository = "https://github.com/retrofit-commons/retrofit-commons.github.io"
 
@@ -22,6 +22,7 @@ export default defineConfig({
       { text: "Vehicles", link: "/vehicles/" },
       { text: "Systems", link: "/systems/" },
       { text: "Compatibility", link: "/compatibility" },
+      { text: "Documents", link: "/documents" },
       { text: "Hardware", link: "/hardware/" },
       { text: "Software", link: "/software/" },
       { text: "Contributing", link: "/CONTRIBUTING" },
@@ -34,7 +35,7 @@ export default defineConfig({
   buildEnd({ outDir }) {
     const directory = join(outDir, "schema")
     mkdirSync(directory, { recursive: true })
-    for (const [name, schema] of Object.entries({ part: partSchema, fitment: fitmentSchema })) {
+    for (const [name, schema] of Object.entries({ part: partSchema, fitment: fitmentSchema, document: documentSchema })) {
       writeFileSync(join(directory, `${name}.schema.json`), JSON.stringify(z.toJSONSchema(schema), null, 2))
     }
   },

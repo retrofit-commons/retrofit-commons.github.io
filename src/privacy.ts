@@ -4,9 +4,14 @@ const vin = /\b(?=[A-HJ-NPR-Z0-9]*[0-9])(?=[A-HJ-NPR-Z0-9]*[A-HJ-NPR-Z])[A-HJ-NP
 // The excluded endings keep model names such as "SL55 AMG" from matching.
 const ukRegistration = /\b[A-HJ-PR-Y]{2}[0-9]{2} ?(?!(?:AMG|CDI|CGI|CAN|LED|USB)\b)[A-HJ-PR-Z]{3}\b/
 
-/** Returns one description per reason the file must not be published; empty when there is none. */
+/**
+ * Returns one description per reason the file must not be published; empty when there is none.
+ * A PDF is accepted only under `public/files/`; its contents are not read.
+ */
 export function privacyProblems(path: string, content: string): string[] {
-  if (/\.pdf$/i.test(path)) return [`${path}: PDF files are not accepted`]
+  if (/\.pdf$/i.test(path)) {
+    return path.startsWith("public/files/") ? [] : [`${path}: a PDF belongs in public/files/`]
+  }
   return content.split("\n").flatMap((line, index) => {
     const where = `${path}:${index + 1}`
     const problems: string[] = []

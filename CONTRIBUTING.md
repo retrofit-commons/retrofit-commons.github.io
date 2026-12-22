@@ -14,7 +14,7 @@ Say how you know. Every fitment is marked as one of:
 
 This repository is public and its history is permanent. Do not add VINs, registration numbers, names or addresses of other people, MOT, insurance or purchase records, or raw diagnostic scan reports. Check photos for number plates and VIN labels.
 
-CI rejects PDF files and text shaped like a VIN or a current-format UK registration. It cannot read photos or recognise other plate formats, so check those yourself. Issue text is not scanned at all.
+CI rejects text shaped like a VIN or a current-format UK registration, and any PDF without a document record. It cannot read PDFs or photos or recognise other plate formats, so check those yourself. Issue text is not scanned at all.
 
 ## Copyright
 
@@ -27,6 +27,8 @@ Manufacturer manuals, wiring diagrams and parts catalogues may be linked, or exc
 
 A diagram you have redrawn yourself from what you traced on the car is welcome without limit. Material taken from others stays their copyright and is not covered by this repository's licences.
 
+A whole PDF is accepted only in `public/files/`, and only if its licence or publisher allows redistribution. Say in the pull request where it came from and why it may be shared. A document record in `data/documents/` indexes a document and never holds a copy.
+
 ## Safety and scope
 
 - Warn clearly before any step that touches airbags or other restraint systems, or that writes to the CAN bus or a control unit.
@@ -34,9 +36,10 @@ A diagram you have redrawn yourself from what you traced on the car is welcome w
 
 ## Adding data
 
-Part files are `data/parts/<slug>.json`. Fitment files are `data/fitments/<slug>.json` and name a part by its slug. Start each with a `$schema` line so your editor can check it:
+Part files are `data/parts/<slug>.json`. Fitment files are `data/fitments/<slug>.json` and name a part by its slug. Document records are `data/documents/<slug>.json`. Start each record with a `$schema` line so your editor can check it:
 
 - `https://retrofit-commons.github.io/schema/part.schema.json`
 - `https://retrofit-commons.github.io/schema/fitment.schema.json`
+- `https://retrofit-commons.github.io/schema/document.schema.json`
 
 The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).

@@ -3,6 +3,7 @@ import { lstatSync, readFileSync } from "node:fs"
 import { loadData } from "./data.ts"
 import { privacyProblems } from "./privacy.ts"
 
+// Validates every record, document records included, before the privacy scan.
 loadData(process.cwd())
 
 const files = execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { encoding: "utf8" })

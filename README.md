@@ -9,6 +9,7 @@ Shared hardware, electronics and modification knowledge for owners of cars from 
 - [`hardware/`](hardware/): open hardware projects.
 - [`software/`](software/): code for those projects.
 - `data/parts/` and `data/fitments/`: one JSON file per part, and one per "I tried X in car Y".
+- `data/documents/`: an index of manuals, wiring diagrams and guides. `public/files/` holds the copies that may be redistributed.
 - `src/`: the schemas and checks that CI runs.
 
 ## Contributing
@@ -24,3 +25,4 @@ Open an issue with the "Report a fitment" or "Add a part" form, or send a pull r
 - Text and data: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), in `LICENSES/CC-BY-SA-4.0.txt`.
 - Hardware designs under `hardware/`: CERN-OHL-W-2.0, in `LICENSES/CERN-OHL-W-2.0.txt`.
 - Code: MIT, in `LICENSES/MIT.txt`.
+- Files in `public/files/` keep their own terms.

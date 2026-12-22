@@ -34,5 +34,16 @@ export const fitmentSchema = z
     message: "documented and vendor-claim fitments need a source",
   })
 
+export const documentSchema = z.strictObject({
+  $schema: z.url().optional(),
+  title: text,
+  kind: z.enum(["manual", "wiring-diagram", "fitting-guide", "other"]),
+  publisher: text,
+  reference: text.optional(),
+  vehicles: z.array(z.strictObject({ make: text, chassis: text })).min(1),
+  source: z.url(),
+})
+
+export type Document = z.infer<typeof documentSchema>
 export type Part = z.infer<typeof partSchema>
 export type Fitment = z.infer<typeof fitmentSchema>

@@ -11,8 +11,9 @@ test("flags a VIN and a registration", () => {
   for (const plate of plates) assert.equal(privacyProblems("a.md", `car ${plate}`).length, 1)
 })
 
-test("flags any PDF", () => {
+test("accepts a PDF only under public/files", () => {
   assert.equal(privacyProblems("scans/report.PDF", "").length, 1)
+  assert.deepEqual(privacyProblems("public/files/guide.pdf", ""), [])
 })
 
 test("accepts model names and part numbers", () => {
