@@ -5,6 +5,9 @@
   "maker": "organisations/mercedes-benz",
   "name": "Six-disc CD changer",
   "notes": "Removing it opens the MOST ring.",
+  "occupies": [
+    "cd-changer"
+  ],
   "sources": [
     {
       "retrieved": "2026-12-22",

@@ -11,6 +11,16 @@
       "type": "choice"
     }
   },
+  "effect": {
+    "replaces": "replaces",
+    "type": "places",
+    "where": {
+      "result": [
+        "works",
+        "partial"
+      ]
+    }
+  },
   "evidence": {
     "allowed": [
       "fitted",
@@ -41,6 +51,29 @@
       ]
     },
     "part": {
+      "into": [
+        "kinds/cable",
+        "kinds/connector",
+        "kinds/control-board",
+        "kinds/display",
+        "kinds/engine",
+        "kinds/fascia",
+        "kinds/glass",
+        "kinds/head-unit",
+        "kinds/interface",
+        "kinds/lighting",
+        "kinds/module",
+        "kinds/part",
+        "kinds/service",
+        "kinds/telephone",
+        "kinds/transmission",
+        "kinds/trim"
+      ]
+    },
+    "replaces": {
+      "count": {
+        "min": 0
+      },
       "into": [
         "kinds/cable",
         "kinds/connector",

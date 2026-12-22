@@ -1,5 +1,8 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "effect": {
+    "type": "excludes"
+  },
   "inverse": "is incompatible with",
   "label": "is incompatible with",
   "object": "second",

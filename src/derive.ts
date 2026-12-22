@@ -1,8 +1,9 @@
 import { z } from "zod"
 import { disputedEntries, nameKey, range, type Source, type SourceEntry, sources as sourcesSchema, type When, when as whenSchema } from "./definitions.ts"
+import { conflict, type Conflict, listed, positionsTaken, rulesOf, undecided } from "./exclusion.ts"
 import type { Edge, Model, Node } from "./model.ts"
 import { isObject } from "./tree.ts"
-import { type Applies, anchorOf, applicability, isHost, measureOf, members, notStated, ownerOf, paths, predicate } from "./when.ts"
+import { type Applies, anchorOf, applicability, decider, isHost, measureOf, notStated, ownerOf, paths, predicate, worlds } from "./when.ts"
 
 export interface Link {
   text: string
@@ -41,6 +42,8 @@ export interface Page {
   sources: Source[]
   links: { heading: string; items: Link[] }[]
   tables: { heading: string; rows: Row[] }[]
+  /** What cannot be had with it, gathered by why. */
+  ruledOut: { why: Phrase; things: Link[] }[]
 }
 
 export interface NavigationItem {
@@ -234,7 +237,7 @@ function effective(model: Model, scope: readonly string[], when: When | undefine
   return { kind: "and", left: predicate(model, [...scope]), right: predicate(model, when) }
 }
 
-const own = new Set(["type", "relation", "roles", "when", "name", "notes", "sources", "tested"])
+const own = new Set(["type", "occupies", "relation", "roles", "when", "name", "notes", "sources", "tested"])
 
 const cite = (entries: readonly SourceEntry[]): Source[] => entries.map((entry) => (typeof entry === "string" ? { url: entry } : entry))
 
@@ -259,7 +262,7 @@ function says(node: Node): Record<string, string> {
 function covered(model: Model, host: string): Set<string> {
   const values = indexOf(model).owned.get(host) ?? []
 
-  return new Set([host, ...values.map(({ id }) => id), ...values.flatMap((node) => (node.type === "configuration" ? members(node) : []))])
+  return new Set([host, ...values.map(({ id }) => id), ...values.flatMap((node) => (node.type === "configuration" ? listed(node) : []))])
 }
 
 function tables(model: Model, id: string): Page["tables"] {
@@ -271,8 +274,10 @@ function tables(model: Model, id: string): Page["tables"] {
   const found = new Set([...relevant].flatMap((path) => index.statements.get(path) ?? []))
   const headed = [...found].sort((first, second) => first.order - second.order).flatMap(({ record, scope, when, condition, values }): { heading: string; row: Row }[] => {
     const stated = condition === undefined ? "yes" : applicability(model, condition, id)
-    // A page that is not about a place lists what names it, whatever else the record needs.
-    const applies = !place && values.includes(id) ? "yes" : stated
+    /* A page that is not about a place lists what names it, whatever else the record needs.
+       A claim that places something is no surer than the thing is here; one that cannot be had is listed as ruled out instead. */
+    const placed = place && record.type === "claim" ? placedBy(model, record.id).map((thing) => availability(model, id, thing)) : []
+    const applies = !place && values.includes(id) ? "yes" : [stated, ...placed].reduce((first, second) => (first === "no" || second === "no" ? "no" : first === "yes" ? second : first))
     if (applies === "no") return []
     const edge = claimEdge(model, record.id)
     const relation = model.relations.get(edge?.relation ?? "")
@@ -289,6 +294,91 @@ function tables(model: Model, id: string): Page["tables"] {
   return [...Map.groupBy(headed, ({ heading }) => heading)]
     .sort(([first], [second]) => compare(first, second))
     .map(([heading, entries]) => ({ heading, rows: entries.map(({ row }) => row).sort((first, second) => compare(first.record.text, second.record.text)) }))
+}
+
+/** The things a claim says go on a host. */
+function placedBy(model: Model, claim: string): string[] {
+  const edge = claimEdge(model, claim)
+  const relation = model.relations.get(edge?.relation ?? "")
+  if (relation?.effect?.type !== "places" || edge === undefined) return []
+  const failed = !(rulesOf(model).placed.get(edge.roles[relation.subject]?.[0] ?? "") ?? []).includes(edge)
+
+  return failed ? [] : (edge.roles[relation.subject] ?? [])
+}
+
+/** Why a thing can be had in no way that what `id` names can be, or undefined when it may be. */
+function ruledBy(model: Model, id: string, thing: string): Conflict | undefined {
+  const found = worlds(model, id).map((world) => (world.has.has(thing) || world.either.has(thing) ? undefined : conflict(model, world, [thing], { decide: decider(model) })))
+
+  return found.every((each) => each !== undefined) ? found[0] : undefined
+}
+
+/** Whether a thing can be had by what `id` names: "depends" when some ways of being it can and others cannot, or a limit is not settled. */
+function availability(model: Model, id: string, thing: string): Applies {
+  const deciding = { decide: decider(model) }
+  const found = new Set(
+    worlds(model, id).map((world): Applies => {
+      if (world.has.has(thing)) return "yes"
+      if (conflict(model, world, [thing], deciding) !== undefined) return "no"
+
+      return undecided(model, world, thing, deciding) ? "depends" : "yes"
+    }),
+  )
+  const [only] = found
+
+  return found.size === 1 && only !== undefined ? only : "depends"
+}
+
+/** Whether exclusion can concern a thing at all: it takes a position, or a relationship that excludes or limits names it. */
+function concerned(model: Model, thing: string): boolean {
+  const { requires, excludes, only, placed } = rulesOf(model)
+
+  return positionsTaken(model, thing).length > 0 || [requires, excludes, only, placed].some((each) => each.has(thing))
+}
+
+function reasoned(model: Model, { chain, reason }: Conflict): Phrase {
+  const named = (id: string): Link => link(model, id)
+  const steps: Phrase = chain.flatMap(([from, to]): Phrase => [named(from), " requires ", named(to), ", and "])
+  const listedOut = (ids: readonly string[]): Phrase => ids.flatMap((each, index): Phrase => (index === 0 ? [named(each)] : [" and ", named(each)]))
+  if (reason.type === "position") {
+    const position = model.kinds.get(reason.kind)?.positions?.[reason.position]
+
+    return [...steps, `the ${position?.name ?? reason.position} position of a ${model.kinds.get(reason.kind)?.name ?? "host"} holds ${String(position?.holds ?? 1)}, and `, ...listedOut(reason.takers), " would each take it"]
+  }
+  if (reason.type === "excludes") return [...steps, named(reason.first), " is incompatible with ", named(reason.second)]
+  if (reason.type === "replaces") return [...steps, named(reason.part), " replaces ", named(reason.replaced)]
+  if (reason.type === "dimension") return [...steps, ...listedOut(reason.values), " are alternatives"]
+  const allowed = reason.when.flatMap((when, index): Phrase => (index === 0 ? phrase(model, when) : [" or ", ...phrase(model, when)]))
+  const because = reason.because === undefined ? [] : [": ", ...reasoned(model, { chain: [], reason: reason.because })]
+
+  return [...steps, named(reason.thing), " is available only with ", ...allowed, ...because]
+}
+
+/**
+ * What cannot be had with `id`. A page about a place asks of what is recorded on its host; a page about a thing asks of what is recorded on the same hosts.
+ */
+function ruledOut(model: Model, id: string): Page["ruledOut"] {
+  const node = model.nodes.get(id)
+  if (node === undefined || (node.type !== "item" && node.owner === undefined)) return []
+  const place = node.owner !== undefined || isHost(model, id)
+  if (!place && !concerned(model, id)) return []
+  const { hosts } = rulesOf(model)
+  const mine = hosts.get(id)
+  const owner = ownerOf(model, id)
+  const candidates = [...model.records.values()].filter((each) => {
+    if (each.type !== "item" || each.id === id || isHost(model, each.id) || !concerned(model, each.id)) return false
+    const theirs = hosts.get(each.id)
+    if (place) return theirs?.has(owner) === true
+
+    return mine === undefined || theirs === undefined || !mine.isDisjointFrom(theirs)
+  })
+  const found = candidates.flatMap(({ id: thing }) => {
+    const reason = ruledBy(model, id, thing)
+
+    return reason === undefined ? [] : [{ thing, why: reasoned(model, reason) }]
+  })
+
+  return [...Map.groupBy(found, ({ why }) => JSON.stringify(why)).values()].map((same) => ({ why: same[0]?.why ?? [], things: sorted(model, same.map(({ thing }) => thing)) }))
 }
 
 /** The other ends of every statement about `id`, under what each is to it. Claims on a thing are in its tables instead. */
@@ -324,7 +414,7 @@ function links(model: Model, id: string): Page["links"] {
   return [...found].sort(([first], [second]) => compare(first, second)).map(([heading, ids]) => ({ heading, items: sorted(model, ids) }))
 }
 
-const described = new Set(["type", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested"])
+const described = new Set(["type", "occupies", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested"])
 
 function facts(model: Model, node: Node): Page["facts"] {
   const dimensions = model.kinds.get(node.kind ?? "")?.dimensions ?? {}
@@ -339,6 +429,14 @@ function facts(model: Model, node: Node): Page["facts"] {
 
       return { label, value: "Sources disagree", disputed: found.data.disputed.map((entry) => ({ value: written(entry.value), sources: cite(entry.sources) })) }
     })
+}
+
+/** The names of the positions a thing takes unless a claim says otherwise. */
+function takes(model: Model, id: string): Page["facts"] {
+  const hosts = [...model.kinds.values()].filter((kind) => kind.host === true)
+  const names = positionsTaken(model, id).map((position) => hosts.map((kind) => kind.positions?.[position]?.name).find((name) => name !== undefined) ?? position)
+
+  return names.length === 0 ? [] : [{ label: "Takes the position of", value: names.join(", ") }]
 }
 
 function typeName(model: Model, node: Node): string {
@@ -371,7 +469,7 @@ export function pageModel(model: Model, id: string): Page {
     recordType: node.type,
     title: title(model, id),
     type: typeName(model, node),
-    facts: facts(model, node),
+    facts: [...facts(model, node), ...takes(model, id)],
     only: phrase(model, data.when ?? []),
     warning: data.warning ?? "",
     checks: data.checks ?? [],
@@ -380,6 +478,7 @@ export function pageModel(model: Model, id: string): Page {
     sources: cite(data.sources ?? []),
     links: links(model, id),
     tables: tables(model, id),
+    ruledOut: ruledOut(model, id),
   }
 }
 

@@ -76,5 +76,35 @@
     }
   },
   "name": "Car",
+  "positions": {
+    "amplifier": {
+      "holds": 1,
+      "name": "Amplifier"
+    },
+    "cd-changer": {
+      "holds": 1,
+      "name": "CD changer"
+    },
+    "central-gateway": {
+      "holds": 1,
+      "name": "Central gateway"
+    },
+    "engine": {
+      "holds": 1,
+      "name": "Engine"
+    },
+    "gearbox": {
+      "holds": 1,
+      "name": "Gearbox"
+    },
+    "head-unit": {
+      "holds": 1,
+      "name": "Head unit"
+    },
+    "instrument-cluster": {
+      "holds": 1,
+      "name": "Instrument cluster"
+    }
+  },
   "type": "kind"
 }

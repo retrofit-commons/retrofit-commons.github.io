@@ -4,6 +4,9 @@
   "maker": "organisations/mercedes-benz",
   "name": "Instrument cluster, E 63 AMG",
   "notes": "Forum posts say it shows oil temperature and an AMG menu, and that swapping only the circuit board into another cluster does not give the AMG menu.",
+  "occupies": [
+    "instrument-cluster"
+  ],
   "sources": [
     {
       "retrieved": "2026-12-22",

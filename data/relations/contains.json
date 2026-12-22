@@ -1,6 +1,9 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
   "acyclic": true,
+  "effect": {
+    "type": "requires"
+  },
   "evidence": {
     "allowed": [
       "fitted",

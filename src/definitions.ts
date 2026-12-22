@@ -102,6 +102,10 @@ export const kindDefinition = z.strictObject({
   name: text,
   /** Whether things are fitted to it, so that its pages say what applies. */
   host: z.boolean().optional(),
+  /** A host's places for things, and how many each takes at once. */
+  positions: z.record(slug, z.strictObject({ name: text, holds: z.int().min(1) })).optional(),
+  /** The positions its items take on a host, unless the item or the claim placing it says otherwise. */
+  occupies: z.array(slug).optional(),
   /** Whether an item needs a source, or a tested report naming it. */
   sourced: z.boolean().optional(),
   fields: fieldDefinitions.optional(),
@@ -111,6 +115,18 @@ export const kindDefinition = z.strictObject({
   measures: z.record(slug, z.strictObject({ name: text, type: z.enum(["date", "serial", "number"]) })).optional(),
 })
 export type Kind = z.infer<typeof kindDefinition>
+
+/**
+ * What a relationship means for what can be had together. "requires": the subject cannot be had without the object. "excludes": neither can be had with the other.
+ * "places": the subject goes on the object, a host, where its attributes are among those in "where"; the role "replaces" names what comes out for it.
+ * "only": the subject can be had on the object only where the claim's "when" holds.
+ */
+const effect = z.discriminatedUnion("type", [
+  z.strictObject({ type: z.literal("requires") }),
+  z.strictObject({ type: z.literal("excludes") }),
+  z.strictObject({ type: z.literal("only") }),
+  z.strictObject({ type: z.literal("places"), replaces: text.optional(), where: z.record(text, z.array(text).min(1)).optional() }),
+])
 
 const bounds = z.strictObject({ min: z.int().min(0).optional(), max: z.int().min(0).optional() })
 
@@ -122,6 +138,7 @@ export const relationDefinition = z.strictObject({
   field: z.string().regex(/^(configurations\.\*\.)?[a-z][A-Za-z0-9]*$/).optional(),
   subject: text,
   object: text,
+  effect: effect.optional(),
   roles: z.record(text, z.strictObject({ into: z.array(text).min(1), count: bounds.optional(), per: bounds.extend({
     /** The targets the least number is asked of, where not everything the role allows. */
     of: z.array(text).min(1).optional(),
@@ -162,6 +179,8 @@ export const itemFields = {
   name: text,
   aliases: names.optional(),
   code: text.optional(),
+  /** The positions it takes on a host, in place of its kind's; empty when it takes none. */
+  occupies: distinct(z.array(slug)).optional(),
   notes: text.optional(),
   sources: sources.optional(),
   /** Set when the listed configurations are only some of those made, so that nothing is concluded from the list alone. */
