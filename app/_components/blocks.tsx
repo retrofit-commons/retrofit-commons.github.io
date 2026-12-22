@@ -108,7 +108,7 @@ export function Checks({ page }: Readonly<{ page: Page }>): ReactNode {
 
 /** What is recorded about it. A host's pages work theirs out in the browser, so that they are not all carried twice over in every page. */
 export function Statements({ page }: Readonly<{ page: Page }>): ReactNode {
-  return page.host === undefined ? <Tables tables={page.tables} /> : <HostTables host={page.host} id={page.id} />
+  return page.host === undefined ? <Tables tables={page.tables} /> : <HostTables host={page.host} id={page.id} headings={page.tables.map(({ heading }) => heading)} />
 }
 
 /** What cannot be had with it, and why. */

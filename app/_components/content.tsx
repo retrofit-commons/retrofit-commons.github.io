@@ -5,12 +5,13 @@ import { wrapped } from "../_theme/elements.css.ts"
 import { entries, recordPage, type Content, type Written } from "../../src/site.ts"
 import { pagesIn } from "../../src/written.ts"
 import { listingTable } from "../../src/table.ts"
-import { Address, Checks, Context, Notes, Related, Sources, Statements, Warning } from "./blocks.tsx"
+import { Context } from "./blocks.tsx"
 import { DataTable } from "./data-table.tsx"
 import { LinkList } from "./link-list.tsx"
-import { Markdown } from "./markdown.tsx"
+import type { OutlineHeading } from "./heading.tsx"
+import { markdown } from "./markdown.tsx"
 import { Outline } from "./outline.tsx"
-import { RecordBody } from "./records.tsx"
+import { guideParts, partHeadings, Parts, recordParts } from "./records.tsx"
 import { repository } from "./repository.ts"
 
 function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
@@ -25,13 +26,13 @@ function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
 }
 
 /** A page's content beside its outline. Text is held to a readable width; tables take what there is. */
-function Frame({ children, outline = false, wide = false, searched = true }: Readonly<{ children: ReactNode; outline?: boolean; wide?: boolean; searched?: boolean }>): ReactNode {
+function Frame({ children, outline = [], wide = false, searched = true }: Readonly<{ children: ReactNode; outline?: readonly OutlineHeading[]; wide?: boolean; searched?: boolean }>): ReactNode {
   return (
     <Flex gap="xl" align="flex-start">
       <Box component="article" flex={1} miw={0} maw={wide ? undefined : "60rem"} data-pagefind-body={searched ? true : undefined}>
         {children}
       </Box>
-      {outline ? <Outline /> : null}
+      {outline.length < 2 ? null : <Outline headings={outline} />}
     </Flex>
   )
 }
@@ -40,17 +41,13 @@ function Frame({ children, outline = false, wide = false, searched = true }: Rea
 function Guide({ id, written, path }: Readonly<{ id: string; written: Written; path: string }>): ReactNode {
   const page = recordPage(id)
 
+  const { body, headings } = markdown({ source: written.markdown, path })
+
   return (
-    <Frame outline wide={page.tables.length > 0}>
+    <Frame outline={[...headings, ...partHeadings(guideParts, page)]} wide={page.tables.length > 0}>
       <Context page={page} />
-      <Markdown source={written.markdown} path={path} />
-      <Warning page={page} />
-      <Notes page={page} />
-      <Address page={page} />
-      <Checks page={page} />
-      <Statements page={page} />
-      <Related page={page} />
-      <Sources page={page} />
+      {body}
+      <Parts parts={guideParts} page={page} />
       <EditLink written={written} />
     </Frame>
   )
@@ -66,12 +63,14 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
   if (content.type === "record") {
     const page = recordPage(content.id)
 
+    const parts = recordParts(page)
+
     return (
-      <Frame outline wide={page.tables.length > 0}>
+      <Frame outline={partHeadings(parts, page)} wide={page.tables.length > 0}>
         <Title order={1} mb="md">
           {title}
         </Title>
-        <RecordBody page={page} />
+        <Parts parts={parts} page={page} />
       </Frame>
     )
   }
@@ -100,10 +99,12 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
   }
   const { written, records, section } = content
 
+  const { body, headings } = markdown({ source: written.markdown, path })
+
   return (
     // A list of records is left out of search, which finds each record on its own page.
-    <Frame outline={records === undefined} wide={records !== undefined} searched={records === undefined}>
-      <Markdown source={written.markdown} path={path} />
+    <Frame outline={records === undefined ? headings : []} wide={records !== undefined} searched={records === undefined}>
+      {body}
       {records === undefined ? null : <DataTable table={listingTable(entries(records))} />}
       {section === undefined ? null : <PageList section={section} />}
       <EditLink written={written} />

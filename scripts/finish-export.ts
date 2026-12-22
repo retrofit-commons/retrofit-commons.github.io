@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process"
-import { copyFileSync, existsSync, globSync, mkdirSync, rmSync } from "node:fs"
+import { copyFileSync, existsSync, globSync, mkdirSync, readFileSync, rmSync } from "node:fs"
 import { basename, join } from "node:path"
 import { generateSW } from "workbox-build"
 
@@ -23,6 +23,19 @@ for (const file of globSync("**/*.txt", { cwd: out })) {
 // Its page is the 404 page, which GitHub Pages reads from 404.html.
 rmSync(join(out, "_not-found.html"), { force: true })
 rmSync(join(out, "_not-found"), { recursive: true, force: true })
+
+// An outline is built from a page's data and its headings are drawn from the same data: the two must list the same sections.
+const matches = (text: string, pattern: Readonly<RegExp>): string[] => [...text.matchAll(pattern)].map((match) => match[1] ?? "")
+for (const file of globSync("**/*.html", { cwd: out })) {
+  const page = readFileSync(join(out, file), "utf8")
+  const article = /<article[^>]*>[\s\S]*<\/article>/.exec(page)?.[0] ?? ""
+  const sections = matches(article, /<h2[^>]* id="([^"]*)"/g)
+  const nav = /<nav[^>]*aria-label="On this page"[^>]*>[\s\S]*?<\/nav>/.exec(page)?.[0]
+  const listed = matches(nav ?? "", /href="#([^"]*)"/g)
+  // A page that search reads is one that has an outline when it has sections enough to need one.
+  const needed = sections.length > 1 && /<article[^>]*data-pagefind-body/.test(article)
+  if ((nav !== undefined || needed) && listed.join(" ") !== sections.join(" ")) throw new Error(`${file}: the outline lists "${listed.join(" ")}" but the page has "${sections.join(" ")}"`)
+}
 
 execFileSync("pagefind", ["--site", out], { stdio: "inherit" })
 
