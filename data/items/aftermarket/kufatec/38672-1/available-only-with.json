@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "On the E-Class the seller lists COMAND APS NTG 1 only, and only with a green FAKRA connector on the back of the head unit.",
+  "relation": "relations/available-only-with",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "thing": "items/aftermarket/kufatec/38672-1"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/kufatec-ima-multimedia-adapter-basic-for-mercedes-ntg-1-ntg-2/38672-1"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/comand-ntg1"
+  ]
+}

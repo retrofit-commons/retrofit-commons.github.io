@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/requires.schema.json",
+  "evidence": "vendor-claim",
+  "relation": "relations/requires",
+  "roles": {
+    "dependent": "items/aftermarket/kufatec/37059",
+    "needed": "items/mercedes-benz/comand-ntg2-5"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/kufatec-adapter-for-mercedes-audio-20-to-navigation-unit-comand-ntg-2.5/37059"
+    }
+  ],
+  "type": "claim"
+}

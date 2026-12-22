@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "With Audio 20 the seller also needs the six-disc CD changer (code 510), the sound system (code 810), the UCI media interface (code 518) or the digital TV tuner (code 865).",
+  "relation": "relations/available-only-with",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "thing": "items/aftermarket/kufatec/46728"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/kufatec-fistune-dab-dab-integration-for-mercedes-ntg-2.5-3.0-4.0/46728"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/comand-ntg2-5",
+    "items/mercedes-benz/audio-20"
+  ]
+}

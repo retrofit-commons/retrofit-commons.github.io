@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/requires.schema.json",
+  "evidence": "vendor-claim",
+  "relation": "relations/requires",
+  "roles": {
+    "dependent": "items/aftermarket/kufatec/47812",
+    "needed": "items/mercedes-benz/comand-ntg2-5"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/complete-set-rear-view-camera-activator-for-mercedes-benz-comand-ntg-2.5/47812"
+    }
+  ],
+  "type": "claim"
+}
