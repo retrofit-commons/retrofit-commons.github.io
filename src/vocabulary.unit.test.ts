@@ -32,3 +32,13 @@ void test("an engine still needs its maker", (context) => {
   const engine = item("engine", "E1", { sources: ["https://example.com/a"] })
   assert.throws(() => loadModel(repository(context, { ...declared(), "items/acme/e1.json": engine })), /made-by needs at least 1/)
 })
+
+void test("a mechanical part, such as a pump, is recorded and claimed to fit a car", (context) => {
+  const files = {
+    ...declared(),
+    "items/acme/roadster.json": item("car", "Roadster", made),
+    "items/acme/pump.json": item("part", "Roof pump", { sources: ["https://example.com/a"], partNumbers: ["AC-1"] }),
+    "items/acme/pump/fits.json": { type: "claim", relation: "relations/fits", roles: { part: "items/acme/pump", host: "items/acme/roadster" }, result: "works", evidence: "vendor-claim", sources: ["https://example.com/a"] },
+  }
+  assert.ok(loadModel(repository(context, files)).records.has("items/acme/pump/fits"))
+})

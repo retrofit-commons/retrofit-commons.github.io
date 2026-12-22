@@ -1,0 +1,12 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kind.schema.json",
+  "fields": {
+    "partNumbers": {
+      "list": true,
+      "type": "text"
+    }
+  },
+  "name": "Part",
+  "sourced": true,
+  "type": "kind"
+}
