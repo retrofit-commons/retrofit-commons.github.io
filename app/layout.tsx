@@ -56,6 +56,8 @@ export default function Layout({ children }: Readonly<{ children: ReactNode }>):
   return (
     <html lang="en-GB" {...mantineHtmlProps}>
       <head>
+        {/* The site has its own dark theme, which Dark Reader would repaint and get wrong. */}
+        <meta name="darkreader-lock" />
         {/* Sets the chosen scheme before the first paint, so that it does not flash. */}
         <ColorSchemeScript defaultColorScheme="auto" localStorageKey={colorSchemeKey} />
       </head>
