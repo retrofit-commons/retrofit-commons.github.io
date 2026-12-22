@@ -33,6 +33,7 @@ pnpm dev
 - `src/definitions.ts` declares, with Zod, what each record, kind and relationship may hold. `src/json-schema.ts` emits the published JSON Schemas from the same declarations.
 - `src/tree.ts` reads the files, `src/model.ts` turns them into records and statements, and `src/constraints.ts` enforces what the relationships declare.
 - `src/when.ts` decides whether a condition holds for a thing, using [trilean](https://github.com/ExaDev/trilean), so that what is not known stays unknown.
+- `src/exclusion.ts` derives what cannot be had together from positions and from the relationships' effects, and `src/contradictions.ts` rejects records that contradict it.
 - `src/derive.ts` derives page models, lists and navigation. `src/site.ts` gives every page its address. None of `src/` depends on the site generator; `app/` only displays what it returns.
 - `app/[[...slug]]/page.tsx` renders every address, with one component for each type of record. A guide is its own page, with what is recorded about it around its text.
 - A page carries only its own branch of the sidebar, and a table draws a fixed number of rows at a time, so that a page's size does not grow with the number of records; `app/navigation.json/` holds the whole tree.

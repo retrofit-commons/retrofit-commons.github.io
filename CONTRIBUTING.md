@@ -73,7 +73,7 @@ Every JSON file in the repository names its schema in `$schema`, and CI rejects 
 
 ### Kinds and relationships
 
-A new kind of item is a file in `data/kinds/` naming its fields, dimensions, measures of one unit and whether it is a `host` or needs to be `sourced`. A new relationship is a file in `data/relations/` naming its roles and what each allows, and whichever of these it needs: `field` (stated by a field instead of a claim), `count` and `per` (how many; `per.of` limits a least number to some kinds), `unique`, `distinct`, `symmetric`, `transitive`, `acyclic`, `inherited`, `conditional`, `attributes`, `evidence`, `scope` and `requires`, a [trilean](https://github.com/ExaDev/trilean) predicate over other relationships. CI enforces each of them, and no code changes.
+A new kind of item is a file in `data/kinds/` naming its fields, dimensions, measures of one unit, a host's `positions` (each with a `name` and how many it `holds`), the positions its items take (`occupies`), and whether it is a `host` or needs to be `sourced`. A new relationship is a file in `data/relations/` naming its roles and what each allows, and whichever of these it needs: `field` (stated by a field instead of a claim), `count` and `per` (how many; `per.of` limits a least number to some kinds), `unique`, `distinct`, `symmetric`, `transitive`, `acyclic`, `inherited`, `conditional`, `effect` (what it means for what can be had together: `requires`, `excludes`, `only`, or `places` with the role that names what it `replaces` and the attribute values `where` it does place), `attributes`, `evidence`, `scope` and `requires`, a [trilean](https://github.com/ExaDev/trilean) predicate over other relationships. CI enforces each of them, and no code changes.
 
 CI also rejects, ignoring case, spaces and hyphens in names: two things of one kind from one maker with the same name, alias or code, unless they are recorded on or apply to wholly different things; two parts from one maker with the same part number; two organisations with the same name or address; two resources with the same title and address, or one publisher's reference; two values of one dimension that say the same; two configurations that say the same; a claim made twice; and a repeated entry in a list.
 
@@ -185,6 +185,44 @@ An option names the cars it has been recorded on. A `when` that requires an opti
 ```json
 { "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json", "type": "claim", "relation": "relations/factory-fitted", "roles": { "equipment": "items/acme/wiper-module", "host": "items/acme/roadster" }, "when": ["items/acme/options/500"], "evidence": "documented", "sources": ["https://example.com/options"] }
 ```
+
+### Where a thing goes, and what that rules out
+
+A host kind in `data/kinds/` declares its positions and how many things each takes at once. A kind's `occupies` names the positions its items take, an item's `occupies` overrides it (`[]` for none), and a `fits` claim's `occupies` overrides both on that host, naming every position it takes. The claim's `replaces` role names the factory items that come out for it. Kinds that take no position may be had together in any number.
+
+`data/items/acme/disc-changer.json`
+
+```json
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json", "type": "item", "kind": "kinds/module", "maker": "organisations/acme", "name": "Disc changer", "occupies": ["cd-changer"], "sources": ["https://example.com/changer"] }
+```
+
+`data/items/acme/media-box.json`
+
+```json
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/part.schema.json", "type": "item", "kind": "kinds/part", "maker": "organisations/acme", "name": "Media box", "sources": ["https://example.com/media-box"] }
+```
+
+`data/items/acme/media-box/fits-roadster.json`
+
+```json
+{ "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json", "type": "claim", "relation": "relations/fits", "roles": { "part": "items/acme/media-box", "host": "items/acme/roadster", "replaces": "items/acme/disc-changer" }, "occupies": ["cd-changer"], "result": "works", "evidence": "vendor-claim", "sources": ["https://example.com/media-box"] }
+```
+
+Where something can be had only with something else, say so with `relations/available-only-with` and a `when`, such as a lever for the manual gearbox only. Several such claims are alternatives. A `fits` claim's `when` says only where fitting was recorded and rules nothing out, so use this when the source says "only". Use `relations/requires` or `relations/contains` when one thing needs another, and `relations/incompatible-with` when two cannot be had together.
+
+`data/items/acme/shift-light.json`
+
+```json
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/part.schema.json", "type": "item", "kind": "kinds/part", "maker": "organisations/acme", "name": "Shift light", "sources": ["https://example.com/shift-light"] }
+```
+
+`data/items/acme/shift-light/manual-only.json`
+
+```json
+{ "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json", "type": "claim", "relation": "relations/available-only-with", "roles": { "thing": "items/acme/shift-light", "host": "items/acme/roadster" }, "when": ["items/acme/g6"], "evidence": "documented", "sources": ["https://example.com/options"] }
+```
+
+CI derives the rest, through any number of steps, and the site shows on each page what it rules out and why. It rejects a thing that requires what cannot be had with it, a configuration that overfills a position or lists things that exclude each other, and a record whose `when` can never hold. Where a host was sold either way, such as with either gearbox, the answer stays "depends" until the gearbox is named.
 
 ### A part claim
 
@@ -305,7 +343,7 @@ Start each commit message with a type, such as `feat: add a tow bar fitting guid
 
 ## Saying what something applies to
 
-A claim, issue, resource or note narrows what it covers with `when`. A list of paths is any of within one dimension and all of across them: two bodies and one variant means either body, with that variant. Where that cannot say it, write a trilean predicate instead, whose leaves are paths:
+A claim, issue, resource or note narrows what it covers with `when`. A list of paths is any of within one dimension, or among items that take the same positions or are of one kind that takes none, and all of across them: two bodies and one variant means either body, with that variant. Where that cannot say it, write a trilean predicate instead, whose leaves are paths:
 
 ```json
 { "kind": "not", "operand": { "kind": "compare", "op": "eq", "left": { "kind": "reference", "key": "items/acme/options/500" }, "right": { "kind": "booleanLiteral", "value": true } } }

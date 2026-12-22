@@ -114,6 +114,29 @@ export function Statements({ page }: Readonly<{ page: Page }>): ReactNode {
   ))
 }
 
+/** What cannot be had with it, and why. */
+export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
+  return page.ruledOut.length === 0 ? null : (
+    <section>
+      <Heading text="Ruled out" />
+      <ul>
+        {page.ruledOut.map(({ why, things }) => (
+          <li key={things.map(({ link }) => link).join(" ")}>
+            {things.map(({ text, link }, index) => (
+              <span key={link}>
+                {index === 0 ? "" : ", "}
+                <a href={link}>{text}</a>
+              </span>
+            ))}
+            {": because "}
+            <Phrase parts={why} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
 export function Related({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.links.map(({ heading, items }) => (
     <section key={heading}>

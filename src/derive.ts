@@ -336,14 +336,15 @@ function concerned(model: Model, thing: string): boolean {
   return positionsTaken(model, thing).length > 0 || [requires, excludes, only, placed].some((each) => each.has(thing))
 }
 
-function reasoned(model: Model, { chain, reason }: Conflict): Phrase {
+/** A conflict in words. `thing` is left unnamed where the reason is its own, so that things ruled out for one reason read as one. */
+function reasoned(model: Model, { chain, reason }: Conflict, thing?: string): Phrase {
   const named = (id: string): Link => link(model, id)
   const steps: Phrase = chain.flatMap(([from, to]): Phrase => [named(from), " requires ", named(to), ", and "])
   const listedOut = (ids: readonly string[]): Phrase => ids.flatMap((each, index): Phrase => (index === 0 ? [named(each)] : [" and ", named(each)]))
   if (reason.type === "position") {
     const position = model.kinds.get(reason.kind)?.positions?.[reason.position]
 
-    return [...steps, `the ${position?.name ?? reason.position} position of a ${model.kinds.get(reason.kind)?.name ?? "host"} holds ${String(position?.holds ?? 1)}, and `, ...listedOut(reason.takers), " would each take it"]
+    return [...steps, `the ${position?.name ?? reason.position} position of a ${model.kinds.get(reason.kind)?.name ?? "host"} holds ${String(position?.holds ?? 1)}, and is taken by `, ...listedOut(reason.takers.filter((each) => each !== thing))]
   }
   if (reason.type === "excludes") return [...steps, named(reason.first), " is incompatible with ", named(reason.second)]
   if (reason.type === "replaces") return [...steps, named(reason.part), " replaces ", named(reason.replaced)]
@@ -375,7 +376,7 @@ function ruledOut(model: Model, id: string): Page["ruledOut"] {
   const found = candidates.flatMap(({ id: thing }) => {
     const reason = ruledBy(model, id, thing)
 
-    return reason === undefined ? [] : [{ thing, why: reasoned(model, reason) }]
+    return reason === undefined ? [] : [{ thing, why: reasoned(model, reason, thing) }]
   })
 
   return [...Map.groupBy(found, ({ why }) => JSON.stringify(why)).values()].map((same) => ({ why: same[0]?.why ?? [], things: sorted(model, same.map(({ thing }) => thing)) }))
