@@ -29,6 +29,7 @@ export const iconSvg = [
 ].join("")
 
 export const manifest = {
+  $schema: "https://json.schemastore.org/web-manifest-combined.json",
   name: siteName,
   short_name: "Retrofit",
   lang: "en-GB",
