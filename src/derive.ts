@@ -26,6 +26,8 @@ export interface Row {
 
 export interface Page {
   id: string
+  /** Which sort of record, dimension value or configuration the page is of. */
+  recordType: Node["type"]
   title: string
   /** What sort of thing it is, such as a kind's name. */
   type: string
@@ -60,9 +62,68 @@ const read = z.object({
   sources: sourcesSchema.optional(),
 })
 
+/** A claim, issue, resource or note with what decides whose pages list it. */
+type StatementType = "claim" | "issue" | "resource" | "note"
+
+interface Statement {
+  record: Node & { type: StatementType }
+  order: number
+  scope: string[]
+  when: When | undefined
+  condition: When | undefined
+  values: string[]
+}
+
+interface Index {
+  claimEdges: Map<string, Edge>
+  /** Edges by each thing named in any of their roles. */
+  participation: Map<string, Edge[]>
+  owned: Map<string, Node[]>
+  /** Statements by each thing they name, a measure standing for its item. */
+  statements: Map<string, Statement[]>
+  titles: Map<string, string>
+}
+
+const indexes = new WeakMap<Model, Index>()
+
+function push<K, V>(map: Map<K, V[]>, key: K, value: V): void {
+  const list = map.get(key)
+  if (list === undefined) map.set(key, [value])
+  else list.push(value)
+}
+
+const isStatement = (record: Node): record is Statement["record"] => record.type === "claim" || record.type === "issue" || record.type === "resource" || record.type === "note"
+
+/**
+ * Looks a model up by what its pages ask for, once, so that the work of one page grows with what is recorded about it and not with the size of the model.
+ * A model must not change after its first page is derived.
+ */
+function indexOf(model: Model): Index {
+  const found = indexes.get(model)
+  if (found !== undefined) return found
+  const index: Index = { claimEdges: new Map(), participation: new Map(), owned: new Map(), statements: new Map(), titles: new Map() }
+  indexes.set(model, index)
+  for (const edge of model.edges) {
+    if (edge.claim) index.claimEdges.set(edge.source, edge)
+    for (const id of new Set(Object.values(edge.roles).flat())) push(index.participation, id, edge)
+  }
+  for (const node of model.nodes.values()) if (node.owner !== undefined) push(index.owned, node.owner, node)
+  let order = 0
+  for (const record of model.records.values()) {
+    if (!isStatement(record)) continue
+    const { scope, when, values } = limits(model, record.id)
+    const condition = effective(model, scope, when)
+    const named = condition === undefined ? [] : paths(condition)
+    const statement = { record, order: order++, scope, when, condition, values }
+    for (const path of new Set([...named.map((each) => anchorOf(model, each)), ...values])) push(index.statements, path, statement)
+  }
+
+  return index
+}
+
 /** The object of the grouping relation, such as an item's maker. */
 function groupOf(model: Model, id: string): Node | undefined {
-  for (const edge of model.edges) {
+  for (const edge of indexOf(model).participation.get(id) ?? []) {
     const relation = model.relations.get(edge.relation)
     if (relation?.groups !== true || edge.roles[relation.subject]?.includes(id) !== true) continue
 
@@ -72,11 +133,11 @@ function groupOf(model: Model, id: string): Node | undefined {
   return undefined
 }
 
-const claimEdge = (model: Model, id: string): Edge | undefined => model.edges.find((edge) => edge.claim && edge.source === id)
+const claimEdge = (model: Model, id: string): Edge | undefined => indexOf(model).claimEdges.get(id)
 
 /** A dimension value's or configuration's name, with what tells it from another of the same name. */
 function valueName(model: Model, node: Node): string {
-  const shared = [...model.nodes.values()].some((other) => other.id !== node.id && other.owner === node.owner && other.dimension === node.dimension && nameKey(other.name) === nameKey(node.name))
+  const shared = (indexOf(model).owned.get(node.owner ?? "") ?? []).some((other) => other.id !== node.id && other.dimension === node.dimension && nameKey(other.name) === nameKey(node.name))
   if (!shared) return node.name
   const { code, from, to } = node.data
   const window = typeof from !== "number" && typeof from !== "string" ? "" : (typeof to === "number" || typeof to === "string" ? `${String(from)} to ${String(to)}` : `from ${String(from)}`)
@@ -86,6 +147,16 @@ function valueName(model: Model, node: Node): string {
 }
 
 function title(model: Model, id: string): string {
+  const { titles } = indexOf(model)
+  const known = titles.get(id)
+  if (known !== undefined) return known
+  const worked = workedTitle(model, id)
+  titles.set(id, worked)
+
+  return worked
+}
+
+function workedTitle(model: Model, id: string): string {
   const node = model.nodes.get(id)
   if (node === undefined) return id
   if (node.owner !== undefined) return `${title(model, node.owner)}: ${valueName(model, node)}`
@@ -186,7 +257,7 @@ function says(node: Node): Record<string, string> {
 
 /** What a thing and its dimension values and configurations can be said to include: everything a page about it covers. */
 function covered(model: Model, host: string): Set<string> {
-  const values = [...model.nodes.values()].filter((node) => node.owner === host)
+  const values = indexOf(model).owned.get(host) ?? []
 
   return new Set([host, ...values.map(({ id }) => id), ...values.flatMap((node) => (node.type === "configuration" ? members(node) : []))])
 }
@@ -196,12 +267,9 @@ function tables(model: Model, id: string): Page["tables"] {
   if (target === undefined || (target.type !== "item" && target.owner === undefined)) return []
   const place = target.owner !== undefined || isHost(model, id)
   const relevant = place ? covered(model, ownerOf(model, id)) : new Set([id])
-  const headed = [...model.records.values()].flatMap((record): { heading: string; row: Row }[] => {
-    if (record.type !== "claim" && record.type !== "issue" && record.type !== "resource" && record.type !== "note") return []
-    const { scope, when, values } = limits(model, record.id)
-    const condition = effective(model, scope, when)
-    const named = condition === undefined ? [] : paths(condition)
-    if (![...named.map((path) => anchorOf(model, path)), ...values].some((path) => relevant.has(path))) return []
+  const index = indexOf(model)
+  const found = new Set([...relevant].flatMap((path) => index.statements.get(path) ?? []))
+  const headed = [...found].sort((first, second) => first.order - second.order).flatMap(({ record, scope, when, condition, values }): { heading: string; row: Row }[] => {
     const stated = condition === undefined ? "yes" : applicability(model, condition, id)
     // A page that is not about a place lists what names it, whatever else the record needs.
     const applies = !place && values.includes(id) ? "yes" : stated
@@ -229,12 +297,15 @@ function links(model: Model, id: string): Page["links"] {
   const add = (heading: string, others: readonly string[]): void => {
     if (others.length > 0) found.set(heading, [...(found.get(heading) ?? []), ...others])
   }
-  for (const edge of model.edges) {
+  const index = indexOf(model)
+  const stated = index.claimEdges.get(id)
+  const about = new Set([...(index.participation.get(id) ?? []).filter((edge) => !edge.claim), ...(stated === undefined ? [] : [stated])])
+  for (const edge of about) {
     const relation = model.relations.get(edge.relation)
     if (relation === undefined || relation.field === "when") continue
     if (edge.claim) {
       // A claim's own page leads to each thing it is about.
-      if (edge.source === id) for (const [role, values] of Object.entries(edge.roles)) add(capitalised(role), values)
+      for (const [role, values] of Object.entries(edge.roles)) add(capitalised(role), values)
       continue
     }
     for (const [role, values] of Object.entries(edge.roles)) {
@@ -245,7 +316,7 @@ function links(model: Model, id: string): Page["links"] {
   const node = model.nodes.get(id)
   if (node?.owner !== undefined) add("Part of", [node.owner])
   for (const type of ["dimension", "configuration"] as const) {
-    const values = [...model.nodes.values()].filter((each) => each.owner === id && each.type === type)
+    const values = (index.owned.get(id) ?? []).filter((each) => each.type === type)
     const kind = model.kinds.get(node?.kind ?? "")
     for (const value of values) add(type === "configuration" ? "Configurations" : (kind?.dimensions?.[value.dimension ?? ""]?.name ?? ""), [value.id])
   }
@@ -282,6 +353,14 @@ function typeName(model: Model, node: Node): string {
   return capitalised(node.type)
 }
 
+/** A page's title and what sort of thing it is of, without working out the rest of the page. */
+export function pageHeading(model: Model, id: string): { title: string; type: string } {
+  const node = model.nodes.get(id)
+  if (node === undefined) throw new Error(`unknown reference ${id}`)
+
+  return { title: title(model, id), type: typeName(model, node) }
+}
+
 export function pageModel(model: Model, id: string): Page {
   const node = model.nodes.get(id)
   if (node === undefined) throw new Error(`unknown reference ${id}`)
@@ -289,6 +368,7 @@ export function pageModel(model: Model, id: string): Page {
 
   return {
     id,
+    recordType: node.type,
     title: title(model, id),
     type: typeName(model, node),
     facts: facts(model, node),
