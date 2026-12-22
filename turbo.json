@@ -7,6 +7,9 @@
       "cache": false,
       "dependsOn": ["_typecheck"]
     },
+    "_knip": {
+      "outputs": []
+    },
     "_lint": {
       "inputs": ["$TURBO_DEFAULT$", "eslint.config.ts"],
       "outputs": [".eslintcache"]
@@ -22,9 +25,6 @@
     },
     "_validate": {
       "cache": false
-    },
-    "knip": {
-      "outputs": []
     }
   }
 }
