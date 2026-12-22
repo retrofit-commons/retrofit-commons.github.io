@@ -130,13 +130,36 @@ function unestablished(model: Model, unit: Node, paths: readonly string[]): stri
   return [...new Set(missing)]
 }
 
+/** The paths as words on a page of a thing that is not a host: each host with its own limits, any of the hosts. */
+function byHost(model: Model, paths: readonly string[]): Phrase[] {
+  const hosts = Map.groupBy([...new Set(paths)], (path) => ownerOf(model, path))
+  const each = [...hosts].map(([host, own]): Phrase => {
+    const limits = own.filter((path) => path !== host)
+    const groups = [...Map.groupBy(limits, (path) => group(model, path)).values()].map((same) => alternatives(model, same))
+
+    return joined([phrase(model, host), ...groups], ", ")
+  })
+
+  return each.length === 0 ? [] : [joined(each, " or ")]
+}
+
+/** Any of the paths, naming each name once. */
+function alternatives(model: Model, paths: readonly string[]): Phrase {
+  return joined([...new Map(paths.map((path) => [model.nodes.get(path)?.name ?? path, phrase(model, path)])).values()], " or ")
+}
+
 /** Paths as words: alternatives joined with "or", what the host is made of before what is needed besides. */
 function described(model: Model, host: string, paths: readonly string[]): { made: Phrase[]; needs: Phrase[] } {
+  if (host !== "" && !isHost(model, host)) {
+    const ofHosts = paths.filter((path) => isHost(model, path))
+
+    return { made: byHost(model, ofHosts), needs: described(model, "", paths.filter((path) => !ofHosts.includes(path))).needs }
+  }
   const groups = [...Map.groupBy([...new Set(paths)], (path) => group(model, path)).values()]
   const hosted = groups.filter((same) => same.every((path) => made(model, host, path)))
 
   return {
-    made: hosted.map((same) => joined(same.map((path) => phrase(model, path)), " or ")),
+    made: hosted.map((same) => alternatives(model, same)),
     needs: groups.filter((same) => !hosted.includes(same)).map((same) => ["Needs ", ...joined(same.map((path) => needed(model, path)), " or ")]),
   }
 }
@@ -152,13 +175,15 @@ interface Fitting {
   things: readonly string[]
   /** How surely it applies to what the page is of. */
   applies: Applies
+  /** Whether the statement is only ever given with its conditions. */
+  conditionOnly: boolean
 }
 
 /**
  * What a table shows of where a record applies. Browsing a whole item gives no verdict, only the condition; a narrowed page says "Yes" where the answer is settled,
  * and what is still needed or not known where it is not.
  */
-export function fitting(model: Model, { at, scope, when, things, applies }: Readonly<Fitting>): Phrase {
+export function fitting(model: Model, { at, scope, when, things, applies, conditionOnly }: Readonly<Fitting>): Phrase {
   const page = model.nodes.get(at)
   const narrowed = page?.owner !== undefined
   const host = ownerOf(model, at)
@@ -172,7 +197,7 @@ export function fitting(model: Model, { at, scope, when, things, applies }: Read
   const all = (stated: ReturnType<typeof described>, others: readonly Phrase[]): Phrase[] => [...stated.made, ...others, ...stated.needs]
 
   const { required, where, limits } = demanded(model, { at, host, things })
-  if (narrowed && applies === "yes" && where.length === 0 && required.every((path) => settled(path))) return ["Yes"]
+  if (narrowed && !conditionOnly && applies === "yes" && where.length === 0 && required.every((path) => settled(path))) return ["Yes"]
 
   const single = limits.flatMap((each) => (each.length === 1 ? each : []))
   const conditions = [when, ...single].filter((each) => each !== undefined)
@@ -198,5 +223,5 @@ export function fitting(model: Model, { at, scope, when, things, applies }: Read
   )
   if (stated.length > 0) return stated
 
-  return [narrowed ? "Not established" : "All variants"]
+  return [narrowed && !(conditionOnly && applies === "yes") ? "Not established" : "All variants"]
 }

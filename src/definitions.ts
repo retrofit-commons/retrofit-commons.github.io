@@ -153,6 +153,8 @@ export const relationDefinition = z.strictObject({
   acyclic: z.boolean().optional(),
   /** A statement about a thing holds for its dimension values and configurations, so restating it there is an error. */
   inherited: z.boolean().optional(),
+  /** Its statements report something of the host other than that a thing fits it, so a table gives their conditions and never "Yes". */
+  conditionOnly: z.boolean().optional(),
   attributes: fieldDefinitions.optional(),
   evidence: z.strictObject({ required: z.boolean().optional(), allowed: names, sourced: names.optional(), tested: names.optional() }).optional(),
   distinct: z
