@@ -1,13 +1,16 @@
+import { Anchor, Text, Title } from "@mantine/core"
 import type { ReactNode } from "react"
 import { Shell } from "./_components/shell.tsx"
 
 export default function NotFound(): ReactNode {
   return (
     <Shell path="/404">
-      <h1>Page not found</h1>
-      <p>
-        Nothing is at this address. Search, or start from the <a href="/">home page</a>.
-      </p>
+      <Title order={1} mb="md">
+        Page not found
+      </Title>
+      <Text>
+        Nothing is at this address. Search, or start from the <Anchor href="/">home page</Anchor>.
+      </Text>
     </Shell>
   )
 }

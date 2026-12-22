@@ -1,6 +1,6 @@
 "use client"
 
-import type { ReactNode } from "react"
+import { Group, NativeSelect, Pagination, Table, Text, UnstyledButton } from "@mantine/core"
 import {
   type ColumnDef,
   columnFilteringFeature,
@@ -17,10 +17,11 @@ import {
   type Updater,
   useTable,
 } from "@tanstack/react-table"
-import { ArrowDown, ArrowUp, ArrowUpDown, ChevronLeft, ChevronRight } from "lucide-react"
-import { useEffect, useMemo, useState } from "react"
+import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
+import { type ReactNode, useEffect, useMemo, useState } from "react"
 import { facetValues, hasValue } from "../../src/filter.ts"
-import type { Cell, Table } from "../../src/table.ts"
+import type { Cell, Table as TableData } from "../../src/table.ts"
+import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
 
 /** As many rows as one screenful of reading takes, and as the browser draws without delay however many records there are. */
@@ -50,19 +51,11 @@ function Shown({ cell }: Readonly<{ cell: Cell }>): ReactNode {
   if (cell.shown !== undefined) return <Phrase parts={cell.shown} />
   if (cell.listed === undefined) return cell.values.join(", ")
 
-  return (
-    <ul>
-      {cell.listed.map(({ text, link }) => (
-        <li key={link}>
-          <a href={link}>{text}</a>
-        </li>
-      ))}
-    </ul>
-  )
+  return <LinkList links={cell.listed} />
 }
 
 /** A table sorted and filtered from its column headings. The choices are kept in the page address, each name after `prefix`. */
-export function DataTable({ table: { columns, rows }, prefix = "", empty = "Nothing recorded yet." }: Readonly<{ table: Table; prefix?: string; empty?: string }>): ReactNode {
+export function DataTable({ table: { columns, rows }, prefix = "", empty = "Nothing recorded yet." }: Readonly<{ table: TableData; prefix?: string; empty?: string }>): ReactNode {
   const [state, setState] = useState(untouched)
 
   // The address is read after mounting so that the built page and the first render agree.
@@ -115,77 +108,84 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
     onPaginationChange: (updater) => { change({ ...state, pagination: apply(updater, state.pagination) }) },
   })
 
-  if (rows.length === 0) return <p>{empty}</p>
+  if (rows.length === 0) return <Text>{empty}</Text>
   const shown = table.getRowModel().rows
   const matching = table.getPrePaginatedRowModel().rows.length
   const pages = table.getPageCount()
 
   return (
-    <div className="data-table">
-      <table>
-        <thead>
-          <tr>
-            {columns.map((column, index) => {
-              const model = table.getColumn(column.id)
-              const sorted = model?.getIsSorted() ?? false
-              const value = state.filters.find(({ id }) => id === column.id)?.value
-              const chosen = typeof value === "string" ? value : ""
-              let Arrow = ArrowUpDown
-              if (sorted === "asc") Arrow = ArrowUp
-              if (sorted === "desc") Arrow = ArrowDown
+    <>
+      <Table.ScrollContainer minWidth={0} type="native">
+        <Table fz="sm">
+          <Table.Thead>
+            <Table.Tr>
+              {columns.map((column, index) => {
+                const model = table.getColumn(column.id)
+                const sorted = model?.getIsSorted() ?? false
+                const value = state.filters.find(({ id }) => id === column.id)?.value
+                const chosen = typeof value === "string" ? value : ""
+                let Arrow = ArrowUpDown
+                if (sorted === "asc") Arrow = ArrowUp
+                if (sorted === "desc") Arrow = ArrowDown
 
-              return (
-                <th key={column.id} aria-sort={sorted === false ? "none" : `${sorted}ending`}>
-                  <button type="button" onClick={model?.getToggleSortingHandler()}>
-                    {column.label}
-                    <Arrow size={14} aria-hidden="true" className={sorted === false ? "idle" : undefined} />
-                  </button>
-                  {column.filter ? (
-                    <select className={chosen === "" ? undefined : "active"} aria-label={`Filter by ${column.label}`} value={chosen} onChange={(event) => model?.setFilterValue(event.target.value === "" ? undefined : event.target.value)}>
-                      <option value="">All</option>
-                      {(facets[index] ?? []).map((choice) => (
-                        <option key={choice} value={choice}>
-                          {choice}
-                        </option>
-                      ))}
-                    </select>
-                  ) : null}
-                </th>
-              )
-            })}
-          </tr>
-        </thead>
-        <tbody>
-          {shown.length === 0 ? (
-            <tr>
-              <td colSpan={columns.length}>Nothing matches these filters.</td>
-            </tr>
-          ) : (
-            shown.map((row) => (
-              <tr key={row.id}>
-                {row.original.map((cell, index) => (
-                  <td key={columns[index]?.id}>
-                    <Shown cell={cell} />
-                  </td>
-                ))}
-              </tr>
-            ))
-          )}
-        </tbody>
-      </table>
+                return (
+                  <Table.Th key={column.id} aria-sort={sorted === false ? "none" : `${sorted}ending`}>
+                    <UnstyledButton fz="sm" fw={700} onClick={model?.getToggleSortingHandler()}>
+                      <Group gap={6} wrap="nowrap">
+                        {column.label}
+                        <Arrow size={14} aria-hidden="true" color={sorted === false ? "var(--mantine-color-dimmed)" : "var(--mantine-color-anchor)"} />
+                      </Group>
+                    </UnstyledButton>
+                    {column.filter ? (
+                      <NativeSelect
+                        size="xs"
+                        mt={4}
+                        miw="5rem"
+                        variant={chosen === "" ? "default" : "filled"}
+                        aria-label={`Filter by ${column.label}`}
+                        value={chosen}
+                        data={[{ value: "", label: "All" }, ...(facets[index] ?? [])]}
+                        onChange={(event) => model?.setFilterValue(event.target.value === "" ? undefined : event.target.value)}
+                      />
+                    ) : null}
+                  </Table.Th>
+                )
+              })}
+            </Table.Tr>
+          </Table.Thead>
+          <Table.Tbody>
+            {shown.length === 0 ? (
+              <Table.Tr>
+                <Table.Td colSpan={columns.length}>Nothing matches these filters.</Table.Td>
+              </Table.Tr>
+            ) : (
+              shown.map((row) => (
+                <Table.Tr key={row.id}>
+                  {row.original.map((cell, index) => (
+                    <Table.Td key={columns[index]?.id}>
+                      <Shown cell={cell} />
+                    </Table.Td>
+                  ))}
+                </Table.Tr>
+              ))
+            )}
+          </Table.Tbody>
+        </Table>
+      </Table.ScrollContainer>
       {pages > 1 ? (
-        <p className="pages">
-          <button type="button" aria-label="Previous rows" disabled={!table.getCanPreviousPage()} onClick={() => { table.previousPage() }}>
-            <ChevronLeft size={16} aria-hidden="true" />
-          </button>
-          <span>
+        <Group mt="sm">
+          <Pagination
+            size="sm"
+            total={pages}
+            value={state.pagination.pageIndex + 1}
+            onChange={(page) => { table.setPageIndex(page - 1) }}
+            getControlProps={(control) => ({ "aria-label": `${control.charAt(0).toUpperCase()}${control.slice(1)} page` })}
+          />
+          <Text size="sm">
             Page {state.pagination.pageIndex + 1} of {pages}, {matching} rows
-          </span>
-          <button type="button" aria-label="Next rows" disabled={!table.getCanNextPage()} onClick={() => { table.nextPage() }}>
-            <ChevronRight size={16} aria-hidden="true" />
-          </button>
-        </p>
+          </Text>
+        </Group>
       ) : null}
-    </div>
+    </>
   )
 }

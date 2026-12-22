@@ -1,7 +1,7 @@
 "use client"
 
-import type { ReactNode } from "react"
-import { useState } from "react"
+import { Anchor, Tooltip } from "@mantine/core"
+import { type ReactNode, useState } from "react"
 import { age, type Release } from "../../src/release.ts"
 
 export function ReleaseLink({ release, repository }: Readonly<{ release: Release; repository: string }>): ReactNode {
@@ -14,8 +14,10 @@ export function ReleaseLink({ release, repository }: Readonly<{ release: Release
   }
 
   return (
-    <a className="release" href={`${repository}/releases/tag/${release.tag}`} title={title} onMouseEnter={update} onFocus={update}>
-      {release.tag}
-    </a>
+    <Tooltip label={title} events={{ hover: true, focus: true, touch: false }}>
+      <Anchor size="xs" href={`${repository}/releases/tag/${release.tag}`} onMouseEnter={update} onFocus={update}>
+        {release.tag}
+      </Anchor>
+    </Tooltip>
   )
 }

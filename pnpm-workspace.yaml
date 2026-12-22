@@ -9,3 +9,7 @@ minimumReleaseAgeExclude:
   - semantic-release-user-facing
   - trilean
   - trilean-regex
+# Both ship their binary as a platform package, so neither needs its install script.
+allowBuilds:
+  '@swc/core': false
+  esbuild: false
