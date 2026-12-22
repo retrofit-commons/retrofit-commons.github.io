@@ -23,6 +23,8 @@ export interface Page {
   /** Which sort of record, dimension value or configuration the page is of. */
   recordType: Node["type"]
   title: string
+  /** The host whose tables the browser works out, on a page of a host or of one of its dimension values or configurations. */
+  host: string | undefined
   /** What sort of thing it is, such as a kind's name. */
   type: string
   /** A fact whose sources disagree lists each value with who says it, and picks none. */
@@ -265,7 +267,8 @@ function covered(model: Model, host: string): Set<string> {
   return new Set([host, ...values.map(({ id }) => id), ...values.flatMap((node) => (node.type === "configuration" ? listed(node) : []))])
 }
 
-function tables(model: Model, id: string): Page["tables"] {
+/** What a page of `id` lists, under each heading. */
+export function tables(model: Model, id: string): Page["tables"] {
   const target = model.nodes.get(id)
   if (target === undefined || (target.type !== "item" && target.owner === undefined)) return []
   const place = target.owner !== undefined || isHost(model, id)
@@ -351,7 +354,7 @@ function concerned(model: Model, thing: string): boolean {
 }
 
 /** A conflict in words. `thing` is left unnamed where the reason is its own, so that things ruled out for one reason read as one. */
-function reasoned(model: Model, { chain, reason }: Conflict, thing?: string): Phrase {
+export function reasoned(model: Model, { chain, reason }: Conflict, thing?: string): Phrase {
   const named = (id: string): Link => link(model, id)
   const steps: Phrase = chain.flatMap(([from, to]): Phrase => [named(from), " requires ", named(to), ", and "])
   const listedOut = (ids: readonly string[]): Phrase => ids.flatMap((each, index): Phrase => (index === 0 ? [named(each)] : [" and ", named(each)]))
@@ -483,6 +486,7 @@ export function pageModel(model: Model, id: string): Page {
     id,
     recordType: node.type,
     title: title(model, id),
+    host: node.owner ?? (node.type === "item" && isHost(model, id) ? id : undefined),
     type: typeName(model, node),
     facts: [...facts(model, node), ...takes(model, id)],
     only: phrase(model, data.when ?? []),

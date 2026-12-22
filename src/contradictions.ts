@@ -1,7 +1,7 @@
 import { when as whenSchema } from "./definitions.ts"
 import { conflict, type Conflict, listed, places } from "./exclusion.ts"
 import type { Model, Node } from "./model.ts"
-import { isObject } from "./tree.ts"
+import { isObject } from "./is-object.ts"
 import { anchorOf, decider, inWorld, isHost, ownerOf, paths, predicate, worlds } from "./when.ts"
 
 const fail = (model: Model, source: string, message: string): never => {

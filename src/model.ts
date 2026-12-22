@@ -28,7 +28,8 @@ import {
   when,
 } from "./definitions.ts"
 import { siteUrl } from "./social.ts"
-import { isObject, readTree, type Tree } from "./tree.ts"
+import { isObject } from "./is-object.ts"
+import { readTree, type Tree } from "./tree.ts"
 import { anchorOf, checkRange, measureOf, paths } from "./when.ts"
 
 /** A record, or a dimension value or configuration of an item: anything another record can name. */

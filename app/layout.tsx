@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next"
 import type { ReactNode } from "react"
 import { touchIcon } from "../src/pwa.ts"
 import { siteDescription, siteName, siteUrl } from "../src/social.ts"
+import { CarryUnit } from "./_components/carry-unit.tsx"
 import { ServiceWorker } from "./_components/service-worker.tsx"
 import { Providers } from "./_theme/providers.tsx"
 import { colorSchemeKey } from "./_theme/scheme.ts"
@@ -21,6 +22,12 @@ import "@mantine/core/styles/Loader.css"
 import "@mantine/core/styles/Overlay.css"
 import "@mantine/core/styles/ModalBase.css"
 import "@mantine/core/styles/Input.css"
+import "@mantine/core/styles/InlineInput.css"
+import "@mantine/core/styles/Chip.css"
+import "@mantine/core/styles/Checkbox.css"
+import "@mantine/core/styles/Combobox.css"
+import "@mantine/core/styles/Pill.css"
+import "@mantine/core/styles/PillsInput.css"
 import "@mantine/core/styles/Flex.css"
 import "@mantine/core/styles/ActionIcon.css"
 import "@mantine/core/styles/Alert.css"
@@ -64,6 +71,7 @@ export default function Layout({ children }: Readonly<{ children: ReactNode }>):
       <body>
         <Providers>{children}</Providers>
         <ServiceWorker />
+        <CarryUnit />
       </body>
     </html>
   )

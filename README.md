@@ -35,6 +35,8 @@ pnpm dev
 - `src/when.ts` decides whether a condition holds for a thing, using [trilean](https://github.com/ExaDev/trilean), so that what is not known stays unknown.
 - `src/configurations.ts` reports the things that no recorded configuration can have; `pnpm validate` prints them.
 - `src/exclusion.ts` derives what cannot be had together from positions and from the relationships' effects, and `src/contradictions.ts` rejects records that contradict it.
+- `src/fits.ts` words where a record applies. `src/unit.ts` narrows a host's pages by what has been chosen, and `src/host-data.ts` cuts the model down to what those pages need, which the build writes to `/units/` and the browser works the tables out from.
+- A chosen unit is kept in the page address, and saved units are addresses kept in the browser. An address holds only choices, never a VIN, registration or serial number.
 - `src/derive.ts` derives page models, lists and navigation. `src/site.ts` gives every page its address. None of `src/` depends on the site generator; `app/` only displays what it returns.
 - `app/[[...slug]]/page.tsx` renders every address, with one component for each type of record. A guide is its own page, with what is recorded about it around its text.
 - The interface is [Mantine](https://mantine.dev), and `app/_theme/theme.ts` holds what differs from its defaults. Use a component prop or the theme first; `.css.ts` files (vanilla-extract) hold only what neither can say. `app/layout.tsx` imports the styles of the components in use, so a new component needs its stylesheet there.
