@@ -211,11 +211,15 @@ function said(value: unknown): string {
 }
 
 /** A claim's attributes, as words. */
-function says(node: Node): Record<string, string> {
+function says(model: Model, node: Node): Record<string, string> {
   if (node.type === "note") return { Kind: capitalised(String(node.data.noteType)) }
   if (node.type !== "claim") return {}
 
-  return Object.fromEntries(Object.entries(node.data).flatMap(([key, value]): [string, string][] => (own.has(key) ? [] : [[capitalised(key), said(value)]])))
+  const attributes = model.relations.get(claimEdge(model, node.id)?.relation ?? "")?.attributes
+  // A choice is a slug in the data and words on a page.
+  const worded = (key: string, value: unknown): string => (attributes?.[key]?.type === "choice" ? said(value).replaceAll("-", " ") : said(value))
+
+  return Object.fromEntries(Object.entries(node.data).flatMap(([key, value]): [string, string][] => (own.has(key) ? [] : [[capitalised(key), worded(key, value)]])))
 }
 
 /** What a thing and its dimension values and configurations can be said to include: everything a page about it covers. */
@@ -249,9 +253,9 @@ function tables(model: Model, id: string): Page["tables"] {
     )
 
     const things = record.type === "claim" ? placedBy(model, record.id) : []
-    const fits = fitting(model, { at: id, scope, when, things, applies })
+    const fits = fitting(model, { at: id, scope, when, things, applies, conditionOnly: relation?.conditionOnly === true })
 
-    return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
+    return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(model, record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
   })
 
   const listedTables: Page["tables"] = [...Map.groupBy(headed, ({ heading }) => heading)].map(([heading, entries]) => ({
@@ -516,7 +520,7 @@ export function listing(model: Model, type: Node["type"]): Entry[] {
       group: groupOf(model, node.id)?.name ?? "",
       involves: sorted(model, Object.values(claimEdge(model, node.id)?.roles ?? {}).flat()),
       fits: listedFits(model, node),
-      says: says(node),
+      says: says(model, node),
     }))
     .sort((first, second) => compare(first.record.text, second.record.text))
 }

@@ -118,3 +118,22 @@ void test("a page of a kind that expects a statement says when it is not establi
   const stated = { "relations/availability.json": offered, "kinds/option.json": kind, "claims/a.json": claim("availability", { thing: code, host: skiff }, { status: "optional" }) }
   assert.deepEqual(table(load(context, stated)), { note: "Not established for any other market, edition or variant.", rows: 1 })
 })
+
+void test("a part's own page names the hosts plainly, each with its own limits", (context) => {
+  const punt = "items/acme/punt"
+  const model = load(context, {
+    "items/acme/punt.json": item("boat", "Punt", { hull: { flat: { name: "Flat" } } }),
+    "claims/a.json": goes(radio, { when: [`${skiff}/hull/long`] }),
+    "claims/b.json": claim("fits", { part: radio, host: punt }),
+  })
+  assert.equal(fits(model, radio), "Skiff, Long only")
+  assert.equal(fits(model, radio, "/claims/b"), "Punt only")
+})
+
+void test("a relation that only states a condition gives no yes", (context) => {
+  const offered = relation({ label: "availability", inverse: "option availability", conditionOnly: true, scope: "host", subject: "thing", object: "host", roles: { thing: { into: ["item"] }, host: { into: ["item"] } }, attributes: { status: { type: "choice", choices: ["not-offered"] } } })
+  const model = load(context, { "relations/availability.json": offered, "claims/a.json": claim("availability", { thing: code, host: skiff }, { status: "not-offered", when: [`${skiff}/hull/long`] }) })
+  assert.equal(fits(model, `${skiff}/hull/long`), "All variants")
+  const [row] = pageModel(model, skiff).tables.flatMap(({ rows }) => rows)
+  assert.deepEqual(row?.says, { Status: "not offered" })
+})
