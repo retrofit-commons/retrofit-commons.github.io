@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 322745,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Undetected EGR System leaks may cause thermal activity in the intake manifold"
+  ],
+  "code": "R/2022/255",
+  "date": "2022-08-22",
+  "name": "Undetected EGR System leaks may cause thermal activity in the intake manifold",
+  "notes": "DVSA names the model as \"1 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0013440300.",
+  "remedy": "The engine management control unit (DDE) will be programmed with improved software incorporating the latest OBD functionality",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-02-16",
+      "of": "items/bmw/1-series-f20/built",
+      "to": "2018-02-26"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The seller lists build years 2012 to 2017 and 2017 to 2019 (ID5/ID6).",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/bavarian-automotive/f20-10-25-android-screen"
+  },
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20250914111034/https://bavarian-automotive.co.uk/products/bmw-10-25-android-screen-with-built-in-apple-carplay-for-bmw-f20-21-1-series",
+      "retrieved": "2026-12-22",
+      "url": "https://bavarian-automotive.co.uk/products/bmw-10-25-android-screen-with-built-in-apple-carplay-for-bmw-f20-21-1-series"
+    }
+  ],
+  "type": "claim"
+}

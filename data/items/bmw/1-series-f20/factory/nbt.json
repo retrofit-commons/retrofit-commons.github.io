@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "notes": "Production months from a supplier's table of iDrive versions; some countries differ.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/bmw/head-units/nbt",
+    "host": "items/bmw/1-series-f20"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmer-tech.net/blog/item/54-bmw-cic-nbt-nbtevo"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/1-series-f20/body/five-door",
+    "items/bmw/1-series-f20/body/three-door",
+    {
+      "from": "2013-03",
+      "of": "items/bmw/1-series-f20/built",
+      "to": "2015-03"
+    }
+  ]
+}

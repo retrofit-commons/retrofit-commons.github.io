@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "availability": "GBP 429.99 for 2012 to 2017 builds, 449.99 for 2017 to 2019 ID5/ID6, when the page was archived",
+  "currency": "GBP",
+  "date": "2025-09-14",
+  "evidence": "vendor-claim",
+  "price": 429.99,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/bavarian-automotive/f20-10-25-android-screen",
+    "seller": "organisations/bavarian-automotive"
+  },
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20250914111034/https://bavarian-automotive.co.uk/products/bmw-10-25-android-screen-with-built-in-apple-carplay-for-bmw-f20-21-1-series",
+      "retrieved": "2026-12-22",
+      "url": "https://bavarian-automotive.co.uk/products/bmw-10-25-android-screen-with-built-in-apple-carplay-for-bmw-f20-21-1-series"
+    }
+  ],
+  "type": "claim"
+}

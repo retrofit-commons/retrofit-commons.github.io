@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The seller lists all F20 and F21 body shapes, 2012 to 2018 in one place and 2011 to 2017 in another.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/integrated-automotive/f20-carplay-interface"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://integratedautomotive.co.uk/product/2012-2018-bmw-1-series-all-body-shapes-f20-f21-carplay-and-android-auto-retrofit-multimedia-interface/"
+    }
+  ],
+  "type": "claim"
+}

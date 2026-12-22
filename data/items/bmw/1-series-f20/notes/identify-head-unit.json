@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Identify the head unit from the car, not the model year",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://icodebmw.co.uk/how-to-identify-whether-your-bmw-has-a-cic-nbt-or-nbt-evo-head-unit/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerfit.de/en/blogs/ratgeber/bmw-f20-carplay-nachruesten-f21-f22-f23"
+    }
+  ],
+  "text": "Model year or LCI status does not identify it: production month, market and options matter. The part number on the unit or a diagnostic read confirms it; no part numbers were found.",
+  "type": "note",
+  "when": [
+    "items/bmw/1-series-f20"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "1V51",
+  "drivetrain": "RWD",
+  "engineAsStated": "B37K",
+  "identifies": "items/bmw/1-series-f20/configurations/five-door-lci-114d-70kw-b37k",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "114d",
+  "name": "1V51",
+  "powerKw": 70,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

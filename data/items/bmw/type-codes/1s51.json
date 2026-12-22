@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "1S51",
+  "drivetrain": "RWD",
+  "engineAsStated": "B47U",
+  "identifies": "items/bmw/1-series-f20/configurations/five-door-lci-118d-110kw-b47u",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "118d",
+  "name": "1S51",
+  "powerKw": 110,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

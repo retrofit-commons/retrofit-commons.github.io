@@ -1,0 +1,1286 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "F20",
+    "F21"
+  ],
+  "body": {
+    "five-door": {
+      "code": "F20",
+      "name": "Five-door hatchback",
+      "notes": "Production September 2011 to May 2019, model years 2012 to 2019.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "three-door": {
+      "code": "F21",
+      "name": "Three-door hatchback",
+      "notes": "The article names no separate production dates. A parts catalogue series list gives F21 as 2010 to 2015 and F21 LCI as 2014 to 2019, which are catalogue years.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "five-door-114d-70kw-n47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/114d-70kw",
+        "items/bmw/engines/n47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-114d-70kw-n47d16u1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/114d-70kw",
+        "items/bmw/engines/n47d16u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-114d-71kw-b37": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/114d-71kw",
+        "items/bmw/engines/b37"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-114i-75kw-n13": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/114i-75kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-114i-75kw-n13b16k0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/114i-75kw",
+        "items/bmw/engines/n13b16k0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-116d-85kw-b37": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116d-85kw",
+        "items/bmw/engines/b37"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-116d-85kw-n47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116d-85kw",
+        "items/bmw/engines/n47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-116d-85kw-n47d20k1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116d-85kw",
+        "items/bmw/engines/n47d20k1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-116d-nbsp-efficientdynamics-nbsp-edition-85kw-n47d16u1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116d-nbsp-efficientdynamics-nbsp-edition-85kw",
+        "items/bmw/engines/n47d16u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-116i-100kw-n13": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116i-100kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-116i-100kw-n13b16u0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116i-100kw",
+        "items/bmw/engines/n13b16u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-116i-80kw-b38": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/116i-80kw",
+        "items/bmw/engines/b38"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-118d-105kw-n47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118d-105kw",
+        "items/bmw/engines/n47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-118d-105kw-n47d20u1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118d-105kw",
+        "items/bmw/engines/n47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-118d-110kw-b47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118d-110kw",
+        "items/bmw/engines/b47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-118d-nbsp-xdrive-105kw-n47d20u1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118d-nbsp-xdrive-105kw",
+        "items/bmw/engines/n47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-118i-100kw-b38": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118i-100kw",
+        "items/bmw/engines/b38"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-118i-125kw-n13": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118i-125kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-118i-125kw-n13b16m0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/118i-125kw",
+        "items/bmw/engines/n13b16m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-120d-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/120d-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-120d-140kw-b47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/120d-140kw",
+        "items/bmw/engines/b47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-120d-nbsp-xdrive-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/120d-nbsp-xdrive-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-120i-130kw-n13": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/120i-130kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-120i-135kw-b48": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/120i-135kw",
+        "items/bmw/engines/b48"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-125d-160kw-n47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/125d-160kw",
+        "items/bmw/engines/n47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-125d-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/125d-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-125d-165kw-b47": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/125d-165kw",
+        "items/bmw/engines/b47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-125i-160kw-n20": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/125i-160kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-125i-160kw-n20b20m0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/125i-160kw",
+        "items/bmw/engines/n20b20m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-125i-165kw-b48": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/125i-165kw",
+        "items/bmw/engines/b48"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    },
+    "five-door-lci-114d-70kw-b37k": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/114d-70kw",
+        "items/bmw/engines/b37k"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-114d-70kw-n47d16u1": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/114d-70kw",
+        "items/bmw/engines/n47d16u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-116d-85kw-b37d15u0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/116d-85kw",
+        "items/bmw/engines/b37d15u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-116d-nbsp-effdyn-nbsp-edition-85kw-b37d15u0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/116d-nbsp-effdyn-nbsp-edition-85kw",
+        "items/bmw/engines/b37d15u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-116i-80kw-b38b15m0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/116i-80kw",
+        "items/bmw/engines/b38b15m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-118d-110kw-b47u": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/118d-110kw",
+        "items/bmw/engines/b47u"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-118d-nbsp-xdrive-110kw-b47u": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/118d-nbsp-xdrive-110kw",
+        "items/bmw/engines/b47u"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-118i-100kw-b38m": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/118i-100kw",
+        "items/bmw/engines/b38m"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-118i-100kw-n13": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/118i-100kw",
+        "items/bmw/engines/n13"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-118i-100kw-n13b16u0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/118i-100kw",
+        "items/bmw/engines/n13b16u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-120d-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/120d-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-120d-nbsp-xdrive-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/120d-nbsp-xdrive-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-120d-nbsp-xdrive-140kw-b47o": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/120d-nbsp-xdrive-140kw",
+        "items/bmw/engines/b47o"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-120i-130kw-n13b16m0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/120i-130kw",
+        "items/bmw/engines/n13b16m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-125d-165kw-b47d20t0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/125d-165kw",
+        "items/bmw/engines/b47d20t0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-125i-160kw-n20": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/125i-160kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-125i-160kw-n20b20m0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/125i-160kw",
+        "items/bmw/engines/n20b20m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-m135i-240kw-n55b30o0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/m135i-240kw",
+        "items/bmw/engines/n55b30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-lci-m135i-nbsp-xdrive-240kw-n55b30o0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/phase/lci",
+        "items/bmw/1-series-f20/variant/m135i-nbsp-xdrive-240kw",
+        "items/bmw/engines/n55b30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "five-door-m135i-235kw-n55b30-zf-gs6-45bz": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/m135i-235kw",
+        "items/bmw/engines/n55b30",
+        "items/bmw/transmissions/zf-gs6-45bz"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_M135i"
+        }
+      ]
+    },
+    "five-door-m135i-235kw-n55b30o0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/m135i-235kw",
+        "items/bmw/engines/n55b30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-m135i-240kw-n55b30": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/m135i-240kw",
+        "items/bmw/engines/n55b30"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_N55"
+        }
+      ]
+    },
+    "five-door-m135i-nbsp-xdrive-235kw-n55b30o0": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/m135i-nbsp-xdrive-235kw",
+        "items/bmw/engines/n55b30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "five-door-m140i-250kw-b58-zf-gs6-45bz": {
+      "of": [
+        "items/bmw/1-series-f20/body/five-door",
+        "items/bmw/1-series-f20/variant/m140i-250kw",
+        "items/bmw/engines/b58",
+        "items/bmw/transmissions/zf-gs6-45bz"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/bmw",
+  "name": "1 Series (F20)",
+  "phase": {
+    "lci": {
+      "from": "2015-03",
+      "name": "LCI (facelift)",
+      "notes": "Unveiled at Geneva on 5 March 2015, with production from later that month.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "114d-70kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "114d",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 235
+    },
+    "114d-71kw": {
+      "from": "2015",
+      "name": "114d",
+      "powerKw": 71,
+      "powerPs": 97,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 240
+    },
+    "114i-75kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "114i",
+      "powerKw": 75,
+      "powerPs": 102,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 180
+    },
+    "116d-85kw": {
+      "drivetrain": "RWD",
+      "from": "2011",
+      "name": "116d",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2019"
+    },
+    "116d-nbsp-effdyn-nbsp-edition-85kw": {
+      "drivetrain": "RWD",
+      "name": "116d&nbsp;effdyn&nbsp;edition",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "116d-nbsp-efficientdynamics-nbsp-edition-85kw": {
+      "drivetrain": "RWD",
+      "name": "116d&nbsp;EfficientDynamics&nbsp;Edition",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "116i-100kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "116i",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 220
+    },
+    "116i-80kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "116i",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 180
+    },
+    "118d-105kw": {
+      "drivetrain": "RWD",
+      "from": "2011",
+      "name": "118d",
+      "powerKw": 105,
+      "powerPs": 143,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 320
+    },
+    "118d-110kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "118d",
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 320
+    },
+    "118d-nbsp-xdrive-105kw": {
+      "drivetrain": "AWD",
+      "name": "118d&nbsp;xDrive",
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "118d-nbsp-xdrive-110kw": {
+      "drivetrain": "AWD",
+      "name": "118d&nbsp;xDrive",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "118i-100kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "118i",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 220
+    },
+    "118i-125kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "118i",
+      "powerKw": 125,
+      "powerPs": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 250
+    },
+    "120d-135kw": {
+      "drivetrain": "RWD",
+      "name": "120d",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "120d-140kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "120d",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 400
+    },
+    "120d-nbsp-xdrive-135kw": {
+      "drivetrain": "AWD",
+      "name": "120d&nbsp;xDrive",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "120d-nbsp-xdrive-140kw": {
+      "drivetrain": "AWD",
+      "name": "120d&nbsp;xDrive",
+      "powerKw": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "120i-130kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "120i",
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2016",
+      "torqueNm": 250
+    },
+    "120i-135kw": {
+      "from": "2016",
+      "name": "120i",
+      "powerKw": 135,
+      "powerPs": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 290
+    },
+    "125d-160kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "125d",
+      "powerKw": 160,
+      "powerPs": 218,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 450
+    },
+    "125d-165kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "125d",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 450
+    },
+    "125i-160kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "125i",
+      "powerKw": 160,
+      "powerPs": 218,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 310
+    },
+    "125i-165kw": {
+      "from": "2016",
+      "name": "125i",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 310
+    },
+    "m135i-235kw": {
+      "drivetrain": "RWD",
+      "from": "2012",
+      "name": "M135i",
+      "powerKw": 235,
+      "powerPs": 320,
+      "powerRpm": "5800-6400",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_M135i"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ],
+      "to": "2015",
+      "torqueNm": 450,
+      "torqueRpm": "1300-4500"
+    },
+    "m135i-240kw": {
+      "drivetrain": "RWD",
+      "from": "2015",
+      "name": "M135i",
+      "powerKw": 240,
+      "powerPs": 326,
+      "powerRpm": "5800-6400",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_N55"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ],
+      "to": "2016",
+      "torqueNm": 450,
+      "torqueRpm": "1300-4500"
+    },
+    "m135i-nbsp-xdrive-235kw": {
+      "drivetrain": "AWD",
+      "name": "M135i&nbsp;xDrive",
+      "powerKw": 235,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20.html"
+        }
+      ]
+    },
+    "m135i-nbsp-xdrive-240kw": {
+      "drivetrain": "AWD",
+      "name": "M135i&nbsp;xDrive",
+      "powerKw": 240,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f20-lci.html"
+        }
+      ]
+    },
+    "m140i-250kw": {
+      "from": "2016",
+      "name": "M140i",
+      "powerKw": 250,
+      "powerPs": 340,
+      "powerRpm": "5500",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_1_Series_(F20)"
+        }
+      ],
+      "to": "2019",
+      "torqueNm": 500,
+      "torqueRpm": "1520-4500"
+    }
+  }
+}

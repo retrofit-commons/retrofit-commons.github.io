@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/requires.schema.json",
+  "evidence": "vendor-claim",
+  "relation": "relations/requires",
+  "roles": {
+    "dependent": "items/aftermarket/bimmerfit/nbt-evo-carplay-activation",
+    "needed": "items/bmw/head-units/nbt-evo-id5-id6"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerfit.de/en/blogs/ratgeber/bmw-f20-carplay-nachruesten-f21-f22-f23"
+    }
+  ],
+  "type": "claim"
+}

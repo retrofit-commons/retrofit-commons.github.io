@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "availability": "Sold out when the page was archived",
+  "currency": "GBP",
+  "date": "2025-07-09",
+  "evidence": "vendor-claim",
+  "price": 205,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/the-cockpit-uk/f20-carplay-interface",
+    "seller": "organisations/the-cockpit-uk"
+  },
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20250709054852/https://thecockpituk.com/products/bmw-1-series-f20-f21-carplay-and-android-auto-retrofit-multimedia-interface",
+      "retrieved": "2026-12-22",
+      "url": "https://thecockpituk.com/products/bmw-1-series-f20-f21-carplay-and-android-auto-retrofit-multimedia-interface"
+    }
+  ],
+  "type": "claim"
+}

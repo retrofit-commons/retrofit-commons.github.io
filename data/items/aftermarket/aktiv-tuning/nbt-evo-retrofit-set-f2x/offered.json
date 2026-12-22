@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "availability": "Pre-order; shipping to the United Kingdom not stated",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/aktiv-tuning/nbt-evo-retrofit-set-f2x",
+    "seller": "organisations/aktiv-tuning"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.aktivtuning.com/products/nbt-evo-retrofit-f2x"
+    }
+  ],
+  "type": "claim"
+}
