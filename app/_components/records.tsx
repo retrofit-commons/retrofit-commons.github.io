@@ -1,6 +1,7 @@
 import type { ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
 import type { Node } from "../../src/model.ts"
+import { Compared } from "./compared.tsx"
 import { Address, Checks, Context, Notes, Related, RuledOut, Sources, Statements, Warning } from "./blocks.tsx"
 import { anchor, type OutlineHeading } from "./heading.tsx"
 
@@ -13,19 +14,20 @@ const drawn: ReadonlyMap<Part, (page: Page) => readonly string[]> = new Map<Part
   [Statements, (page) => page.tables.map(({ heading }) => heading)],
   [RuledOut, (page) => (page.ruledOut.length === 0 ? [] : ["Ruled out"])],
   [Related, (page) => page.links.map(({ heading }) => heading)],
+  [Compared, (page) => page.compare.map(({ heading }) => heading)],
   [Sources, (page) => (page.sources.length === 0 ? [] : ["Sources"])],
 ])
 
 /* The parts for each type, holding what that type can carry, in the order shown. */
 
-const item: readonly Part[] = [Context, Notes, Statements, RuledOut, Related, Sources]
-const claim: readonly Part[] = [Context, Notes, Related, Sources]
-const resource: readonly Part[] = [Context, Notes, Address, Related, Sources]
+const item: readonly Part[] = [Context, Notes, Statements, RuledOut, Related, Compared, Sources]
+const claim: readonly Part[] = [Context, Notes, Related, Compared, Sources]
+const resource: readonly Part[] = [Context, Notes, Address, Related, Compared, Sources]
 
 const records: Readonly<Record<Node["type"], readonly Part[]>> = {
   item,
   claim,
-  issue: [Context, Warning, Notes, Checks, Related, Sources],
+  issue: [Context, Warning, Notes, Checks, Related, Compared, Sources],
   resource,
   organisation: resource,
   // Something research did not settle.
