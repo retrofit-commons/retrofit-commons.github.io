@@ -8,7 +8,7 @@ import { z } from "zod"
 import { loadData } from "../src/data.ts"
 import { sidebar } from "../src/pages.ts"
 import type { Release } from "../src/release.ts"
-import { documentSchema, fitmentSchema, hostSchema, partSchema } from "../src/schema.ts"
+import { schemas } from "../src/schema.ts"
 import { cardPath, cardSvg, siteName, socialTags } from "../src/social.ts"
 
 const root = fileURLToPath(new URL("..", import.meta.url))
@@ -69,7 +69,7 @@ export default defineConfig({
   buildEnd({ outDir }) {
     const directory = join(outDir, "schema")
     mkdirSync(directory, { recursive: true })
-    for (const [name, schema] of Object.entries({ host: hostSchema, part: partSchema, fitment: fitmentSchema, document: documentSchema })) {
+    for (const [name, schema] of Object.entries(schemas)) {
       writeFileSync(join(directory, `${name}.schema.json`), JSON.stringify(z.toJSONSchema(schema), null, 2))
     }
   },
