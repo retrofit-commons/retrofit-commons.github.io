@@ -42,3 +42,14 @@ void test("a mechanical part, such as a pump, is recorded and claimed to fit a c
   }
   assert.ok(loadModel(repository(context, files)).records.has("items/acme/pump/fits"))
 })
+
+void test("a configuration naming no body may list an engine that only some bodies had", (context) => {
+  const car = item("car", "Roadster", { ...made, configurationsPartial: true, body: { saloon: { name: "Saloon" }, coupe: { name: "Coupe" } }, configurations: { base: { of: ["items/acme/e1"] } } })
+  const files = {
+    ...declared(),
+    "items/acme/roadster.json": car,
+    "items/acme/e1.json": item("engine", "E1", made),
+    "items/acme/e1/only.json": { type: "claim", relation: "relations/available-only-with", roles: { thing: "items/acme/e1", host: "items/acme/roadster" }, when: ["items/acme/roadster/body/saloon"], evidence: "documented", sources: ["https://example.com/a"] },
+  }
+  assert.ok(loadModel(repository(context, files)).records.has("items/acme/e1/only"))
+})

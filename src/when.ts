@@ -230,8 +230,8 @@ function holds(model: Model, world: World, path: string, checking: ReadonlySet<s
     const owner = holds(model, world, node.owner, checking)
     if (owner.value === false) return owner
   }
-  // A way of being is of one host, so it is of no other.
-  if (node.type === "item" && isHost(model, path)) return { value: world.host === undefined ? undefined : false }
+  // A way of being is of one host, so it is of that one, whether or not it lists it, and of no other.
+  if (node.type === "item" && isHost(model, path)) return { value: world.host === undefined ? undefined : path === world.host }
   const found = conflict(model, world, [path], { decide: decider(model), checking })
 
   return found === undefined ? { value: undefined } : { value: false, because: found.reason }
