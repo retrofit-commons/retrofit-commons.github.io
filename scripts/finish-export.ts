@@ -26,12 +26,19 @@ rmSync(join(out, "_not-found"), { recursive: true, force: true })
 
 execFileSync("pagefind", ["--site", out], { stdio: "inherit" })
 
-/* The worker keeps every page for offline reading. There is no fallback page: it would answer a link to a hosted document or a schema with the home page.
-   Link preview images and hosted documents are too heavy to copy to every visitor. */
+/* The worker copies the app and the list pages up front, and any other page once it has been read: copying every page would cost each visitor the whole site.
+   There is no fallback page: it would answer a link to a hosted document or a schema with the home page. */
 const { count, size, warnings } = await generateSW({
   globDirectory: out,
-  globPatterns: ["**/*.{html,js,css,json,woff2,svg,png,webmanifest,pagefind,pf_meta,pf_index,pf_fragment}"],
-  globIgnores: ["og/**", "files/**", "pagefind/pagefind-{ui,modular-ui,component}*"],
+  // "*.html" is the pages at the root, which are the home page and the lists.
+  globPatterns: ["*.html", "_next/**/*.{js,css,woff2}", "icons/*.png", "manifest.webmanifest", "pagefind/pagefind*.{js,pagefind}", "pagefind/pagefind-entry.json", "pagefind/wasm.*.pagefind", "pagefind/*.pf_meta"],
+  globIgnores: ["pagefind/pagefind-{ui,modular-ui,component}*"],
+  runtimeCaching: [
+    // The network first, so that a page in reach is never stale.
+    { urlPattern: ({ request }: { request: Request }) => request.mode === "navigate", handler: "NetworkFirst", options: { cacheName: "pages" } },
+    // Pagefind names these files by their content.
+    { urlPattern: /\/pagefind\/(index|fragment)\//, handler: "CacheFirst", options: { cacheName: "search" } },
+  ],
   swDest: join(out, "sw.js"),
   mode: "production",
   sourcemap: false,

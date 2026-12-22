@@ -17,6 +17,8 @@ export function ServiceWorker(): ReactNode {
     }
     navigator.serviceWorker.addEventListener("controllerchange", reload, { once: true })
     void navigator.serviceWorker.register("/sw.js")
+    // The first page read loads before any worker can see it, so it is put with the pages here.
+    if (!replacing) void navigator.serviceWorker.ready.then(async () => (await caches.open("pages")).add(window.location.href))
 
     return () => {
       navigator.serviceWorker.removeEventListener("controllerchange", reload)
