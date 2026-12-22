@@ -1,0 +1,55 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "attributes": {
+    "edition": {
+      "required": true,
+      "type": "text"
+    },
+    "market": {
+      "required": true,
+      "type": "text"
+    },
+    "status": {
+      "choices": [
+        "standard",
+        "optional",
+        "not-offered"
+      ],
+      "required": true,
+      "type": "choice"
+    }
+  },
+  "evidence": {
+    "allowed": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ]
+  },
+  "inverse": "option availability",
+  "label": "availability",
+  "object": "host",
+  "roles": {
+    "host": {
+      "into": [
+        "kinds/car"
+      ]
+    },
+    "thing": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "scope": "host",
+  "subject": "thing",
+  "type": "relation"
+}

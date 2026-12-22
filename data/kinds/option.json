@@ -1,6 +1,9 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kind.schema.json",
   "codeWord": "option",
+  "expects": [
+    "relations/availability"
+  ],
   "name": "Factory option",
   "type": "kind"
 }

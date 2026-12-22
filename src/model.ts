@@ -355,6 +355,10 @@ export function loadModel(root: string): Model {
     if (record.type === "relation") relations.set(id, parse(relationDefinition, record, where(id)))
   }
   for (const [id, relation] of relations) checkRelation(id, relation, kinds, where(id))
+  for (const [id, { expects }] of kinds) {
+    const unknown = expects?.find((relation) => !relations.has(relation))
+    if (unknown !== undefined) throw new Error(`${where(id)}: unknown relation ${unknown}`)
+  }
 
   const nodes = new Map<string, Node>()
   const records = new Map<string, Node>()

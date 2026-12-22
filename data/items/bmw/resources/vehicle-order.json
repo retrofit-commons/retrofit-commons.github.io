@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "BMW vehicle order (FA)",
+  "notes": "The car's list of option codes, which E-Sys can read from an F-series car. It can be changed after the factory, so it shows what the car is now coded as.",
+  "resourceType": "guide",
+  "sources": [
+    {
+      "archive": "http://web.archive.org/web/20260322160514/https://x3.xbimmers.com/forums/showthread.php?t=715297",
+      "retrieved": "2026-12-22",
+      "title": "Coding made easy: step by step instructions for F-series",
+      "url": "https://x3.xbimmers.com/forums/showthread.php?t=715297"
+    }
+  ],
+  "type": "resource",
+  "url": "https://x3.xbimmers.com/forums/showthread.php?t=715297"
+}

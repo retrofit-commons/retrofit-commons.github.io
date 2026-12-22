@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "field": "checkedWith",
+  "inverse": "shows whether a unit has",
+  "label": "can be checked with",
+  "object": "record",
+  "roles": {
+    "record": {
+      "into": [
+        "resource"
+      ]
+    },
+    "thing": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "thing",
+  "type": "relation"
+}
