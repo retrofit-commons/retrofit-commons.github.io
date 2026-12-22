@@ -24,12 +24,19 @@ async function full(): Promise<Branch[]> {
 }
 
 function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly string[]; path: string }>): ReactNode {
-  const [open, setOpen] = useState(item.closed !== true)
+  const [open, setOpen] = useState(item.items !== undefined)
   const [children, setChildren] = useState(item.items)
+  const [partial, setPartial] = useState(item.closed === true && item.items !== undefined)
   const here = [...trail, item.text]
+  const load = (): void => {
+    void full().then((tree) => {
+      setChildren(childrenAt(tree, here))
+      setPartial(false)
+    })
+  }
   const toggle = (): void => {
     setOpen(!open)
-    if (children === undefined) void full().then((tree) => { setChildren(childrenAt(tree, here)) })
+    if (children === undefined) load()
   }
   const Chevron = open ? ChevronDown : ChevronRight
 
@@ -48,6 +55,7 @@ function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly s
       {open && children !== undefined ? (
         <Box pl="sm">
           <Tree items={children} trail={here} path={path} />
+          {partial ? <NavLink component="button" type="button" label={`Show all under ${item.text}`} onClick={load} /> : null}
         </Box>
       ) : null}
     </li>

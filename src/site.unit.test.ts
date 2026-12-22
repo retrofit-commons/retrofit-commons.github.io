@@ -27,6 +27,13 @@ void test("a page carries only the branch that leads to it", () => {
   assert.deepEqual(childrenAt(tree, ["Items", "Motor", "Bee"]).map(({ text }) => text), ["M1"])
 })
 
+void test("a page carries only its own entry of a long list, and marks the rest as left out", () => {
+  const many = Array.from({ length: 100 }, (_, index) => ({ text: `C${String(index)}`, link: `/items/acme/c${String(index)}` }))
+  const [items] = prune([{ text: "Items", items: [{ text: "Acme", items: many }] }], "/items/acme/c42")
+
+  assert.deepEqual(items?.items?.[0], { text: "Acme", closed: true, items: [{ text: "C42", link: "/items/acme/c42" }] })
+})
+
 void test("a Markdown link leads to the address of the page, without an extension", () => {
   assert.equal(siteLink("CONTRIBUTING.md", "/").href, "/CONTRIBUTING")
   assert.equal(siteLink("./#licences", "/CONTRIBUTING").href, "/#licences")
