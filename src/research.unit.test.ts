@@ -49,6 +49,7 @@ const measured: Files = {
     type: "kind",
     name: "Boat",
     host: true,
+    positions: { motor: { name: "Motor", holds: 1 } },
     dimensions: { hull: { name: "Hull" }, era: { name: "Era", fields: { from: { type: "period", required: true } } } },
     configuration: { fields: { from: { type: "year" } } },
     measures: { built: { name: "Build date", type: "date" }, serial: { name: "Serial", type: "serial" }, hours: { name: "Hours", type: "number" } },

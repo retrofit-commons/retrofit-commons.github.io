@@ -42,6 +42,9 @@
     }
   },
   "name": "Engine",
+  "occupies": [
+    "engine"
+  ],
   "sourced": true,
   "type": "kind"
 }

@@ -1,5 +1,8 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "effect": {
+    "type": "requires"
+  },
   "evidence": {
     "allowed": [
       "fitted",
@@ -30,7 +33,8 @@
     },
     "needed": {
       "into": [
-        "item"
+        "item",
+        "dimension"
       ]
     }
   },

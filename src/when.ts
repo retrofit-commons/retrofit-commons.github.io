@@ -1,4 +1,5 @@
 import { type ComputedValue, createSyncEvaluator, type PredicateNode, type SyncResolvers } from "trilean"
+import { conflict, type Decide, listed, positionsTaken, type Reason, type World } from "./exclusion.ts"
 import { identifier, type Kind, period, type Range, type When } from "./definitions.ts"
 import type { Model, Node } from "./model.ts"
 import { isObject } from "./tree.ts"
@@ -125,13 +126,18 @@ export function isHost(model: Model, id: string): boolean {
 
 const grouped = <T>(entries: readonly T[], key: (entry: T) => string): T[][] => [...Map.groupBy(entries, key).values()]
 
-/** Paths in one dimension of one thing, or items of one kind, are alternatives. */
+/** Paths in one dimension of one thing, or items that take the same positions, are alternatives; other things are each needed. */
 function group(model: Model, path: string): string {
   const node = model.nodes.get(path)
 
   if (measureOf(model, path) !== undefined) return path
 
-  return node?.dimension === undefined ? (node?.kind ?? node?.type ?? path) : `${node.owner ?? ""}/${node.dimension}`
+  if (node?.dimension !== undefined) return `${node.owner ?? ""}/${node.dimension}`
+  const taken = positionsTaken(model, path)
+  if (taken.length > 0) return `positions/${[...taken].sort().join("+")}`
+
+  // Items that take no position are alternatives only within their kind, as a list of options or codes means any of them.
+  return node?.kind ?? node?.type ?? path
 }
 
 /**
@@ -159,12 +165,6 @@ export function predicate(model: Model, when: When): PredicateNode {
   return join("and", parts)
 }
 
-/** One way a thing can be: what it certainly has, and the dimension values it may have one of. */
-interface World {
-  has: Set<string>
-  either: Set<string>
-}
-
 const configurations = new WeakMap<Model, Map<string | undefined, Node[]>>()
 
 /** Grouped once for each model, which must not change afterwards: this is asked of every statement on every page. */
@@ -181,33 +181,27 @@ function configurationsOf(model: Model, owner: string): Node[] {
   return grouping.get(owner) ?? []
 }
 
-/** What a configuration lists, as the paths it names. */
-export function members(configuration: Node): string[] {
-  const of: unknown = configuration.data.of
-
-  return (Array.isArray(of) ? of : [of]).filter((path) => typeof path === "string")
-}
-
 /** Whether the configuration can be what `at` names: it does not give that dimension only other values. */
 function allows(model: Model, configuration: Node, at: Node): boolean {
   if (at.type === "configuration") return configuration.id === at.id
   if (at.dimension === undefined) return true
-  const listed = members(configuration).filter((path) => model.nodes.get(path)?.dimension === at.dimension && model.nodes.get(path)?.owner === at.owner)
+  const named = listed(configuration).filter((path) => model.nodes.get(path)?.dimension === at.dimension && model.nodes.get(path)?.owner === at.owner)
 
-  return listed.length === 0 || listed.includes(at.id)
+  return named.length === 0 || named.includes(at.id)
 }
 
 /** The ways the thing at `at` can be, each a listed configuration, or an open one when the list says nothing or not everything. */
-function worlds(model: Model, at: string): World[] {
+export function worlds(model: Model, at: string): World[] {
   const node = model.nodes.get(at)
   if (node === undefined) throw new Error(`unknown reference ${at}`)
   const owner = ownerOf(model, at)
+  const host = isHost(model, at) ? owner : undefined
   const base = [owner, at]
   const consistent = configurationsOf(model, owner).filter((configuration) => allows(model, configuration, node))
-  const listed = consistent.map((configuration): World => {
+  const listedWorlds = consistent.map((configuration): World => {
     const has = new Set(base)
     const either = new Set<string>()
-    for (const same of grouped(members(configuration), (path) => (model.nodes.get(path)?.dimension === undefined ? path : group(model, path)))) {
+    for (const same of grouped(listed(configuration), (path) => (model.nodes.get(path)?.dimension === undefined ? path : group(model, path)))) {
       const fixed = node.dimension !== undefined && same.some((path) => model.nodes.get(path)?.dimension === node.dimension && model.nodes.get(path)?.owner === node.owner)
       // Several values of one dimension are alternatives, unless `at` already says which.
       if (same.length > 1 && !fixed) for (const path of same) either.add(path)
@@ -215,28 +209,32 @@ function worlds(model: Model, at: string): World[] {
     }
     has.add(configuration.id)
 
-    return { has, either }
+    return { host, has, either }
   })
   const partial = model.nodes.get(owner)?.data.configurationsPartial === true && node.type !== "configuration"
 
-  return listed.length === 0 || partial ? [...listed, { has: new Set(base), either: new Set() }] : listed
+  return listedWorlds.length === 0 || partial ? [...listedWorlds, { host, has: new Set(base), either: new Set() }] : listedWorlds
 }
 
-/** Whether a world has `path`, or undefined when it does not say. */
-function holds(model: Model, world: Readonly<World>, path: string): boolean | undefined {
-  if (world.has.has(path)) return true
-  if (world.either.has(path)) return undefined
+/** Whether a world has `path`, or undefined when it does not say, with why it cannot where that is so. */
+function holds(model: Model, world: World, path: string, checking: ReadonlySet<string>): { value: boolean | undefined; because?: Reason | undefined } {
+  if (world.has.has(path)) return { value: true }
+  if (world.either.has(path)) return { value: undefined }
   const node = model.nodes.get(path)
-  if (node === undefined) return undefined
-  const known = [...world.has, ...world.either].flatMap((other) => model.nodes.get(other) ?? [])
-  if (node.owner !== undefined) {
-    if (node.dimension !== undefined && known.some((other) => other.owner === node.owner && other.dimension === node.dimension)) return false
-
-    return holds(model, world, node.owner) === false ? false : undefined
+  if (node === undefined) return { value: undefined }
+  if (node.dimension !== undefined) {
+    const rival = [...world.has, ...world.either].find((other) => model.nodes.get(other)?.owner === node.owner && model.nodes.get(other)?.dimension === node.dimension)
+    if (rival !== undefined) return { value: false, because: { type: "dimension", values: [path, rival] } }
   }
+  if (node.owner !== undefined) {
+    const owner = holds(model, world, node.owner, checking)
+    if (owner.value === false) return owner
+  }
+  // A way of being is of one host, so it is of no other.
+  if (node.type === "item" && isHost(model, path)) return { value: world.host === undefined ? undefined : false }
+  const found = conflict(model, world, [path], { decide: decider(model), checking })
 
-  // A world that names a thing of this kind names all of that kind it has.
-  return known.some((other) => other.type === "item" && other.kind === node.kind) ? false : undefined
+  return found === undefined ? { value: undefined } : { value: false, because: found.reason }
 }
 
 /** What is known of one unit, by measure path: a date as "2010-03-01", a serial as text, a number. */
@@ -255,29 +253,45 @@ function measured(model: Model, key: string, facts: Facts): ComputedValue | unde
   return String(value).length === Number(length) ? { kind: "number", value: ordinal(String(value)) } : undefined
 }
 
-function evaluate(model: Model, condition: PredicateNode, world: Readonly<World>, facts: Facts): Applies {
+function evaluate(model: Model, condition: PredicateNode, world: World, { facts = {}, checking = new Set<string>() }: Readonly<{ facts?: Facts; checking?: ReadonlySet<string> }>): { truth: Applies; because: Reason | undefined } {
+  let because: Reason | undefined
   const resolvers: SyncResolvers = {
     resolveValue: (key) => {
       if (typeof key !== "string") return { found: false }
       const fact = measured(model, key, facts)
       if (fact !== undefined) return { found: true, value: fact }
-      const value = holds(model, world, key)
+      const held = holds(model, world, key, checking)
+      because ??= held.because
 
-      return value === undefined ? { found: false } : { found: true, value: { kind: "boolean", value } }
+      return held.value === undefined ? { found: false } : { found: true, value: { kind: "boolean", value: held.value } }
     },
     resolveLookup: () => ({ found: false }),
     resolveCollection: () => [],
   }
   const found = createSyncEvaluator({}).evaluatePredicate(condition, {}, resolvers)
-  if (found.status !== "definite") return "depends"
+  if (found.status !== "definite") return { truth: "depends", because: undefined }
 
-  return found.value ? "yes" : "no"
+  return found.value ? { truth: "yes", because: undefined } : { truth: "no", because }
+}
+
+/** How the exclusion rules ask whether a condition of theirs holds. */
+export function decider(model: Model): Decide {
+  return (when, world, checking) => {
+    if (Array.isArray(when) && when.length === 0) return { truth: "yes", because: undefined }
+
+    return evaluate(model, predicate(model, when), world, { checking })
+  }
+}
+
+/** Whether a condition can hold in one way of being, with `added` had there too. */
+export function inWorld(model: Model, when: When, world: World, added: readonly string[] = []): Applies {
+  return evaluate(model, predicate(model, when), { ...world, has: new Set([...world.has, ...added]) }, {}).truth
 }
 
 /** Whether something limited by `when` applies to the thing at `at`: "depends" when what is known does not settle it. */
 export function applicability(model: Model, when: When, at: string, facts: Facts = {}): Applies {
   const condition = predicate(model, when)
-  const found = new Set(worlds(model, at).map((world) => evaluate(model, condition, world, facts)))
+  const found = new Set(worlds(model, at).map((world) => evaluate(model, condition, world, { facts }).truth))
   const [only] = found
 
   return found.size === 1 && only !== undefined ? only : "depends"
@@ -290,7 +304,7 @@ export function notStated(model: Model, when: When, host: string): string[] {
   const stated = paths(when).flatMap((path) => {
     const node = model.nodes.get(path)
 
-    return node?.type === "configuration" ? members(node) : [path]
+    return node?.type === "configuration" ? listed(node) : [path]
   })
   const dimensions = new Set(stated.flatMap((path) => (model.nodes.get(path)?.owner === owner ? [model.nodes.get(path)?.dimension] : [])))
 

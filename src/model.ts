@@ -1,6 +1,7 @@
 import { join } from "node:path"
 import { z } from "zod"
 import { checkStatements } from "./constraints.ts"
+import { checkExclusions } from "./contradictions.ts"
 import {
   claimFields,
   definitionTypes,
@@ -125,6 +126,10 @@ function checkRelation(id: string, relation: Relation, kinds: ReadonlyMap<string
   role(relation.subject)
   role(relation.object)
   if (relation.scope !== undefined) role(relation.scope)
+  if (relation.effect?.type === "places" && relation.effect.replaces !== undefined) role(relation.effect.replaces)
+  for (const attribute of relation.effect?.type === "places" ? Object.keys(relation.effect.where ?? {}) : []) {
+    if (relation.attributes?.[attribute] === undefined) fail(`${id} has no attribute ${attribute}`)
+  }
   for (const name of relation.unique?.flat() ?? []) role(name)
   const targets = [...Object.values(relation.roles).flatMap(({ into, per }) => [...into, ...(per?.of ?? [])]), ...(relation.distinct ?? []).flatMap(({ of }) => of ?? [])]
   {
@@ -183,7 +188,9 @@ export function itemSchema(id: string, kind: Kind, relations: ReadonlyMap<string
 export function claimSchema(relation: Relation): z.ZodObject {
   const evidence = relation.evidence === undefined ? {} : { evidence: z.enum(relation.evidence.allowed).optional(), ...testedFields }
 
-  return z.strictObject({ ...claimFields, ...evidence, ...fieldShape(relation.attributes) })
+  const occupies = relation.effect?.type === "places" ? { occupies: z.array(slug).min(1).optional() } : {}
+
+  return z.strictObject({ ...claimFields, ...evidence, ...occupies, ...fieldShape(relation.attributes) })
 }
 
 export function recordSchema(type: Exclude<RecordType, "item" | "claim">, relations: ReadonlyMap<string, Relation>): z.ZodObject {
@@ -367,6 +374,7 @@ export function loadModel(root: string): Model {
   const model: Model = { records, nodes, kinds, relations, edges: statements(nodes, { kinds, relations }), documents, where }
   checkReferences(model)
   checkStatements(model)
+  checkExclusions(model)
 
   return model
 }

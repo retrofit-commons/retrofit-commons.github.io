@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "effect": {
+    "type": "only"
+  },
+  "evidence": {
+    "allowed": [
+      "fitted",
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "tested": [
+      "fitted"
+    ]
+  },
+  "inverse": "limits",
+  "label": "is available only on",
+  "object": "host",
+  "roles": {
+    "host": {
+      "into": [
+        "kinds/car"
+      ]
+    },
+    "thing": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "scope": "host",
+  "subject": "thing",
+  "type": "relation"
+}
