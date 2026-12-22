@@ -18,7 +18,14 @@ CI rejects PDF files and text shaped like a VIN or a current-format UK registrat
 
 ## Copyright
 
-Do not copy manufacturer manuals, wiring diagrams or parts catalogues. Cite them and describe what they say in your own words.
+Manufacturer manuals, wiring diagrams and parts catalogues may be linked, or excerpted where fair use (in the UK, [fair dealing for quotation, criticism or review](https://www.legislation.gov.uk/ukpga/1988/48/section/30)) allows it:
+
+- Include only the part needed to explain your point, alongside your own explanation, and name the source.
+- Do not upload a whole manual, chapter or set of diagrams. Crediting the source does not make that fair use.
+- Link to the manufacturer or another lawful publisher, not to an unauthorised copy.
+- Add excerpts as images, and crop out VINs and registrations first.
+
+A diagram you have redrawn yourself from what you traced on the car is welcome without limit. Material taken from others stays their copyright and is not covered by this repository's licences.
 
 ## Safety and scope
 
