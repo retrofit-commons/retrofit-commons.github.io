@@ -12,9 +12,9 @@ export interface SocialPage {
 
 export type MetaTag = ["meta", Record<string, string>]
 
-/** The address the built site serves a page at: an index page at its folder, any other page with ".html". */
+/** The address a page is linked at: an index page at its folder, any other page without an extension. */
 export function pageUrl(relativePath: string): string {
-  const path = relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, ".html")
+  const path = relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, "")
 
   return `${siteUrl}/${path}`
 }

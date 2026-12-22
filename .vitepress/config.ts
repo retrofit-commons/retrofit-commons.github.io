@@ -28,6 +28,8 @@ export default defineConfig({
   title: siteName,
   description: "Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment",
   lang: "en-GB",
+  // GitHub Pages serves "page.html" at "/page", so links need no extension.
+  cleanUrls: true,
   srcExclude: ["AGENTS.md", "CLAUDE.md"],
   rewrites: {
     "README.md": "index.md",
