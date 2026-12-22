@@ -131,7 +131,7 @@ export function narrow(model: Model, id: string, chosen: readonly string[]): Uni
 }
 
 /** Why the paths cannot all be had on the host, where records give a reason. An unrecorded combination gives none. */
-function reasonAgainst(model: Model, host: string, paths: readonly string[]): Conflict | undefined {
+export function reasonAgainst(model: Model, host: string, paths: readonly string[]): Conflict | undefined {
   return conflict(model, { host, has: new Set(), either: new Set() }, paths, { decide: decider(model) })
 }
 

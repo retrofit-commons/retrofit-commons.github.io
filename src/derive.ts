@@ -2,6 +2,7 @@ import { z } from "zod"
 import { disputedEntries, nameKey, type Source, type SourceEntry, sources as sourcesSchema, type When, when as whenSchema } from "./definitions.ts"
 import { conflict, type Conflict, listed, positionsTaken, rulesOf, undecided } from "./exclusion.ts"
 import { labelOf } from "./label.ts"
+import { configurationsOfHost, keysOf, valueOf } from "./siblings.ts"
 import { configuredPositions, fitting, type Link, type Phrase, phrase } from "./fits.ts"
 import type { Edge, Model, Node } from "./model.ts"
 import { type Applies, anchorOf, applicability, decider, isHost, notStated, ownerOf, paths, predicate, worlds } from "./when.ts"
@@ -17,6 +18,15 @@ export interface Row {
   says: Record<string, string>
   /** Dimensions of the host that the record says nothing about. */
   notStated: string[]
+}
+
+interface Comparison {
+  heading: string
+  columns: string[]
+  /** The page's own row is among them, linking to itself. */
+  rows: { record: Link; current: boolean; values: string[] }[]
+  /** How many siblings are left out. */
+  more: number
 }
 
 export interface Page {
@@ -39,6 +49,8 @@ export interface Page {
   links: { heading: string; items: Link[] }[]
   /** Each with a note where it is expected to state something it may not have. */
   tables: { heading: string; rows: Row[]; note?: string }[]
+  /** It set beside its siblings, by only what differs between them. */
+  compare: Comparison[]
   /** What cannot be had with it, gathered by why. */
   ruledOut: { why: Phrase; things: Link[] }[]
 }
@@ -520,6 +532,93 @@ function typeName(model: Model, node: Node): string {
   return capitalised(node.type)
 }
 
+/** As many siblings as are read at a glance: those nearest the page's own in order. */
+const mostSiblings = 8
+
+/** Rows cut to the page's neighbours, and columns cut to those that differ. */
+function differing(heading: string, columns: readonly string[], rows: Comparison["rows"]): Comparison[] {
+  const at = Math.max(rows.findIndex(({ current }) => current), 0)
+  const from = Math.max(0, Math.min(at - Math.floor(mostSiblings / 2), rows.length - mostSiblings))
+  const shown = rows.slice(from, from + mostSiblings)
+  const kept = columns.flatMap((_, index) => (new Set(shown.map(({ values }) => values[index])).size > 1 ? [index] : []))
+  if (shown.length < 2) return []
+
+  return [{ heading, columns: kept.map((index) => columns[index] ?? ""), rows: shown.map((row) => ({ ...row, values: kept.map((index) => row.values[index] ?? "") })), more: rows.length - shown.length }]
+}
+
+/** The configurations that have a dimension value, by what differs between them. */
+function madeWith(model: Model, node: Node): Comparison[] {
+  const host = node.owner ?? ""
+  const keys = keysOf(model, host).filter(({ key }) => key !== node.dimension)
+  const rows = configurationsOfHost(model, host)
+    .filter((each) => listed(each).includes(node.id))
+    .map((each) => ({ record: link(model, each.id), current: false, values: keys.map((key) => valueOf(model, each, key)) }))
+    .sort((first, second) => compare(first.record.text, second.record.text))
+  const kept = keys.flatMap((_, index) => (new Set(rows.map(({ values }) => values[index])).size > 1 ? [index] : []))
+
+  return rows.length < 2
+    ? []
+    : [{ heading: "Configurations compared", columns: kept.map((index) => keys[index]?.name ?? ""), rows: rows.map((row) => ({ ...row, values: kept.map((index) => row.values[index] ?? "") })), more: 0 }]
+}
+
+/** What makes another record a sibling: of the same sort and place. */
+function siblingGroup(model: Model, node: Node): string | undefined {
+  if (node.owner !== undefined) return node.dimension === undefined ? undefined : `${node.owner} ${node.dimension}`
+  if (node.type === "item") return `item ${node.kind ?? ""} ${groupOf(model, node.id)?.id ?? ""}`
+  const edge = claimEdge(model, node.id)
+  const about = Object.values(edge?.roles ?? {}).flat().find((path) => isHost(model, path)) ?? listedHost(model, node)
+
+  return about === undefined ? undefined : `${node.type} ${edge?.relation ?? ""} ${about}`
+}
+
+/** The first host a record's condition names. */
+function listedHost(model: Model, node: Node): string | undefined {
+  const { when } = read.parse(node.data)
+
+  return when === undefined ? undefined : paths(when).map((path) => ownerOf(model, anchorOf(model, path))).find((path) => isHost(model, path))
+}
+
+const siblingGroups = new WeakMap<Model, Map<string | undefined, Node[]>>()
+
+/** The page's thing set beside its siblings, by the facts that differ between them. */
+function peers(model: Model, node: Node): Comparison[] {
+  let groups = siblingGroups.get(model)
+  if (groups === undefined) {
+    groups = Map.groupBy([...model.nodes.values()], (each) => siblingGroup(model, each))
+    siblingGroups.set(model, groups)
+  }
+  const group = siblingGroup(model, node)
+  const same = group === undefined ? [] : (groups.get(group) ?? [])
+  if (same.length < 2) return []
+  const ordered = same.map((each) => ({ node: each, record: link(model, each.id) })).sort((first, second) => compare(first.record.text, second.record.text))
+  const at = ordered.findIndex((each) => each.node.id === node.id)
+  const from = Math.max(0, Math.min(at - Math.floor(mostSiblings / 2), ordered.length - mostSiblings))
+  // Only the rows shown are worked out, so that a page costs the same however many siblings there are.
+  const near = ordered.slice(from, from + mostSiblings).map((each) => ({ ...each, facts: siblingFacts(model, each.node) }))
+  const columns = [...new Set(near.flatMap((each) => [...each.facts.keys()]))]
+  const [found] = differing("Compared with its siblings", columns, near.map((each) => ({ record: each.record, current: each.node.id === node.id, values: columns.map((column) => each.facts.get(column) ?? "") })))
+
+  return found === undefined || found.columns.length === 0 ? [] : [{ ...found, more: ordered.length - near.length }]
+}
+
+const asText = (phrased: Phrase): string => phrased.map((part) => (typeof part === "string" ? part : part.text)).join("")
+
+/** The short facts of a record that can set it apart. */
+function siblingFacts(model: Model, node: Node): Map<string, string> {
+  const stated = facts(model, node).map(({ label, value }) => [label, value] as const)
+  const { code, when } = read.parse(node.data)
+  const attributes = Object.entries(says(model, node)).filter(([key]) => key !== "Edition")
+
+  return new Map([...(code === undefined ? [] : [["Code", code] as const]), ...stated, ...attributes, ...(when === undefined ? [] : [["Only", asText(phrase(model, when))] as const])])
+}
+
+function comparisonsOf(model: Model, id: string): Comparison[] {
+  const node = model.nodes.get(id)
+  if (node === undefined || node.type === "configuration") return []
+
+  return [...(node.dimension === undefined ? [] : madeWith(model, node)), ...peers(model, node)]
+}
+
 /** A page's title and what sort of thing it is of, without working out the rest of the page. */
 export function pageHeading(model: Model, id: string): { title: string; type: string } {
   const node = model.nodes.get(id)
@@ -547,6 +646,7 @@ export function pageModel(model: Model, id: string): Page {
     url: data.url ?? "",
     sources: cite(data.sources ?? []),
     links: links(model, id),
+    compare: comparisonsOf(model, id),
     tables: tables(model, id),
     ruledOut: ruledOut(model, id),
   }

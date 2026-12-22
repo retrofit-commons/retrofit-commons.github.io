@@ -9,6 +9,7 @@ import { hostFile } from "../../src/unit-address.ts"
 import { groupsOf, narrow, pick, query } from "../../src/unit.ts"
 import { hostAttribute } from "./carry-unit.tsx"
 import { Heading, headingsChanged } from "./heading.tsx"
+import { Switcher } from "./switcher.tsx"
 import { Tables } from "./tables.tsx"
 import { UnitBar } from "./unit-bar.tsx"
 
@@ -88,6 +89,7 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
 
   return (
     <>
+      {model.nodes.get(id)?.type === "configuration" ? <Switcher model={model} id={id} /> : null}
       <UnitBar model={model} id={id} host={host} groups={groups} chosen={chosen} unit={unit} onChoose={choose} />
       <Tables tables={found} />
     </>
