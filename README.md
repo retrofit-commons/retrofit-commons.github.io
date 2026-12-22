@@ -1,24 +1,54 @@
 # Retrofit Commons
 
-Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment, starting with Mercedes and BMW cars.
-
-## Layout
-
-- [`hosts/`](hosts/): guides for one make and model of host, such as a car, motorcycle, boat or appliance.
-- [`systems/`](systems/): knowledge that applies across hosts: MOST fibre, CAN, K-line, audio, power supplies and diagnostics.
-- [`hardware/`](hardware/): open hardware projects.
-- [`software/`](software/): code for those projects.
-- `data/parts/` and `data/fitments/`: one JSON file per part, and one per "I tried X on host Y".
-- `data/documents/`: an index of manuals, wiring diagrams and guides. `public/files/` holds the copies that may be redistributed.
-- `src/`: the schemas and checks that CI runs.
+Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment, starting with Mercedes and BMW cars. The repository holds JSON records and Markdown guides, and builds them into the site at [retrofit-commons.github.io](https://retrofit-commons.github.io) with VitePress and TypeScript.
 
 ## Contributing
 
-Open an issue with the "Report a fitment" or "Add a part" form, or send a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it covers evidence, privacy and safety.
+Open an issue with the "Report a fitment" or "Add a part" form, or send a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it covers evidence, privacy, copyright, safety, records and guides.
 
-## Development
+## Getting started
 
-`pnpm install`, then `pnpm check` runs the type check, tests, data and privacy checks and the site build. `pnpm dev` serves the site locally.
+You need Node.js 24 or later and pnpm, at the version that `packageManager` in `package.json` names. No environment variables are necessary.
+
+```sh
+pnpm install
+pnpm dev
+```
+
+## Build, test and lint
+
+| Command | Does |
+| --- | --- |
+| `pnpm check` | All that CI runs: type check, tests, record and privacy checks, site build |
+| `pnpm test` | All tests |
+| `node --test src/data.test.ts` | One test file |
+| `pnpm validate` | Record and privacy checks only |
+| `pnpm build` | Site build, into `.vitepress/dist/` |
+
+## Architecture
+
+- `data/<hosts|parts|fitments|documents>/` holds one record per JSON file. The file name is the key that other records use.
+- `src/schema.ts` defines each record once, with Zod. The TypeScript types, the validation and the published JSON Schemas all come from it.
+- `src/data.ts` loads the records and rejects broken references. The checks and the site both read through it.
+- `src/pages.ts` turns records and guide files into page models and the sidebar.
+- `hosts/[host].md` and `hosts/[host].paths.ts` generate one page for each host record.
+- `hosts/<slug>/` holds the guides for one host. `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.
+- `public/files/` holds the documents that may be redistributed.
+- `.github/workflows/ci.yml` checks pull requests, and deploys each push to `main` to GitHub Pages.
+
+## Conventions
+
+- Data is JSON, not YAML. YAML is only for the files where GitHub requires it.
+- Do not commit build output or generated schemas. CI builds them.
+- Record text is from contributors. A page must show it through Vue interpolation, never as generated Markdown or HTML.
+
+## Non-obvious behaviour
+
+- The privacy check reads untracked files too, so a local scratch file can make `pnpm validate` fail.
+- The privacy check does not read PDFs or photos. A person must check them.
+- A folder in `hosts/` with no record of the same name in `data/hosts/` fails the check.
+- A guide with no `# ` heading fails the build, because the sidebar takes its title from it.
+- This file is also the home page of the site, so a link to a path that is not a page fails the build.
 
 ## Licences
 
