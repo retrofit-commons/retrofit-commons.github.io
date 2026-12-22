@@ -1,4 +1,5 @@
 {
+  "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
   "field": "suppliesFor",
   "inverse": "parts supplied by",
   "label": "supplies parts for",

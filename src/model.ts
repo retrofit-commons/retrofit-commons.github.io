@@ -155,15 +155,20 @@ function fieldsFor(relations: ReadonlyMap<string, Relation>, holder: Readonly<Pi
 /** What a dimension value or configuration says about itself, as a record does. */
 const statedOn = { sources: sources.optional(), notes: text.optional() }
 
+/** The schema of one value of one dimension of a kind. */
+export function dimensionSchema(id: string, kind: Kind, dimension: string, relations: ReadonlyMap<string, Relation>): z.ZodObject {
+  return z.strictObject({ name: text, ...statedOn, ...fieldShape(kind.dimensions?.[dimension]?.fields), ...fieldsFor(relations, { type: "dimension", dimension }, { kind: id }) })
+}
+
+/** The schema of one configuration of an item of a kind. */
+export function configurationSchema(kind: Kind, relations: ReadonlyMap<string, Relation>): z.ZodObject {
+  return z.strictObject({ name: text.optional(), ...statedOn, ...fieldShape(kind.configuration?.fields), ...fieldsFor(relations, { type: "configuration" }) })
+}
+
 /** The schema of an item of one kind, with the fields its kind and the relations declare. */
 export function itemSchema(id: string, kind: Kind, relations: ReadonlyMap<string, Relation>): z.ZodObject {
-  const dimensions = Object.fromEntries(
-    Object.entries(kind.dimensions ?? {}).map(([key, { fields }]) => [
-      key,
-      z.record(slug, z.strictObject({ name: text, ...statedOn, ...fieldShape(fields), ...fieldsFor(relations, { type: "dimension", dimension: key }, { kind: id }) })).optional(),
-    ]),
-  )
-  const configuration = z.strictObject({ name: text.optional(), ...statedOn, ...fieldShape(kind.configuration?.fields), ...fieldsFor(relations, { type: "configuration" }) })
+  const dimensions = Object.fromEntries(Object.keys(kind.dimensions ?? {}).map((key) => [key, z.record(slug, dimensionSchema(id, kind, key, relations)).optional()]))
+  const configuration = configurationSchema(kind, relations)
 
   return z.strictObject({
     ...itemFields,
@@ -293,18 +298,31 @@ function checkReferences(model: Model): void {
   }
 }
 
-/** A "$schema" line names the published schema of a record the file defines, so that an editor checks against the right one. */
+/** The schema names a file defining `path` may give: of the record there, of the part of an item there, or of a map of the records below it. */
+function schemaNames(path: string, raw: Raw): string[] {
+  const own = raw.get(path)
+  if (own !== undefined) {
+    if (own.type === "item") return [String(own.kind)]
+
+    return own.type === "claim" ? [String(own.relation), "claim"] : [String(own.type)]
+  }
+  const segments = path.split("/")
+  for (let length = segments.length - 1; length > 0; length -= 1) {
+    const holder = raw.get(segments.slice(0, length).join("/"))
+    if (holder === undefined) continue
+    const [part = "", value] = segments.slice(length)
+    if (holder.type !== "item" || segments.length - length > 2) return []
+
+    return [`${String(holder.kind)}/${part}${value === undefined ? "" : "/value"}`]
+  }
+
+  return ["records"]
+}
+
+/** A "$schema" line names the published schema of what the file holds, so that an editor checks against the right one. */
 function checkSchemaLines(tree: Tree, raw: Raw): void {
   for (const { file, path, schema } of tree.schemaLines) {
-    const named = [...raw]
-      .filter(([id]) => id === path || id.startsWith(`${path}/`) || path.startsWith(`${id}/`))
-      .flatMap(([, record]) => {
-        if (record.type === "item") return [record.kind]
-        if (record.type === "claim") return [record.relation, "claim"]
-
-        return [record.type]
-      })
-    if (!named.some((name) => typeof name === "string" && schema === `${siteUrl}/schema/${name}.schema.json`)) throw new Error(`${file}: "$schema" names no schema of what the file holds`)
+    if (!schemaNames(path, raw).some((name) => schema === `${siteUrl}/schema/${name}.schema.json`)) throw new Error(`${file}: "$schema" names no schema of what the file holds`)
   }
 }
 

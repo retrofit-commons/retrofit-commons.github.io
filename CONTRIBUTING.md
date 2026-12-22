@@ -69,7 +69,7 @@ A report that a part fits is a claim of `relations/fits`:
 
 A host lists its dimensions (such as bodies, phases and variants) and `configurations`, each naming in `of` what occurs together, engines included. Set `configurationsPartial` when the list is not every configuration made. Then state things about the most general thing they are true of: a fault of an engine is a fault of the engine, and shows on every configuration that includes it.
 
-Start each file that holds one record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<type>.schema.json`, or `kinds/<kind>` for an item and `relations/<relation>` for a claim. Sources are `http` or `https` addresses, alone or with their detail.
+Every JSON file in the repository names its schema in `$schema`, and CI rejects one that has no such line, names a schema that does not exist or does not validate against it. A record file names `https://retrofit-commons.github.io/schema/<type>.schema.json`, or `kinds/<kind>` for an item and `relations/<relation>` for a claim. A file holding one part of an item names `kinds/<kind>/<dimension>` or `kinds/<kind>/configurations`, with `/value` added when it holds a single value, and a file holding several records under their keys names `records`. Tool configuration names its upstream schema, whose copy is in `schemas/upstream/`. Sources are `http` or `https` addresses, alone or with their detail.
 
 ### Kinds and relationships
 
@@ -88,7 +88,7 @@ Every file below is one record, and each block here is loaded by a test. Replace
 `data/organisations/acme.json`
 
 ```json
-{ "type": "organisation", "name": "Acme", "sources": [{ "url": "https://example.com/acme", "title": "About Acme", "retrieved": "2030-01-15", "archive": "https://web.archive.org/web/2030/https://example.com/acme" }] }
+{ "$schema": "https://retrofit-commons.github.io/schema/organisation.schema.json", "type": "organisation", "name": "Acme", "sources": [{ "url": "https://example.com/acme", "title": "About Acme", "retrieved": "2030-01-15", "archive": "https://web.archive.org/web/2030/https://example.com/acme" }] }
 ```
 
 ### Sources that disagree
@@ -101,6 +101,7 @@ Any field a kind or relationship declares, and an issue's `symptoms`, `causes`, 
 
 ```json
 {
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
   "type": "item",
   "kind": "kinds/engine",
   "maker": "organisations/acme",
@@ -116,7 +117,7 @@ Any field a kind or relationship declares, and an issue's `symptoms`, `causes`, 
 `data/items/acme/g6.json`
 
 ```json
-{ "type": "item", "kind": "kinds/transmission", "maker": "organisations/acme", "code": "G6", "name": "G6 manual", "speeds": 6, "sources": ["https://example.com/gearboxes"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json", "type": "item", "kind": "kinds/transmission", "maker": "organisations/acme", "code": "G6", "name": "G6 manual", "speeds": 6, "sources": ["https://example.com/gearboxes"] }
 ```
 
 ### A variant
@@ -127,6 +128,7 @@ A car's bodies, phases and variants are dimension values inside the car, and eac
 
 ```json
 {
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
   "type": "item",
   "kind": "kinds/car",
   "maker": "organisations/acme",
@@ -147,7 +149,7 @@ A type code is its own item, and `identifies` names what it stands for.
 `data/items/acme/type-codes/rc11.json`
 
 ```json
-{ "type": "item", "kind": "kinds/type-code", "maker": "organisations/acme", "code": "RC11", "name": "RC11", "steering": "right", "identifies": "items/acme/roadster/configurations/r20-manual", "sources": ["https://example.com/type-codes"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json", "type": "item", "kind": "kinds/type-code", "maker": "organisations/acme", "code": "RC11", "name": "RC11", "steering": "right", "identifies": "items/acme/roadster/configurations/r20-manual", "sources": ["https://example.com/type-codes"] }
 ```
 
 ### Options, modules and buses
@@ -157,31 +159,31 @@ An option names the cars it has been recorded on. A `when` that requires an opti
 `data/items/acme/options/500.json`
 
 ```json
-{ "type": "item", "kind": "kinds/option", "maker": "organisations/acme", "code": "500", "name": "Tow bar preparation", "recordedFor": "items/acme/roadster", "sources": ["https://example.com/options"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json", "type": "item", "kind": "kinds/option", "maker": "organisations/acme", "code": "500", "name": "Tow bar preparation", "recordedFor": "items/acme/roadster", "sources": ["https://example.com/options"] }
 ```
 
 `data/items/acme/wiper-module.json`
 
 ```json
-{ "type": "item", "kind": "kinds/module", "maker": "organisations/acme", "name": "Wiper controller", "partNumbers": ["AC-100"], "sources": ["https://example.com/wiper-module"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json", "type": "item", "kind": "kinds/module", "maker": "organisations/acme", "name": "Wiper controller", "partNumbers": ["AC-100"], "sources": ["https://example.com/wiper-module"] }
 ```
 
 `data/items/acme/body-bus.json`
 
 ```json
-{ "type": "item", "kind": "kinds/bus", "name": "Body bus", "sources": ["https://example.com/buses"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/bus.schema.json", "type": "item", "kind": "kinds/bus", "name": "Body bus", "sources": ["https://example.com/buses"] }
 ```
 
 `data/items/acme/wiper-module/on-body-bus.json`
 
 ```json
-{ "type": "claim", "relation": "relations/connected-to", "roles": { "device": "items/acme/wiper-module", "bus": "items/acme/body-bus" }, "evidence": "documented", "sources": ["https://example.com/buses"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json", "type": "claim", "relation": "relations/connected-to", "roles": { "device": "items/acme/wiper-module", "bus": "items/acme/body-bus" }, "evidence": "documented", "sources": ["https://example.com/buses"] }
 ```
 
 `data/items/acme/wiper-module/factory.json`
 
 ```json
-{ "type": "claim", "relation": "relations/factory-fitted", "roles": { "equipment": "items/acme/wiper-module", "host": "items/acme/roadster" }, "when": ["items/acme/options/500"], "evidence": "documented", "sources": ["https://example.com/options"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json", "type": "claim", "relation": "relations/factory-fitted", "roles": { "equipment": "items/acme/wiper-module", "host": "items/acme/roadster" }, "when": ["items/acme/options/500"], "evidence": "documented", "sources": ["https://example.com/options"] }
 ```
 
 ### A part claim
@@ -191,13 +193,13 @@ The part is one item; each statement that it fits (`works`, `partial` or `fails`
 `data/items/acme/adapter.json`
 
 ```json
-{ "type": "item", "kind": "kinds/interface", "maker": "organisations/acme", "name": "Tow bar wiring interface", "partNumbers": ["AC-200"], "sources": ["https://example.com/interface"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/kinds/interface.schema.json", "type": "item", "kind": "kinds/interface", "maker": "organisations/acme", "name": "Tow bar wiring interface", "partNumbers": ["AC-200"], "sources": ["https://example.com/interface"] }
 ```
 
 `data/items/acme/adapter/fits-roadster.json`
 
 ```json
-{ "type": "claim", "relation": "relations/fits", "roles": { "part": "items/acme/adapter", "host": "items/acme/roadster" }, "when": ["items/acme/roadster/body/coupe"], "result": "works", "evidence": "vendor-claim", "sources": ["https://example.com/interface"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json", "type": "claim", "relation": "relations/fits", "roles": { "part": "items/acme/adapter", "host": "items/acme/roadster" }, "when": ["items/acme/roadster/body/coupe"], "result": "works", "evidence": "vendor-claim", "sources": ["https://example.com/interface"] }
 ```
 
 ### Who sells it, and for how much
@@ -207,13 +209,13 @@ An offer is a claim: the seller is an organisation, `date` is when the price was
 `data/organisations/parts-shop.json`
 
 ```json
-{ "type": "organisation", "name": "Parts Shop", "activity": "retailer", "location": "GB" }
+{ "$schema": "https://retrofit-commons.github.io/schema/organisation.schema.json", "type": "organisation", "name": "Parts Shop", "activity": "retailer", "location": "GB" }
 ```
 
 `data/items/acme/adapter/sold-by-parts-shop.json`
 
 ```json
-{ "type": "claim", "relation": "relations/offers", "roles": { "seller": "organisations/parts-shop", "goods": "items/acme/adapter" }, "price": 25, "currency": "GBP", "availability": "In stock", "date": "2030-01-15", "evidence": "vendor-claim", "sources": ["https://example.com/shop"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json", "type": "claim", "relation": "relations/offers", "roles": { "seller": "organisations/parts-shop", "goods": "items/acme/adapter" }, "price": 25, "currency": "GBP", "availability": "In stock", "date": "2030-01-15", "evidence": "vendor-claim", "sources": ["https://example.com/shop"] }
 ```
 
 ### A fault
@@ -224,6 +226,7 @@ An offer is a claim: the seller is an organisation, `date` is when the price was
 
 ```json
 {
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
   "type": "issue",
   "category": "fault",
   "name": "Wipers stop part way",
@@ -245,13 +248,14 @@ The reference is the `code`, and `authority` is an organisation. A window of bui
 `data/organisations/road-agency.json`
 
 ```json
-{ "type": "organisation", "name": "Road Agency", "activity": "publisher" }
+{ "$schema": "https://retrofit-commons.github.io/schema/organisation.schema.json", "type": "organisation", "name": "Road Agency", "activity": "publisher" }
 ```
 
 `data/items/acme/roadster/recalls/ex-2012-001.json`
 
 ```json
 {
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
   "type": "issue",
   "category": "recall",
   "code": "EX/2012/001",
@@ -279,6 +283,7 @@ Ranges of one measure are alternatives, and ranges of different measures must al
 
 ```json
 {
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
   "type": "note",
   "noteType": "conflict",
   "name": "When the wiper controller changed",
@@ -291,7 +296,7 @@ Ranges of one measure are alternatives, and ranges of different measures must al
 `data/items/acme/roadster/notes/no-recall-list.json`
 
 ```json
-{ "type": "note", "noteType": "empty-search", "name": "No roof seal recall found", "text": "Searched the agency's list for roof seal recalls.", "date": "2030-01-15", "when": ["items/acme/roadster"], "sources": ["https://example.com/search"] }
+{ "$schema": "https://retrofit-commons.github.io/schema/note.schema.json", "type": "note", "noteType": "empty-search", "name": "No roof seal recall found", "text": "Searched the agency's list for roof seal recalls.", "date": "2030-01-15", "when": ["items/acme/roadster"], "sources": ["https://example.com/search"] }
 ```
 
 ## Commits
