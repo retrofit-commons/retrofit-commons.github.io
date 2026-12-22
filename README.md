@@ -8,7 +8,7 @@ Open an issue with the "Report a fitment" or "Add a part" form, or send a pull r
 
 ## Getting started
 
-You need Node.js 24 or later and pnpm, at the version that `packageManager` in `package.json` names. No environment variables are necessary.
+You need Node.js 26.13 or later and pnpm, at the version that `packageManager` in `package.json` names. No environment variables are necessary.
 
 ```sh
 pnpm install
@@ -19,9 +19,10 @@ pnpm dev
 
 | Command | Does |
 | --- | --- |
-| `pnpm check` | All that CI runs: type check, tests, record and privacy checks, site build |
+| `pnpm check` | All that CI runs: type check, lint, unused-code check, tests, record and privacy checks, site build |
 | `pnpm test` | All tests |
-| `node --test src/data.test.ts` | One test file |
+| `node --test src/data.unit.test.ts` | One test file |
+| `pnpm lint:fix` | Lint and fix |
 | `pnpm validate` | Record and privacy checks only |
 | `pnpm build` | Site build, into `.vitepress/dist/` |
 
@@ -34,16 +35,18 @@ pnpm dev
 - `hosts/[host].md` and `hosts/[host].paths.ts` generate one page for each host record.
 - `hosts/<slug>/` holds the guides for one host. `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.
 - `public/files/` holds the documents that may be redistributed.
-- `.github/workflows/ci.yml` checks pull requests, and deploys each push to `main` to GitHub Pages.
+- `.github/workflows/ci.yml` checks pull requests. On each push to `main` it releases, then deploys to GitHub Pages, so the site links to the release it was built from.
 
 ## Conventions
 
+- Commits follow [Conventional Commits](https://www.conventionalcommits.org), with the types in `commit-types.ts`. A commit that changes content releases, whatever its type.
 - Data is JSON, not YAML. YAML is only for the files where GitHub requires it.
 - Do not commit build output or generated schemas. CI builds them.
 - Record text is from contributors. A page must show it through Vue interpolation, never as generated Markdown or HTML.
 
 ## Non-obvious behaviour
 
+- Git hooks run the linter and privacy check before a commit, and `pnpm check` before a push. If `pnpm install` does not set them up, run `pnpm prepare`.
 - The privacy check reads untracked files too, so a local scratch file can make `pnpm validate` fail.
 - The privacy check does not read PDFs or photos. A person must check them.
 - A folder in `hosts/` with no record of the same name in `data/hosts/` fails the check.

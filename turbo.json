@@ -1,0 +1,28 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "globalDependencies": ["pnpm-lock.yaml", "tsconfig.json"],
+  "tasks": {
+    "_build": {
+      "cache": false
+    },
+    "_lint": {
+      "inputs": ["$TURBO_DEFAULT$", "eslint.config.ts"],
+      "outputs": [".eslintcache"]
+    },
+    "_lint:fix": {
+      "cache": false
+    },
+    "_test": {
+      "outputs": []
+    },
+    "_typecheck": {
+      "outputs": []
+    },
+    "_validate": {
+      "cache": false
+    },
+    "knip": {
+      "outputs": []
+    }
+  }
+}

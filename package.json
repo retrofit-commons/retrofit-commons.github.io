@@ -1,23 +1,52 @@
 {
   "name": "retrofit-commons",
-  "private": true,
-  "type": "module",
-  "packageManager": "pnpm@12.16.1",
-  "engines": {
-    "node": ">=24"
-  },
-  "scripts": {
-    "dev": "vitepress dev",
-    "typecheck": "tsc",
-    "test": "node --test \"src/**/*.test.ts\"",
-    "validate": "node src/check.ts",
-    "build": "vitepress build",
-    "check": "pnpm typecheck && pnpm test && pnpm validate && pnpm build"
-  },
+  "version": "0.0.0-semantically-released",
   "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/types": "21.3.0",
+    "@eslint/json": "2.1.2",
+    "@exadev/eslint-config": "4.1.2",
     "@types/node": "26.6.12",
-    "typescript": "7.0.2",
+    "conventional-changelog-conventionalcommits": "^9.3.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-turbo": "2.11.14",
+    "husky": "9.1.7",
+    "jiti": "2.7.0",
+    "knip": "6.56.0",
+    "lint-staged": "17.7.0",
+    "semantic-release": "25.0.9",
+    "semantic-release-user-facing": "1.0.1",
+    "turbo": "2.11.14",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
     "vitepress": "1.6.4",
+    "vue": "3.5.47",
     "zod": "4.6.7"
-  }
+  },
+  "engines": {
+    "node": ">=26.13"
+  },
+  "packageManager": "pnpm@12.16.1",
+  "private": true,
+  "scripts": {
+    "_build": "vitepress build",
+    "_lint": "eslint . --cache --max-warnings 0",
+    "_lint:fix": "eslint . --fix --cache --max-warnings 0",
+    "_test": "node --test \"src/**/*.test.ts\"",
+    "_typecheck": "tsc",
+    "_validate": "node src/check.ts",
+    "build": "turbo run _build",
+    "check": "turbo run _typecheck _lint knip _test _validate _build",
+    "dev": "vitepress dev",
+    "knip": "knip",
+    "lint": "turbo run _lint",
+    "lint:fix": "turbo run _lint:fix",
+    "prepare": "husky",
+    "release": "semantic-release",
+    "test": "turbo run _test",
+    "typecheck": "turbo run _typecheck",
+    "validate": "turbo run _validate"
+  },
+  "type": "module"
 }

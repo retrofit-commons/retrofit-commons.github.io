@@ -47,6 +47,10 @@ Each record is one JSON file named `<slug>.json`, where a slug is lower-case wor
 
 Add the host record before anything that refers to it. Start each record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<host|part|fitment|document>.schema.json`. The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).
 
+## Commits
+
+Start each commit message with a type, such as `feat: add the W211 audio guide`. `feat` is for something new, records included, and `fix` or `docs` for a correction. Add `!` after the type when a change breaks existing records.
+
 ## Adding a guide
 
 A guide for one host is `hosts/<host slug>/<topic>.md`, starting with a `# ` heading. A page about a subject that spans hosts is `systems/<topic>.md`. Both appear in the sidebar by themselves.

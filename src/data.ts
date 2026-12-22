@@ -14,6 +14,7 @@ function loadDirectory<T>(directory: string, schema: z.ZodType<T>): Map<string, 
     if (!parsed.success) throw new Error(`${path}:\n${z.prettifyError(parsed.error)}`)
     records.set(file.slice(0, -".json".length), parsed.data)
   }
+
   return records
 }
 
@@ -45,5 +46,6 @@ export function loadData(root: string): Data {
   for (const entry of readdirSync(join(root, "hosts"), { withFileTypes: true })) {
     if (entry.isDirectory() && !hosts.has(entry.name)) throw new Error(`hosts/${entry.name}/: no data/hosts/${entry.name}.json`)
   }
+
   return { hosts, parts, fitments, documents }
 }

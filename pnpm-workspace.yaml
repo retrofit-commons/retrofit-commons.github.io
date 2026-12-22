@@ -1,3 +1,11 @@
+# Single package: the empty list only gives turbo a workspace root.
+packages: []
+saveExact: true
 minimumReleaseAge: 10080
+# ExaDev publishes these itself, so the age gate against a compromised third-party maintainer does not apply.
+minimumReleaseAgeExclude:
+  - '@exadev/*'
+  - eslint-plugin-json-canonical
+  - semantic-release-user-facing
 allowBuilds:
   esbuild: false

@@ -35,12 +35,14 @@ export function hostName({ make, model }: Host): string {
 function pagesIn(root: string, directory: string): Link[] {
   const path = join(root, directory)
   if (!existsSync(path)) return []
+
   return readdirSync(path)
     .filter((file) => file.endsWith(".md") && file !== "README.md" && !file.startsWith("["))
     .sort()
     .map((file) => {
       const heading = /^# (.+)$/m.exec(readFileSync(join(path, file), "utf8"))?.[1]
       if (heading === undefined) throw new Error(`${directory}/${file}: needs a "# " heading`)
+
       return { text: heading, link: `/${directory}/${file.slice(0, -".md".length)}` }
     })
 }
@@ -51,9 +53,10 @@ export function fitmentRows({ hosts, parts, fitments }: Data): FitmentRow[] {
     const part = parts.get(fitment.part)
     if (host === undefined || part === undefined) throw new Error(`${id}: unknown host or part`)
     const variant = fitment.variant === undefined ? "" : ` ${fitment.variant}`
+
     return {
       id,
-      host: `${hostName(host)}${variant} (${fitment.year})`,
+      host: `${hostName(host)}${variant} (${String(fitment.year)})`,
       hostLink: `/hosts/${fitment.host}`,
       part: part.name,
       result: fitment.result,
@@ -66,6 +69,7 @@ export function fitmentRows({ hosts, parts, fitments }: Data): FitmentRow[] {
 /** One page model per host record, keyed by slug. */
 export function hostPages(root: string, data: Data): Map<string, HostPage> {
   const rows = fitmentRows(data)
+
   return new Map(
     [...data.hosts].map(([slug, host]) => [
       slug,

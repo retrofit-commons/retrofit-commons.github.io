@@ -17,6 +17,7 @@ export default {
   watch: ["./data/{documents,hosts}/*.json"],
   load(): Row[] {
     const { documents, hosts: records } = loadData(fileURLToPath(new URL(".", import.meta.url)))
+
     return [...documents].map(([id, { title, publisher, hosts, source }]) => ({
       id,
       title,
@@ -25,6 +26,7 @@ export default {
         .map((slug) => {
           const host = records.get(slug)
           if (host === undefined) throw new Error(`${id}: unknown host ${slug}`)
+
           return hostName(host)
         })
         .join(", "),

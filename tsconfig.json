@@ -1,15 +1,26 @@
 {
   "compilerOptions": {
-    "target": "es2023",
-    "module": "nodenext",
-    "strict": true,
-    "noUncheckedIndexedAccess": true,
     "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
     "erasableSyntaxOnly": true,
+    "module": "nodenext",
     "noEmit": true,
+    "noUncheckedIndexedAccess": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "strict": true,
+    "target": "es2023",
+    "types": [
+      "node"
+    ],
+    "verbatimModuleSyntax": true
   },
-  "include": ["src", "compatibility.data.ts", "documents.data.ts", "hosts/*.paths.ts", ".vitepress/config.ts"]
+  "exclude": [
+    "node_modules",
+    ".vitepress/cache",
+    ".vitepress/dist"
+  ],
+  "include": [
+    "**/*.ts",
+    ".vitepress/**/*.ts",
+    "hosts/*.paths.ts"
+  ]
 }

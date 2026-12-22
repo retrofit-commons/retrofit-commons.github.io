@@ -3,6 +3,9 @@ import { z } from "zod"
 const text = z.string().trim().min(1)
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
+const earliestYear = 1900
+const latestYear = 2100
+
 export const partSchema = z.strictObject({
   $schema: z.url().optional(),
   name: text,
@@ -27,7 +30,7 @@ export const fitmentSchema = z
     part: slug,
     host: slug,
     variant: text.optional(),
-    year: z.int().min(1900).max(2100),
+    year: z.int().min(earliestYear).max(latestYear),
     options: z.array(text),
     result: z.enum(["works", "partial", "fails"]),
     evidence: z.enum(["fitted", "documented", "vendor-claim"]),
@@ -37,7 +40,7 @@ export const fitmentSchema = z
   })
   .refine((fitment) => fitment.evidence === "fitted" || fitment.sources.length > 0, {
     path: ["sources"],
-    message: "documented and vendor-claim fitments need a source",
+    error: "documented and vendor-claim fitments need a source",
   })
 
 export const documentSchema = z.strictObject({

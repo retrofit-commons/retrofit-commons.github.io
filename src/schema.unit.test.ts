@@ -13,16 +13,16 @@ const fitment = {
   sources: [],
 }
 
-test("accepts a fitted report without a source", () => {
+void test("accepts a fitted report without a source", () => {
   assert.equal(fitmentSchema.safeParse(fitment).success, true)
 })
 
-test("requires a source for second-hand evidence", () => {
+void test("requires a source for second-hand evidence", () => {
   for (const evidence of ["documented", "vendor-claim"]) {
     assert.equal(fitmentSchema.safeParse({ ...fitment, evidence }).success, false)
   }
 })
 
-test("rejects unknown fields", () => {
+void test("rejects unknown fields", () => {
   assert.equal(fitmentSchema.safeParse({ ...fitment, registration: "x" }).success, false)
 })

@@ -12,6 +12,7 @@ const files = execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--
 
 const problems = files.flatMap((path) => {
   const content = readFileSync(path, "utf8")
+
   // Binary files hold a NUL byte; their bytes would only produce false matches.
   return privacyProblems(path, content.includes("\0") ? "" : content)
 })
