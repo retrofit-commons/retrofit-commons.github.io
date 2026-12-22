@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json",
+  "evidence": "documented",
+  "notes": "The article says diesel engines were sold only in the saloon, Touring and Compact.",
+  "relation": "relations/available-only-with",
+  "roles": {
+    "host": "items/bmw/3-series-e36",
+    "thing": "items/bmw/engines/m41d17"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-e36/body/saloon",
+    "items/bmw/3-series-e36/body/touring",
+    "items/bmw/3-series-e36/body/compact"
+  ]
+}
