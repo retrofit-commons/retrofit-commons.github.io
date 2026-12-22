@@ -104,6 +104,8 @@ export const kindDefinition = z.strictObject({
   host: z.boolean().optional(),
   /** The word put before an item's "code" where a condition names it, such as "option" for "option 527". */
   codeWord: text.optional(),
+  /** How to call one of its items where it is one part of a whole, with each field's name in braces where its value goes. */
+  label: text.optional(),
   /** Relationships a page of one of its items is expected to state, so that one with none says it is not established. */
   expects: z.array(reference).optional(),
   /** A host's places for things, and how many each takes at once. */
@@ -155,6 +157,8 @@ export const relationDefinition = z.strictObject({
   inherited: z.boolean().optional(),
   /** Its statements report something of the host other than that a thing fits it, so a table gives their conditions and never "Yes". */
   conditionOnly: z.boolean().optional(),
+  /** Its statements report things that hosts came with, not that each unit has each: rivals for a full position are not established. */
+  reportsFitted: z.boolean().optional(),
   attributes: fieldDefinitions.optional(),
   evidence: z.strictObject({ required: z.boolean().optional(), allowed: names, sourced: names.optional(), tested: names.optional() }).optional(),
   distinct: z
@@ -179,6 +183,9 @@ export const relationDefinition = z.strictObject({
 })
 export type Relation = z.infer<typeof relationDefinition>
 
+/** How an item's fields differ where the unit also has all of "when", such as a gearbox that an option changes. */
+export const variations = z.array(z.strictObject({ when: z.array(reference).min(1), fields: z.record(z.string(), z.union([z.string(), z.number()])), sources })).min(1)
+
 export const itemFields = {
   type: z.literal("item"),
   kind: reference,
@@ -191,6 +198,7 @@ export const itemFields = {
   sources: sources.optional(),
   /** Set when the listed configurations are only some of those made, so that nothing is concluded from the list alone. */
   configurationsPartial: z.boolean().optional(),
+  variations: variations.optional(),
 }
 
 export const issueFields = {

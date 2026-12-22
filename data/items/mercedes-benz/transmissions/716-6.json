@@ -4,6 +4,7 @@
   "kind": "kinds/transmission",
   "maker": "organisations/mercedes-benz",
   "name": "Transmission 716.6",
+  "notes": "With option 424, SEQUENTRONIC, the clutch and shifts are computer-controlled; without it the gearbox is a conventional manual. The source's own summary line calls the 716.6 an automatic. It lists the sub-types 716.64 and 716.66 for the W211.",
   "sources": [
     {
       "retrieved": "2026-12-22",
@@ -12,7 +13,29 @@
     {
       "retrieved": "2026-12-22",
       "url": "https://sportlichleicht.com/models/w211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/transmissions/716-6"
     }
   ],
-  "type": "item"
+  "speeds": 6,
+  "transmissionType": "manual",
+  "type": "item",
+  "variations": [
+    {
+      "fields": {
+        "transmissionType": "automated manual"
+      },
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/transmissions/716-6"
+        }
+      ],
+      "when": [
+        "items/mercedes-benz/options/424"
+      ]
+    }
+  ]
 }

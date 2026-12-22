@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process"
 import { existsSync, lstatSync, readFileSync } from "node:fs"
 import { unfitted } from "./configurations.ts"
 import { jsonSchemas } from "./json-schema.ts"
+import { unlabelled } from "./label.ts"
 import { loadModel } from "./model.ts"
 import { privacyProblems } from "./privacy.ts"
 import { manifest } from "./pwa.ts"
@@ -12,6 +13,7 @@ import { publishedSchemas, schemaProblems } from "./schema-lines.ts"
 const model = loadModel(process.cwd())
 const published = publishedSchemas(jsonSchemas(model))
 // Reported and not failed: a list of configurations may be partial.
+for (const id of unlabelled(model)) console.log(`${id} lacks a field of its label, and is shown by its name`)
 for (const { host, thing } of unfitted(model)) console.log(`${thing} fits no recorded configuration of ${host}`)
 
 const files = execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { encoding: "utf8" })

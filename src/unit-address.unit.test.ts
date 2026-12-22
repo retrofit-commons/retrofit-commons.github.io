@@ -4,17 +4,18 @@ import { carried, savedUnits } from "./unit-address.ts"
 
 const at = (path: string): URL => new URL(path, "https://example.com")
 const host = "items/acme/skiff"
+const keys = ["hull", "options"]
 
 void test("choices go with a link within the host, and name the host outside it", () => {
-  const from = at(`/${host}?hull=short&options=500&claims.sort=record`)
-  assert.equal(carried(from, at(`/${host}/hull/short`), host).search, "?hull=short&options=500")
-  assert.equal(carried(from, at("/items/acme/radio"), host).search, `?hull=short&options=500&of=${encodeURIComponent(host)}`)
+  const from = at(`/${host}?hull=short&options=500&claims.sort=record&vin=ABC123`)
+  assert.equal(carried(from, at(`/${host}/hull/short`), { host, keys }).search, "?hull=short&options=500")
+  assert.equal(carried(from, at("/items/acme/radio"), { host, keys }).search, `?hull=short&options=500&of=${encodeURIComponent(host)}`)
 })
 
 void test("a page that carries another's choices passes them on, and the host's own pages drop its name", () => {
   const from = at(`/items/acme/radio?options=500&of=${host}`)
-  assert.equal(carried(from, at(`/${host}`), undefined).search, "?options=500")
-  assert.equal(carried(at("/items/acme/radio?sort=record"), at(`/${host}`), undefined).search, "")
+  assert.equal(carried(from, at(`/${host}`), { host: undefined, keys }).search, "?options=500")
+  assert.equal(carried(at("/items/acme/radio?sort=record"), at(`/${host}`), { host: undefined, keys }).search, "")
 })
 
 void test("only saved units of this site are read", () => {

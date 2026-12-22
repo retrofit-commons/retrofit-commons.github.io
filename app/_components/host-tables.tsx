@@ -12,6 +12,14 @@ import { Heading, headingsChanged } from "./heading.tsx"
 import { Tables } from "./tables.tsx"
 import { UnitBar } from "./unit-bar.tsx"
 
+/** The page's address with the choices in their fixed order and its tables' own parameters, and nothing else. */
+function addressOf(url: URL, groups: ReturnType<typeof groupsOf>, chosen: readonly string[]): string {
+  const own = [...url.searchParams].filter(([key]) => key.includes("."))
+  const written = [query(groups, chosen), new URLSearchParams(own).toString()].filter((part) => part !== "").join("&")
+
+  return `${url.pathname}${written === "" ? "" : `?${written}`}${url.hash}`
+}
+
 /** The choices a host offers, and the tables of one of its pages narrowed by what is chosen. */
 export function HostTables({ host, id, headings }: Readonly<{ host: string; id: string; headings: readonly string[] }>): ReactNode {
   const [model, setModel] = useState<Model>()
@@ -24,8 +32,14 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
       const response = await fetch(hostFile(host))
       if (!response.ok) throw new Error(`${hostFile(host)}: ${String(response.status)}`)
       const found = revive(await response.json())
+      // The first page read loads before the worker can see it, so its host's file is put with the others here.
+      if ("caches" in window && navigator.serviceWorker.controller === null) void caches.open("units").then(async (cache) => cache.add(hostFile(host)))
       // The address is read once the choices it names are known.
-      setChosen(pick(groupsOf(found, host), new URLSearchParams(window.location.search)))
+      const groups = groupsOf(found, host)
+      const url = new URL(window.location.href)
+      const picked = pick(groups, url.searchParams)
+      window.history.replaceState(window.history.state, "", addressOf(url, groups, picked))
+      setChosen(picked)
       setModel(found)
     }
     load().catch((error: unknown) => {
@@ -52,10 +66,7 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
   const choose = useCallback(
     (next: readonly string[]): void => {
       setChosen(next)
-      const url = new URL(window.location.href)
-      const kept = [...url.searchParams].filter(([key]) => key !== "of" && !groups.some((group) => group.key === key))
-      const written = [query(groups, next), new URLSearchParams(kept).toString()].filter((part) => part !== "").join("&")
-      window.history.replaceState(window.history.state, "", `${url.pathname}${written === "" ? "" : `?${written}`}${url.hash}`)
+      window.history.replaceState(window.history.state, "", addressOf(new URL(window.location.href), groups, next))
     },
     [groups],
   )
