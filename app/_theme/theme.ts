@@ -1,15 +1,14 @@
 "use client"
 
-import { ActionIcon, createTheme, type CSSVariablesResolver, localStorageColorSchemeManager, NavLink, Table, Tooltip } from "@mantine/core"
+import { ActionIcon, createTheme, type CSSVariablesResolver, localStorageColorSchemeManager, Table, Tooltip } from "@mantine/core"
 import { colorSchemeKey } from "./scheme.ts"
-import { cell } from "./elements.css.ts"
+import "./elements.css.ts"
 
 export const theme = createTheme({
   primaryColor: "indigo",
   components: {
     ActionIcon: ActionIcon.extend({ defaultProps: { variant: "subtle", color: "gray", size: "lg" } }),
-    NavLink: NavLink.extend({ defaultProps: { py: 4 } }),
-    Table: Table.extend({ defaultProps: { withTableBorder: true, withColumnBorders: true }, classNames: { th: cell, td: cell } }),
+    Table: Table.extend({ defaultProps: { withTableBorder: true, withColumnBorders: true } }),
     Tooltip: Tooltip.extend({ defaultProps: { withArrow: true } }),
   },
 })
