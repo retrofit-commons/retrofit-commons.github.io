@@ -12,7 +12,7 @@ const code = "items/acme/options/500"
 
 const files: Files = {
   ...boats,
-  "kinds/option.json": { type: "kind", name: "Factory option" },
+  "kinds/option.json": { type: "kind", name: "Factory option", codeWord: "option" },
   "relations/fits.json": relation({ effect: { type: "places" }, label: "fits", inverse: "takes", scope: "host", subject: "part", object: "host", roles: { part: { into: ["item"] }, host: { into: ["item"] } } }),
   "relations/requires.json": relation({ effect: { type: "requires" }, label: "requires", inverse: "required by", subject: "dependent", object: "needed", roles: { dependent: { into: ["item"] }, needed: { into: ["item"] } } }),
   "items/acme/options/500.json": item("option", "Aerial", { code: "500" }),
@@ -65,11 +65,11 @@ void test("a part that requires an option says which it needs", (context) => {
   assert.equal(fits(model, `${skiff}/hull/long`), "Needs option 500")
 })
 
-void test("a narrowed unit whose facts are silent states the condition", (context) => {
+void test("a configuration silent on what a record asks about says so", (context) => {
   const model = load(context, { "claims/a.json": goes(radio, { when: ["items/acme/m2"] }) })
   assert.equal(fits(model, skiff), "M2 only")
   assert.equal(fits(model, `${skiff}/configurations/long-new`), "Yes")
-  assert.equal(fits(model, `${skiff}/configurations/long-bare`), "M2 only")
+  assert.equal(fits(model, `${skiff}/configurations/long-bare`), "M2 only; Motor not established")
 })
 
 void test("what a page already settles is not repeated", (context) => {
@@ -80,4 +80,28 @@ void test("what a page already settles is not repeated", (context) => {
 void test("the word depends is never in what a page shows", (context) => {
   const model = load(context, { "claims/a.json": goes(radio, { when: [pump] }) })
   for (const id of model.nodes.keys()) for (const table of pageModel(model, id).tables) for (const row of table.rows) assert.doesNotMatch(words(row.fits), /depends/i)
+})
+
+void test("several limits on one thing are alternatives", (context) => {
+  const only = relation({ effect: { type: "only" }, scope: "host", subject: "thing", object: "host", roles: { thing: { into: ["item"] }, host: { into: ["item"] } } })
+  const limit = (hull: string): object => claim("only", { thing: radio, host: skiff }, { when: [`${skiff}/hull/${hull}`] })
+  const model = load(context, { "relations/only.json": only, "claims/a.json": goes(radio), "claims/b.json": limit("long"), "claims/c.json": limit("short") })
+  assert.equal(fits(model, skiff), "Long or Short")
+})
+
+void test("a page says nothing of the other hosts a record covers", (context) => {
+  const punt = "items/acme/punt"
+  const issue = { type: "issue", name: "Leak", when: [`${skiff}/hull/long`, `${punt}/hull/flat`] }
+  const model = load(context, {
+    "relations/applies-to.json": relation({ field: "when", inherited: true, subject: "from", object: "to", roles: { from: { into: ["claim", "issue", "resource", "note"] }, to: { into: ["item", "dimension"] } } }),
+    "items/acme/punt.json": item("boat", "Punt", { hull: { flat: { name: "Flat" } } }),
+    "issues/leak.json": issue,
+  })
+  assert.equal(fits(model, skiff, "/issues/leak"), "Long only")
+})
+
+void test("a requirement with its own condition is stated with it", (context) => {
+  const model = load(context, { "claims/a.json": goes(radio), "claims/b.json": claim("requires", { dependent: radio, needed: code }, { when: [`${skiff}/hull/long`] }) })
+  assert.equal(fits(model, skiff), "Needs option 500 where Long")
+  assert.equal(fits(model, `${skiff}/hull/short`), "Yes")
 })
