@@ -27,9 +27,9 @@ export function keysOf(model: Model, host: string): Key[] {
 }
 
 /** What a configuration has for one key, in words. */
-export function valueOf(model: Model, configuration: Node, { holds }: Key): string {
+export function valueOf(model: Model, configuration: Node, { holds }: Key, also: readonly string[] = []): string {
   const members = listed(configuration)
-  const found = [...new Set(members.filter((path) => holds(path)).map((path) => labelOf(model, path, members)))].sort((first, second) => first.localeCompare(second, "en-GB"))
+  const found = [...new Set(members.filter((path) => holds(path)).map((path) => labelOf(model, path, [...members, ...also])))].sort((first, second) => first.localeCompare(second, "en-GB"))
 
   return found.length === 0 ? notEstablished : found.join(" or ")
 }
