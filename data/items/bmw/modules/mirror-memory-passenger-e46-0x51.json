@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "SPMBT",
+  "address": "0x51",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Mirror Memory: Passenger (E46)",
+  "notes": "The address table lists it for: E46.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

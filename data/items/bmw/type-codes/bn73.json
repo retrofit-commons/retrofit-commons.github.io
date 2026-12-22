@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BN73",
+  "drivetrain": "RWD",
+  "engineAsStated": "M56",
+  "from": "2001-12",
+  "identifies": "items/bmw/3-series-e46/configurations/coupe-325ci-132kw-m56",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "325Ci",
+  "name": "BN73",
+  "powerKw": 132,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2003-03",
+  "type": "item"
+}

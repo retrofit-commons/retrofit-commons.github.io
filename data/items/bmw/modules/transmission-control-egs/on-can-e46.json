@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "documented",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/bmw/buses/can",
+    "device": "items/bmw/modules/transmission-control-egs"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://ia600902.us.archive.org/26/items/BMWTechnicalTrainingDocuments/ST052%20Body%20Electronics%20II/03a_E46%20Power%20Supply%20and%20Bus%20Systems.pdf"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-e46"
+  ]
+}

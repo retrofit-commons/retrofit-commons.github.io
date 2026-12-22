@@ -1,0 +1,11 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "UK recalls name no generation",
+  "noteType": "gap",
+  "text": "The DVSA data mostly names the series, not the generation. A recall is listed here when its build window overlaps the production of this car, so check the reference against the car.",
+  "type": "note",
+  "when": [
+    "items/bmw/3-series-e46"
+  ]
+}

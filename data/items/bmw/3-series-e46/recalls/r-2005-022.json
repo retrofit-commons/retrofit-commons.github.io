@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 697,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The bearings of the high pressure fuel injector pump may fail after a short travelled distance (approximately 3000 to 6000 miles) This leads to a total failure of the engine's fuel supply which results in the engine stalling"
+  ],
+  "code": "R/2005/022",
+  "date": "2005-02-08",
+  "name": "The bearings of the fuel injection pump may fail",
+  "notes": "DVSA names the model as \"3 SERIES\", \"E46\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "Recall likely to be affected vehicles and replace the fuel injector pump",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2004-11-30",
+      "of": "items/bmw/3-series-e46/built",
+      "to": "2005-01-31"
+    }
+  ]
+}

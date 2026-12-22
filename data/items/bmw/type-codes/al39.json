@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AL39",
+  "drivetrain": "RWD",
+  "engineAsStated": "M43/TU",
+  "from": "1998-12",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-318i-87kw-m43-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Philippines",
+  "model": "318i",
+  "name": "AL39",
+  "powerKw": 87,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2001-06",
+  "type": "item"
+}

@@ -1,0 +1,2384 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "E46"
+  ],
+  "body": {
+    "compact": {
+      "code": "E46 (5)",
+      "name": "Compact",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "convertible": {
+      "code": "E46 (C)",
+      "name": "Convertible",
+      "notes": "The model archive lists LCI cars under E46 (CFL).",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "E46 (2)",
+      "name": "Coupe",
+      "notes": "The model archive lists LCI cars under E46 (2FL).",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "E46 (4)",
+      "name": "Saloon",
+      "notes": "The model archive lists LCI cars under E46 (4FL).",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "touring": {
+      "code": "E46 (3)",
+      "name": "Touring",
+      "notes": "The model archive lists LCI cars under E46 (3FL).",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "compact-316ti-85kw-n40b16": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/316ti-85kw",
+        "items/bmw/engines/n40b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-316ti-85kw-n42b18": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/316ti-85kw",
+        "items/bmw/engines/n42b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-316ti-85kw-n45b16o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/316ti-85kw",
+        "items/bmw/engines/n45b16o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-316ti-85kw-n46b18o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/316ti-85kw",
+        "items/bmw/engines/n46b18o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-318td-85kw-m47d20u1": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/318td-85kw",
+        "items/bmw/engines/m47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-318ti-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/318ti-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-318ti-105kw-n46": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/318ti-105kw",
+        "items/bmw/engines/n46"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-320td-110kw-m47d20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/320td-110kw",
+        "items/bmw/engines/m47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "compact-325ti-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/compact",
+        "items/bmw/3-series-e46/variant/325ti-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ]
+    },
+    "convertible-318ci-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/variant/318ci-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        }
+      ]
+    },
+    "convertible-320ci-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/variant/320ci-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        }
+      ]
+    },
+    "convertible-323ci-125kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/variant/323ci-125kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        }
+      ]
+    },
+    "convertible-325ci-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/variant/325ci-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        }
+      ]
+    },
+    "convertible-330ci-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/variant/330ci-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        }
+      ]
+    },
+    "convertible-lci-318ci-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318ci-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-lci-318ci-110kw-n46b20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318ci-110kw",
+        "items/bmw/engines/n46b20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-lci-320cd-110kw-m47d20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320cd-110kw",
+        "items/bmw/engines/m47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-lci-320ci-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320ci-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-lci-325ci-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325ci-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-lci-330cd-150kw-m57d30o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330cd-150kw",
+        "items/bmw/engines/m57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-lci-330ci-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330ci-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    },
+    "convertible-m3-252kw-s54": {
+      "of": [
+        "items/bmw/3-series-e46/body/convertible",
+        "items/bmw/3-series-e46/variant/m3-252kw",
+        "items/bmw/engines/s54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        }
+      ]
+    },
+    "coupe-316ci-77kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/316ci-77kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-316ci-85kw-n40b16": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/316ci-85kw",
+        "items/bmw/engines/n40b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-318ci-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/318ci-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-318ci-87kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/318ci-87kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-320ci-110kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/320ci-110kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-320ci-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/320ci-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-323ci-125kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/323ci-125kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-325ci-132kw-m56": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/325ci-132kw",
+        "items/bmw/engines/m56"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-325ci-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/325ci-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-328ci-142kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/328ci-142kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-330ci-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/330ci-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-lci-316ci-85kw-n40b16": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316ci-85kw",
+        "items/bmw/engines/n40b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-316ci-85kw-n45b16o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316ci-85kw",
+        "items/bmw/engines/n45b16o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-318ci-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318ci-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-318ci-110kw-n46b20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318ci-110kw",
+        "items/bmw/engines/n46b20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-320cd-110kw-m47d20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320cd-110kw",
+        "items/bmw/engines/m47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-320ci-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320ci-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-325ci-132kw-m56": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325ci-132kw",
+        "items/bmw/engines/m56"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-325ci-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325ci-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-330cd-150kw-m57d30o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330cd-150kw",
+        "items/bmw/engines/m57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-lci-330ci-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330ci-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ]
+    },
+    "coupe-m3-252kw-s54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/m3-252kw",
+        "items/bmw/engines/s54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "coupe-m3-nbsp-csl-261kw-s54": {
+      "of": [
+        "items/bmw/3-series-e46/body/coupe",
+        "items/bmw/3-series-e46/variant/m3-nbsp-csl-261kw",
+        "items/bmw/engines/s54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    },
+    "saloon-316i-75kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/316i-75kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-316i-77kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/316i-77kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-318i-85kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/318i-85kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-318i-87kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/318i-87kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-320d-100kw-m47d20o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/320d-100kw",
+        "items/bmw/engines/m47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-320i-110kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/320i-110kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-320i-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/320i-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-323i-125kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/323i-125kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-323i-135kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/323i-135kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-325i-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/325i-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-328i-142kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/328i-142kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-330d-135kw-m57d30o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/330d-135kw",
+        "items/bmw/engines/m57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-330i-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/variant/330i-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ]
+    },
+    "saloon-lci-316i-77kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-77kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-316i-85kw-n40b16": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-85kw",
+        "items/bmw/engines/n40b16"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-316i-85kw-n42b18": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-85kw",
+        "items/bmw/engines/n42b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-316i-85kw-n45b16o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-85kw",
+        "items/bmw/engines/n45b16o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-316i-85kw-n46b18o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-85kw",
+        "items/bmw/engines/n46b18o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318d-85kw-m47d20u1": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318d-85kw",
+        "items/bmw/engines/m47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318d-85kw-m74d20u0": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318d-85kw",
+        "items/bmw/engines/m74d20u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318i-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318i-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-318i-105kw-n46": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318i-105kw",
+        "items/bmw/engines/n46"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320d-110kw-m47d20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320d-110kw",
+        "items/bmw/engines/m47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-320i-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320i-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-323i-135kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/323i-135kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-325i-132kw-m56": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325i-132kw",
+        "items/bmw/engines/m56"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-325i-140kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325i-140kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-325i-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325i-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-325xi-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325xi-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330d-135kw-m57d30o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330d-135kw",
+        "items/bmw/engines/m57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330d-150kw-m57d30o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330d-150kw",
+        "items/bmw/engines/m57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330i-161kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330i-161kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330i-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330i-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330xd-135kw-m57d30o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330xd-135kw",
+        "items/bmw/engines/m57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330xd-150kw-m57d30o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330xd-150kw",
+        "items/bmw/engines/m57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-330xi-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/saloon",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330xi-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ]
+    },
+    "touring-318i-87kw-m43-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/318i-87kw",
+        "items/bmw/engines/m43-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-320d-100kw-m47d20o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/320d-100kw",
+        "items/bmw/engines/m47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-320i-110kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/320i-110kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-320i-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/320i-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-323i-125kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/323i-125kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-325i-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/325i-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-328i-142kw-m52-tu": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/328i-142kw",
+        "items/bmw/engines/m52-tu"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-330d-135kw-m57d30o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/330d-135kw",
+        "items/bmw/engines/m57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-330i-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/variant/330i-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        }
+      ]
+    },
+    "touring-lci-316i-85kw-n42b18": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-85kw",
+        "items/bmw/engines/n42b18"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-316i-85kw-n46b18o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/316i-85kw",
+        "items/bmw/engines/n46b18o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-318d-85kw-m47d20u1": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318d-85kw",
+        "items/bmw/engines/m47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-318d-85kw-m74d20u0": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318d-85kw",
+        "items/bmw/engines/m74d20u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-318i-105kw-n42b20": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318i-105kw",
+        "items/bmw/engines/n42b20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-318i-105kw-n46": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/318i-105kw",
+        "items/bmw/engines/n46"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-320d-110kw-m47d20o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320d-110kw",
+        "items/bmw/engines/m47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-320i-125kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/320i-125kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-325i-132kw-m56": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325i-132kw",
+        "items/bmw/engines/m56"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-325i-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325i-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-325xi-141kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/325xi-141kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-330d-135kw-m57d30o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330d-135kw",
+        "items/bmw/engines/m57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-330d-150kw-m57d30o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330d-150kw",
+        "items/bmw/engines/m57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-330i-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330i-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-330xd-135kw-m57d30o0": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330xd-135kw",
+        "items/bmw/engines/m57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-330xd-150kw-m57d30o1": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330xd-150kw",
+        "items/bmw/engines/m57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    },
+    "touring-lci-330xi-170kw-m54": {
+      "of": [
+        "items/bmw/3-series-e46/body/touring",
+        "items/bmw/3-series-e46/phase/lci",
+        "items/bmw/3-series-e46/variant/330xi-170kw",
+        "items/bmw/engines/m54"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/bmw",
+  "name": "3 Series (E46)",
+  "phase": {
+    "lci": {
+      "name": "LCI (facelift)",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "316ci-77kw": {
+      "drivetrain": "RWD",
+      "from": "1999-04",
+      "name": "316Ci",
+      "powerKw": 77,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ],
+      "to": "2002-02"
+    },
+    "316ci-85kw": {
+      "drivetrain": "RWD",
+      "from": "2001-07",
+      "name": "316Ci",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-05"
+    },
+    "316i-75kw": {
+      "drivetrain": "RWD",
+      "from": "1998-06",
+      "name": "316i",
+      "powerKw": 75,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2001-07"
+    },
+    "316i-77kw": {
+      "drivetrain": "RWD",
+      "from": "1998-06",
+      "name": "316i",
+      "powerKw": 77,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2002-03"
+    },
+    "316i-85kw": {
+      "drivetrain": "RWD",
+      "from": "2001-05",
+      "name": "316i",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "316ti-85kw": {
+      "drivetrain": "RWD",
+      "from": "2000-03",
+      "name": "316ti",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ],
+      "to": "2004-12"
+    },
+    "318ci-105kw": {
+      "drivetrain": "RWD",
+      "from": "2000-12",
+      "name": "318Ci",
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2004-02"
+    },
+    "318ci-110kw": {
+      "drivetrain": "RWD",
+      "from": "2003-09",
+      "name": "318Ci",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "318ci-87kw": {
+      "drivetrain": "RWD",
+      "from": "1999-03",
+      "name": "318Ci",
+      "powerKw": 87,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ],
+      "to": "2001-08"
+    },
+    "318d-85kw": {
+      "drivetrain": "RWD",
+      "from": "2001-03",
+      "name": "318d",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "318i-105kw": {
+      "drivetrain": "RWD",
+      "from": "2000-12",
+      "name": "318i",
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "318i-85kw": {
+      "drivetrain": "RWD",
+      "from": "2000-12",
+      "name": "318i",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2001-08"
+    },
+    "318i-87kw": {
+      "drivetrain": "RWD",
+      "from": "1997-04",
+      "name": "318i",
+      "powerKw": 87,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2001-09"
+    },
+    "318td-85kw": {
+      "drivetrain": "RWD",
+      "from": "2002-08",
+      "name": "318td",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ],
+      "to": "2004-12"
+    },
+    "318ti-105kw": {
+      "drivetrain": "RWD",
+      "from": "2001-03",
+      "name": "318ti",
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ],
+      "to": "2004-12"
+    },
+    "320cd-110kw": {
+      "drivetrain": "RWD",
+      "from": "2003-03",
+      "name": "320Cd",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "320ci-110kw": {
+      "drivetrain": "RWD",
+      "from": "1998-11",
+      "name": "320Ci",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ],
+      "to": "2001-08"
+    },
+    "320ci-125kw": {
+      "drivetrain": "RWD",
+      "from": "2000-01",
+      "name": "320Ci",
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "320d-100kw": {
+      "drivetrain": "RWD",
+      "from": "1997-07",
+      "name": "320d",
+      "powerKw": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2001-09"
+    },
+    "320d-110kw": {
+      "drivetrain": "RWD",
+      "from": "1998-06",
+      "name": "320d",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "320i-110kw": {
+      "drivetrain": "RWD",
+      "from": "1997-07",
+      "name": "320i",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2001-08"
+    },
+    "320i-125kw": {
+      "drivetrain": "RWD",
+      "from": "1999-12",
+      "name": "320i",
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "320td-110kw": {
+      "drivetrain": "RWD",
+      "from": "2000-05",
+      "name": "320td",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ],
+      "to": "2004-12"
+    },
+    "323ci-125kw": {
+      "drivetrain": "RWD",
+      "from": "1998-03",
+      "name": "323Ci",
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ],
+      "to": "2000-09"
+    },
+    "323i-125kw": {
+      "drivetrain": "RWD",
+      "from": "1997-07",
+      "name": "323i",
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2000-10"
+    },
+    "323i-135kw": {
+      "drivetrain": "RWD",
+      "from": "1999-11",
+      "name": "323i",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2003-04"
+    },
+    "325ci-132kw": {
+      "drivetrain": "RWD",
+      "from": "2001-12",
+      "name": "325Ci",
+      "powerKw": 132,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-05"
+    },
+    "325ci-141kw": {
+      "drivetrain": "RWD",
+      "from": "2000-01",
+      "name": "325Ci",
+      "powerKw": 141,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "325i-132kw": {
+      "drivetrain": "RWD",
+      "from": "2001-12",
+      "name": "325i",
+      "powerKw": 132,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-01"
+    },
+    "325i-140kw": {
+      "drivetrain": "RWD",
+      "from": "2003-11",
+      "name": "325i",
+      "powerKw": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2004-10"
+    },
+    "325i-141kw": {
+      "drivetrain": "RWD",
+      "from": "2000-01",
+      "name": "325i",
+      "powerKw": 141,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "325ti-141kw": {
+      "drivetrain": "RWD",
+      "from": "2000-03",
+      "name": "325ti",
+      "powerKw": 141,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+        }
+      ],
+      "to": "2004-12"
+    },
+    "325xi-141kw": {
+      "drivetrain": "AWD",
+      "from": "2001-03",
+      "name": "325xi",
+      "powerKw": 141,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "328ci-142kw": {
+      "drivetrain": "RWD",
+      "from": "1998-03",
+      "name": "328Ci",
+      "powerKw": 142,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ],
+      "to": "2000-06"
+    },
+    "328i-142kw": {
+      "drivetrain": "RWD",
+      "from": "1997-04",
+      "name": "328i",
+      "powerKw": 142,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        }
+      ],
+      "to": "2000-06"
+    },
+    "330cd-150kw": {
+      "drivetrain": "RWD",
+      "from": "2002-08",
+      "name": "330Cd",
+      "powerKw": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "330ci-170kw": {
+      "drivetrain": "RWD",
+      "from": "1999-09",
+      "name": "330Ci",
+      "powerKw": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "330d-135kw": {
+      "drivetrain": "RWD",
+      "from": "1998-06",
+      "name": "330d",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2003-04"
+    },
+    "330d-150kw": {
+      "drivetrain": "RWD",
+      "from": "2002-08",
+      "name": "330d",
+      "powerKw": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "330i-161kw": {
+      "drivetrain": "RWD",
+      "from": "2001-09",
+      "name": "330i",
+      "powerKw": 161,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2003-09"
+    },
+    "330i-170kw": {
+      "drivetrain": "RWD",
+      "from": "1999-09",
+      "name": "330i",
+      "powerKw": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "330xd-135kw": {
+      "drivetrain": "AWD",
+      "from": "2001-03",
+      "name": "330xd",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2003-03"
+    },
+    "330xd-150kw": {
+      "drivetrain": "AWD",
+      "from": "2002-08",
+      "name": "330xd",
+      "powerKw": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "330xi-170kw": {
+      "drivetrain": "AWD",
+      "from": "2001-03",
+      "name": "330xi",
+      "powerKw": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "m3-252kw": {
+      "drivetrain": "RWD",
+      "from": "1999-07",
+      "name": "M3",
+      "powerKw": 252,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ],
+      "to": "2006-08"
+    },
+    "m3-nbsp-csl-261kw": {
+      "drivetrain": "RWD",
+      "name": "M3&nbsp;CSL",
+      "powerKw": 261,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BD71",
+  "drivetrain": "RWD",
+  "engineAsStated": "N40B16",
+  "from": "2002-09",
+  "identifies": "items/bmw/3-series-e46/configurations/coupe-lci-316ci-85kw-n40b16",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "316Ci",
+  "name": "BD71",
+  "powerKw": 85,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2004-02",
+  "type": "item"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BY72",
+  "drivetrain": "RWD",
+  "engineAsStated": "N46B20O1",
+  "from": "2003-10",
+  "identifies": "items/bmw/3-series-e46/configurations/convertible-lci-318ci-110kw-n46b20o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318Ci",
+  "name": "BY72",
+  "powerKw": 110,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-c-lci.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2006-08",
+  "type": "item"
+}

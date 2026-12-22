@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "ED91",
+  "drivetrain": "RWD",
+  "engineAsStated": "M57D30O1",
+  "from": "2002-08",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-330d-150kw-m57d30o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "330d",
+  "name": "ED91",
+  "powerKw": 150,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2005-01",
+  "type": "item"
+}

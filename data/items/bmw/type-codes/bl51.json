@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BL51",
+  "drivetrain": "RWD",
+  "engineAsStated": "M43/TU",
+  "from": "1999-04",
+  "identifies": "items/bmw/3-series-e46/configurations/coupe-316ci-77kw-m43-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "316Ci",
+  "name": "BL51",
+  "powerKw": 77,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2002-02",
+  "type": "item"
+}

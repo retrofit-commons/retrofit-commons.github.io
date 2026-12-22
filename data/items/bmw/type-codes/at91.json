@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AT91",
+  "drivetrain": "RWD",
+  "engineAsStated": "M47D20U1",
+  "from": "2002-08",
+  "identifies": "items/bmw/3-series-e46/configurations/compact-318td-85kw-m47d20u1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318td",
+  "name": "AT91",
+  "powerKw": 85,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-5.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2004-12",
+  "type": "item"
+}

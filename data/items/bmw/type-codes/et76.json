@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "ET76",
+  "drivetrain": "RWD",
+  "engineAsStated": "N46",
+  "from": "2003-10",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-318i-105kw-n46",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "318i",
+  "name": "ET76",
+  "powerKw": 105,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2005-02",
+  "type": "item"
+}

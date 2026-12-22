@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "AY74",
+  "drivetrain": "RWD",
+  "engineAsStated": "N42B20",
+  "from": "2001-09",
+  "identifies": "items/bmw/3-series-e46/configurations/saloon-lci-318i-105kw-n42b20",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Malaysia",
+  "model": "318i",
+  "name": "AY74",
+  "powerKw": 105,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-4-lci.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2003-12",
+  "type": "item"
+}

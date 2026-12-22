@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 277987,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Some vehicles may be susceptible to damage to the anti-corrosion coating of the lower steering shaft"
+  ],
+  "code": "R/2021/268",
+  "date": "2021-07-13",
+  "name": "Some vehicles may be susceptible to damage to the anti-corrosion coating of the lower steering shaft",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0032370100.",
+  "remedy": "On the affected vehicles the steering shaft must be replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1990-08-01",
+      "of": "items/bmw/3-series-e46/built",
+      "to": "2000-08-24"
+    }
+  ]
+}

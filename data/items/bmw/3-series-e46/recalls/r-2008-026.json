@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7703,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that the connections for the left and right hand door pressure sensors have been reversed at their connection with the airbag control unit. This would have the effect of delaying the detection of a side impact thus causing the airbag to be deployed too late. It should be noted that the fault would not be indicted by the illumination of the airbag system warning lamp"
+  ],
+  "code": "R/2008/026",
+  "date": "2008-02-14",
+  "name": "Door pressure sensors may delay side airbag deployment following an impact",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "Recalled vehicles will have the pin assignment of the airbag control unit corrected",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2006-11-20",
+      "of": "items/bmw/3-series-e46/built",
+      "to": "2008-01-11"
+    }
+  ]
+}

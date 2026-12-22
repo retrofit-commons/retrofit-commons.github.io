@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "availability": "Used, out of stock when seen",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/bmw/parts/convertible-roof-pump-8234530",
+    "seller": "organisations/global-parts"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://globalparts.co.uk/convertible-tops-parts/8234530-1/bmw-e46-cabrio-convertible-hydraulic-pump-folding-top-roof-unit-8234530"
+    }
+  ],
+  "type": "claim"
+}

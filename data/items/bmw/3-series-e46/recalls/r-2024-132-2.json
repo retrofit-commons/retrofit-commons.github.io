@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1559,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles a possible degradation due to age of the propellant tablets may lead to over aggressive combustion if the air bag is activated and cause the inflator body to rupture"
+  ],
+  "code": "R/2024/132",
+  "date": "2024-03-18",
+  "name": "Replacing the Driver’s Airbag PSDI-5",
+  "notes": "DVSA names the model as \"3 SERIES TOURING\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: BMW - 0032520300.",
+  "remedy": "On the affected vehicles the drivers air bag will be replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-e46/body/touring",
+    {
+      "from": "2005-04-22",
+      "of": "items/bmw/3-series-e46/built",
+      "to": "2005-12-30"
+    }
+  ]
+}

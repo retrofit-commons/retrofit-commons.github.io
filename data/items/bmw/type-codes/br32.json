@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "BR32",
+  "drivetrain": "RWD",
+  "engineAsStated": "M52/TU",
+  "from": "1999-07",
+  "identifies": "items/bmw/3-series-e46/configurations/convertible-323ci-125kw-m52-tu",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "323Ci",
+  "name": "BR32",
+  "powerKw": 125,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-2c.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2000-08",
+  "type": "item"
+}

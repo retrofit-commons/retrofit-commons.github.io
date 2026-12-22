@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "EN11",
+  "drivetrain": "RWD",
+  "engineAsStated": "M54",
+  "from": "2001-05",
+  "identifies": "items/bmw/3-series-e46/configurations/touring-lci-320i-125kw-m54",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "320i",
+  "name": "EN11",
+  "powerKw": 125,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e46-3-lci.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2005-07",
+  "type": "item"
+}
