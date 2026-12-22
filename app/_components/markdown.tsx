@@ -7,17 +7,38 @@ import remarkGfm from "remark-gfm"
 import { alertProperty, remarkAlerts } from "../../src/markdown.ts"
 import { checkedLink } from "../../src/site.ts"
 import { wrapped } from "../_theme/elements.css.ts"
+import type { OutlineHeading } from "./heading.tsx"
 
 const warnings: ReadonlySet<string> = new Set(["warning", "caution"])
 
-/** Contributors' Markdown. Any HTML in it is shown as the text it is, and an address that could run code is dropped. */
-export function Markdown({ source, path }: Readonly<{ source: string; path: string }>): ReactNode {
-  return (
+/** As much of an HTML syntax tree as listing its headings needs. */
+interface Element {
+  type: string
+  tagName?: string
+  value?: string
+  properties?: { id?: unknown }
+  children?: Element[]
+}
+
+const textOf = (node: Element): string => node.value ?? (node.children ?? []).map((child) => textOf(child)).join("")
+
+const sectionsOf = (node: Element): OutlineHeading[] =>
+  node.tagName === "h2" && typeof node.properties?.id === "string" ? [{ id: node.properties.id, value: textOf(node) }] : (node.children ?? []).flatMap((child) => sectionsOf(child))
+
+/**
+ * Contributors' Markdown, and the section headings in it. Any HTML in it is shown as the text it is, and an address that could run code is dropped.
+ */
+export function markdown({ source, path }: Readonly<{ source: string; path: string }>): { body: ReactNode; headings: readonly OutlineHeading[] } {
+  const headings: OutlineHeading[] = []
+  const listHeadings = () => (tree: Element): void => { headings.push(...sectionsOf(tree)) }
+  // Called rather than drawn: it is synchronous and keeps no state, and the headings are needed beside it.
+  const body = (
     <Typography>
-      <ReactMarkdown
-        remarkPlugins={[remarkGfm, remarkAlerts]}
-        rehypePlugins={[rehypeSlug]}
-        components={{
+      {ReactMarkdown({
+        children: source,
+        remarkPlugins: [remarkGfm, remarkAlerts],
+        rehypePlugins: [rehypeSlug, listHeadings],
+        components: {
           a: ({ href, children, id, title }) => (
             <Anchor id={id} title={title} inherit href={href === undefined || href === "" ? undefined : checkedLink(href, path)}>
               {children}
@@ -41,10 +62,10 @@ export function Markdown({ source, path }: Readonly<{ source: string; path: stri
               <table>{children}</table>
             </TableScrollContainer>
           ),
-        }}
-      >
-        {source}
-      </ReactMarkdown>
+        },
+      })}
     </Typography>
   )
+
+  return { body, headings }
 }

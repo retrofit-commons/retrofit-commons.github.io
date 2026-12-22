@@ -2,92 +2,51 @@ import type { ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
 import type { Node } from "../../src/model.ts"
 import { Address, Checks, Context, Notes, Related, RuledOut, Sources, Statements, Warning } from "./blocks.tsx"
+import { anchor, type OutlineHeading } from "./heading.tsx"
 
 type Props = Readonly<{ page: Page }>
+type Part = (props: Props) => ReactNode
 
-/* One component for each type, holding what that type can carry. */
+/** The section headings each part draws, for the parts that draw any. */
+const drawn: ReadonlyMap<Part, (page: Page) => readonly string[]> = new Map<Part, (page: Page) => readonly string[]>([
+  [Checks, (page) => (page.checks.length === 0 ? [] : ["Check"])],
+  [Statements, (page) => page.tables.map(({ heading }) => heading)],
+  [RuledOut, (page) => (page.ruledOut.length === 0 ? [] : ["Ruled out"])],
+  [Related, (page) => page.links.map(({ heading }) => heading)],
+  [Sources, (page) => (page.sources.length === 0 ? [] : ["Sources"])],
+])
 
-function ItemRecord({ page }: Props): ReactNode {
-  return (
-    <>
-      <Context page={page} />
-      <Notes page={page} />
-      <Statements page={page} />
-      <RuledOut page={page} />
-      <Related page={page} />
-      <Sources page={page} />
-    </>
-  )
+/* The parts for each type, holding what that type can carry, in the order shown. */
+
+const item: readonly Part[] = [Context, Notes, Statements, RuledOut, Related, Sources]
+const claim: readonly Part[] = [Context, Notes, Related, Sources]
+const resource: readonly Part[] = [Context, Notes, Address, Related, Sources]
+
+const records: Readonly<Record<Node["type"], readonly Part[]>> = {
+  item,
+  claim,
+  issue: [Context, Warning, Notes, Checks, Related, Sources],
+  resource,
+  organisation: resource,
+  // Something research did not settle.
+  note: claim,
+  // A dimension value of an item, such as one of its bodies.
+  dimension: item,
+  // One combination an item was made in.
+  configuration: item,
 }
 
-/** A dimension value of an item, such as one of its bodies. */
-function DimensionRecord({ page }: Props): ReactNode {
-  return <ItemRecord page={page} />
+/** What follows a guide's own text. */
+export const guideParts: readonly Part[] = [Warning, Notes, Address, Checks, Statements, Related, Sources]
+
+export const recordParts = (page: Page): readonly Part[] => records[page.recordType]
+
+/** The headings that `parts` draw for `page`, so that an outline of them is in the page as built. */
+export function partHeadings(parts: readonly Part[], page: Page): OutlineHeading[] {
+  return parts.flatMap((part) => drawn.get(part)?.(page) ?? []).map((value) => ({ id: anchor(value), value }))
 }
 
-/** One combination an item was made in. */
-function ConfigurationRecord({ page }: Props): ReactNode {
-  return <ItemRecord page={page} />
-}
-
-function ClaimRecord({ page }: Props): ReactNode {
-  return (
-    <>
-      <Context page={page} />
-      <Notes page={page} />
-      <Related page={page} />
-      <Sources page={page} />
-    </>
-  )
-}
-
-function IssueRecord({ page }: Props): ReactNode {
-  return (
-    <>
-      <Context page={page} />
-      <Warning page={page} />
-      <Notes page={page} />
-      <Checks page={page} />
-      <Related page={page} />
-      <Sources page={page} />
-    </>
-  )
-}
-
-function ResourceRecord({ page }: Props): ReactNode {
-  return (
-    <>
-      <Context page={page} />
-      <Notes page={page} />
-      <Address page={page} />
-      <Related page={page} />
-      <Sources page={page} />
-    </>
-  )
-}
-
-function OrganisationRecord({ page }: Props): ReactNode {
-  return <ResourceRecord page={page} />
-}
-
-/** Something research did not settle. */
-function NoteRecord({ page }: Props): ReactNode {
-  return <ClaimRecord page={page} />
-}
-
-const records: Readonly<Record<Node["type"], (props: Props) => ReactNode>> = {
-  item: ItemRecord,
-  claim: ClaimRecord,
-  issue: IssueRecord,
-  resource: ResourceRecord,
-  organisation: OrganisationRecord,
-  note: NoteRecord,
-  dimension: DimensionRecord,
-  configuration: ConfigurationRecord,
-}
-
-export function RecordBody({ page }: Props): ReactNode {
-  const Body = records[page.recordType]
-
-  return <Body page={page} />
+export function Parts({ parts, page }: Readonly<{ parts: readonly Part[]; page: Page }>): ReactNode {
+  // The list for a page is fixed, so a place in it names a part.
+  return parts.map((Body, place) => <Body key={String(place)} page={page} />)
 }

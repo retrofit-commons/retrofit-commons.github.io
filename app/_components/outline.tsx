@@ -1,29 +1,28 @@
 "use client"
 
 import { Box, TableOfContents, Text } from "@mantine/core"
-import { useScrollSpy } from "@mantine/hooks"
-import { type ReactNode, useEffect } from "react"
-import { headingsChanged } from "./heading.tsx"
+import { type ReactNode, useEffect, useRef } from "react"
+import { headingsChanged, type OutlineHeading } from "./heading.tsx"
 
 const options = { selector: "article h2[id]" }
 
-/** The headings of the page being read. They are read from the page, so it needs no second list of them. */
-export function Outline(): ReactNode {
-  const { data, reinitialize } = useScrollSpy(options)
-  // Tables worked out in the browser add their headings after the page is shown.
+/** The sections of the page being read. `headings` puts them in the page as built; the page is then read to mark where the reader is. */
+export function Outline({ headings }: Readonly<{ headings: readonly OutlineHeading[] }>): ReactNode {
+  const reread = useRef<() => void>(() => undefined)
+  // Tables worked out in the browser can change the headings after the page is shown.
   useEffect(() => {
-    window.addEventListener(headingsChanged, reinitialize)
+    const listen = (): void => { reread.current() }
+    window.addEventListener(headingsChanged, listen)
 
-    return () => { window.removeEventListener(headingsChanged, reinitialize) }
-  }, [reinitialize])
-  if (data.length < 2) return null
+    return () => { window.removeEventListener(headingsChanged, listen) }
+  }, [])
 
   return (
     <Box component="nav" aria-label="On this page" visibleFrom="lg" w="13rem" pos="sticky" top="calc(var(--app-shell-header-height) + 1rem)">
       <Text size="sm" fw={700} mb="xs">
         On this page
       </Text>
-      <TableOfContents key={data.map(({ id }) => id).join(" ")} size="sm" scrollSpyOptions={options} initialData={data} getControlProps={({ data: heading }) => ({ component: "a", href: `#${heading.id}`, children: heading.value })} />
+      <TableOfContents size="sm" reinitializeRef={reread} scrollSpyOptions={options} initialData={headings.map((heading) => ({ ...heading, depth: 2 }))} getControlProps={({ data: heading }) => ({ component: "a", href: `#${heading.id}`, children: heading.value })} />
     </Box>
   )
 }
