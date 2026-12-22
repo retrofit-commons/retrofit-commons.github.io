@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4869,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The differential pressure sensor for the diesel particulate filter can fail due to contamination of the protective gel layer by exhaust gases. This will result in the car reverting to limp home mode (restricted engine speed)"
+  ],
+  "code": "R/2006/046",
+  "date": "2006-01-19",
+  "name": "Engine may revert to limp home mode",
+  "notes": "DVSA names the model as \"E CLASS\" and states no build window, generation or body code, so whether it covers a particular car is to be checked against the DVSA or the maker. The recall was launched while this car was in production. Manufacturer reference: P059.",
+  "remedy": "Replace the differential pressure sensor with the latest modified type",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

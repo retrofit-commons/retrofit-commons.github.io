@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4700,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Problems may occur with the Sensotronic Brake Control (SBC) hydraulic unit that could affect the input required by the driver to stop the vehicle"
+  ],
+  "code": "R/2005/134",
+  "date": "2005-07-27",
+  "name": "Brake pedal may require more effort than expected",
+  "notes": "DVSA names the model as \"E CLASS\" and states no build window, generation or body code, so whether it covers a particular car is to be checked against the DVSA or the maker. The recall was launched while this car was in production. Manufacturer reference: P036.",
+  "remedy": "Recall the vehicles that are likely to be affected so the SBC hydraulic unit can be checked and if necessary replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}
