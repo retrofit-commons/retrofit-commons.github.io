@@ -102,6 +102,8 @@ export const kindDefinition = z.strictObject({
   name: text,
   /** Whether things are fitted to it, so that its pages say what applies. */
   host: z.boolean().optional(),
+  /** The word put before an item's "code" where a condition names it, such as "option" for "option 527". */
+  codeWord: text.optional(),
   /** A host's places for things, and how many each takes at once. */
   positions: z.record(slug, z.strictObject({ name: text, holds: z.int().min(1) })).optional(),
   /** The positions its items take on a host, unless the item or the claim placing it says otherwise. */

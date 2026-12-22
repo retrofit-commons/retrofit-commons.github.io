@@ -1,6 +1,6 @@
 import { range, type When } from "./definitions.ts"
 import { listed, positionsTaken, rulesOf } from "./exclusion.ts"
-import type { Model, Node } from "./model.ts"
+import type { Edge, Model, Node } from "./model.ts"
 import { isObject } from "./tree.ts"
 import { type Applies, applicability, group, isHost, measureOf, ownerOf } from "./when.ts"
 
@@ -76,30 +76,48 @@ function made(model: Model, host: string, path: string): boolean {
   return node?.type === "item" && positionsTaken(model, path).some((position) => configuredPositions(model, host).has(position))
 }
 
-/** A thing that must be had: an option by its code, anything else by its name. */
+/** A thing that must be had: by its code where its kind says what to call one, and otherwise by its name. */
 function needed(model: Model, path: string): Phrase {
   const node = model.nodes.get(path)
   const code = node?.data.code
-  if (node?.kind === "kinds/option" && typeof code === "string") return ["option ", { text: code, link: `/${path}` }]
+  const word = model.kinds.get(node?.kind ?? "")?.codeWord
+  if (word !== undefined && typeof code === "string") return [`${word} `, { text: code, link: `/${path}` }]
 
   return phrase(model, path)
 }
 
-/** What the things in a row require on this host, and what they are limited to there. */
-function demanded(model: Model, host: string, things: readonly string[]): { paths: string[]; limits: When[] } {
-  const { requires, only } = rulesOf(model)
-  const paths = things.flatMap((thing) => (requires.get(thing) ?? []).flatMap((edge) => edge.roles[model.relations.get(edge.relation)?.object ?? ""] ?? []))
-  const limits = things.flatMap((thing) =>
-    (only.get(thing) ?? []).flatMap((edge) => (edge.roles[model.relations.get(edge.relation)?.object ?? ""]?.includes(host) === true && edge.when !== undefined ? [edge.when] : [])),
-  )
-
-  return { paths: [...new Set(paths)], limits }
+interface Demands {
+  /** Things required outright. */
+  required: string[]
+  /** Things required only where a condition not yet settled holds. */
+  where: { path: string; when: When }[]
+  /** For each limited thing, its limits, any of which will do. */
+  limits: When[][]
 }
 
-/** The names of the dimensions and positions that the paths ask about and `unit` says nothing of. */
+/** What the things in a row require on this host, and what they are limited to there. */
+function demanded(model: Model, { at, host, things }: Readonly<{ at: string; host: string; things: readonly string[] }>): Demands {
+  const { requires, only } = rulesOf(model)
+  const objects = (edge: Edge): string[] => edge.roles[model.relations.get(edge.relation)?.object ?? ""] ?? []
+  const required: string[] = []
+  const where: Demands["where"] = []
+  for (const edge of things.flatMap((thing) => requires.get(thing) ?? [])) {
+    const { when } = edge
+    const holds = when === undefined ? "yes" : applicability(model, when, at)
+    for (const path of objects(edge)) {
+      if (holds === "yes") required.push(path)
+      else if (holds === "depends" && when !== undefined) where.push({ path, when })
+    }
+  }
+  const limits = things.map((thing) => (only.get(thing) ?? []).flatMap((edge) => (objects(edge).includes(host) && edge.when !== undefined ? [edge.when] : []))).filter((each) => each.length > 0)
+
+  return { required: [...new Set(required)], where, limits }
+}
+
+/** The names of the dimensions and positions that the paths ask about and a configuration says nothing of. */
 function unestablished(model: Model, unit: Node, paths: readonly string[]): string[] {
   const host = unit.owner ?? unit.id
-  const has = unit.type === "configuration" ? listed(unit) : [unit.id]
+  const has = listed(unit)
   const kind = model.kinds.get(model.nodes.get(host)?.kind ?? "")
   const said = new Set(has.flatMap((path) => [model.nodes.get(path)?.dimension ?? "", ...positionsTaken(model, path)]))
   const missing = paths.flatMap((path) => {
@@ -110,6 +128,17 @@ function unestablished(model: Model, unit: Node, paths: readonly string[]): stri
   })
 
   return [...new Set(missing)]
+}
+
+/** Paths as words: alternatives joined with "or", what the host is made of before what is needed besides. */
+function described(model: Model, host: string, paths: readonly string[]): { made: Phrase[]; needs: Phrase[] } {
+  const groups = [...Map.groupBy([...new Set(paths)], (path) => group(model, path)).values()]
+  const hosted = groups.filter((same) => same.every((path) => made(model, host, path)))
+
+  return {
+    made: hosted.map((same) => joined(same.map((path) => phrase(model, path)), " or ")),
+    needs: groups.filter((same) => !hosted.includes(same)).map((same) => ["Needs ", ...joined(same.map((path) => needed(model, path)), " or ")]),
+  }
 }
 
 interface Fitting {
@@ -133,31 +162,41 @@ export function fitting(model: Model, { at, scope, when, things, applies }: Read
   const page = model.nodes.get(at)
   const narrowed = page?.owner !== undefined
   const host = ownerOf(model, at)
+  const onHost = isHost(model, host)
   const settled = (path: string): boolean => (path === host && page?.type === "item") || (narrowed && applicability(model, [path], at) === "yes")
-  const { paths: required, limits } = demanded(model, host, things)
-  const conditions = [when, ...limits].filter((each) => each !== undefined)
-  const listedPaths = conditions.flatMap((each) => (Array.isArray(each) ? each.filter((entry) => typeof entry === "string") : []))
-  const open = [...new Set([...scope, ...listedPaths, ...required])].filter((path) => !settled(path))
-  if (narrowed && applies === "yes" && required.every((path) => settled(path))) return ["Yes"]
-  const groups = [...Map.groupBy(open, (path) => group(model, path)).values()]
-  const hosts = groups.filter((same) => same.every((path) => isHost(model, path) && model.nodes.get(path)?.owner === undefined))
-  const hosted = groups.filter((same) => same.every((path) => made(model, host, path)))
-  const others = groups.filter((same) => !hosted.includes(same) && !hosts.includes(same))
-  const rest = conditions.flatMap((each): Phrase[] => {
-    if (!Array.isArray(each)) return [phrase(model, each)]
+  // A page about one host says nothing of the others a record covers.
+  const elsewhere = (path: string): boolean => onHost && isHost(model, path) && ownerOf(model, path) !== host
+  const open = (paths: readonly string[]): string[] => paths.filter((path) => !settled(path) && !elsewhere(path))
+  const strings = (condition: When): string[] => (Array.isArray(condition) ? condition.filter((entry) => typeof entry === "string") : [])
+  const rest = (condition: When): Phrase[] => (Array.isArray(condition) ? condition.filter((entry) => typeof entry !== "string").map((entry) => phrase(model, entry)) : [phrase(model, condition)])
+  const all = (stated: ReturnType<typeof described>, others: readonly Phrase[]): Phrase[] => [...stated.made, ...others, ...stated.needs]
 
-    return each.filter((entry) => typeof entry !== "string").map((entry) => phrase(model, entry))
-  })
-  const named = (same: readonly string[]): Phrase => joined(same.map((path) => phrase(model, path)), " or ")
-  const own = hosted.map((same) => named(same))
-  const needs: Phrase[] = others.map((same) => ["Needs ", ...joined(same.map((path) => needed(model, path)), " or ")])
-  const parts = [...hosts.map((same) => named(same)), ...own, ...rest, ...needs]
-  const only: Phrase = own.length === 1 && parts.length === 1 ? [" only"] : []
-  const words = [...joined(parts, ", "), ...only]
-  if (words.length > 0) return words
-  if (!narrowed) return ["All variants"]
-  // Nothing to state, and not settled: what the unit's facts are silent on is why.
-  const unknown = unestablished(model, page, open)
+  const { required, where, limits } = demanded(model, { at, host, things })
+  if (narrowed && applies === "yes" && where.length === 0 && required.every((path) => settled(path))) return ["Yes"]
 
-  return [unknown.length === 0 ? "Not established" : `${unknown.join(" and ")} not established`]
+  const single = limits.flatMap((each) => (each.length === 1 ? each : []))
+  const conditions = [when, ...single].filter((each) => each !== undefined)
+  const scoped = scope.includes(host) ? [] : scope
+  const listedPaths = open([...scoped, ...conditions.flatMap((each) => strings(each)), ...required])
+  const own = described(model, host, listedPaths)
+  const choices = limits
+    .filter((each) => each.length > 1)
+    .map((each) => each.map((limit) => joined([...all(described(model, host, open(strings(limit))), rest(limit))], ", ")))
+    // A limit that asks nothing more is met, and so is the choice it is one of.
+    .filter((each) => each.every((words) => words.length > 0))
+    .map((each) => joined(each, " or "))
+  const sometimes = where.filter(({ path }) => !settled(path)).map(({ path, when: condition }): Phrase => ["Needs ", ...needed(model, path), " where ", ...phrase(model, condition)])
+  const parts = [...all(own, [...conditions.flatMap((each) => rest(each)), ...choices]), ...sometimes]
+  const only: Phrase = own.made.length === 1 && parts.length === 1 ? [" only"] : []
+  const words = parts.length === 0 ? [] : [...joined(parts, ", "), ...only]
+  // A configuration that is silent on what the record asks about says so.
+  const unknown = page?.type === "configuration" ? unestablished(model, page, listedPaths) : []
+  const missing: Phrase = unknown.length === 0 ? [] : [`${unknown.join(" and ")} not established`]
+  const stated = joined(
+    [words, missing].filter((each) => each.length > 0),
+    "; ",
+  )
+  if (stated.length > 0) return stated
+
+  return [narrowed ? "Not established" : "All variants"]
 }
