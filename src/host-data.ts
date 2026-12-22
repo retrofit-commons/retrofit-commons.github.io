@@ -1,5 +1,5 @@
 import { z } from "zod"
-import { kindDefinition, relationDefinition, when as whenSchema } from "./definitions.ts"
+import { kindDefinition, relationDefinition, variations, when as whenSchema } from "./definitions.ts"
 import { listed } from "./exclusion.ts"
 import type { Edge, Model, Node } from "./model.ts"
 import { anchorOf, isHost, paths } from "./when.ts"
@@ -64,6 +64,12 @@ export function hostData(model: Model, host: string): HostData {
   }
   const covered = [host, ...[...model.nodes.values()].flatMap((each) => (each.owner === host ? [each.id, ...(each.type === "configuration" ? listed(each) : [])] : []))]
   for (const id of covered) add(id)
+  // Everything a statement records on the host is offered as a choice, whether or not anything else is said of it.
+  for (const each of byName.get(host) ?? []) {
+    edges.add(each)
+    add(each.source)
+    for (const path of Object.values(each.roles).flat()) add(path)
+  }
   const about = new Set(covered)
   for (const record of model.records.values()) {
     if (statements.has(record.type) && namedBy(model, record, bySource.get(record.id) ?? []).some((path) => about.has(path))) add(record.id)
@@ -83,6 +89,7 @@ export function hostData(model: Model, host: string): HostData {
     const each = model.nodes.get(id)
     if (each === undefined) continue
     if (each.owner !== undefined) add(each.owner)
+    for (const { when: needed } of variations.optional().parse(each.data.variations) ?? []) for (const path of needed) add(path)
     const condition = whenSchema.optional().parse(each.data.when)
     for (const path of condition === undefined ? [] : paths(condition)) add(anchorOf(model, path))
     const stated = [...(bySource.get(id) ?? []), ...(each.type === "item" && !isHost(model, id) ? (byName.get(id) ?? []).filter((one) => bears(one)) : [])]

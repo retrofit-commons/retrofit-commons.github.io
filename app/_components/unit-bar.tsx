@@ -134,6 +134,8 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
     return now === labelOf(model, path) ? (choice?.label ?? now) : now
   }
   const { clash, configuration, inferred } = unit
+  // What a choice makes of a part the page or the choices already have.
+  const changed = [...fixedPaths, ...chosen, ...unit.inferred].filter((path) => labelOf(model, path, had) !== labelOf(model, path))
   if (asked.length === 0) return null
 
   return (
@@ -173,6 +175,7 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
           </Button>
         )}
       </Group>
+      {changed.length === 0 ? null : <Text size="sm">With your choices: {changed.map((path) => `${model.nodes.get(path)?.name ?? path} is ${labelOf(model, path, had)}`).join(", ")}</Text>}
       {inferred.length === 0 ? null : <Text size="sm">Follows from your choices: {inferred.map((path) => label(path)).join(", ")}</Text>}
       {configuration === undefined || configuration === id ? null : (
         <Text size="sm">
