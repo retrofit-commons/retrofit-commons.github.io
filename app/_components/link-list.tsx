@@ -1,6 +1,6 @@
 import { Anchor, List, ListItem } from "@mantine/core"
 import type { ReactNode } from "react"
-import type { Link } from "../../src/derive.ts"
+import type { Link } from "../../src/fits.ts"
 
 /** Links one under another. */
 export function LinkList({ links }: Readonly<{ links: readonly Link[] }>): ReactNode {
