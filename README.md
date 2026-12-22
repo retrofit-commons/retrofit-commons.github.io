@@ -30,7 +30,7 @@ pnpm dev
 
 - `data/<hosts|parts|fitments|documents>/` holds one record per JSON file. The file name is the key that other records use.
 - `src/schema.ts` defines each record once, with Zod. The TypeScript types, the validation and the published JSON Schemas all come from it.
-- `src/data.ts` loads the records and rejects broken references. The checks and the site both read through it.
+- `src/data.ts` loads the records and rejects broken references, duplicates and anything unexpected under `data/`. The checks and the site both read through it.
 - `src/pages.ts` turns records and guide files into page models and the sidebar.
 - `hosts/[host].md` and `hosts/[host].paths.ts` generate one page for each host record.
 - `hosts/<slug>/` holds the guides for one host. `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.

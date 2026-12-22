@@ -10,6 +10,8 @@ Say how you know. Every fitment is marked as one of:
 - `documented`: a manual or written account says so. Give the source.
 - `vendor-claim`: only the seller says so. Give the source.
 
+A part record needs its own source, or a `fitted` fitment that uses it, so a home-made part with nothing to link to is added together with its fitment.
+
 ## Privacy
 
 This repository is public and its history is permanent. Do not add VINs or registration numbers, serial numbers that identify one person's equipment, names or addresses of other people, MOT, insurance or purchase records, or raw diagnostic scan reports. Check photos for number plates, VIN labels and serial plates.
@@ -36,7 +38,7 @@ A whole PDF is accepted only in `public/files/`, and only if its licence or publ
 
 ## Adding data
 
-Each record is one JSON file named `<slug>.json`, where a slug is lower-case words joined by hyphens.
+Each record is one JSON file named `<slug>.json`, where a slug is lower-case words joined by hyphens. Nothing else goes under `data/`.
 
 | Folder | Holds | Refers to |
 | --- | --- | --- |
@@ -45,7 +47,17 @@ Each record is one JSON file named `<slug>.json`, where a slug is lower-case wor
 | `data/fitments/` | one "I tried this part on this host" report, with the year, variant and options of that unit | a part and a host, by slug |
 | `data/documents/` | one manual, wiring diagram or guide | hosts, by slug |
 
-Add the host record before anything that refers to it. Start each record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<host|part|fitment|document>.schema.json`. The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).
+Add the host record before anything that refers to it. Start each record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<host|part|fitment|document>.schema.json`, naming the record's own type. Sources are `http` or `https` addresses.
+
+Record each thing once. CI rejects the following, ignoring case, spaces and hyphens in names:
+
+- two hosts that share a model or alias under one make;
+- two parts from one manufacturer with the same name or part number;
+- two fitments that are the same in every field;
+- two documents with the same title and source, or the same publisher and reference;
+- an entry repeated within a list.
+
+ The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).
 
 ## Commits
 
