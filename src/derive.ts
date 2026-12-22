@@ -79,6 +79,8 @@ interface Index {
   /** Statements by each thing they name, a measure standing for its item. */
   statements: Map<string, Statement[]>
   titles: Map<string, string>
+  /** How many of an item's configurations are made of each thing, by item. */
+  configurationNames: Map<string, Map<string, number>>
 }
 
 const indexes = new WeakMap<Model, Index>()
@@ -98,7 +100,7 @@ const isStatement = (record: Node): record is Statement["record"] => record.type
 function indexOf(model: Model): Index {
   const found = indexes.get(model)
   if (found !== undefined) return found
-  const index: Index = { claimEdges: new Map(), participation: new Map(), owned: new Map(), statements: new Map(), titles: new Map() }
+  const index: Index = { claimEdges: new Map(), participation: new Map(), owned: new Map(), statements: new Map(), titles: new Map(), configurationNames: new Map() }
   indexes.set(model, index)
   for (const edge of model.edges) {
     if (edge.claim) index.claimEdges.set(edge.source, edge)
@@ -143,6 +145,40 @@ function valueName(model: Model, node: Node): string {
   return `${node.name} (${told.length === 0 ? node.id.slice(node.id.lastIndexOf("/") + 1) : told.join(", ")})`
 }
 
+/** A configuration's own name, or else what it is made of: its item's dimensions in the order the kind declares them, then anything else. */
+function madeOf(model: Model, node: Node): string {
+  if (typeof node.data.name === "string") return node.name
+  const dimensions = Object.keys(model.kinds.get(model.nodes.get(node.owner ?? "")?.kind ?? "")?.dimensions ?? {})
+  const members = listed(node).flatMap((path) => model.nodes.get(path) ?? [])
+  const rank = (member: Node): number => (member.dimension === undefined ? dimensions.length : dimensions.indexOf(member.dimension))
+  const groups = Map.groupBy(
+    [...members].sort((first, second) => rank(first) - rank(second)),
+    (member) => member.dimension ?? member.id,
+  )
+  const words = [...groups.values()].map((same) => [...new Set(same.map((member) => member.name))].join(" or "))
+
+  return words.length === 0 ? node.name : words.join(", ")
+}
+
+/** What a configuration is made of, with its slug where another of the same item is made of the same. */
+function configurationName(model: Model, node: Node): string {
+  const index = indexOf(model)
+  const owner = node.owner ?? ""
+  let counts = index.configurationNames.get(owner)
+  if (counts === undefined) {
+    counts = new Map()
+    for (const other of index.owned.get(owner) ?? []) {
+      if (other.type !== "configuration") continue
+      const name = madeOf(model, other)
+      counts.set(name, (counts.get(name) ?? 0) + 1)
+    }
+    index.configurationNames.set(owner, counts)
+  }
+  const name = madeOf(model, node)
+
+  return (counts.get(name) ?? 0) > 1 ? `${name} (${node.id.slice(node.id.lastIndexOf("/") + 1)})` : name
+}
+
 function title(model: Model, id: string): string {
   const { titles } = indexOf(model)
   const known = titles.get(id)
@@ -156,7 +192,7 @@ function title(model: Model, id: string): string {
 function workedTitle(model: Model, id: string): string {
   const node = model.nodes.get(id)
   if (node === undefined) return id
-  if (node.owner !== undefined) return `${title(model, node.owner)}: ${valueName(model, node)}`
+  if (node.owner !== undefined) return `${title(model, node.owner)}: ${node.type === "configuration" ? configurationName(model, node) : valueName(model, node)}`
   const { code } = read.parse(node.data)
   if (node.type === "item") {
     const maker = groupOf(model, id)?.name

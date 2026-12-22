@@ -57,3 +57,20 @@ void test("every link on the repository's own pages goes to a page", () => {
     for (const { link } of links) assert.ok(built.has(link.slice(1)), `${id} links to ${link}`)
   }
 })
+
+void test("a configuration is named by what it is made of", (context) => {
+  const built = pages(loadModel(repository(context, files)))
+  assert.equal(built.get(`${skiff}/configurations/long-new`)?.title, "Skiff: Long, New, M2")
+})
+
+void test("configurations made of the same things are told apart by their slugs", (context) => {
+  const twins = { ...files, "items/acme/skiff/index.json": item("boat", "Skiff", { hull: { long: { name: "Long" } }, configurations: { one: { of: [`${skiff}/hull/long`, "items/acme/m1"] }, two: { of: [`${skiff}/hull/long`, "items/acme/m1b"] } } }), "items/acme/m1b.json": item("motor", "M1"), "claims/radio.json": claim("fits", { part: "items/acme/radio", host: skiff }), "issues/hum.json": { type: "issue", name: "Hum", when: [skiff] } }
+  const built = pages(loadModel(repository(context, twins)))
+  assert.equal(built.get(`${skiff}/configurations/two`)?.title, "Skiff: Long, M1 (two)")
+})
+
+void test("every configuration of the repository has its own title", () => {
+  const built = pages(loadModel(fileURLToPath(new URL("..", import.meta.url))))
+  const titles = [...built.values()].filter((page) => page.recordType === "configuration").map((page) => page.title)
+  assert.equal(new Set(titles).size, titles.length)
+})
