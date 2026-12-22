@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "notes": "The pinout page dates it 2006 to 2009 on the saloon and 2002 to 2009 on the estate.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/audio-20",
+    "host": "items/mercedes-benz/e-class-211"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://pinoutguide.com/Car-Stereo-Mercedes-Maybach-Smart/Mercedes_Benz_MF2310_pinout.shtml"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/options/523"
+  ]
+}

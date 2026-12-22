@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "forum-reported",
+  "name": "Climate control, inside temperature sensor",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "symptoms": [
+    "flaky operation or failure showing a fault code"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

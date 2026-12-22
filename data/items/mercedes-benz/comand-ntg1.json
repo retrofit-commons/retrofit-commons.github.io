@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "COMAND APS NTG1",
+  "notes": "DVD navigation head unit on the MOST ring.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_COMAND"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.mercedesmedic.com/identify-mercedes-comand-aps-head-unit/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    }
+  ],
+  "type": "item"
+}

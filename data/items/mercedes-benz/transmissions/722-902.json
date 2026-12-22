@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "code": "722.902",
+  "kind": "kinds/transmission",
+  "maker": "organisations/mercedes-benz",
+  "name": "Transmission 722.902",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/s211"
+    }
+  ],
+  "speeds": 7,
+  "transmissionType": "automatic",
+  "type": "item"
+}

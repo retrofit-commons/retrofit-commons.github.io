@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "recall",
+  "causes": [
+    "sunroof glass bonding may deteriorate over time"
+  ],
+  "code": "RC2888",
+  "evidence": "official",
+  "name": "Sunroof glass may detach (Australia RC2888)",
+  "notes": "Register reference: REC-001647. Years: 2002-2009 (2002-09 per page).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.australiancar.reviews/recalls-faults-mercedes-w211-e-55-and-e-63-amg-2002-09/"
+    }
+  ],
+  "symptoms": [
+    "glass sunroof panel may detach"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211/body/saloon"
+  ]
+}

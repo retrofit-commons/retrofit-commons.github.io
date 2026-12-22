@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 310,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The bonding between the glass panel and the sliding roof frame might not meet specifications"
+  ],
+  "code": "R/2021/145",
+  "date": "2021-05-28",
+  "name": "The bonding between the glass panel and the sliding roof frame might not meet specifications",
+  "notes": "DVSA names the model as \"E-CLASS\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: SRPC2109.",
+  "remedy": "Check the glass panel bonding on the affected vehicles and replace the sliding roof if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2005-12-12",
+      "of": "items/mercedes-benz/e-class-211/built",
+      "to": "2006-09-14"
+    }
+  ]
+}

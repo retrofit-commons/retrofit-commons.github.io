@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "CGW",
+  "address": "N93",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "Central gateway",
+  "notes": "Links CAN C and CAN B, handles system diagnosis and took over version coding from module N73.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    }
+  ],
+  "type": "item"
+}

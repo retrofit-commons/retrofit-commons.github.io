@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "documented",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/buses/most",
+    "device": "items/mercedes-benz/comand-ntg1"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_COMAND"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.mercedesmedic.com/identify-mercedes-comand-aps-head-unit/"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

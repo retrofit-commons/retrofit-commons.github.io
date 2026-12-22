@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "owner-report",
+  "notes": "A seller describes a unit taken from a 2003 E 320.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/audio-50-aps",
+    "host": "items/mercedes-benz/e-class-211"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/mobile-electronics-lighting/404830-w211-e500-e320-audio-50-aps-head-unit-a2118271242.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/292735-list-e55-options.html"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/options/521"
+  ]
+}

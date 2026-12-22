@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "Listed for COMAND APS NTG2.5; the listing states no W211 year or option.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/aftermarket/incartec/39-mb-comntg2-5"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.dynamicsounds.co.uk/mercedes-steering-wheel-interface-adaptors.html"
+    }
+  ],
+  "type": "claim"
+}

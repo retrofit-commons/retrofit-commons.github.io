@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 39742,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Premature wear of the Sensatronic Brake Control (SBC) unit may lead to a reduced braking efficiency"
+  ],
+  "code": "R/2004/094",
+  "date": "2004-07-05",
+  "name": "Possibility of reduced braking efficiency",
+  "notes": "DVSA names the model as \"E CLASS\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: p005.",
+  "remedy": "Recall affected vehicles download the latest software. Following the download the system will advise when the SBC hydraulic unit requires replacement",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2002-06-01",
+      "of": "items/mercedes-benz/e-class-211/built",
+      "to": "2003-06-01"
+    }
+  ]
+}

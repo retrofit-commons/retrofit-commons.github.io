@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "currency": "GBP",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "price": 78.68,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/incartec/39-mb-uni",
+    "seller": "organisations/incartec"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://incartec.co.uk/product/Mercedes-CANbus-COMMAND-Steering-wheel-control-Interface-HARDWIRED-CONNECTIONS-39-MB-UNI"
+    }
+  ],
+  "type": "claim"
+}

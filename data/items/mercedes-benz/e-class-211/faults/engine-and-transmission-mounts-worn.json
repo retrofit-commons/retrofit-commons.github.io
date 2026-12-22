@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "wear with age"
+  ],
+  "evidence": "forum-reported",
+  "name": "Engine and transmission mounts",
+  "remedy": "replace the mounts",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sgmerc.com/topic/5322-common-faults-of-w211/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/46060-summary-w211-problems-fixes.html"
+    }
+  ],
+  "symptoms": [
+    "engine ticking, vibration, collapsed mounts"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

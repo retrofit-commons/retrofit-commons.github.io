@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "currency": "EUR",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "price": 99,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/unitehs/a1685",
+    "seller": "organisations/12volt-shop"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://12volt-shop.com/en/1685-mercedes-e-w211-alpine-pioneer-sony-blaupunkt-and.html"
+    }
+  ],
+  "type": "claim"
+}

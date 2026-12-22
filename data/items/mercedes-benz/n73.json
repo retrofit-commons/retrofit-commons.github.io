@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "Module N73",
+  "notes": "Held version coding before the central gateway did.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    }
+  ],
+  "type": "item"
+}

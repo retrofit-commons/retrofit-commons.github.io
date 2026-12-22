@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "COMAND APS NTG2.5",
+  "notes": "6.5 inch screen with an SD card slot above the CD slot. Needs a 25-digit anti-theft code.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.mercedesmedic.com/identify-mercedes-comand-aps-head-unit/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    }
+  ],
+  "type": "item"
+}

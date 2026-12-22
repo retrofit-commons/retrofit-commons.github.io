@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "currency": "GBP",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "price": 99.99,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/incartec/39-mb-comntg2-5",
+    "seller": "organisations/dynamic-sounds"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.dynamicsounds.co.uk/mercedes-steering-wheel-interface-adaptors.html"
+    }
+  ],
+  "type": "claim"
+}

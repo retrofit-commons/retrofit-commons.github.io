@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "648.961",
+  "cylinders": 6,
+  "displacementCc": 3222,
+  "family": "OM648",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "DE 32 LA (648.961)",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/s211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/w211"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "location": "Kinematics compartment",
+  "maker": "organisations/mercedes-benz",
+  "name": "Six-disc CD changer",
+  "notes": "Removing it opens the MOST ring.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://schlauhaus.biz/en/2020/11/19/w211-accessory-radio/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/292735-list-e55-options.html"
+    }
+  ],
+  "type": "item"
+}

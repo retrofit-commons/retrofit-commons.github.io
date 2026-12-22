@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Most transmission codes are not identified",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/s211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/w211"
+    }
+  ],
+  "text": "Only code 722.9 is tied by a source read to a gearbox (seven-speed automatic). The type and speed count of the other 716 and 722 codes are not recorded.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

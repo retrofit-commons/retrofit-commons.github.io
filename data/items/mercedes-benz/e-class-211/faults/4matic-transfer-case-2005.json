@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "some units were faulty, according to the poster"
+  ],
+  "evidence": "forum-reported",
+  "name": "4MATIC transfer case",
+  "notes": "Years: 2005-2007 4MATIC.",
+  "remedy": "check whether the unit falls in the range of a service campaign; campaign not numbered",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

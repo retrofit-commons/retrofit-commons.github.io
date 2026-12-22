@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "272.922",
+  "cylinders": 6,
+  "displacementCc": 2496,
+  "family": "M272",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "E 25 (272.922)",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/s211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/w211"
+    }
+  ],
+  "type": "item"
+}

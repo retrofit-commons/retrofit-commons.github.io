@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "An owner of a 2009 E 350 reports that it powers on and the steering wheel buttons work, but the factory amplifier does not power on, which they put down to the missing MOST wake-up signal.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/aftermarket/xtrons/android-unit"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/687410-ntg2-5-aftermarket-replacement.html"
+    }
+  ],
+  "type": "claim"
+}

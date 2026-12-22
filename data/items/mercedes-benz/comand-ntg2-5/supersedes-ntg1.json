@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/supersedes.schema.json",
+  "relation": "relations/supersedes",
+  "roles": {
+    "newer": "items/mercedes-benz/comand-ntg2-5",
+    "older": "items/mercedes-benz/comand-ntg1"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.mercedesmedic.com/identify-mercedes-comand-aps-head-unit/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_COMAND"
+    }
+  ],
+  "type": "claim"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "forum-reported",
+  "name": "Keyless Go door handles",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sgmerc.com/topic/5322-common-faults-of-w211/"
+    }
+  ],
+  "symptoms": [
+    "one owner replaced four handles in a year, according to the poster"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

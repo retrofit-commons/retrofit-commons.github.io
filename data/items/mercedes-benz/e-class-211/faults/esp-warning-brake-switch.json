@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "brake switch fault, according to the poster; the owner first suspected the steering angle sensor"
+  ],
+  "evidence": "forum-reported",
+  "name": "ESP, brake light switch",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sgmerc.com/topic/5322-common-faults-of-w211/"
+    }
+  ],
+  "symptoms": [
+    "ESP warning"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "rnd-ash/W203-canbus",
+  "notes": "MIT licensed Arduino and Android project for W203, W209 and W211: indicators, locks, cluster text and steering-wheel track control through the X30/7 connector for CAN B.",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/rnd-ash/W203-canbus"
+    }
+  ],
+  "type": "resource",
+  "url": "https://github.com/rnd-ash/W203-canbus",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

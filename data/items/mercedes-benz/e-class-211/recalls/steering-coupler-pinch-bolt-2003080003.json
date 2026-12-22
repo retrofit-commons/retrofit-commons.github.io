@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "recall",
+  "code": "2003080003",
+  "evidence": "forum-reported",
+  "name": "Steering coupler pinch bolt torque recall",
+  "notes": "Number as posted on a forum: 2003080003. Years: issued August 2003. The poster who lists the numbers says the list is for the E 55, and only some items may apply to other W211s.",
+  "remedy": "steering coupler pinch bolt torque, according to the poster",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://forums.mbclub.co.uk/threads/w211-recalls.59256/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

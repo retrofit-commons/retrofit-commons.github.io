@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "currency": "GBP",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "price": 99.99,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/audio-tech-direct/arc-20002",
+    "seller": "organisations/audio-tech-direct"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://audiotechdirect.com/atd-arc-20002-most-retention-fibre-optic-amp-rca-adaptor-for-mercedes-w211-w164-porsche/"
+    }
+  ],
+  "type": "claim"
+}

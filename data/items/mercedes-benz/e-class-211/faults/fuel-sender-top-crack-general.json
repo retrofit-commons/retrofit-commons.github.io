@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "plastic top of the sender cracks; rarer cause is a cracked plastic vent fitting, which requires a new tank"
+  ],
+  "evidence": "forum-reported",
+  "name": "Fuel tank left-side sender top, under the rear seat",
+  "remedy": "replace the sender; one OEM supplier sells it with the filter built in",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "symptoms": [
+    "fuel leak and fuel smell"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

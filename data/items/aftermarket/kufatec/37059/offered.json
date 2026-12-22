@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "currency": "EUR",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "price": 60,
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/kufatec/37059",
+    "seller": "organisations/kufatec"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/mercedes-benz/e-class/e-class-w211/"
+    }
+  ],
+  "type": "claim"
+}

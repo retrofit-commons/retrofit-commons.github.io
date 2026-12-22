@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "service-action",
+  "code": "2004050014",
+  "evidence": "forum-reported",
+  "name": "SBC hydraulic unit reprogramming campaign",
+  "notes": "Number as posted on a forum: 2004050014. Years: issued October 2004. The poster who lists the numbers says the list is for the E 55, and only some items may apply to other W211s.",
+  "remedy": "reprogramming of the SBC hydraulic unit",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://forums.mbclub.co.uk/threads/w211-recalls.59256/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

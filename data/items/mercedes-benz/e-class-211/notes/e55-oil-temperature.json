@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Oil temperature on the E 55 AMG cluster",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/766879-e63-instrument-cluster-e55.html"
+    }
+  ],
+  "text": "In one thread the first poster says the E 55 cluster lacks oil temperature; a later reply says it is there but needs coding.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/e-class-211/variant/e-55-amg-211-076",
+    "items/mercedes-benz/e-class-211/variant/e-55-amg-211-276"
+  ]
+}

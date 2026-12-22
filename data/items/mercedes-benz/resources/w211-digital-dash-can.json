@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "xpiDiamond/w211-digital-dash-can",
+  "notes": "CAN research platform for the W211 and S211, centred on a 2006 E 500 4MATIC. Licence not read.",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/xpiDiamond/w211-digital-dash-can"
+    }
+  ],
+  "type": "resource",
+  "url": "https://github.com/xpiDiamond/w211-digital-dash-can",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

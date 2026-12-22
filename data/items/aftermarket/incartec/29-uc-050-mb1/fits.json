@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "Listed for CLS W219, E-Class W211 and SLK R171 with NTG1 head units.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/aftermarket/incartec/29-uc-050-mb1"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.dynamicsounds.co.uk/mercedes-steering-wheel-interface-adaptors.html"
+    }
+  ],
+  "type": "claim"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The title states Audio 20 to NTG 2.5.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/aftermarket/kufatec/37059"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/mercedes-benz/e-class/e-class-w211/"
+    }
+  ],
+  "type": "claim"
+}

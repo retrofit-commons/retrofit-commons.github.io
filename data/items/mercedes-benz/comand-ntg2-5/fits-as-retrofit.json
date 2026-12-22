@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "Owners report retrofitting it to a 2003 W211 CDI, a 2007 E 220 CDI and 2004 and 2009 AMG cars. Reported faults include no AM or long wave reception, weak FM, an unsupported old CD changer, maps for the wrong region and an anti-theft lock on a second-hand unit.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/mercedes-benz/comand-ntg2-5"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://forums.mbclub.co.uk/threads/ntg2-5-retrofitted-on-a-w211.92704/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-s211-2003-2009-e-55-e-63-sedan-wagon/469186-doing-ntg-1-ntg-2-5-conversion-but-question.html"
+    }
+  ],
+  "type": "claim"
+}

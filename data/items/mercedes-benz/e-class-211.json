@@ -1,0 +1,2687 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W211",
+    "S211"
+  ],
+  "body": {
+    "estate": {
+      "code": "S211",
+      "name": "Estate",
+      "notes": "Production February 2002 to June 2009.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+        }
+      ]
+    },
+    "rolling-chassis": {
+      "name": "Long-wheelbase rolling chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W211",
+      "name": "Saloon",
+      "notes": "Production January 2002 to April 2009.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "e-200-cdi-211-004-716-6-646-951": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-cdi-211-004",
+        "items/mercedes-benz/engines/646-951",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-cdi-211-004-722-699-646-951": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-cdi-211-004",
+        "items/mercedes-benz/engines/646-951",
+        "items/mercedes-benz/transmissions/722-699"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-cdi-211-007-716-654-646-952": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-cdi-211-007",
+        "items/mercedes-benz/engines/646-952",
+        "items/mercedes-benz/transmissions/716-654"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-cdi-211-007-722-6-646-952": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-cdi-211-007",
+        "items/mercedes-benz/engines/646-952",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-cdi-211-207-716-6-646-952": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-200-cdi-211-207",
+        "items/mercedes-benz/engines/646-952",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-200-cdi-211-207-722-6-646-952": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-200-cdi-211-207",
+        "items/mercedes-benz/engines/646-952",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-041-716-6-271-956": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-041",
+        "items/mercedes-benz/engines/271-956",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-041-722-6-271-956": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-041",
+        "items/mercedes-benz/engines/271-956",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-042-716-6-271-941": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-042",
+        "items/mercedes-benz/engines/271-941",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-042-722-6-271-941": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-042",
+        "items/mercedes-benz/engines/271-941",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-241-716-6-271-956": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-241",
+        "items/mercedes-benz/engines/271-956",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-241-722-6-271-956": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-241",
+        "items/mercedes-benz/engines/271-956",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-242-716-6-271-941": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-242",
+        "items/mercedes-benz/engines/271-941",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-200-kompressor-211-242-722-6-271-941": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-200-kompressor-211-242",
+        "items/mercedes-benz/engines/271-941",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-200-ngt-211-042-722-6-271-941": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-200-ngt-211-042",
+        "items/mercedes-benz/engines/271-941",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-220-cdi-211-006-716-6-646-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-006",
+        "items/mercedes-benz/engines/646-961",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-220-cdi-211-006-722-699-646-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-006",
+        "items/mercedes-benz/engines/646-961",
+        "items/mercedes-benz/transmissions/722-699"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-220-cdi-211-008-716-6-646-953": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-008",
+        "items/mercedes-benz/engines/646-953",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-220-cdi-211-008-722-6-646-953": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-008",
+        "items/mercedes-benz/engines/646-953",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-220-cdi-211-206-716-6-646-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-206",
+        "items/mercedes-benz/engines/646-961",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-220-cdi-211-206-722-6-646-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-206",
+        "items/mercedes-benz/engines/646-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-220-cdi-211-208-716-6-646-953": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-208",
+        "items/mercedes-benz/engines/646-953",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-220-cdi-211-208-722-640-646-953": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-208",
+        "items/mercedes-benz/engines/646-953",
+        "items/mercedes-benz/transmissions/722-640"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-220-cdi-211-606-722-6-646-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/rolling-chassis",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-606",
+        "items/mercedes-benz/engines/646-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-220-cdi-211-608-722-6-646-953": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/rolling-chassis",
+        "items/mercedes-benz/e-class-211/variant/e-220-cdi-211-608",
+        "items/mercedes-benz/engines/646-953",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-230-211-052-716-6-272-922": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-230-211-052",
+        "items/mercedes-benz/engines/272-922",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-230-211-052-722-9-272-922": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-230-211-052",
+        "items/mercedes-benz/engines/272-922",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-230-211-252-716-6-272-922": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-230-211-252",
+        "items/mercedes-benz/engines/272-922",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-230-211-252-722-9-272-922": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-230-211-252",
+        "items/mercedes-benz/engines/272-922",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-240-211-061-716-6-112-917": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-240-211-061",
+        "items/mercedes-benz/engines/112-917",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-240-211-061-722-6-112-917": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-240-211-061",
+        "items/mercedes-benz/engines/112-917",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-240-211-261-716-6-112-917": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-240-211-261",
+        "items/mercedes-benz/engines/112-917",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-240-211-261-722-6-112-917": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-240-211-261",
+        "items/mercedes-benz/engines/112-917",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-240-4matic-211-080-722-6-112-917": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-240-4matic-211-080",
+        "items/mercedes-benz/engines/112-917",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-240-4matic-211-280-722-6-112-917": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-240-4matic-211-280",
+        "items/mercedes-benz/engines/112-917",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-270-cdi-211-016-716-6-647-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-270-cdi-211-016",
+        "items/mercedes-benz/engines/647-961",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-270-cdi-211-016-722-6-647-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-270-cdi-211-016",
+        "items/mercedes-benz/engines/647-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-270-cdi-211-216-716-6-647-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-270-cdi-211-216",
+        "items/mercedes-benz/engines/647-961",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-270-cdi-211-216-722-640-647-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-270-cdi-211-216",
+        "items/mercedes-benz/engines/647-961",
+        "items/mercedes-benz/transmissions/722-640"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-270-cdi-211-616-722-6-647-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/rolling-chassis",
+        "items/mercedes-benz/e-class-211/variant/e-270-cdi-211-616",
+        "items/mercedes-benz/engines/647-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-211-054-716-6-272-943": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-211-054",
+        "items/mercedes-benz/engines/272-943",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-211-054-722-9-272-943": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-211-054",
+        "items/mercedes-benz/engines/272-943",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-211-254-716-6-272-943": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-211-254",
+        "items/mercedes-benz/engines/272-943",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-211-254-722-9-272-943": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-211-254",
+        "items/mercedes-benz/engines/272-943",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-4matic-211-092-722-6-272-944": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-4matic-211-092",
+        "items/mercedes-benz/engines/272-944",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-4matic-211-292-722-6-272-944": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-4matic-211-292",
+        "items/mercedes-benz/engines/272-944",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-cdi-211-020-716-6-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-020",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-cdi-211-020-722-9-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-020",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-cdi-211-023-722-6-648-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-023",
+        "items/mercedes-benz/engines/648-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-cdi-211-220-716-6-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-220",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/716-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-cdi-211-220-722-9-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-220",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-cdi-211-220-722-902-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-220",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-902"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-cdi-211-223-722-6-648-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-223",
+        "items/mercedes-benz/engines/648-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-cdi-211-620-722-9-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/rolling-chassis",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-211-620",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-280-cdi-4matic-211-084-722-6-642-921": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-4matic-211-084",
+        "items/mercedes-benz/engines/642-921",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-280-cdi-4matic-211-284-722-6-642-921": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-280-cdi-4matic-211-284",
+        "items/mercedes-benz/engines/642-921",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-300-bluetec-211-024-722-9-642-940": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-300-bluetec-211-024",
+        "items/mercedes-benz/engines/642-940",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-211-065-722-6-112-949": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-211-065",
+        "items/mercedes-benz/engines/112-949",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-211-265-722-6-112-949": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-320-211-265",
+        "items/mercedes-benz/engines/112-949",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-320-4matic-211-082-722-6-112-954": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-4matic-211-082",
+        "items/mercedes-benz/engines/112-954",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-4matic-211-282-722-6-112-949": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-320-4matic-211-282",
+        "items/mercedes-benz/engines/112-949",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-320-bluetec-211-022-722-9-642-940": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-bluetec-211-022",
+        "items/mercedes-benz/engines/642-940",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-cdi-211-022-722-9-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-211-022",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-cdi-211-026-722-626-648-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-211-026",
+        "items/mercedes-benz/engines/648-961",
+        "items/mercedes-benz/transmissions/722-626"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-cdi-211-222-722-9-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-211-222",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-320-cdi-211-226-722-6-648-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-211-226",
+        "items/mercedes-benz/engines/648-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-320-cdi-4matic-211-089-722-6-642-921": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-4matic-211-089",
+        "items/mercedes-benz/engines/642-921",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-cdi-4matic-211-289-722-6-642-921": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-4matic-211-289",
+        "items/mercedes-benz/engines/642-921",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-320-cdi-guard-211-022-722-9-642-920": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-cdi-guard-211-022",
+        "items/mercedes-benz/engines/642-920",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-320-guard-211-065-722-6-112-949": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-320-guard-211-065",
+        "items/mercedes-benz/engines/112-949",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-350-211-056-722-9-272-964": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-350-211-056",
+        "items/mercedes-benz/engines/272-964",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-350-211-256-722-9-272-964": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-350-211-256",
+        "items/mercedes-benz/engines/272-964",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-350-4matic-211-087-722-6-272-972": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-350-4matic-211-087",
+        "items/mercedes-benz/engines/272-972",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-350-4matic-211-287-722-6-272-972": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-350-4matic-211-287",
+        "items/mercedes-benz/engines/272-972",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-350-cgi-211-057-722-9-272-985": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-350-cgi-211-057",
+        "items/mercedes-benz/engines/272-985",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-350-cgi-211-257-722-9-272-985": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-350-cgi-211-257",
+        "items/mercedes-benz/engines/272-985",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-350-guard-211-056-722-9-272-964": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-350-guard-211-056",
+        "items/mercedes-benz/engines/272-964",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-400-cdi-211-028-722-6-628-961": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-400-cdi-211-028",
+        "items/mercedes-benz/engines/628-961",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-420-cdi-211-029-722-9-629-910": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-420-cdi-211-029",
+        "items/mercedes-benz/engines/629-910",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-211-070-722-6-113-967": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-211-070",
+        "items/mercedes-benz/engines/113-967",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-211-070-722-9-113-967": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-211-070",
+        "items/mercedes-benz/engines/113-967",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-211-072-722-9-273-960": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-211-072",
+        "items/mercedes-benz/engines/273-960",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-211-270-722-6-113-967": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-500-211-270",
+        "items/mercedes-benz/engines/113-967",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-500-211-270-722-9-113-967": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-500-211-270",
+        "items/mercedes-benz/engines/113-967",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-500-211-272-722-9-273-960": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-500-211-272",
+        "items/mercedes-benz/engines/273-960",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-500-4matic-211-083-722-6-113-969": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-4matic-211-083",
+        "items/mercedes-benz/engines/113-969",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-4matic-211-090-722-6-273-962": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-4matic-211-090",
+        "items/mercedes-benz/engines/273-962",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-4matic-211-283-722-6-113-969": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-500-4matic-211-283",
+        "items/mercedes-benz/engines/113-969",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-500-4matic-211-290-722-6-273-960": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-500-4matic-211-290",
+        "items/mercedes-benz/engines/273-960",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-500-guard-211-070-722-6-113-967": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-guard-211-070",
+        "items/mercedes-benz/engines/113-967",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-guard-211-070-722-9-113-967": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-guard-211-070",
+        "items/mercedes-benz/engines/113-967",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-500-guard-211-072-722-9-273-960": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-500-guard-211-072",
+        "items/mercedes-benz/engines/273-960",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-55-amg-211-076-722-6-113-990": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-55-amg-211-076",
+        "items/mercedes-benz/engines/113-990",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-55-amg-211-276-722-6-113-990": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-55-amg-211-276",
+        "items/mercedes-benz/engines/113-990",
+        "items/mercedes-benz/transmissions/722-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    },
+    "e-63-amg-211-077-722-907-156-982": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/saloon",
+        "items/mercedes-benz/e-class-211/variant/e-63-amg-211-077",
+        "items/mercedes-benz/engines/156-982",
+        "items/mercedes-benz/transmissions/722-907"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ]
+    },
+    "e-63-amg-211-277-722-9-156-982": {
+      "of": [
+        "items/mercedes-benz/e-class-211/body/estate",
+        "items/mercedes-benz/e-class-211/variant/e-63-amg-211-277",
+        "items/mercedes-benz/engines/156-982",
+        "items/mercedes-benz/transmissions/722-9"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "E-Class (211)",
+  "phase": {
+    "facelift": {
+      "from": "2006-06",
+      "name": "Facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_211"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+        }
+      ],
+      "to": "2009"
+    },
+    "pre-facelift": {
+      "from": "2002",
+      "name": "Pre-facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_211"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+        }
+      ],
+      "to": "2006-06"
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/w211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/s211"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "e-200-cdi-211-004": {
+      "code": "211.004",
+      "from": "2002-09",
+      "name": "E 200 CDI",
+      "powerHp": 121,
+      "powerKw": 90,
+      "powerPs": 123,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 270
+    },
+    "e-200-cdi-211-007": {
+      "code": "211.007",
+      "from": "2006-05",
+      "name": "E 200 CDI",
+      "powerHp": 134,
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 340
+    },
+    "e-200-cdi-211-207": {
+      "code": "211.207",
+      "drivetrain": "RWD",
+      "from": "2007-08",
+      "name": "E 200 CDI",
+      "powerHp": 134,
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 340
+    },
+    "e-200-kompressor-211-041": {
+      "code": "211.041",
+      "from": "2006-05",
+      "name": "E 200 Kompressor",
+      "powerHp": 181,
+      "powerKw": 135,
+      "powerPs": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-04",
+      "torqueNm": 250
+    },
+    "e-200-kompressor-211-042": {
+      "code": "211.042",
+      "from": "2002-09",
+      "name": "E 200 Kompressor",
+      "powerHp": 161,
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 240
+    },
+    "e-200-kompressor-211-241": {
+      "code": "211.241",
+      "drivetrain": "RWD",
+      "from": "2006-05",
+      "name": "E 200 Kompressor",
+      "powerHp": 181,
+      "powerKw": 135,
+      "powerPs": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 250
+    },
+    "e-200-kompressor-211-242": {
+      "code": "211.242",
+      "drivetrain": "RWD",
+      "from": "2003-02",
+      "name": "E 200 Kompressor",
+      "powerHp": 161,
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 240
+    },
+    "e-200-ngt-211-042": {
+      "code": "211.042",
+      "from": "2004-02",
+      "name": "E 200 NGT",
+      "powerHp": 161,
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 240
+    },
+    "e-220-cdi-211-006": {
+      "code": "211.006",
+      "from": "2002-01",
+      "name": "E 220 CDI",
+      "powerHp": 148,
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 340
+    },
+    "e-220-cdi-211-008": {
+      "code": "211.008",
+      "from": "2006-05",
+      "name": "E 220 CDI",
+      "powerHp": 168,
+      "powerKw": 125,
+      "powerPs": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 400
+    },
+    "e-220-cdi-211-206": {
+      "code": "211.206",
+      "drivetrain": "RWD",
+      "from": "2003-02",
+      "name": "E 220 CDI",
+      "powerHp": 148,
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2006-06",
+      "torqueNm": 340
+    },
+    "e-220-cdi-211-208": {
+      "code": "211.208",
+      "drivetrain": "RWD",
+      "from": "2006-05",
+      "name": "E 220 CDI",
+      "powerHp": 168,
+      "powerKw": 125,
+      "powerPs": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-06",
+      "torqueNm": 400
+    },
+    "e-220-cdi-211-606": {
+      "code": "211.606",
+      "drivetrain": "RWD",
+      "from": "2003-08",
+      "name": "E 220 CDI",
+      "powerHp": 148,
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2006-06",
+      "torqueNm": 340
+    },
+    "e-220-cdi-211-608": {
+      "code": "211.608",
+      "drivetrain": "RWD",
+      "from": "2006-04",
+      "name": "E 220 CDI",
+      "powerHp": 168,
+      "powerKw": 125,
+      "powerPs": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 400
+    },
+    "e-230-211-052": {
+      "code": "211.052",
+      "from": "2007-01",
+      "name": "E 230",
+      "powerHp": 201,
+      "powerKw": 150,
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-03",
+      "torqueNm": 245
+    },
+    "e-230-211-252": {
+      "code": "211.252",
+      "drivetrain": "RWD",
+      "from": "2007",
+      "name": "E 230",
+      "powerHp": 201,
+      "powerKw": 150,
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 245
+    },
+    "e-240-211-061": {
+      "code": "211.061",
+      "from": "2002-01",
+      "name": "E 240",
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005-06",
+      "torqueNm": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/w211"
+              }
+            ],
+            "value": 240
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+              }
+            ],
+            "value": 245
+          }
+        ]
+      }
+    },
+    "e-240-211-261": {
+      "code": "211.261",
+      "drivetrain": "RWD",
+      "from": "2003-03",
+      "name": "E 240",
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2005-06",
+      "torqueNm": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": 240
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+              }
+            ],
+            "value": 245
+          }
+        ]
+      }
+    },
+    "e-240-4matic-211-080": {
+      "code": "211.080",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2003-09",
+      "name": "E 240 4MATIC",
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005-05",
+      "torqueNm": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/w211"
+              }
+            ],
+            "value": 240
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+              }
+            ],
+            "value": 245
+          }
+        ]
+      }
+    },
+    "e-240-4matic-211-280": {
+      "code": "211.280",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2003-09",
+      "name": "E 240 4MATIC",
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2005-05",
+      "torqueNm": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": 240
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W211)"
+              }
+            ],
+            "value": 245
+          }
+        ]
+      }
+    },
+    "e-270-cdi-211-016": {
+      "code": "211.016",
+      "from": "2002-01",
+      "name": "E 270 CDI",
+      "notes": "The source gives this engine different torque figures: 400 N m, 425 N m.",
+      "powerHp": 174,
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005-06"
+    },
+    "e-270-cdi-211-216": {
+      "code": "211.216",
+      "drivetrain": "RWD",
+      "from": "2003-01",
+      "name": "E 270 CDI",
+      "notes": "The source gives this engine different torque figures: 400 N m, 425 N m.",
+      "powerHp": 174,
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2005-06"
+    },
+    "e-270-cdi-211-616": {
+      "code": "211.616",
+      "drivetrain": "RWD",
+      "from": "2003-07",
+      "name": "E 270 CDI",
+      "notes": "The source gives this engine different torque figures: 400 N m, 425 N m.",
+      "powerHp": 174,
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2005-10"
+    },
+    "e-280-211-054": {
+      "code": "211.054",
+      "from": "2005-06",
+      "name": "E 280",
+      "powerHp": 228,
+      "powerKw": 170,
+      "powerPs": 231,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 300
+    },
+    "e-280-211-254": {
+      "code": "211.254",
+      "drivetrain": "RWD",
+      "from": "2005-06",
+      "name": "E 280",
+      "powerHp": 228,
+      "powerKw": 170,
+      "powerPs": 231,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 300
+    },
+    "e-280-4matic-211-092": {
+      "code": "211.092",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-07",
+      "name": "E 280 4MATIC",
+      "powerHp": 228,
+      "powerKw": 170,
+      "powerPs": 231,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 300
+    },
+    "e-280-4matic-211-292": {
+      "code": "211.292",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-07",
+      "name": "E 280 4MATIC",
+      "powerHp": 228,
+      "powerKw": 170,
+      "powerPs": 231,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 300
+    },
+    "e-280-cdi-211-020": {
+      "code": "211.020",
+      "from": "2005-06",
+      "name": "E 280 CDI",
+      "powerHp": 188,
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 440
+    },
+    "e-280-cdi-211-023": {
+      "code": "211.023",
+      "from": "2004-06",
+      "name": "E 280 CDI",
+      "powerHp": 174,
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005-06",
+      "torqueNm": 425
+    },
+    "e-280-cdi-211-220": {
+      "code": "211.220",
+      "drivetrain": "RWD",
+      "from": "2005-06",
+      "name": "E 280 CDI",
+      "powerHp": 188,
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 440
+    },
+    "e-280-cdi-211-223": {
+      "code": "211.223",
+      "drivetrain": "RWD",
+      "from": "2004-06",
+      "name": "E 280 CDI",
+      "powerHp": 174,
+      "powerKw": 130,
+      "powerPs": 177,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2005-05",
+      "torqueNm": 425
+    },
+    "e-280-cdi-211-620": {
+      "code": "211.620",
+      "drivetrain": "RWD",
+      "from": "2005-08",
+      "name": "E 280 CDI",
+      "powerHp": 188,
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 440
+    },
+    "e-280-cdi-4matic-211-084": {
+      "code": "211.084",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-09",
+      "name": "E 280 CDI 4MATIC",
+      "powerHp": 188,
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-01",
+      "torqueNm": 440
+    },
+    "e-280-cdi-4matic-211-284": {
+      "code": "211.284",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-08",
+      "name": "E 280 CDI 4MATIC",
+      "powerHp": 188,
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 440
+    },
+    "e-300-bluetec-211-024": {
+      "code": "211.024",
+      "from": "2007-09",
+      "name": "E 300 BlueTEC",
+      "notes": "The source lists three outputs for engine 642.940 without saying which this variant has.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2008-12"
+    },
+    "e-320-211-065": {
+      "code": "211.065",
+      "from": "2002-01",
+      "name": "E 320",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005-01",
+      "torqueNm": 315
+    },
+    "e-320-211-265": {
+      "code": "211.265",
+      "drivetrain": "RWD",
+      "from": "2003-02",
+      "name": "E 320",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2004-12",
+      "torqueNm": 315
+    },
+    "e-320-4matic-211-082": {
+      "code": "211.082",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2003-08",
+      "name": "E 320 4MATIC",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2004-12",
+      "torqueNm": 315
+    },
+    "e-320-4matic-211-282": {
+      "code": "211.282",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2003-08",
+      "name": "E 320 4MATIC",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2004-12",
+      "torqueNm": 315
+    },
+    "e-320-bluetec-211-022": {
+      "code": "211.022",
+      "from": "2006-10",
+      "name": "E 320 BlueTEC",
+      "notes": "The source lists three outputs for engine 642.940 without saying which this variant has.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02"
+    },
+    "e-320-cdi-211-022": {
+      "code": "211.022",
+      "from": "2005-06",
+      "name": "E 320 CDI",
+      "notes": "The source gives this engine different torque figures: 510 N m, 540 N m.",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02"
+    },
+    "e-320-cdi-211-026": {
+      "code": "211.026",
+      "from": "2002-09",
+      "name": "E 320 CDI",
+      "powerHp": 201,
+      "powerKw": 150,
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-06",
+      "torqueNm": 500
+    },
+    "e-320-cdi-211-222": {
+      "code": "211.222",
+      "drivetrain": "RWD",
+      "from": "2005-06",
+      "name": "E 320 CDI",
+      "notes": "The source gives this engine different torque figures: 510 N m, 540 N m.",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05"
+    },
+    "e-320-cdi-211-226": {
+      "code": "211.226",
+      "drivetrain": "RWD",
+      "from": "2003-02",
+      "name": "E 320 CDI",
+      "powerHp": 201,
+      "powerKw": 150,
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2005-06",
+      "torqueNm": 500
+    },
+    "e-320-cdi-4matic-211-089": {
+      "code": "211.089",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-09",
+      "name": "E 320 CDI 4MATIC",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-01",
+      "torqueNm": 510
+    },
+    "e-320-cdi-4matic-211-289": {
+      "code": "211.289",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-09",
+      "name": "E 320 CDI 4MATIC",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 510
+    },
+    "e-320-cdi-guard-211-022": {
+      "code": "211.022",
+      "from": "2005",
+      "name": "E 320 CDI Guard",
+      "notes": "The source gives this engine different torque figures: 510 N m, 540 N m.",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009"
+    },
+    "e-320-guard-211-065": {
+      "code": "211.065",
+      "from": "2002",
+      "name": "E 320 Guard",
+      "powerHp": 221,
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005",
+      "torqueNm": 315
+    },
+    "e-350-211-056": {
+      "code": "211.056",
+      "from": "2004-11",
+      "name": "E 350",
+      "powerHp": 268,
+      "powerKw": 200,
+      "powerPs": 272,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-01",
+      "torqueNm": 350
+    },
+    "e-350-211-256": {
+      "code": "211.256",
+      "drivetrain": "RWD",
+      "from": "2004-11",
+      "name": "E 350",
+      "powerHp": 268,
+      "powerKw": 200,
+      "powerPs": 272,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 350
+    },
+    "e-350-4matic-211-087": {
+      "code": "211.087",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-01",
+      "name": "E 350 4MATIC",
+      "powerHp": 268,
+      "powerKw": 200,
+      "powerPs": 272,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 350
+    },
+    "e-350-4matic-211-287": {
+      "code": "211.287",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2005-01",
+      "name": "E 350 4MATIC",
+      "powerHp": 268,
+      "powerKw": 200,
+      "powerPs": 272,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 350
+    },
+    "e-350-cgi-211-057": {
+      "code": "211.057",
+      "from": "2007-12",
+      "name": "E 350 CGI",
+      "powerHp": 288,
+      "powerKw": 215,
+      "powerPs": 292,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2008-12",
+      "torqueNm": 365
+    },
+    "e-350-cgi-211-257": {
+      "code": "211.257",
+      "drivetrain": "RWD",
+      "from": "2007-10",
+      "name": "E 350 CGI",
+      "powerHp": 288,
+      "powerKw": 215,
+      "powerPs": 292,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-04",
+      "torqueNm": 365
+    },
+    "e-350-guard-211-056": {
+      "code": "211.056",
+      "from": "2004",
+      "name": "E 350 Guard",
+      "powerHp": 268,
+      "powerKw": 200,
+      "powerPs": 272,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009",
+      "torqueNm": 350
+    },
+    "e-400-cdi-211-028": {
+      "code": "211.028",
+      "from": "2003-04",
+      "name": "E 400 CDI",
+      "powerHp": 256,
+      "powerKw": 191,
+      "powerPs": 260,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2005-06",
+      "torqueNm": 560
+    },
+    "e-420-cdi-211-029": {
+      "code": "211.029",
+      "from": "2005-06",
+      "name": "E 420 CDI",
+      "powerHp": 310,
+      "powerKw": 231,
+      "powerPs": 314,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-01",
+      "torqueNm": 730
+    },
+    "e-500-211-070": {
+      "code": "211.070",
+      "from": "2002-01",
+      "name": "E 500",
+      "powerHp": 302,
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-07",
+      "torqueNm": 460
+    },
+    "e-500-211-072": {
+      "code": "211.072",
+      "from": "2006-05",
+      "name": "E 500",
+      "powerHp": 383,
+      "powerKw": 285,
+      "powerPs": 388,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-04",
+      "torqueNm": 530
+    },
+    "e-500-211-270": {
+      "code": "211.270",
+      "drivetrain": "RWD",
+      "from": "2003-09",
+      "name": "E 500",
+      "powerHp": 302,
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 460
+    },
+    "e-500-211-272": {
+      "code": "211.272",
+      "drivetrain": "RWD",
+      "from": "2006-05",
+      "name": "E 500",
+      "powerHp": 383,
+      "powerKw": 285,
+      "powerPs": 388,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 530
+    },
+    "e-500-4matic-211-083": {
+      "code": "211.083",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2003-08",
+      "name": "E 500 4MATIC",
+      "powerHp": 302,
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 460
+    },
+    "e-500-4matic-211-090": {
+      "code": "211.090",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2006-06",
+      "name": "E 500 4MATIC",
+      "powerHp": 382,
+      "powerKw": 285,
+      "powerPs": 388,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-02",
+      "torqueNm": 530
+    },
+    "e-500-4matic-211-283": {
+      "code": "211.283",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2003-08",
+      "name": "E 500 4MATIC",
+      "powerHp": 302,
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 460
+    },
+    "e-500-4matic-211-290": {
+      "code": "211.290",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2006-07",
+      "name": "E 500 4MATIC",
+      "powerHp": 383,
+      "powerKw": 285,
+      "powerPs": 388,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-04",
+      "torqueNm": 530
+    },
+    "e-500-guard-211-070": {
+      "code": "211.070",
+      "from": "2002",
+      "name": "E 500 Guard",
+      "powerHp": 302,
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006",
+      "torqueNm": 460
+    },
+    "e-500-guard-211-072": {
+      "code": "211.072",
+      "from": "2006",
+      "name": "E 500 Guard",
+      "powerHp": 383,
+      "powerKw": 285,
+      "powerPs": 388,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009",
+      "torqueNm": 530
+    },
+    "e-55-amg-211-076": {
+      "code": "211.076",
+      "from": "2002-09",
+      "name": "E 55 AMG",
+      "powerHp": 469,
+      "powerKw": 350,
+      "powerPs": 476,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2006-06",
+      "torqueNm": 700
+    },
+    "e-55-amg-211-276": {
+      "code": "211.276",
+      "drivetrain": "RWD",
+      "from": "2003-09",
+      "name": "E 55 AMG",
+      "powerHp": 469,
+      "powerKw": 350,
+      "powerPs": 476,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2006-05",
+      "torqueNm": 700
+    },
+    "e-63-amg-211-077": {
+      "code": "211.077",
+      "from": "2006-06",
+      "name": "E 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/w211"
+        }
+      ],
+      "to": "2009-01",
+      "torqueNm": 630
+    },
+    "e-63-amg-211-277": {
+      "code": "211.277",
+      "drivetrain": "RWD",
+      "from": "2006-06",
+      "name": "E 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://sportlichleicht.com/models/s211"
+        }
+      ],
+      "to": "2009-05",
+      "torqueNm": 630
+    }
+  }
+}
