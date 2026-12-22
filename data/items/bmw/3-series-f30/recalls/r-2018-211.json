@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4025,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The affected vehicles may be equipped with a crankshaft sensor with a software fault. The crankshaft sensor cannot process the signal values from the crankshaft transmitter due to an improper firmware level. The firmware does not compensate sufficiently the temperature gradients and the magnetic field strength of the sensor electronic. If the crankshaft sensor cannot process the signal values from the transmitter the Digital Diesel Electronic (DDE) will notice that and change to the emergency operation mode. The emergency mode will be displayed by the check control message �engine malfunction�. The driver may notice a rough running engine and a reduced driving power (70%). However an engine stalling during driving conditions cannot be excluded"
+  ],
+  "code": "R/2018/211",
+  "date": "2018-08-20",
+  "name": "Software fault with crankshaft sensor",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0013850200    0013860200.",
+  "remedy": "On the affected vehicles the crankshaft sensor will be replaced with a new version",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-05-18",
+      "of": "items/bmw/3-series-f30/built",
+      "to": "2018-06-05"
+    }
+  ]
+}

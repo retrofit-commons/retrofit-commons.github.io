@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Output of the N13 316i",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://what-breaks.com/bmw/3er-f30"
+    }
+  ],
+  "text": "The sources give the 1.6 litre 316i different outputs.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+          }
+        ],
+        "value": "100 kW"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://what-breaks.com/bmw/3er-f30"
+          }
+        ],
+        "value": "90 kW"
+      }
+    ]
+  },
+  "when": [
+    "items/bmw/3-series-f30/variant/316i-100kw"
+  ]
+}

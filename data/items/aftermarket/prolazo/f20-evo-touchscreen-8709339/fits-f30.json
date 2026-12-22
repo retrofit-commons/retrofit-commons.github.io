@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The seller lists F20 and F30 cars with APIX2 NBT Evo from 2017.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/3-series-f30",
+    "part": "items/aftermarket/prolazo/f20-evo-touchscreen-8709339"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.prolazo.com/chassis/f10"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/head-units/nbt-evo-id5-id6"
+  ]
+}

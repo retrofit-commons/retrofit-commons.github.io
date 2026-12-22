@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "code": "645",
+  "kind": "kinds/option",
+  "maker": "organisations/bmw",
+  "name": "Radio Control (US), later Radio Professional",
+  "notes": "One bulletin gives two names for the code, on different head units.",
+  "recordedFor": [
+    "items/bmw/3-series-f30"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10154755-9999.pdf"
+    }
+  ],
+  "type": "item"
+}

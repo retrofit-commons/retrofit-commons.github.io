@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "When LCI production started",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://jcxsupplies.com/blog/pre-lci-vs-lci-which-bmw-do-you-have"
+    }
+  ],
+  "text": "Sources date the change differently; a parts catalogue page, which could not be read, was said to show two LCI 320d ED built in November 2014. Check the build date of a 2014 or 2015 car.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)"
+          }
+        ],
+        "value": "2015, for model year 2016"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://jcxsupplies.com/blog/pre-lci-vs-lci-which-bmw-do-you-have"
+          }
+        ],
+        "value": "Mid-2015, the model year changing over in summer"
+      }
+    ]
+  },
+  "when": [
+    "items/bmw/3-series-f30"
+  ]
+}

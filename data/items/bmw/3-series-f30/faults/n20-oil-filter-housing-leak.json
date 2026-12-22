@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/bmw/engines/n20b20",
+  "category": "fault",
+  "causes": [
+    "Rubber gaskets harden and shrink with heat"
+  ],
+  "evidence": "An independent specialist article (Canada)",
+  "name": "N20 oil leak from the filter housing gasket and valve cover",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://foreignautomotive.ca/blogs/news/bmw-f30-common-problems"
+    }
+  ],
+  "symptoms": [
+    "Oil spots and a slowly dropping oil level",
+    "Oil from the filter housing can reach the eccentric shaft sensor and cause stalling or Valvetronic faults"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/phase/pre-lci",
+    "items/bmw/3-series-f30/variant/320i-135kw",
+    "items/bmw/3-series-f30/variant/328i-180kw"
+  ]
+}

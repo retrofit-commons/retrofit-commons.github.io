@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/contains.schema.json",
+  "evidence": "documented",
+  "notes": "The gateway is a separate control unit inside the module, with its own software and diagnostic address.",
+  "relation": "relations/contains",
+  "roles": {
+    "part": "items/bmw/modules/central-gateway-zgm",
+    "whole": "items/bmw/modules/front-electronic-module-fem"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sohu.com/a/142908745_275353"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-f30"
+  ]
+}

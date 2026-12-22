@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/bmw/engines/n13b16",
+  "category": "fault",
+  "evidence": "One listing-style page, little other coverage",
+  "name": "N13 timing chain and tensioner wear",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://what-breaks.com/bmw/3er-f30"
+    }
+  ],
+  "symptoms": [
+    "Rattle on cold start"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/3-series-f30/phase/pre-lci",
+    "items/bmw/3-series-f30/variant/316i-100kw"
+  ]
+}

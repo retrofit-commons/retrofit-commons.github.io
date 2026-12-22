@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "aspiration": "twin turbocharged",
+  "code": "S55B30T0",
+  "cylinders": 6,
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/bmw",
+  "name": "S55B30T0",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3"
+    }
+  ],
+  "type": "item"
+}

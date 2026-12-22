@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1646,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The in tank fuel pump may contain sub components that have not been correctly nickel plated. This may cause excessive friction leading to the fuel pump being inoperative. The driver may experience a no start condition or in the worst case an engine stall. A warning lamp and error message will display. Steering and brakes will still function"
+  ],
+  "code": "R/2015/109",
+  "date": "2015-06-08",
+  "name": "Engine may stall",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0016970100.",
+  "remedy": "Recall the vehicles that are likely to be affected and replace the in tank fuel pump with a modified version",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2013-09-01",
+      "of": "items/bmw/3-series-f30/built",
+      "to": "2014-04-30"
+    }
+  ]
+}

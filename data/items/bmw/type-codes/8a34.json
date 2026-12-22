@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "8A34",
+  "drivetrain": "RWD",
+  "engineAsStated": "B48B20M0",
+  "identifies": "items/bmw/3-series-f30/configurations/saloon-lci-320i-135kw-b48b20m0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Thailand",
+  "model": "320i",
+  "name": "8A34",
+  "powerKw": 135,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f30-lci.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

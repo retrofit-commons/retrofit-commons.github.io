@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/offers.schema.json",
+  "date": "2026-12-22",
+  "evidence": "vendor-claim",
+  "relation": "relations/offers",
+  "roles": {
+    "goods": "items/aftermarket/integrated-automotive/800-306-nbt-evo-carplay",
+    "seller": "organisations/integrated-automotive"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://integratedautomotive.co.uk/product/2016-2019-bmw-3-series-nbt-evo-id4-id5-id6-all-body-shapes-f30-f31-f34-and-f80-carplay-and-android-auto-retrofit-kit/"
+    }
+  ],
+  "type": "claim"
+}
