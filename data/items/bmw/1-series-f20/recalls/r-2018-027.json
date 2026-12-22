@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The latching element of the Easy Entry Kit on the driver's seat does not lock correctly into the lower swinging arm. As a result the backrest could fold under heavy load such as in a collision or unsecured load in the rear and harsh braking"
+  ],
+  "code": "R/2018/027",
+  "date": "2018-02-05",
+  "name": "Backrest could fold forward under heavy load",
+  "notes": "DVSA names the model as \"1 SERIES\" and states no build window, generation or body code, so whether it covers a particular car is to be checked against the DVSA or the maker. The recall was launched while this car was in production. Manufacturer reference: A180412771.",
+  "remedy": "The vehicle that is likely to be affected will be recalled and a new seat mechanism fitted. R/2018/027 refers",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/1-series-f20"
+  ]
+}

@@ -1,9 +1,17 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
   "date": "2026-12-22",
-  "name": "UK recalls name no generation",
+  "name": "What the UK recall data covers",
   "noteType": "gap",
-  "text": "The DVSA data names the series, not the generation. A recall is listed here when its build window overlaps the production of this car, so check the reference against the car.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "text": "UK recalls here come from the DVSA recalls data as archived on 6 December 2026; recalls launched or changed after that are not included. DVSA names the series, not the generation, so check each reference against the car. A recall with a build window is listed when the window overlaps the production of this car. A recall with no build window is listed only when it was launched while this car was in production, or concerns airbag propellant changing with age; its note says which.",
   "type": "note",
   "when": [
     "items/bmw/1-series-f20"
