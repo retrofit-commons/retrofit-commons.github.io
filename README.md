@@ -35,6 +35,7 @@ pnpm dev
 - `hosts/[host].md` and `hosts/[host].paths.ts` generate one page for each host record.
 - `hosts/<slug>/` holds the guides for one host. `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.
 - `public/files/` holds the documents that may be redistributed.
+- The built site is an installable web app that reads offline. `src/pwa.ts` holds its manifest and icon, and the build draws the icon images.
 - `.github/workflows/ci.yml` checks pull requests. On each push to `main` it releases, then deploys to GitHub Pages, so the site links to the release it was built from.
 
 ## Conventions
