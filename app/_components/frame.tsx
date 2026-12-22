@@ -1,6 +1,6 @@
 "use client"
 
-import { Anchor, AppShell, Box, Burger, Divider, Group, Menu, NavLink, UnstyledButton } from "@mantine/core"
+import { Anchor, AppShell, Box, Burger, Divider, Group, Menu, NavLink, ScrollArea, UnstyledButton } from "@mantine/core"
 import { useDisclosure } from "@mantine/hooks"
 import { ChevronDown } from "lucide-react"
 import type { JSX, ReactNode } from "react"
@@ -52,7 +52,7 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
   const released = release === null ? null : <ReleaseLink release={release} repository={repository} />
 
   return (
-    <AppShell mode="static" padding="md" header={{ height: 56 }} navbar={{ width: 272, breakpoint: "md", collapsed: { mobile: !opened } }}>
+    <AppShell padding="md" header={{ height: 56 }} navbar={{ width: 272, breakpoint: "md", collapsed: { mobile: !opened } }}>
       <AppShell.Header>
         <Group h="100%" px="md" gap="sm" wrap="nowrap">
           <Burger opened={opened} onClick={toggle} hiddenFrom="md" size="sm" aria-label="Menu" aria-expanded={opened} />
@@ -93,14 +93,16 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
         </Group>
       </AppShell.Header>
       <AppShell.Navbar p="xs">
-        <Box component="nav" aria-label="Sections" hiddenFrom="md">
-          {sections.flatMap((section) => section.items ?? [section]).map((each) => drawerEntry(each))}
-          <Box hiddenFrom="xs" px="sm">
-            {released}
+        <AppShell.Section grow component={ScrollArea}>
+          <Box component="nav" aria-label="Sections" hiddenFrom="md">
+            {sections.flatMap((section) => section.items ?? [section]).map((each) => drawerEntry(each))}
+            <Box hiddenFrom="xs" px="sm">
+              {released}
+            </Box>
+            <Divider my="xs" />
           </Box>
-          <Divider my="xs" />
-        </Box>
-        <Sidebar items={navigation} path={path} />
+          <Sidebar items={navigation} path={path} />
+        </AppShell.Section>
       </AppShell.Navbar>
       <AppShell.Main>
         {children}

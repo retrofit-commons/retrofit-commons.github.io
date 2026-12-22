@@ -12,7 +12,7 @@ export function Outline(): ReactNode {
   if (data.length < 2) return null
 
   return (
-    <Box component="nav" aria-label="On this page" visibleFrom="lg" w="13rem" pos="sticky" top="1rem">
+    <Box component="nav" aria-label="On this page" visibleFrom="lg" w="13rem" pos="sticky" top="calc(var(--app-shell-header-height) + 1rem)">
       <Text size="sm" fw={700} mb="xs">
         On this page
       </Text>
