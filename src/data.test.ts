@@ -9,7 +9,7 @@ const document = {
   title: "Example guide",
   kind: "fitting-guide",
   publisher: "Example",
-  vehicles: [{ make: "Example", chassis: "X1" }],
+  hosts: [{ make: "Example", model: "X1" }],
   source: "https://example.com/guide",
 }
 

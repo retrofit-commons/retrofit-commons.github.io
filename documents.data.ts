@@ -5,7 +5,7 @@ export interface Row {
   id: string
   title: string
   publisher: string
-  cars: string
+  hosts: string
   source: string
 }
 
@@ -16,11 +16,11 @@ export default {
   watch: ["./data/documents/*.json"],
   load(): Row[] {
     const { documents } = loadData(fileURLToPath(new URL(".", import.meta.url)))
-    return [...documents].map(([id, { title, publisher, vehicles, source }]) => ({
+    return [...documents].map(([id, { title, publisher, hosts, source }]) => ({
       id,
       title,
       publisher,
-      cars: vehicles.map(({ make, chassis }) => `${make} ${chassis}`).join(", "),
+      hosts: hosts.map(({ make, model }) => `${make} ${model}`).join(", "),
       source,
     }))
   },

@@ -13,16 +13,20 @@ export const partSchema = z.strictObject({
   sources: z.array(z.url()),
 })
 
+export const hostSchema = z.strictObject({
+  kind: text,
+  make: text,
+  model: text,
+  variant: text.optional(),
+  year: z.int().min(1900).max(2100),
+  options: z.array(text),
+})
+
 export const fitmentSchema = z
   .strictObject({
     $schema: z.url().optional(),
     part: slug,
-    vehicle: z.strictObject({
-      make: text,
-      chassis: text,
-      modelYear: z.int().min(1990).max(2100),
-      options: z.array(text),
-    }),
+    host: hostSchema,
     result: z.enum(["works", "partial", "fails"]),
     evidence: z.enum(["fitted", "documented", "vendor-claim"]),
     date: z.iso.date(),
@@ -40,10 +44,11 @@ export const documentSchema = z.strictObject({
   kind: z.enum(["manual", "wiring-diagram", "fitting-guide", "other"]),
   publisher: text,
   reference: text.optional(),
-  vehicles: z.array(z.strictObject({ make: text, chassis: text })).min(1),
+  hosts: z.array(z.strictObject({ make: text, model: text })).min(1),
   source: z.url(),
 })
 
 export type Document = z.infer<typeof documentSchema>
+export type Host = z.infer<typeof hostSchema>
 export type Part = z.infer<typeof partSchema>
 export type Fitment = z.infer<typeof fitmentSchema>

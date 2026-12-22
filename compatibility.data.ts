@@ -3,7 +3,7 @@ import { loadData } from "./src/data.ts"
 
 export interface Row {
   id: string
-  car: string
+  host: string
   part: string
   result: string
   evidence: string
@@ -20,10 +20,11 @@ export default {
     return [...fitments].map(([id, fitment]) => {
       const part = parts.get(fitment.part)
       if (part === undefined) throw new Error(`${id}: unknown part ${fitment.part}`)
-      const { make, chassis, modelYear } = fitment.vehicle
+      const { kind, make, model, variant, year } = fitment.host
+      const name = variant === undefined ? `${make} ${model}` : `${make} ${model} ${variant}`
       return {
         id,
-        car: `${make} ${chassis} (${modelYear})`,
+        host: `${name} (${year}, ${kind})`,
         part: part.name,
         result: fitment.result,
         evidence: fitment.evidence,

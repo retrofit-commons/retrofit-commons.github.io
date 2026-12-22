@@ -6,15 +6,15 @@ By contributing you agree that your work is published under the [licence](./#lic
 
 Say how you know. Every fitment is marked as one of:
 
-- `fitted`: you or someone you name a source for tried it in the car.
+- `fitted`: you or someone you name a source for tried it on the host.
 - `documented`: a manual or written account says so. Give the source.
 - `vendor-claim`: only the seller says so. Give the source.
 
 ## Privacy
 
-This repository is public and its history is permanent. Do not add VINs, registration numbers, names or addresses of other people, MOT, insurance or purchase records, or raw diagnostic scan reports. Check photos for number plates and VIN labels.
+This repository is public and its history is permanent. Do not add VINs or registration numbers, serial numbers that identify one person's equipment, names or addresses of other people, MOT, insurance or purchase records, or raw diagnostic scan reports. Check photos for number plates, VIN labels and serial plates.
 
-CI rejects text shaped like a VIN or a current-format UK registration, and any PDF without a document record. It cannot read PDFs or photos or recognise other plate formats, so check those yourself. Issue text is not scanned at all.
+CI rejects text shaped like a VIN or a current-format UK registration, and any PDF outside `public/files/`. It cannot read PDFs or photos or recognise other plate formats, so check those yourself. Issue text is not scanned at all.
 
 ## Copyright
 
@@ -25,13 +25,13 @@ Manufacturer manuals, wiring diagrams and parts catalogues may be linked, or exc
 - Link to the manufacturer or another lawful publisher, not to an unauthorised copy.
 - Add excerpts as images, and crop out VINs and registrations first.
 
-A diagram you have redrawn yourself from what you traced on the car is welcome without limit. Material taken from others stays their copyright and is not covered by this repository's licences.
+A diagram you have redrawn yourself from what you traced on the host is welcome without limit. Material taken from others stays their copyright and is not covered by this repository's licences.
 
 A whole PDF is accepted only in `public/files/`, and only if its licence or publisher allows redistribution. Say in the pull request where it came from and why it may be shared. A document record in `data/documents/` indexes a document and never holds a copy.
 
 ## Safety and scope
 
-- Warn clearly before any step that touches airbags or other restraint systems, or that writes to the CAN bus or a control unit.
+- Warn clearly before any step that touches airbags or other restraint systems, or that writes to a control unit or bus.
 - Immobiliser bypass, key programming and mileage tools are not accepted.
 
 ## Adding data

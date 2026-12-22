@@ -1,5 +1,5 @@
 name: Report a fitment
-description: You tried or researched a part for a particular car
+description: You tried or researched a part for a particular host
 title: "Fitment: "
 body:
   - type: markdown
@@ -7,9 +7,9 @@ body:
       value: This issue is public. Do not include a VIN, registration number or anyone's personal details, in text or photos.
   - type: input
     attributes:
-      label: Car
-      description: Make, chassis, model year
-      placeholder: Mercedes W211, 2004
+      label: Host
+      description: Kind, make, model and year, such as car, Mercedes E280, 2004, or washing machine, Bosch, 2010
+      placeholder: car, Mercedes E280, 2004
     validations:
       required: true
   - type: textarea

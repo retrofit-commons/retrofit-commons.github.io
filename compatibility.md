@@ -7,11 +7,11 @@ import { data } from "./compatibility.data"
 <p v-if="data.length === 0">No fitments reported yet.</p>
 <table v-else>
   <thead>
-    <tr><th>Car</th><th>Part</th><th>Result</th><th>Evidence</th><th>Date</th></tr>
+    <tr><th>Host</th><th>Part</th><th>Result</th><th>Evidence</th><th>Date</th></tr>
   </thead>
   <tbody>
     <tr v-for="row in data" :key="row.id">
-      <td>{{ row.car }}</td><td>{{ row.part }}</td><td>{{ row.result }}</td><td>{{ row.evidence }}</td><td>{{ row.date }}</td>
+      <td>{{ row.host }}</td><td>{{ row.part }}</td><td>{{ row.result }}</td><td>{{ row.evidence }}</td><td>{{ row.date }}</td>
     </tr>
   </tbody>
 </table>

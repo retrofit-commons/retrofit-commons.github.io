@@ -8,18 +8,18 @@ const repository = "https://github.com/retrofit-commons/retrofit-commons.github.
 
 export default defineConfig({
   title: "Retrofit Commons",
-  description: "Shared hardware, electronics and modification knowledge for CAN and MOST era cars",
+  description: "Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment",
   lang: "en-GB",
   srcExclude: ["AGENTS.md", "CLAUDE.md"],
   rewrites: {
     "README.md": "index.md",
     ":section/README.md": ":section/index.md",
-    "vehicles/:make/README.md": "vehicles/:make/index.md",
-    "vehicles/:make/:chassis/README.md": "vehicles/:make/:chassis/index.md",
+    "hosts/:make/README.md": "hosts/:make/index.md",
+    "hosts/:make/:model/README.md": "hosts/:make/:model/index.md",
   },
   themeConfig: {
     nav: [
-      { text: "Vehicles", link: "/vehicles/" },
+      { text: "Hosts", link: "/hosts/" },
       { text: "Systems", link: "/systems/" },
       { text: "Compatibility", link: "/compatibility" },
       { text: "Documents", link: "/documents" },

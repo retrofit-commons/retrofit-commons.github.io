@@ -1,14 +1,14 @@
 # Retrofit Commons
 
-Shared hardware, electronics and modification knowledge for owners of cars from the CAN and MOST era, starting with Mercedes and BMW.
+Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment, starting with Mercedes and BMW cars.
 
 ## Layout
 
-- [`vehicles/`](vehicles/): guides for one make and chassis.
-- [`systems/`](systems/): knowledge that applies across cars: MOST fibre, CAN, K-line, audio, diagnostics.
+- [`hosts/`](hosts/): guides for one make and model of host, such as a car, motorcycle, boat or appliance.
+- [`systems/`](systems/): knowledge that applies across hosts: MOST fibre, CAN, K-line, audio, power supplies and diagnostics.
 - [`hardware/`](hardware/): open hardware projects.
 - [`software/`](software/): code for those projects.
-- `data/parts/` and `data/fitments/`: one JSON file per part, and one per "I tried X in car Y".
+- `data/parts/` and `data/fitments/`: one JSON file per part, and one per "I tried X on host Y".
 - `data/documents/`: an index of manuals, wiring diagrams and guides. `public/files/` holds the copies that may be redistributed.
 - `src/`: the schemas and checks that CI runs.
 
