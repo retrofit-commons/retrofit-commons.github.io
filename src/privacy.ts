@@ -21,7 +21,7 @@ export function privacyProblems(path: string, content: string): string[] {
     const problems: string[] = []
     if (vin.test(line)) problems.push(`${where}: looks like a VIN`)
     if (ukRegistration.test(line)) problems.push(`${where}: looks like a UK registration`)
-    if (emoji.test(line)) problems.push(`${where}: has an emoji; use an icon from @lucide/vue`)
+    if (emoji.test(line)) problems.push(`${where}: has an emoji; use an icon from lucide-react`)
 
     return problems
   })

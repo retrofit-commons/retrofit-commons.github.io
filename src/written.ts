@@ -24,7 +24,7 @@ export function pagesIn(root: string, directory: string): Link[] {
       if (entry.isDirectory()) {
         const readme = join(path, entry.name, "README.md")
 
-        return existsSync(readme) ? [{ text: heading(readme), link: `/${directory}/${entry.name}/` }] : []
+        return existsSync(readme) ? [{ text: heading(readme), link: `/${directory}/${entry.name}` }] : []
       }
 
       return entry.name.endsWith(".md") ? [{ text: heading(join(path, entry.name)), link: `/${directory}/${entry.name.slice(0, -".md".length)}` }] : []

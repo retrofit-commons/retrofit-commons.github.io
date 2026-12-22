@@ -1,49 +1,46 @@
 export const siteUrl = "https://retrofit-commons.github.io"
 export const siteName = "Retrofit Commons"
+export const siteDescription = "Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment"
 
 const cardSize = { width: 1200, height: 630 }
 
 export interface SocialPage {
-  /** Path of the page's Markdown file within the site, after rewrites, such as "hosts/index.md". */
-  relativePath: string
+  /** The address of the page within the site, such as "/" or "/systems/can-bus". */
+  path: string
   title: string
   description: string
 }
 
-export type MetaTag = ["meta", Record<string, string>]
-
-/** The address a page is linked at: an index page at its folder, any other page without an extension. */
-export function pageUrl(relativePath: string): string {
-  const path = relativePath.replace(/(^|\/)index\.md$/, "$1").replace(/\.md$/, "")
-
-  return `${siteUrl}/${path}`
+export function pageUrl(path: string): string {
+  return `${siteUrl}${path}`
 }
 
 /** Where the build writes a page's preview image, relative to the site root. */
-export function cardPath(relativePath: string): string {
-  return `og/${relativePath.replace(/\.md$/, ".png")}`
+export function cardPath(path: string): string {
+  return `og${path === "/" ? "/index" : path}.png`
 }
 
-/** Open Graph and Twitter card tags, which link previews read. */
-export function socialTags({ relativePath, title, description }: SocialPage): MetaTag[] {
-  const openGraph = {
-    "og:type": "website",
-    "og:site_name": siteName,
-    "og:locale": "en_GB",
-    "og:title": title,
-    "og:description": description,
-    "og:url": pageUrl(relativePath),
-    "og:image": `${siteUrl}/${cardPath(relativePath)}`,
-    "og:image:type": "image/png",
-    "og:image:width": String(cardSize.width),
-    "og:image:height": String(cardSize.height),
-    "og:image:alt": `${title}: ${description}`,
-  }
+/** Open Graph and Twitter card values, which link previews read, in the shape of Next's metadata. */
+export interface SocialMetadata {
+  openGraph: { type: "website"; siteName: string; locale: string; title: string; description: string; url: string; images: CardImage[] }
+  twitter: { card: "summary_large_image"; title: string; description: string; images: CardImage[] }
+}
 
-  return [
-    ...Object.entries(openGraph).map(([property, content]): MetaTag => ["meta", { property, content }]),
-    ["meta", { name: "twitter:card", content: "summary_large_image" }],
-  ]
+interface CardImage {
+  url: string
+  type: string
+  width: number
+  height: number
+  alt: string
+}
+
+export function socialMetadata({ path, title, description }: SocialPage): SocialMetadata {
+  const image = { url: `${siteUrl}/${cardPath(path)}`, type: "image/png", ...cardSize, alt: `${title}: ${description}` }
+
+  return {
+    openGraph: { type: "website", siteName, locale: "en_GB", title, description, url: pageUrl(path), images: [image] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
+  }
 }
 
 /** Breaks text into at most `lines` lines of about `width` characters, ending the last with an ellipsis when text is left over. */
