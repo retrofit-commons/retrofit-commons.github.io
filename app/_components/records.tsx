@@ -1,7 +1,7 @@
 import type { ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
 import type { Node } from "../../src/model.ts"
-import { Address, Checks, Context, Notes, Related, Sources, Statements, Warning } from "./blocks.tsx"
+import { Address, Checks, Context, Notes, Related, RuledOut, Sources, Statements, Warning } from "./blocks.tsx"
 
 type Props = Readonly<{ page: Page }>
 
@@ -13,6 +13,7 @@ function ItemRecord({ page }: Props): ReactNode {
       <Context page={page} />
       <Notes page={page} />
       <Statements page={page} />
+      <RuledOut page={page} />
       <Related page={page} />
       <Sources page={page} />
     </>
