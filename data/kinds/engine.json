@@ -1,0 +1,46 @@
+{
+  "fields": {
+    "aspiration": {
+      "type": "text"
+    },
+    "cylinders": {
+      "type": "integer"
+    },
+    "displacementCc": {
+      "type": "integer"
+    },
+    "family": {
+      "type": "text"
+    },
+    "from": {
+      "type": "period"
+    },
+    "fuel": {
+      "type": "text"
+    },
+    "powerHp": {
+      "type": "number"
+    },
+    "powerKw": {
+      "type": "number"
+    },
+    "powerPs": {
+      "type": "number"
+    },
+    "powerRpm": {
+      "type": "text"
+    },
+    "to": {
+      "type": "period"
+    },
+    "torqueNm": {
+      "type": "number"
+    },
+    "torqueRpm": {
+      "type": "text"
+    }
+  },
+  "name": "Engine",
+  "sourced": true,
+  "type": "kind"
+}

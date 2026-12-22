@@ -21,3 +21,9 @@ void test("accepts model names and part numbers", () => {
   const content = "E320 CDI, E55 AMG, SL55 AMG, W211, A2118200000, 65 12 9 123 456"
   assert.deepEqual(privacyProblems("a.md", content), [])
 })
+
+void test("flags an emoji, including a symbol that renders as one", () => {
+  // Written as escapes so that this file passes its own check.
+  for (const symbol of ["\u2195", "\u{1F600}"]) assert.equal(privacyProblems("a.md", `sort ${symbol}`).length, 1)
+  assert.deepEqual(privacyProblems("a.md", "Mercedes \u00AE \u2191"), [])
+})

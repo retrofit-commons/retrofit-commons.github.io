@@ -7,5 +7,7 @@ minimumReleaseAgeExclude:
   - '@exadev/*'
   - eslint-plugin-json-canonical
   - semantic-release-user-facing
+  - trilean
+  - trilean-regex
 allowBuilds:
   esbuild: false

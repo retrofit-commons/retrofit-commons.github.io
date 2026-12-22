@@ -1,0 +1,39 @@
+{
+  "acyclic": true,
+  "evidence": {
+    "allowed": [
+      "fitted",
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "tested": [
+      "fitted"
+    ]
+  },
+  "inverse": "contained in",
+  "label": "contains",
+  "object": "part",
+  "roles": {
+    "part": {
+      "into": [
+        "item"
+      ]
+    },
+    "whole": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "whole",
+  "type": "relation"
+}

@@ -1,0 +1,13 @@
+{
+  "fields": {
+    "speeds": {
+      "type": "integer"
+    },
+    "transmissionType": {
+      "type": "text"
+    }
+  },
+  "name": "Transmission",
+  "sourced": true,
+  "type": "kind"
+}

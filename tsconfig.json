@@ -2,6 +2,7 @@
   "compilerOptions": {
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true,
+    "lib": ["es2024", "dom", "dom.iterable"],
     "module": "nodenext",
     "noEmit": true,
     "noUncheckedIndexedAccess": true,
@@ -9,7 +10,8 @@
     "strict": true,
     "target": "es2023",
     "types": [
-      "node"
+      "node",
+      "vitepress/client"
     ],
     "verbatimModuleSyntax": true
   },
@@ -21,6 +23,6 @@
   "include": [
     "**/*.ts",
     ".vitepress/**/*.ts",
-    "hosts/*.paths.ts"
+    "*.paths.ts"
   ]
 }

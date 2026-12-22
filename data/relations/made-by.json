@@ -1,0 +1,76 @@
+{
+  "distinct": [
+    {
+      "apart": [
+        "relations/recorded-on"
+      ],
+      "fields": [
+        "name",
+        "aliases"
+      ],
+      "of": [
+        "item"
+      ],
+      "per": "kind"
+    },
+    {
+      "apart": [
+        "relations/recorded-on",
+        "relations/applies-to",
+        "relations/affects"
+      ],
+      "fields": [
+        "code"
+      ],
+      "per": "kind"
+    },
+    {
+      "fields": [
+        "partNumbers"
+      ]
+    }
+  ],
+  "field": "maker",
+  "groups": true,
+  "inverse": "makes",
+  "label": "made by",
+  "object": "maker",
+  "roles": {
+    "maker": {
+      "into": [
+        "organisation"
+      ]
+    },
+    "thing": {
+      "into": [
+        "item",
+        "issue"
+      ],
+      "per": {
+        "max": 1,
+        "min": 1,
+        "of": [
+          "kinds/cable",
+          "kinds/car",
+          "kinds/connector",
+          "kinds/control-board",
+          "kinds/display",
+          "kinds/engine",
+          "kinds/fascia",
+          "kinds/glass",
+          "kinds/head-unit",
+          "kinds/interface",
+          "kinds/lighting",
+          "kinds/module",
+          "kinds/option",
+          "kinds/telephone",
+          "kinds/transmission",
+          "kinds/trim",
+          "kinds/type-code"
+        ]
+      }
+    }
+  },
+  "subject": "thing",
+  "type": "relation"
+}

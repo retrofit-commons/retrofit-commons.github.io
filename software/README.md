@@ -1,3 +1,5 @@
 # Software
 
-One folder per software project, licensed under MIT. No projects yet.
+One folder per software project, with a README. Code is licensed under MIT.
+
+<PageList section="software" />

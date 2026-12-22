@@ -1,0 +1,55 @@
+{
+  "evidence": {
+    "allowed": [
+      "fitted",
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "tested": [
+      "fitted"
+    ]
+  },
+  "inherited": true,
+  "inverse": "came with",
+  "label": "is factory fitted to",
+  "object": "host",
+  "roles": {
+    "equipment": {
+      "into": [
+        "kinds/bus",
+        "kinds/cable",
+        "kinds/connector",
+        "kinds/control-board",
+        "kinds/display",
+        "kinds/engine",
+        "kinds/fascia",
+        "kinds/feature",
+        "kinds/glass",
+        "kinds/head-unit",
+        "kinds/interface",
+        "kinds/lighting",
+        "kinds/module",
+        "kinds/telephone",
+        "kinds/transmission",
+        "kinds/trim"
+      ]
+    },
+    "host": {
+      "into": [
+        "kinds/car"
+      ]
+    }
+  },
+  "scope": "host",
+  "subject": "equipment",
+  "type": "relation"
+}

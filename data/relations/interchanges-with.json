@@ -1,0 +1,20 @@
+{
+  "inverse": "interchanges with",
+  "label": "interchanges with",
+  "object": "second",
+  "roles": {
+    "first": {
+      "into": [
+        "item"
+      ]
+    },
+    "second": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "first",
+  "symmetric": true,
+  "type": "relation"
+}

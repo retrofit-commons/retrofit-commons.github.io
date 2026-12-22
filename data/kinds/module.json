@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "abbreviation": {
+      "type": "text"
+    },
+    "address": {
+      "type": "text"
+    },
+    "location": {
+      "type": "text"
+    },
+    "partNumbers": {
+      "list": true,
+      "type": "text"
+    }
+  },
+  "name": "Module",
+  "sourced": true,
+  "type": "kind"
+}

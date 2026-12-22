@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "allowed": [
+      "fitted",
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "tested": [
+      "fitted"
+    ]
+  },
+  "inverse": "connects",
+  "label": "is connected to",
+  "object": "bus",
+  "roles": {
+    "bus": {
+      "into": [
+        "kinds/bus"
+      ]
+    },
+    "device": {
+      "into": [
+        "kinds/module",
+        "kinds/head-unit",
+        "kinds/interface",
+        "kinds/display",
+        "kinds/telephone",
+        "kinds/control-board"
+      ]
+    }
+  },
+  "subject": "device",
+  "type": "relation"
+}

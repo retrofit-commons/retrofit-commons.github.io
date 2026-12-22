@@ -1,0 +1,81 @@
+{
+  "dimensions": {
+    "body": {
+      "fields": {
+        "code": {
+          "type": "text"
+        }
+      },
+      "name": "Body"
+    },
+    "phase": {
+      "fields": {
+        "from": {
+          "required": true,
+          "type": "period"
+        },
+        "to": {
+          "type": "period"
+        }
+      },
+      "name": "Phase"
+    },
+    "variant": {
+      "fields": {
+        "code": {
+          "type": "text"
+        },
+        "drivetrain": {
+          "type": "text"
+        },
+        "from": {
+          "required": true,
+          "type": "period"
+        },
+        "powerHp": {
+          "type": "number"
+        },
+        "powerKw": {
+          "type": "number"
+        },
+        "powerPs": {
+          "type": "number"
+        },
+        "powerRpm": {
+          "type": "text"
+        },
+        "to": {
+          "type": "period"
+        },
+        "torqueNm": {
+          "type": "number"
+        },
+        "torqueRpm": {
+          "type": "text"
+        }
+      },
+      "name": "Variant"
+    }
+  },
+  "host": true,
+  "measures": {
+    "built": {
+      "name": "Build date",
+      "type": "date"
+    },
+    "chassis-number": {
+      "name": "Chassis number, as published",
+      "type": "serial"
+    },
+    "engine-number": {
+      "name": "Engine number, as published",
+      "type": "serial"
+    },
+    "model-year": {
+      "name": "Model year",
+      "type": "number"
+    }
+  },
+  "name": "Car",
+  "type": "kind"
+}

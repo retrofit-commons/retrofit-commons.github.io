@@ -1,0 +1,65 @@
+{
+  "attributes": {
+    "result": {
+      "choices": [
+        "works",
+        "partial",
+        "fails"
+      ],
+      "required": true,
+      "type": "choice"
+    }
+  },
+  "evidence": {
+    "allowed": [
+      "fitted",
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "tested": [
+      "fitted"
+    ]
+  },
+  "inherited": true,
+  "inverse": "fitted with",
+  "label": "fits",
+  "object": "host",
+  "roles": {
+    "host": {
+      "into": [
+        "kinds/car"
+      ]
+    },
+    "part": {
+      "into": [
+        "kinds/cable",
+        "kinds/connector",
+        "kinds/control-board",
+        "kinds/display",
+        "kinds/engine",
+        "kinds/fascia",
+        "kinds/glass",
+        "kinds/head-unit",
+        "kinds/interface",
+        "kinds/lighting",
+        "kinds/module",
+        "kinds/service",
+        "kinds/telephone",
+        "kinds/transmission",
+        "kinds/trim"
+      ]
+    }
+  },
+  "scope": "host",
+  "subject": "part",
+  "type": "relation"
+}

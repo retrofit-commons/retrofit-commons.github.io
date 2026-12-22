@@ -4,13 +4,13 @@ By contributing you agree that your work is published under the [licence](./#lic
 
 ## Evidence
 
-Say how you know. Every fitment is marked as one of:
+Say how you know. Every claim that something fits is marked as one of:
 
 - `fitted`: you or someone you name a source for tried it on the host.
 - `documented`: a manual or written account says so. Give the source.
 - `vendor-claim`: only the seller says so. Give the source.
 
-A part record needs its own source, or a `fitted` fitment that uses it, so a home-made part with nothing to link to is added together with its fitment.
+An item of a kind marked `sourced`, such as a part, needs its own source or a claim that records a unit it was tried on, so a home-made part with nothing to link to is added together with its `fitted` claim.
 
 ## Privacy
 
@@ -29,7 +29,7 @@ Manufacturer manuals, wiring diagrams and parts catalogues may be linked, or exc
 
 A diagram you have redrawn yourself from what you traced on the host is welcome without limit. Material taken from others stays their copyright and is not covered by this repository's licences.
 
-A whole PDF is accepted only in `public/files/`, and only if its licence or publisher allows redistribution. Say in the pull request where it came from and why it may be shared. A document record in `data/documents/` indexes a document and never holds a copy.
+A whole PDF is accepted only in `public/files/`, and only if its licence or publisher allows redistribution. Say in the pull request where it came from and why it may be shared. A resource record indexes a document and never holds a copy.
 
 ## Safety and scope
 
@@ -38,31 +38,280 @@ A whole PDF is accepted only in `public/files/`, and only if its licence or publ
 
 ## Adding data
 
-Each record is one JSON file named `<slug>.json`, where a slug is lower-case words joined by hyphens. Nothing else goes under `data/`.
+Everything under `data/` is one tree. A folder, a file and a key inside a file mean the same thing, so split records between files as you like: `data/items/acme/skiff.json`, `data/items/acme/skiff/index.json` and a key `skiff` in `data/items/acme.json` all say the same. Only objects may be split, and saying one value twice fails. Names of files, folders and keys that form a path are lower-case words joined by hyphens. Records may sit in the folder of the thing they are about.
 
-| Folder | Holds | Refers to |
+A record's path is its id and its address, and another record names it by writing the whole path, such as `items/acme/roadster`. There are no other marks: a path in a field that a relationship declares is a link.
+
+| `type` | Is | Holds |
 | --- | --- | --- |
-| `data/hosts/` | one make and model: `kind`, `make`, `model`, `aliases` | |
-| `data/parts/` | one part | |
-| `data/fitments/` | one "I tried this part on this host" report, with the year, variant and options of that unit | a part and a host, by slug |
-| `data/documents/` | one manual, wiring diagram or guide | hosts, by slug |
+| `item` | a thing: a host, an engine, a factory option, a part | `kind`, `name`, `sources`, and whatever its kind declares |
+| `claim` | a statement relating things | `relation`, `roles`, and usually `sources` and `when` |
+| `issue` | a fault, recall or other problem | `name`, `code`, `category`, `symptoms`, `remedy`, `checks`, `warning`, `when` |
+| `resource` | a manual, diagram or guide | `name`, `resourceType`, `url`, `when` |
+| `organisation` | a maker, publisher or supplier | `name`, `url`, `activity`, `location` |
+| `note` | something research did not settle | `name`, `noteType`, `text`, `when` |
 
-Add the host record before anything that refers to it. Start each record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<host|part|fitment|document>.schema.json`, naming the record's own type. Sources are `http` or `https` addresses.
+A report that a part fits is a claim of `relations/fits`:
 
-Record each thing once. CI rejects the following, ignoring case, spaces and hyphens in names:
+```json
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "type": "claim",
+  "relation": "relations/fits",
+  "roles": { "part": "items/acme/adapter", "host": "items/acme/roadster" },
+  "when": ["items/acme/roadster/body/coupe"],
+  "result": "works",
+  "evidence": "documented",
+  "date": "2030-01-15",
+  "sources": ["https://example.com/catalogue"]
+}
+```
 
-- two hosts that share a model or alias under one make;
-- two parts from one manufacturer with the same name or part number;
-- two fitments that are the same in every field;
-- two documents with the same title and source, or the same publisher and reference;
-- an entry repeated within a list.
+A host lists its dimensions (such as bodies, phases and variants) and `configurations`, each naming in `of` what occurs together, engines included. Set `configurationsPartial` when the list is not every configuration made. Then state things about the most general thing they are true of: a fault of an engine is a fault of the engine, and shows on every configuration that includes it.
 
- The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).
+Start each file that holds one record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<type>.schema.json`, or `kinds/<kind>` for an item and `relations/<relation>` for a claim. Sources are `http` or `https` addresses, alone or with their detail.
+
+### Kinds and relationships
+
+A new kind of item is a file in `data/kinds/` naming its fields, dimensions, measures of one unit and whether it is a `host` or needs to be `sourced`. A new relationship is a file in `data/relations/` naming its roles and what each allows, and whichever of these it needs: `field` (stated by a field instead of a claim), `count` and `per` (how many; `per.of` limits a least number to some kinds), `unique`, `distinct`, `symmetric`, `transitive`, `acyclic`, `inherited`, `conditional`, `attributes`, `evidence`, `scope` and `requires`, a [trilean](https://github.com/ExaDev/trilean) predicate over other relationships. CI enforces each of them, and no code changes.
+
+CI also rejects, ignoring case, spaces and hyphens in names: two things of one kind from one maker with the same name, alias or code, unless they are recorded on or apply to wholly different things; two parts from one maker with the same part number; two organisations with the same name or address; two resources with the same title and address, or one publisher's reference; two values of one dimension that say the same; two configurations that say the same; a claim made twice; and a repeated entry in a list.
+
+## Authoring guide for loading research
+
+Every file below is one record, and each block here is loaded by a test. Replace the invented maker `acme` and car `roadster`. Keep every fact the research holds: put it in a field, a claim, a note or, when sources disagree, in a disputed value. Never write a VIN of a vehicle someone owns; publish a maker's range as its last characters only.
+
+### A source
+
+`sources` is a list on any record, dimension value and configuration. An entry is an address, or an object with `url` and any of `title`, `retrieved` (a date) and `archive` (the snapshot address).
+
+`data/organisations/acme.json`
+
+```json
+{ "type": "organisation", "name": "Acme", "sources": [{ "url": "https://example.com/acme", "title": "About Acme", "retrieved": "2030-01-15", "archive": "https://web.archive.org/web/2030/https://example.com/acme" }] }
+```
+
+### Sources that disagree
+
+Any field a kind or relationship declares, and an issue's `symptoms`, `causes`, `remedy`, `consequence`, `severity`, `evidence`, `affected` and `date`, takes `{ "disputed": [{ "value": ..., "sources": [...] }, ...] }` with two or more values instead of one. Do not pick. For a disagreement about something no field holds (including which of two relationships is true), write a `conflict` note.
+
+### An engine and a gearbox
+
+`data/items/acme/p18.json`
+
+```json
+{
+  "type": "item",
+  "kind": "kinds/engine",
+  "maker": "organisations/acme",
+  "code": "P18",
+  "name": "P18 petrol",
+  "cylinders": 4,
+  "displacementCc": 1800,
+  "powerKw": { "disputed": [{ "value": 90, "sources": ["https://example.com/one"] }, { "value": 92, "sources": ["https://example.com/two"] }] },
+  "sources": ["https://example.com/engines"]
+}
+```
+
+`data/items/acme/g6.json`
+
+```json
+{ "type": "item", "kind": "kinds/transmission", "maker": "organisations/acme", "code": "G6", "name": "G6 manual", "speeds": 6, "sources": ["https://example.com/gearboxes"] }
+```
+
+### A variant
+
+A car's bodies, phases and variants are dimension values inside the car, and each `configurations` entry names in `of` what occurs together, engine and gearbox included. Set `configurationsPartial` when the list is not complete. `from` and `to` are a year, `YYYY-MM` or `YYYY-MM-DD`. Two variants may share a name when another field tells them apart.
+
+`data/items/acme/roadster.json`
+
+```json
+{
+  "type": "item",
+  "kind": "kinds/car",
+  "maker": "organisations/acme",
+  "name": "Roadster",
+  "configurationsPartial": true,
+  "sources": ["https://example.com/roadster"],
+  "body": { "coupe": { "name": "Coupe", "code": "R1" } },
+  "phase": { "first": { "name": "First", "from": "2010-03", "to": "2013-07" } },
+  "variant": { "r20": { "name": "R 20", "from": "2010", "code": "R120", "powerKw": 90, "sources": ["https://example.com/variants"] } },
+  "configurations": {
+    "r20-manual": { "of": ["items/acme/roadster/body/coupe", "items/acme/roadster/variant/r20", "items/acme/p18", "items/acme/g6"], "sources": ["https://example.com/variants"] }
+  }
+}
+```
+
+A type code is its own item, and `identifies` names what it stands for.
+
+`data/items/acme/type-codes/rc11.json`
+
+```json
+{ "type": "item", "kind": "kinds/type-code", "maker": "organisations/acme", "code": "RC11", "name": "RC11", "steering": "right", "identifies": "items/acme/roadster/configurations/r20-manual", "sources": ["https://example.com/type-codes"] }
+```
+
+### Options, modules and buses
+
+An option names the cars it has been recorded on. A `when` that requires an option is rejected for a car it is not recorded on. The same code on another car is a separate item. Modules (control units) and buses are items; `connected-to`, `contains`, `requires` and `factory-fitted` are claims with evidence.
+
+`data/items/acme/options/500.json`
+
+```json
+{ "type": "item", "kind": "kinds/option", "maker": "organisations/acme", "code": "500", "name": "Tow bar preparation", "recordedFor": "items/acme/roadster", "sources": ["https://example.com/options"] }
+```
+
+`data/items/acme/wiper-module.json`
+
+```json
+{ "type": "item", "kind": "kinds/module", "maker": "organisations/acme", "name": "Wiper controller", "partNumbers": ["AC-100"], "sources": ["https://example.com/wiper-module"] }
+```
+
+`data/items/acme/body-bus.json`
+
+```json
+{ "type": "item", "kind": "kinds/bus", "name": "Body bus", "sources": ["https://example.com/buses"] }
+```
+
+`data/items/acme/wiper-module/on-body-bus.json`
+
+```json
+{ "type": "claim", "relation": "relations/connected-to", "roles": { "device": "items/acme/wiper-module", "bus": "items/acme/body-bus" }, "evidence": "documented", "sources": ["https://example.com/buses"] }
+```
+
+`data/items/acme/wiper-module/factory.json`
+
+```json
+{ "type": "claim", "relation": "relations/factory-fitted", "roles": { "equipment": "items/acme/wiper-module", "host": "items/acme/roadster" }, "when": ["items/acme/options/500"], "evidence": "documented", "sources": ["https://example.com/options"] }
+```
+
+### A part claim
+
+The part is one item; each statement that it fits (`works`, `partial` or `fails`) is one claim. `evidence` is `fitted` (then `tested` records the unit), `documented`, `vendor-claim`, `owner-report` or `forum-claim`.
+
+`data/items/acme/adapter.json`
+
+```json
+{ "type": "item", "kind": "kinds/interface", "maker": "organisations/acme", "name": "Tow bar wiring interface", "partNumbers": ["AC-200"], "sources": ["https://example.com/interface"] }
+```
+
+`data/items/acme/adapter/fits-roadster.json`
+
+```json
+{ "type": "claim", "relation": "relations/fits", "roles": { "part": "items/acme/adapter", "host": "items/acme/roadster" }, "when": ["items/acme/roadster/body/coupe"], "result": "works", "evidence": "vendor-claim", "sources": ["https://example.com/interface"] }
+```
+
+### Who sells it, and for how much
+
+An offer is a claim: the seller is an organisation, `date` is when the price was seen, and `price`, `currency` and `availability` are optional.
+
+`data/organisations/parts-shop.json`
+
+```json
+{ "type": "organisation", "name": "Parts Shop", "activity": "retailer", "location": "GB" }
+```
+
+`data/items/acme/adapter/sold-by-parts-shop.json`
+
+```json
+{ "type": "claim", "relation": "relations/offers", "roles": { "seller": "organisations/parts-shop", "goods": "items/acme/adapter" }, "price": 25, "currency": "GBP", "availability": "In stock", "date": "2030-01-15", "evidence": "vendor-claim", "sources": ["https://example.com/shop"] }
+```
+
+### A fault
+
+`when` says what it applies to, and `affects` the part concerned.
+
+`data/items/acme/roadster/faults/wipers-stop.json`
+
+```json
+{
+  "type": "issue",
+  "category": "fault",
+  "name": "Wipers stop part way",
+  "symptoms": ["The wipers stop in the middle of the screen"],
+  "causes": ["A corroded plug"],
+  "remedy": "Clean the plug",
+  "severity": "Low",
+  "evidence": "owner-report",
+  "affects": "items/acme/wiper-module",
+  "when": ["items/acme/roadster"],
+  "sources": ["https://example.com/forum"]
+}
+```
+
+### A recall
+
+The reference is the `code`, and `authority` is an organisation. A window of build dates or serials is a range of one of the car's measures (`built`, `chassis-number`, `engine-number`, `model-year`): `of`, with `from`, `to` or both, inclusive. A serial is up to ten capitals and digits, and both ends have one length. What is not known about a unit leaves the answer "depends".
+
+`data/organisations/road-agency.json`
+
+```json
+{ "type": "organisation", "name": "Road Agency", "activity": "publisher" }
+```
+
+`data/items/acme/roadster/recalls/ex-2012-001.json`
+
+```json
+{
+  "type": "issue",
+  "category": "recall",
+  "code": "EX/2012/001",
+  "name": "Seat bracket may crack",
+  "authority": "organisations/road-agency",
+  "consequence": "Injury",
+  "remedy": "Replace the bracket",
+  "affected": 500,
+  "date": "2012-04",
+  "when": [
+    { "of": "items/acme/roadster/built", "from": "2010-03-01", "to": "2011-08-31" },
+    { "of": "items/acme/roadster/chassis-number", "from": "A100000", "to": "A101999" }
+  ],
+  "sources": ["https://example.com/recall"]
+}
+```
+
+Ranges of one measure are alternatives, and ranges of different measures must all hold. Name only the ranges the authority states.
+
+### Notes: what research did not settle
+
+`noteType` is `gap`, `unread-source`, `owner-report`, `empty-search` or `conflict`. `when` puts the note on the pages it is about. Leave out anything that identifies an owner.
+
+`data/items/acme/roadster/notes/wiper-years.json`
+
+```json
+{
+  "type": "note",
+  "noteType": "conflict",
+  "name": "When the wiper controller changed",
+  "text": "Two sources give different years for the change.",
+  "values": { "disputed": [{ "value": "2011", "sources": ["https://example.com/one"] }, { "value": "2012", "sources": ["https://example.com/two"] }] },
+  "when": ["items/acme/roadster"]
+}
+```
+
+`data/items/acme/roadster/notes/no-recall-list.json`
+
+```json
+{ "type": "note", "noteType": "empty-search", "name": "No roof seal recall found", "text": "Searched the agency's list for roof seal recalls.", "date": "2030-01-15", "when": ["items/acme/roadster"], "sources": ["https://example.com/search"] }
+```
 
 ## Commits
 
-Start each commit message with a type, such as `feat: add the W211 audio guide`. `feat` is for something new, records included, and `fix` or `docs` for a correction. Add `!` after the type when a change breaks existing records.
+Start each commit message with a type, such as `feat: add a tow bar fitting guide`. `feat` is for something new, records included, and `fix` or `docs` for a correction. Add `!` after the type when a change breaks existing records.
+
+## Saying what something applies to
+
+A claim, issue, resource or note narrows what it covers with `when`. A list of paths is any of within one dimension and all of across them: two bodies and one variant means either body, with that variant. Where that cannot say it, write a trilean predicate instead, whose leaves are paths:
+
+```json
+{ "kind": "not", "operand": { "kind": "compare", "op": "eq", "left": { "kind": "reference", "key": "items/acme/options/500" }, "right": { "kind": "booleanLiteral", "value": true } } }
+```
+
+Name only what your source says. A dimension you leave out is shown as not stated, never as "fits all", and what is not known shows as "depends". If you fitted something yourself, mark it `fitted` and record the unit in `tested`: its paths in `of`, and the year.
+
+## Links between records
+
+Every link on the site comes from a record naming another, so there is nothing to wire up: name a thing and both pages list each other.
 
 ## Adding a guide
 
-A guide for one host is `hosts/<host slug>/<topic>.md`, starting with a `# ` heading. A page about a subject that spans hosts is `systems/<topic>.md`. Both appear in the sidebar by themselves.
+A guide for one host is a Markdown file in its folder, such as `data/items/acme/roadster/guides/<topic>.md`, starting with a `# ` heading. Front matter between `---json` and `---` says what it applies to (`when`) and which parts it involves (`involves`). A page about a subject that spans hosts is `systems/<topic>.md`. Both appear in the sidebar by themselves.

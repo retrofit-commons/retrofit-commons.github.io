@@ -1,0 +1,45 @@
+{
+  "attributes": {
+    "availability": {
+      "type": "text"
+    },
+    "currency": {
+      "type": "text"
+    },
+    "price": {
+      "type": "number"
+    }
+  },
+  "evidence": {
+    "allowed": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "vendor-claim",
+      "owner-report",
+      "forum-claim"
+    ]
+  },
+  "inverse": "offered by",
+  "label": "offers",
+  "object": "goods",
+  "roles": {
+    "goods": {
+      "into": [
+        "item"
+      ]
+    },
+    "seller": {
+      "into": [
+        "organisation"
+      ]
+    }
+  },
+  "subject": "seller",
+  "type": "relation"
+}
