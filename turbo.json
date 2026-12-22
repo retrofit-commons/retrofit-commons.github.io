@@ -1,9 +1,11 @@
 {
   "$schema": "https://turborepo.dev/schema.json",
   "globalDependencies": ["pnpm-lock.yaml", "tsconfig.json"],
+  "globalPassThroughEnv": ["NODE_ENV"],
   "tasks": {
     "_build": {
-      "cache": false
+      "cache": false,
+      "dependsOn": ["_typecheck"]
     },
     "_lint": {
       "inputs": ["$TURBO_DEFAULT$", "eslint.config.ts"],

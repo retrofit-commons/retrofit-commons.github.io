@@ -1,6 +1,6 @@
 # Retrofit Commons
 
-Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment, starting with Mercedes and BMW cars. The repository holds JSON records and Markdown guides about any kind of equipment, and builds them into the site at [retrofit-commons.github.io](https://retrofit-commons.github.io) with VitePress and TypeScript.
+Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment, starting with Mercedes and BMW cars. The repository holds JSON records and Markdown guides about any kind of equipment, and builds them into the site at [retrofit-commons.github.io](https://retrofit-commons.github.io), a statically exported Next.js site written in TypeScript.
 
 ## Contributing
 
@@ -24,7 +24,7 @@ pnpm dev
 | `node --test src/model.unit.test.ts` | One test file |
 | `pnpm lint:fix` | Lint and fix |
 | `pnpm validate` | Record and privacy checks only |
-| `pnpm build` | Site build, into `.vitepress/dist/` |
+| `pnpm build` | Site build, search index and offline worker, into `out/` |
 
 ## Architecture
 
@@ -33,11 +33,13 @@ pnpm dev
 - `src/definitions.ts` declares, with Zod, what each record, kind and relationship may hold. `src/json-schema.ts` emits the published JSON Schemas from the same declarations.
 - `src/tree.ts` reads the files, `src/model.ts` turns them into records and statements, and `src/constraints.ts` enforces what the relationships declare.
 - `src/when.ts` decides whether a condition holds for a thing, using [trilean](https://github.com/ExaDev/trilean), so that what is not known stays unknown.
-- `src/derive.ts` derives page models, lists and navigation. None of `src/` depends on the site generator; `.vitepress/` only displays what it returns.
-- `[record].md` gives every record, dimension value and configuration a page. A guide is its own page, with what is recorded about it around its text.
+- `src/derive.ts` derives page models, lists and navigation. `src/site.ts` gives every page its address. None of `src/` depends on the site generator; `app/` only displays what it returns.
+- `app/[[...slug]]/page.tsx` renders every address, with one component for each type of record. A guide is its own page, with what is recorded about it around its text.
+- A page carries only its own branch of the sidebar, and a table draws a fixed number of rows at a time, so that a page's size does not grow with the number of records; `app/navigation.json/` holds the whole tree.
+- `scripts/finish-export.ts` indexes the export with Pagefind and writes the service worker.
 - `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.
 - `public/files/` holds the documents that may be redistributed.
-- The built site is an installable web app that reads offline. `src/pwa.ts` holds its manifest and icon, and the build draws the icon images.
+- The built site is an installable web app that reads offline. `src/pwa.ts` holds its manifest and icon, and the build draws the icon images and each page's link preview image.
 - `.github/workflows/ci.yml` checks pull requests. On each push to `main` it releases, then deploys to GitHub Pages, so the site links to the release it was built from.
 
 ## Conventions
@@ -46,7 +48,8 @@ pnpm dev
 - State a fact once, at the most general thing it is true of. What follows from it is derived.
 - Data is JSON, not YAML. YAML is only for the files where GitHub requires it.
 - Do not commit build output or generated schemas. CI builds them.
-- Record text is from contributors. A page must show it through Vue interpolation, never as generated Markdown or HTML.
+- Record text is from contributors. A page must show it through React, which escapes it, never as raw HTML; guides are rendered by `react-markdown`, which shows HTML as text.
+- Links between pages are plain `a` elements, not `next/link`: the export's files for client-side navigation are deleted.
 
 ## Non-obvious behaviour
 
@@ -54,7 +57,8 @@ pnpm dev
 - The privacy check reads untracked files too, so a local scratch file can make `pnpm validate` fail.
 - The privacy check does not read PDFs or photos. A person must check them.
 - A guide with no `# ` heading fails the check, because it is the record's name.
-- This file is also the home page of the site, so a link to a path that is not a page fails the build.
+- This file is also the home page of the site, so a link to a path that is not a page fails the build, as it does in any Markdown page.
+- Search reads an index written after the export, so it does not work under `pnpm dev`.
 
 ## Licences
 

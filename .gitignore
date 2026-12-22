@@ -1,8 +1,9 @@
 node_modules/
 *.timestamp-*.mjs
-.vitepress/cache/
-.vitepress/.temp/
-.vitepress/dist/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 .DS_Store
 !AGENTS.md
 !CLAUDE.md

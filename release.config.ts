@@ -5,8 +5,8 @@ const preset = "conventionalcommits"
 
 // What the site publishes is content, much of it Markdown, which the plugin would otherwise drop. A commit that changes none of the user-facing files releases nothing, whatever its type.
 const userFacing = {
-  include: ["data/**", "systems/**", "hardware/**", "software/**", "public/**", "*.md"],
-  exclude: ["commit-types.ts", "knip.config.ts", "turbo.json"],
+  include: ["data/**", "systems/**", "hardware/**", "software/**", "public/**", "app/**", "src/**", "*.md"],
+  exclude: ["commit-types.ts", "knip.config.ts", "turbo.json", "src/**/*.test.ts", "src/test-support.ts", "src/check.ts"],
 }
 
 const config: Options = {

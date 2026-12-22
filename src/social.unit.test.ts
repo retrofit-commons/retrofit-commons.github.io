@@ -1,20 +1,21 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { cardSvg, pageUrl, siteUrl, socialTags, wrap } from "./social.ts"
+import { cardPath, cardSvg, pageUrl, siteUrl, socialMetadata, wrap } from "./social.ts"
 
-void test("gives an index page its folder address and any other page one without an extension", () => {
-  assert.equal(pageUrl("index.md"), `${siteUrl}/`)
-  assert.equal(pageUrl("hosts/index.md"), `${siteUrl}/hosts/`)
-  assert.equal(pageUrl("hosts/example-x1.md"), `${siteUrl}/hosts/example-x1`)
+void test("addresses a page and its preview image by its path", () => {
+  assert.equal(pageUrl("/"), `${siteUrl}/`)
+  assert.equal(pageUrl("/items/acme/skiff"), `${siteUrl}/items/acme/skiff`)
+  assert.equal(cardPath("/"), "og/index.png")
+  assert.equal(cardPath("/systems/wiring"), "og/systems/wiring.png")
 })
 
 void test("describes the page it is on, with its own image", () => {
-  const tags = socialTags({ relativePath: "documents.md", title: "Documents", description: "Manuals" })
-  const content = (property: string): string | undefined => tags.find(([, attributes]) => attributes.property === property)?.[1].content
+  const { openGraph, twitter } = socialMetadata({ path: "/resources", title: "Resources", description: "Manuals" })
 
-  assert.equal(content("og:title"), "Documents")
-  assert.equal(content("og:url"), `${siteUrl}/documents`)
-  assert.equal(content("og:image"), `${siteUrl}/og/documents.png`)
+  assert.equal(openGraph.title, "Resources")
+  assert.equal(openGraph.url, `${siteUrl}/resources`)
+  assert.equal(openGraph.images[0]?.url, `${siteUrl}/og/resources.png`)
+  assert.equal(twitter.card, "summary_large_image")
 })
 
 void test("wraps text and marks what it leaves out", () => {
