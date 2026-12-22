@@ -1,0 +1,40 @@
+name: Report a fitment
+description: You tried or researched a part for a particular car
+title: "Fitment: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not include a VIN, registration number or anyone's personal details, in text or photos.
+  - type: input
+    attributes:
+      label: Car
+      description: Make, chassis, model year
+      placeholder: Mercedes W211, 2004
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Option codes or equipment
+      description: Only what bears on the part, such as the head unit or amplifier fitted
+  - type: input
+    attributes:
+      label: Part
+      description: Name and part number
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Result
+      options: [works, partial, fails]
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Evidence
+      options: [fitted, documented, vendor-claim]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Notes and sources
+      description: A source is required unless you fitted it

@@ -1,0 +1,31 @@
+name: Add a part
+description: A part, module or adapter worth recording
+title: "Part: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not include a VIN, registration number or anyone's personal details.
+  - type: input
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Category
+      options: [head-unit, interface, cable, fascia, amplifier, speaker, module, other]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Manufacturer
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Part numbers
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Notes and sources
