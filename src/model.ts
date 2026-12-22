@@ -26,7 +26,9 @@ import {
   text,
   type When,
   when,
+  variations,
 } from "./definitions.ts"
+import { labelFields } from "./label.ts"
 import { siteUrl } from "./social.ts"
 import { isObject } from "./is-object.ts"
 import { readTree, type Tree } from "./tree.ts"
@@ -279,7 +281,7 @@ function checkReferences(model: Model): void {
     if (!nodes.has(path)) throw new Error(`${where(source)}: unknown reference ${path}`)
   }
   for (const edge of model.edges) for (const path of Object.values(edge.roles).flat()) known(path, edge.source)
-  const declared = new Set(["type", "kind", "relation", "roles", "when", "tested"])
+  const declared = new Set(["type", "kind", "relation", "roles", "when", "tested", "variations"])
   for (const { field } of relations.values()) if (field !== undefined) declared.add(field.replace("configurations.*.", ""))
   const conditions = z.object({ when: when.optional(), tested: z.object({ of: z.array(reference) }).optional() })
   for (const record of model.records.values()) {
@@ -303,6 +305,18 @@ function checkReferences(model: Model): void {
     }
     const stray = strings(record.data, declared).find((value) => nodes.has(value))
     if (stray !== undefined) throw new Error(`${where(record.id)}: holds ${stray}, but no relation declares the field it is in`)
+  }
+}
+
+/** A variation changes only fields of its item's kind, where things that exist are had. */
+function checkVariations({ records, nodes, kinds, where }: Model): void {
+  for (const record of records.values()) {
+    for (const { when: needed, fields } of variations.optional().parse(record.data.variations) ?? []) {
+      const missing = needed.find((path) => !nodes.has(path))
+      if (missing !== undefined) throw new Error(`${where(record.id)}: unknown reference ${missing}`)
+      const unknown = Object.keys(fields).find((field) => kinds.get(record.kind ?? "")?.fields?.[field] === undefined)
+      if (unknown !== undefined) throw new Error(`${where(record.id)}: ${unknown} is not a field of its kind`)
+    }
   }
 }
 
@@ -356,6 +370,10 @@ export function loadModel(root: string): Model {
     if (record.type === "relation") relations.set(id, parse(relationDefinition, record, where(id)))
   }
   for (const [id, relation] of relations) checkRelation(id, relation, kinds, where(id))
+  for (const [id, { label, fields }] of kinds) {
+    const unknown = label === undefined ? undefined : labelFields(label).find((field) => fields?.[field] === undefined)
+    if (unknown !== undefined) throw new Error(`${where(id)}: the label names ${unknown}, which the kind has no field for`)
+  }
   for (const [id, { expects }] of kinds) {
     const unknown = expects?.find((relation) => !relations.has(relation))
     if (unknown !== undefined) throw new Error(`${where(id)}: unknown relation ${unknown}`)
@@ -378,6 +396,7 @@ export function loadModel(root: string): Model {
   const documents = new Map(tree.documents)
   const model: Model = { records, nodes, kinds, relations, edges: statements(nodes, { kinds, relations }), documents, where }
   checkReferences(model)
+  checkVariations(model)
   checkStatements(model)
   checkExclusions(model)
 

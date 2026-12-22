@@ -78,7 +78,10 @@ function routes(root: string, model: Model): Map<string, Route> {
     const { title, type } = pageHeading(model, id)
     const file = model.documents.get(id)
     const content: Content = file === undefined ? { type: "record", id } : { type: "guide", id, written: read(root, file) }
-    add(`/${id}`, content, title, `${type} in ${siteName}`)
+    // A configuration's card is described by what tells it from its siblings, which its long title may cut off.
+    const parts = model.nodes.get(id)?.type === "configuration" ? pageModel(model, id).facts.filter(({ label }) => ["Gearbox", "Engine", "Variant"].includes(label)) : []
+    const description = parts.length === 0 ? `${type} in ${siteName}` : [...parts].reverse().map(({ label, value }) => `${label}: ${value}`).join(". ")
+    add(`/${id}`, content, title, description)
   }
 
   return found

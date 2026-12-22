@@ -8,21 +8,13 @@ export function hostFile(host: string): string {
 /** The parameter naming the host on a page that is not one of the host's own. */
 const hostParameter = "of"
 
-/** A table's own parameters carry its heading before a dot; these are the rest of what a page keeps of how it is read. */
-const readingParameters = new Set(["sort", "page", "by"])
-
-/** The parameters of an address that say which unit is meant. */
-function unitEntries(search: Readonly<URLSearchParams>): [string, string][] {
-  return [...search].filter(([key]) => key !== hostParameter && !key.includes(".") && !readingParameters.has(key))
-}
-
 /**
  * The address to go to from `from` when a link leads to `to`, with the chosen unit carried along. `host` is the host of the page at `from`, where it is one of a host's.
- * Both are addresses within the site.
+ * Only the parameters named in `keys` are carried, so that nothing else typed into an address travels with a reader. Both are addresses within the site.
  */
-export function carried(from: URL, to: URL, host: string | undefined): URL {
+export function carried(from: URL, to: URL, { host, keys }: Readonly<{ host: string | undefined; keys: readonly string[] }>): URL {
   const meant = host ?? from.searchParams.get(hostParameter) ?? undefined
-  const entries = unitEntries(from.searchParams)
+  const entries = [...from.searchParams].filter(([key]) => keys.includes(key))
   if (meant === undefined || entries.length === 0) return to
   const next = new URL(to)
   for (const [key, value] of entries) if (!next.searchParams.has(key)) next.searchParams.set(key, value)

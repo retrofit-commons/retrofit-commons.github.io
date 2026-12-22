@@ -1,7 +1,8 @@
 import { z } from "zod"
 import { disputedEntries, nameKey, type Source, type SourceEntry, sources as sourcesSchema, type When, when as whenSchema } from "./definitions.ts"
 import { conflict, type Conflict, listed, positionsTaken, rulesOf, undecided } from "./exclusion.ts"
-import { fitting, type Link, type Phrase, phrase } from "./fits.ts"
+import { labelOf } from "./label.ts"
+import { configuredPositions, fitting, type Link, type Phrase, phrase } from "./fits.ts"
 import type { Edge, Model, Node } from "./model.ts"
 import { type Applies, anchorOf, applicability, decider, isHost, notStated, ownerOf, paths, predicate, worlds } from "./when.ts"
 
@@ -157,7 +158,8 @@ function madeOf(model: Model, node: Node): string {
     [...members].sort((first, second) => rank(first) - rank(second)),
     (member) => member.dimension ?? member.id,
   )
-  const words = [...groups.values()].map((same) => [...new Set(same.map((member) => member.name))].join(" or "))
+  const has = members.map(({ id }) => id)
+  const words = [...groups.values()].map((same) => [...new Set(same.map((member) => labelOf(model, member.id, has)))].join(" or "))
 
   return words.length === 0 ? node.name : words.join(", ")
 }
@@ -178,7 +180,12 @@ function configurationName(model: Model, node: Node): string {
   }
   const name = madeOf(model, node)
 
-  return (counts.get(name) ?? 0) > 1 ? `${name} (${node.id.slice(node.id.lastIndexOf("/") + 1)})` : name
+  if ((counts.get(name) ?? 0) <= 1) return name
+  const siblings = (index.owned.get(owner) ?? []).filter((other) => other.type === "configuration" && madeOf(model, other) === name)
+  const stored = (other: Node): string => listed(other).flatMap((path) => (labelOf(model, path) === model.nodes.get(path)?.name ? [] : [model.nodes.get(path)?.name ?? path])).join(", ")
+  const told = stored(node)
+
+  return `${name} (${told !== "" && siblings.every((other) => other.id === node.id || stored(other) !== told) ? told : node.id.slice(node.id.lastIndexOf("/") + 1)})`
 }
 
 function title(model: Model, id: string): string {
@@ -297,12 +304,31 @@ export function tables(model: Model, id: string): Page["tables"] {
     return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(model, record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
   })
 
+  settleRivals(model, ownerOf(model, id), headed)
   const listedTables: Page["tables"] = [...Map.groupBy(headed, ({ heading }) => heading)].map(([heading, entries]) => ({
     heading,
     rows: entries.map(({ row }) => row).sort((first, second) => compare(first.record.text, second.record.text)),
   }))
 
   return expected(model, target, listedTables).sort((first, second) => compare(first.heading, second.heading))
+}
+
+/**
+ * Where more things than a position holds are each reported as come with, under the same limits as far as the page can tell, which one a unit has is not known.
+ */
+function settleRivals(model: Model, host: string, headed: readonly { row: Row }[]): void {
+  const kind = model.kinds.get(model.nodes.get(host)?.kind ?? "")
+  const reported = headed.flatMap(({ row }) => {
+    const id = row.record.link.slice(1)
+    const relation = model.relations.get(claimEdge(model, id)?.relation ?? "")
+    const open = row.fits.every((part) => part === "Yes" || part === "All variants")
+
+    return relation?.reportsFitted === true && open ? placedBy(model, id).map((thing) => ({ row, thing })) : []
+  })
+  for (const [position, { name, holds }] of Object.entries(kind?.positions ?? {})) {
+    const taking = reported.filter(({ thing }) => positionsTaken(model, thing, { host }).includes(position))
+    if (new Set(taking.map(({ thing }) => thing)).size > holds) for (const { row } of taking) row.fits = [`${name} not established`]
+  }
 }
 
 /** The tables, with those the target's kind expects, each saying how far it is established. */
@@ -432,7 +458,7 @@ function links(model: Model, id: string): Page["links"] {
   return [...found].sort(([first], [second]) => compare(first, second)).map(([heading, ids]) => ({ heading, items: sorted(model, ids) }))
 }
 
-const described = new Set(["type", "occupies", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested"])
+const described = new Set(["type", "occupies", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested", "variations"])
 
 function facts(model: Model, node: Node): Page["facts"] {
   const dimensions = model.kinds.get(node.kind ?? "")?.dimensions ?? {}
@@ -447,6 +473,31 @@ function facts(model: Model, node: Node): Page["facts"] {
 
       return { label, value: "Sources disagree", disputed: found.data.disputed.map((entry) => ({ value: written(entry.value), sources: cite(entry.sources) })) }
     })
+}
+
+/** What a configuration is made of, one fact for each dimension and position of its host, saying which are not recorded. */
+function parts(model: Model, node: Node): Page["facts"] {
+  if (node.type !== "configuration") return []
+  const kind = model.kinds.get(model.nodes.get(node.owner ?? "")?.kind ?? "")
+  const members = listed(node)
+  const positions = configuredPositions(model, node.owner ?? "")
+  const fact = (label: string, holding: readonly string[]): Page["facts"][number] => ({
+    label,
+    value: holding.length === 0 ? "Not established" : holding.map((path) => labelled(model, path, members)).join(" or "),
+  })
+
+  return [
+    ...Object.entries(kind?.dimensions ?? {}).map(([key, { name }]) => fact(name, members.filter((path) => model.nodes.get(path)?.dimension === key))),
+    ...Object.entries(kind?.positions ?? {}).flatMap(([key, { name }]) => (positions.has(key) ? [fact(name, members.filter((path) => positionsTaken(model, path).includes(key)))] : [])),
+  ]
+}
+
+/** A part by its label, with its name where that says more. */
+function labelled(model: Model, path: string, has: readonly string[]): string {
+  const label = labelOf(model, path, has)
+  const name = model.nodes.get(path)?.name ?? path
+
+  return label === name ? label : `${label} (${name})`
 }
 
 /** The names of the positions a thing takes unless a claim says otherwise. */
@@ -488,7 +539,7 @@ export function pageModel(model: Model, id: string): Page {
     title: title(model, id),
     host: node.owner ?? (node.type === "item" && isHost(model, id) ? id : undefined),
     type: typeName(model, node),
-    facts: [...facts(model, node), ...takes(model, id)],
+    facts: [...parts(model, node), ...facts(model, node), ...takes(model, id)],
     only: phrase(model, data.when ?? []),
     warning: data.warning ?? "",
     checks: data.checks ?? [],

@@ -71,3 +71,19 @@ void test("pasted codes keep only the host's own, and nothing else of the text",
   const groups = groupsOf(load(context), skiff)
   assert.deepEqual(pastedOptions(groups, "Serial ABC123\nCodes: 6NH, 500 / 807 500X"), [horn, aerial])
 })
+
+void test("a choice that clashes with what the page is of is reported, and only the choice can be dropped", (context) => {
+  const model = loadModel(repository(context, { ...files, "claims/d.json": claim("excludes", { first: aerial, second: "items/acme/m1" }) }))
+  const { clash } = narrow(model, `${skiff}/configurations/short-old`, [aerial])
+  assert.deepEqual([clash?.first, clash?.second, clash?.droppable], ["items/acme/m1", aerial, [aerial]])
+})
+
+void test("two things a unit is said to have come with, in one full position, are neither a yes", (context) => {
+  const came = relation({ effect: { type: "places" }, reportsFitted: true, label: "came with", inverse: "came with", scope: "host", subject: "part", object: "host", roles: { part: { into: ["item"] }, host: { into: ["item"] } } })
+  const extra = { "kinds/boat.json": { type: "kind", name: "Boat", host: true, positions: { motor: { name: "Motor", holds: 1 }, dash: { name: "Dash", holds: 1 } }, dimensions: { hull: { name: "Hull" }, era: { name: "Era", fields: { from: { type: "year", required: true } } } }, configuration: { fields: { from: { type: "year" } } } }, "relations/came.json": came, "items/acme/one.json": item("extra", "One", { occupies: ["dash"] }), "items/acme/two.json": item("extra", "Two", { occupies: ["dash"] }), "claims/e.json": claim("came", { part: "items/acme/one", host: skiff }) }
+  const fitsOf = (model: Model, id: string): string[] => tables(model, id).flatMap(({ rows }) => rows.filter((row) => ["/claims/e", "/claims/f"].includes(row.record.link)).map((row) => words(row.fits)))
+  assert.deepEqual(fitsOf(loadModel(repository(context, { ...files, ...extra })), `${skiff}/configurations/short-old`), ["Yes"])
+  const both = loadModel(repository(context, { ...files, ...extra, "claims/f.json": claim("came", { part: "items/acme/two", host: skiff }) }))
+  assert.deepEqual(fitsOf(both, `${skiff}/configurations/short-old`), ["Dash not established", "Dash not established"])
+  assert.deepEqual(fitsOf(both, skiff), ["Dash not established", "Dash not established"])
+})

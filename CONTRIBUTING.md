@@ -341,6 +341,10 @@ Ranges of one measure are alternatives, and ranges of different measures must al
 
 Start each commit message with a type, such as `feat: add a tow bar fitting guide`. `feat` is for something new, records included, and `fix` or `docs` for a correction. Add `!` after the type when a change breaks existing records.
 
+## Labelling parts, and parts that options change
+
+A kind may give a `label` built from its items' fields, such as a gearbox's speeds and type, which names a configuration's parts. An item lacking one of those fields is shown by its name, and `pnpm validate` lists it. Where an option changes what a part is, give the item `variations`: each with `when`, the things that must also be had, the `fields` that then differ and its `sources`.
+
 ## Saying whether an option was offered
 
 A claim of `relations/availability` says whether a thing was `standard`, `optional` or `not-offered` on a host, in which `market` and by which `edition` of the source, such as one brochure or price guide. Narrow it with `when` to the bodies, phases and variants the source covers. A thing the source does not mention is left out, not recorded as `not-offered`: the site then says it is not established.

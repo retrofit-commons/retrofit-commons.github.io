@@ -3,6 +3,7 @@
 import { Alert, Anchor, Button, Chip, Group, Menu, MultiSelect, Popover, Select, Stack, Text, Textarea, TextInput } from "@mantine/core"
 import { Bookmark, ClipboardPaste, TriangleAlert, Trash2 } from "lucide-react"
 import { type ReactNode, useState } from "react"
+import { labelOf } from "../../src/label.ts"
 import type { Model } from "../../src/model.ts"
 import { type SavedUnit, savedUnits } from "../../src/unit-address.ts"
 import { type Group as Choices, pastedOptions, query, type Unit } from "../../src/unit.ts"
@@ -124,7 +125,14 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
     const own = new Set(group.choices.map(({ path }) => path))
     onChoose([...chosen.filter((path) => !own.has(path)), ...paths])
   }
-  const label = (path: string): string => groups.flatMap((group) => group.choices).find((choice) => choice.path === path)?.label ?? model.nodes.get(path)?.name ?? path
+  const had = [...fixedPaths, ...chosen, ...unit.inferred]
+  // A label follows from what else is had, so one that an option changes is worded afresh.
+  const label = (path: string): string => {
+    const choice = groups.flatMap((group) => group.choices).find((each) => each.path === path)
+    const now = labelOf(model, path, had)
+
+    return now === labelOf(model, path) ? (choice?.label ?? now) : now
+  }
   const { clash, configuration, inferred } = unit
   if (asked.length === 0) return null
 
@@ -179,7 +187,7 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
             Because <Phrase parts={clash.why} />.
           </Text>
           <Group gap="xs" mt="xs">
-            {[clash.first, clash.second].map((path) => (
+            {clash.droppable.map((path) => (
               <Button key={path} size="compact-xs" variant="default" onClick={() => { onChoose(chosen.filter((each) => each !== path)) }}>
                 Drop {label(path)}
               </Button>

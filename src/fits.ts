@@ -52,7 +52,7 @@ export function phrase(model: Model, when: unknown): Phrase {
 const filled = new WeakMap<Model, Map<string, Set<string>>>()
 
 /** The positions of a host that its configurations say what fills, such as the engine and gearbox. */
-function configuredPositions(model: Model, host: string): ReadonlySet<string> {
+export function configuredPositions(model: Model, host: string): ReadonlySet<string> {
   let found = filled.get(model)
   if (found === undefined) {
     found = new Map()

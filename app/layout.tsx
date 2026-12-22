@@ -3,6 +3,8 @@ import type { Metadata, Viewport } from "next"
 import type { ReactNode } from "react"
 import { touchIcon } from "../src/pwa.ts"
 import { siteDescription, siteName, siteUrl } from "../src/social.ts"
+import { site } from "../src/site.ts"
+import { unitKeys } from "../src/unit.ts"
 import { CarryUnit } from "./_components/carry-unit.tsx"
 import { ServiceWorker } from "./_components/service-worker.tsx"
 import { Providers } from "./_theme/providers.tsx"
@@ -71,7 +73,7 @@ export default function Layout({ children }: Readonly<{ children: ReactNode }>):
       <body>
         <Providers>{children}</Providers>
         <ServiceWorker />
-        <CarryUnit />
+        <CarryUnit keys={unitKeys(site().model)} />
       </body>
     </html>
   )

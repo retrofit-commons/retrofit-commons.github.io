@@ -1,6 +1,7 @@
 import { reasoned } from "./derive.ts"
 import { conflict, type Conflict, listed, positionsTaken } from "./exclusion.ts"
 import type { Phrase } from "./fits.ts"
+import { labelsOf } from "./label.ts"
 import type { Model, Node } from "./model.ts"
 import { decider } from "./when.ts"
 
@@ -29,20 +30,21 @@ const compare = (first: string, second: string): number => first.localeCompare(s
 const slugOf = (path: string): string => path.slice(path.lastIndexOf("/") + 1)
 
 /** Choices in a fixed order, with their slugs added to names that would otherwise read the same. */
-function choicesOf(nodes: readonly Node[]): Choice[] {
-  const sorted = [...nodes].sort((first, second) => compare(first.name, second.name) || compare(first.id, second.id))
-  const shared = new Set(sorted.map(({ name }) => name).filter((name, index, all) => all.indexOf(name) !== index))
+function choicesOf(model: Model, nodes: readonly Node[]): Choice[] {
+  const labels = labelsOf(model, nodes.map(({ id }) => id))
+  const sorted = [...nodes].map(({ id }) => ({ id, label: labels.get(id) ?? id })).sort((first, second) => compare(first.label, second.label) || compare(first.id, second.id))
+  const shared = new Set(sorted.map(({ label }) => label).filter((label, index, all) => all.indexOf(label) !== index))
 
-  return sorted.map(({ id, name }) => ({ value: slugOf(id), label: shared.has(name) ? `${name} (${slugOf(id)})` : name, path: id }))
+  return sorted.map(({ id, label }) => ({ value: slugOf(id), label: shared.has(label) ? `${label} (${slugOf(id)})` : label, path: id }))
 }
 
 /** What a host offers to choose, in the order an address writes it: its dimensions, what fills its positions in its configurations, then its options. */
 export function groupsOf(model: Model, host: string): Group[] {
   const kind = model.kinds.get(model.nodes.get(host)?.kind ?? "")
   const owned = [...model.nodes.values()].filter((node) => node.owner === host)
-  const dimensions = Object.entries(kind?.dimensions ?? {}).map(([key, { name }]) => ({ key, name, many: false, choices: choicesOf(owned.filter((node) => node.dimension === key)) }))
+  const dimensions = Object.entries(kind?.dimensions ?? {}).map(([key, { name }]) => ({ key, name, many: false, choices: choicesOf(model, owned.filter((node) => node.dimension === key)) }))
   const members = [...new Set(owned.flatMap((node) => (node.type === "configuration" ? listed(node) : [])))].flatMap((path) => model.nodes.get(path) ?? []).filter((node) => node.type === "item")
-  const positions = Object.entries(kind?.positions ?? {}).map(([key, { name }]) => ({ key, name, many: false, choices: choicesOf(members.filter((node) => positionsTaken(model, node.id).includes(key))) }))
+  const positions = Object.entries(kind?.positions ?? {}).map(([key, { name }]) => ({ key, name, many: false, choices: choicesOf(model, members.filter((node) => positionsTaken(model, node.id).includes(key))) }))
   const codes = [...coded(model, host)].sort((first, second) => compare(first.code, second.code))
 
   return [...dimensions, ...positions, { key: options, name: "Options", many: true, choices: codes.map(({ code, node }) => ({ value: code.toLowerCase(), label: `${code} ${node.name}`, path: node.id })) }].filter(
@@ -100,7 +102,7 @@ export interface Unit {
   /** The only recorded configuration that has everything chosen, where there is one. */
   configuration: string | undefined
   /** Two of the choices that cannot be had together, and why. */
-  clash: { first: string; second: string; why: Phrase } | undefined
+  clash: { first: string; second: string; droppable: string[]; why: Phrase } | undefined
 }
 
 /** What the page of `id` already says of the unit. */
@@ -125,7 +127,7 @@ export function narrow(model: Model, id: string, chosen: readonly string[]): Uni
   const unit: Node = { id: at, name: "This unit", type: "configuration", owner: host, data: { of: [...all, ...inferred] } }
   const narrowed: Model = { ...model, nodes: new Map([...model.nodes, [at, unit]]) }
 
-  return { model: narrowed, at, inferred, configuration: first !== undefined && others.length === 0 ? first.id : undefined, clash: clashOf(model, host, chosen) }
+  return { model: narrowed, at, inferred, configuration: first !== undefined && others.length === 0 ? first.id : undefined, clash: clashOf(model, host, fixed(model, id), chosen) }
 }
 
 /** Why the paths cannot all be had on the host, where records give a reason. An unrecorded combination gives none. */
@@ -133,13 +135,25 @@ function reasonAgainst(model: Model, host: string, paths: readonly string[]): Co
   return conflict(model, { host, has: new Set(), either: new Set() }, paths, { decide: decider(model) })
 }
 
-function clashOf(model: Model, host: string, chosen: readonly string[]): Unit["clash"] {
-  if (reasonAgainst(model, host, chosen) === undefined) return undefined
-  const pairs = chosen.flatMap((first, index) => chosen.slice(index + 1).map((second) => [first, second] as const))
+/** The first two things, at least one of them chosen, that records say cannot be had together. */
+function clashOf(model: Model, host: string, given: readonly string[], chosen: readonly string[]): Unit["clash"] {
+  const all = [...new Set([...given, ...chosen])]
+  if (reasonAgainst(model, host, all) === undefined) return undefined
+  const picked = new Set(chosen)
+  const pairs = all.flatMap((first, index) => all.slice(index + 1).map((second) => [first, second] as const))
   for (const [first, second] of pairs) {
+    const droppable = [first, second].filter((path) => picked.has(path))
+    if (droppable.length === 0) continue
     const found = reasonAgainst(model, host, [first, second])
-    if (found !== undefined) return { first, second, why: reasoned(model, found) }
+    if (found !== undefined) return { first, second, droppable, why: reasoned(model, found) }
   }
 
   return undefined
+}
+
+/** Every parameter that can say which unit is meant, on any host. */
+export function unitKeys(model: Model): string[] {
+  const hosts = [...model.kinds.values()].filter((kind) => kind.host === true)
+
+  return [...new Set([...hosts.flatMap((kind) => [...Object.keys(kind.dimensions ?? {}), ...Object.keys(kind.positions ?? {})]), options])]
 }
