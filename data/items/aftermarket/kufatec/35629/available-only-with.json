@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The seller lists it for COMAND APS NTG 1 or APS 50.",
+  "relation": "relations/available-only-with",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "thing": "items/aftermarket/kufatec/35629"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://kufatec.com/en/kufatec-navigation-command-retrofit-for-mercedes-aps-ntg-1-aps-50/35629"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/comand-ntg1",
+    "items/mercedes-benz/audio-50-aps"
+  ]
+}
