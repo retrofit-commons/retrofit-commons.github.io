@@ -1,0 +1,34 @@
+import assert from "node:assert/strict"
+import { readdirSync, readFileSync } from "node:fs"
+import { join } from "node:path"
+import { test } from "node:test"
+import { loadModel } from "./model.ts"
+import { type Files, item, repository } from "./test-support.ts"
+
+const data = join(import.meta.dirname, "..", "data")
+
+/** The repository's own kinds and relationships, with a maker and nothing else recorded. */
+function declared(): Files {
+  const vocabulary = ["kinds", "relations"].flatMap((folder) => readdirSync(join(data, folder)).map((name): [string, string] => [`${folder}/${name}`, readFileSync(join(data, folder, name), "utf8")]))
+
+  return { ...Object.fromEntries(vocabulary), "organisations/acme.json": { type: "organisation", name: "Acme" } }
+}
+
+const made = { maker: "organisations/acme", sources: ["https://example.com/a"] }
+
+void test("a variant or phase whose source gives no start date is recorded without one", (context) => {
+  const car = item("car", "Roadster", { ...made, variant: { r20: { name: "R 20" } }, phase: { late: { name: "Late" } } })
+  assert.ok(loadModel(repository(context, { ...declared(), "items/acme/roadster.json": car })).nodes.has("items/acme/roadster/variant/r20"))
+})
+
+void test("an aftermarket head unit or interface needs no maker, since a seller's listing often names none", (context) => {
+  for (const kind of ["head-unit", "interface"]) {
+    const part = item(kind, "Screen", { sources: ["https://example.com/a"] })
+    assert.ok(loadModel(repository(context, { ...declared(), "items/sold/screen.json": part })).records.has("items/sold/screen"), kind)
+  }
+})
+
+void test("an engine still needs its maker", (context) => {
+  const engine = item("engine", "E1", { sources: ["https://example.com/a"] })
+  assert.throws(() => loadModel(repository(context, { ...declared(), "items/acme/e1.json": engine })), /made-by needs at least 1/)
+})
