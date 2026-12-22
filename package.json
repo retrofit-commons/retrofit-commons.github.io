@@ -1,0 +1,23 @@
+{
+  "name": "retrofit-commons",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vitepress dev",
+    "typecheck": "tsc",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "validate": "node src/check.ts",
+    "build": "vitepress build",
+    "check": "pnpm typecheck && pnpm test && pnpm validate && pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2",
+    "vitepress": "1.6.4",
+    "zod": "4.6.7"
+  }
+}
