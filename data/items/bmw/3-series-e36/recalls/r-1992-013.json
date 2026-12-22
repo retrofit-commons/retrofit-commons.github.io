@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8700,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Chafing may occur where two cables pass through a grommet in the front bulkhead. This could result in a short circuit and fire risk"
+  ],
+  "code": "R/1992/013",
+  "date": "1992-02-28",
+  "name": "Possible chafing of the battery cable",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "Recall affected vehicles. De-energise the 6 sq.mm. battery positive cable which backs up the engine management system by cutting it at both ends and taping it to the cable. An alternative arrangement is being made to back up the engine management system",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1991-01-01",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "1992-02-28"
+    }
+  ]
+}

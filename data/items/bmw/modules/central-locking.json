@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "address": "0x21",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Central locking module",
+  "notes": "The address table lists it for E34 and E36.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

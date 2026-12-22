@@ -1,0 +1,13 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/bus.schema.json",
+  "kind": "kinds/bus",
+  "name": "D-Bus",
+  "notes": "Diagnostic bus. Its devices are not directly reachable from the K-Bus or I-Bus, although the address space is shared.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

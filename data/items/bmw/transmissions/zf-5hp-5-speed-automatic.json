@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "ZF 5HP 5-speed automatic",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    }
+  ],
+  "speeds": 5,
+  "transmissionType": "automatic",
+  "type": "item"
+}

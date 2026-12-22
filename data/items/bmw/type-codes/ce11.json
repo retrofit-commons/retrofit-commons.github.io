@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "CE11",
+  "drivetrain": "RWD",
+  "engineAsStated": "M43",
+  "from": "1996-09",
+  "identifies": "items/bmw/3-series-e36/configurations/touring-316i-75kw-m43",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "316i",
+  "name": "CE11",
+  "powerKw": 75,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/e36-3.html"
+    }
+  ],
+  "steering": "left",
+  "to": "1999-05",
+  "type": "item"
+}

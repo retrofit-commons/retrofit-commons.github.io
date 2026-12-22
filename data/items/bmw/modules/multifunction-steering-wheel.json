@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "MFL",
+  "address": "0x50",
+  "kind": "kinds/module",
+  "maker": "organisations/bmw",
+  "name": "Multifunction steering wheel",
+  "notes": "The address table names no model for it.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "item"
+}

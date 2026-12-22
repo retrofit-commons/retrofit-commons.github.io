@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/bmw/transmissions/4l30-e-4-speed-automatic",
+    "host": "items/bmw/3-series-e36"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    }
+  ],
+  "type": "claim"
+}

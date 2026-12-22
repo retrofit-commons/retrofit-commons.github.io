@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/bmw/modules/rollover-sensor",
+    "host": "items/bmw/3-series-e36"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "claim"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "S50B32",
+  "cylinders": 6,
+  "displacementCc": 3201,
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/bmw",
+  "name": "S50B32",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://getcarwise.co.uk/guides/bmw-e36-m3"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 102611,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "For vehicles fitted with a Takata front passenger airbag with a PSPI inflator these vehicles have previously received a like for like replacement front passenger airbag via a previous safety recall campaign"
+  ],
+  "code": "R/2025/323",
+  "date": "2025-10-06",
+  "name": "Replace the Front Passenger Airbag Takata PSPI",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0072760200.",
+  "remedy": "The front passenger airbag module of the affected vehicles will now be replaced by an airbag module or an inflator that does not contain ammonium nitrate",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1999-05-03",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "2006-08-24"
+    }
+  ]
+}

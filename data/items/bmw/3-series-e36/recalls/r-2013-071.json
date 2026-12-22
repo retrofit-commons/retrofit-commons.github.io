@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 316043,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The subject vehicles are equipped with front passenger airbag inflators which could have been assembled with improperly manufactured propellant wafers. Improperly manufactured propellant wafers could cause the inflator to rupture and the front passenger airbag to deploy abnormally in a crash. This could result in increased risk of injury to the occupant and the possibility of a fire"
+  ],
+  "code": "R/2013/071",
+  "date": "2013-07-26",
+  "name": "Passenger side airbag may fail to deploy correctly",
+  "notes": "DVSA names the model as \"3 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0072330100 & 0072410100.",
+  "remedy": "Recall the vehicles that are likely to be affected to inspect and where necessary replace the airbag inflator module",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1999-05-01",
+      "of": "items/bmw/3-series-e36/built",
+      "to": "2006-08-31"
+    }
+  ]
+}
