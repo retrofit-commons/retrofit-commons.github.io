@@ -59,9 +59,9 @@ void test("a search excerpt is text with its matches marked, never markup", () =
 })
 
 void test("a table leaves out a column that no row fills", () => {
-  const found = recordTable([{ record: { text: "A", link: "/a" }, applies: "depends", involves: [], only: [], says: { Result: "works" }, notStated: [] }])
+  const found = recordTable([{ record: { text: "A", link: "/a" }, applies: "depends", involves: [], fits: ["Long only"], says: { Result: "works" }, notStated: [] }])
 
-  assert.deepEqual(found.columns.map(({ id }) => id), ["record", "result", "applies"])
+  assert.deepEqual(found.columns.map(({ id }) => id), ["record", "fits", "result"])
   assert.equal(found.rows[0]?.length, found.columns.length)
 })
 

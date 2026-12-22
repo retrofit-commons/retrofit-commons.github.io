@@ -127,7 +127,7 @@ export function isHost(model: Model, id: string): boolean {
 const grouped = <T>(entries: readonly T[], key: (entry: T) => string): T[][] => [...Map.groupBy(entries, key).values()]
 
 /** Paths in one dimension of one thing, or items that take the same positions, are alternatives; other things are each needed. */
-function group(model: Model, path: string): string {
+export function group(model: Model, path: string): string {
   const node = model.nodes.get(path)
 
   if (measureOf(model, path) !== undefined) return path

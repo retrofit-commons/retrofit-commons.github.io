@@ -1,6 +1,6 @@
 import { Anchor } from "@mantine/core"
 import type { ReactNode } from "react"
-import type { Phrase as Parts } from "../../src/derive.ts"
+import type { Phrase as Parts } from "../../src/fits.ts"
 
 /** Words and links in reading order, such as the limits on a claim. */
 export function Phrase({ parts }: Readonly<{ parts: Parts }>): ReactNode {
