@@ -21,8 +21,8 @@ void test("a variant or phase whose source gives no start date is recorded witho
   assert.ok(loadModel(repository(context, { ...declared(), "items/acme/roadster.json": car })).nodes.has("items/acme/roadster/variant/r20"))
 })
 
-void test("an aftermarket head unit or interface needs no maker, since a seller's listing often names none", (context) => {
-  for (const kind of ["head-unit", "interface"]) {
+void test("an aftermarket head unit, interface or cable needs no maker, since a seller's listing often names none", (context) => {
+  for (const kind of ["head-unit", "interface", "cable"]) {
     const part = item(kind, "Screen", { sources: ["https://example.com/a"] })
     assert.ok(loadModel(repository(context, { ...declared(), "items/sold/screen.json": part })).records.has("items/sold/screen"), kind)
   }
