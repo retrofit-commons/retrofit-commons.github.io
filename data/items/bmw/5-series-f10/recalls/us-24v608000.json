@@ -1,0 +1,47 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Electrical connector on the water pump is improperly sealed and can be exposed to water"
+  ],
+  "code": "24V608000",
+  "consequence": "A short circuit increases fire risk.",
+  "evidence": "official",
+  "name": "Engine cooling: water pump electrical connector (US 24V608000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists, among the models queried here: 528I, model years 2012, 2013, 2014, 2015, 2016. NHTSA names models and model years, not body codes. Same water pump connector defect as NHTSA 26V733000, which is a later campaign covering 5 Series models.",
+  "remedy": "Dealers inspect and replace the water pump and plug connector as needed, and install a protective shield, free of charge. Owner letters were mailed 28 March 2025.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=528i&modelYear=2012"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=528i&modelYear=2013"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=528i&modelYear=2014"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=528i&modelYear=2015"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=528i&modelYear=2016"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/528i-180kw",
+    "items/bmw/5-series-f10/variant/528i-190kw",
+    "items/bmw/5-series-f10/variant/528i-245bhp",
+    {
+      "from": 2012,
+      "of": "items/bmw/5-series-f10/model-year",
+      "to": 2016
+    }
+  ]
+}

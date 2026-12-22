@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 668,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The igniter for the certain airbag modules may not have been correctly manufactured which may affect air bag deployment in the event of a collision"
+  ],
+  "code": "R/2017/011",
+  "date": "2017-01-10",
+  "name": "Airbags may not deploy",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0072760100.",
+  "remedy": "Where necessary replace affected airbag modules",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-08-08",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2016-11-14"
+    }
+  ]
+}

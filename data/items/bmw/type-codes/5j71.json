@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5J71",
+  "drivetrain": "RWD",
+  "engineAsStated": "N47D20T1",
+  "identifies": "items/bmw/5-series-f10/configurations/touring-lci-525d-160kw-n47d20t1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "525d",
+  "name": "5J71",
+  "powerKw": 160,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

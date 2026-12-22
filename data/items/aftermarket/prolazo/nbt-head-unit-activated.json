@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/bmw",
+  "name": "NBT head unit with navigation, activated",
+  "notes": "The seller says cars with CIC or NBT from before 2016 do not support CarPlay natively.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.prolazo.com/chassis/f10"
+    }
+  ],
+  "type": "item"
+}

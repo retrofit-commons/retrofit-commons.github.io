@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FW51",
+  "drivetrain": "RWD",
+  "engineAsStated": "N57D30O0",
+  "from": "2009-01",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-530d-180kw-n57d30o0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "530d",
+  "name": "FW51",
+  "powerKw": 180,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2010-01",
+  "type": "item"
+}

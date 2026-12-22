@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "notes": "Production months from a supplier's table of iDrive versions; some countries differ.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/bmw/head-units/nbt",
+    "host": "items/bmw/5-series-f10"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmer-tech.net/blog/item/54-bmw-cic-nbt-nbtevo"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/5-series-f10/body/gran-turismo",
+    {
+      "from": "2012-07",
+      "of": "items/bmw/5-series-f10/built"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "XG14",
+  "drivetrain": "RWD",
+  "engineAsStated": "N20B20U0",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-520i-135kw-n20b20u0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Malaysia",
+  "model": "520i",
+  "name": "XG14",
+  "powerKw": 135,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

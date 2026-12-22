@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 161,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Curtain airbags may have propellant which may have a humidity level higher than specification and in the event of a collision may not deploy correctly increasing the risk of injury"
+  ],
+  "code": "R/2020/136",
+  "date": "2020-05-18",
+  "name": "If the head air bag is deployed the ignitor may separate from the inflator",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0072140200502006020070200.",
+  "remedy": "Replace the airbags on affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-11-08",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2017-04-26"
+    }
+  ]
+}

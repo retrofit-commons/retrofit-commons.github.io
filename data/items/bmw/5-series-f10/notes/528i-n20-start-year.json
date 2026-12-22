@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "528i N20 start year",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "text": "Wikipedia's F10 article gives 2012-2016 for the 528i N20B20. a UK buyer guide gives 2011-2016 at 245 bhp. the model archive (F10) and the model archive (F11 LCI) give N20B20O0 rows with no dates.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FR12",
+  "drivetrain": "RWD",
+  "engineAsStated": "N52B30O2",
+  "from": "2009-07",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-530i-190kw-n52b30o2",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "530i",
+  "name": "FR12",
+  "powerKw": 190,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2009-11",
+  "type": "item"
+}

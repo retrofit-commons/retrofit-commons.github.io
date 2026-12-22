@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "520d N47 power in 2010",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_N47"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    }
+  ],
+  "text": "Wikipedia's N47 article gives the 520d 2010 variant as 120 kW (161 hp). Wikipedia's F10 article and the model archive (F10) give 135 kW for N47D20O1 2010-2014. a UK buyer guide gives 184 bhp for 2010-2014.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

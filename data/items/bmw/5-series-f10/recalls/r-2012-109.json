@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 80,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "In individual cases the oil pump may no longer provide the required oil pressure. This may cause severe engine damage. Additionally the occurrence of critical driving situations cannot be ruled out because the oil pressure may drop suddenly while driving. The driver will usually notice a drop in the engine oil pressure due to the check control message ''Low oil Pressure''. It is also possible the engine block will be damaged and as a result engine oil may be lost"
+  ],
+  "code": "R/2012/109",
+  "date": "2012-09-26",
+  "name": "Engine may fail",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0011020300.",
+  "remedy": "The oil pump will be replaced with the correct version",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-07-01",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2012-09-27"
+    }
+  ]
+}

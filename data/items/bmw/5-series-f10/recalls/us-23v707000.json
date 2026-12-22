@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Aluminium VANOS housing bolts can loosen over time and possibly break"
+  ],
+  "code": "23V707000",
+  "consequence": "Loose or broken bolts can stall the engine, increasing crash risk.",
+  "evidence": "official",
+  "name": "Engine: VANOS unit housing bolts (aluminium) (US 23V707000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists, among the models queried here: 5 SERIES, model years 2010, 2011. NHTSA names models and model years, not body codes. The same summary lists 1 Series, 3 Series, X3, X5 and Z4 models, which are not recorded here. Overlaps with NHTSA 14V176000 (2014, same VANOS bolt defect on F10 and F07 models) and with UK reference R/2024/191.",
+  "remedy": "Dealers replace the four VANOS bolts, free of charge. Interim letters were expected 18 December 2023; owner letters were mailed 19 June 2024.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=5%20Series&modelYear=2010"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=5%20Series&modelYear=2011"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2010,
+      "of": "items/bmw/5-series-f10/model-year",
+      "to": 2011
+    }
+  ]
+}

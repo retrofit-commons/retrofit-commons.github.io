@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FS11",
+  "drivetrain": "RWD",
+  "engineAsStated": "N53B30U0",
+  "from": "2009-02",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-523i-150kw-n53b30u0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "523i",
+  "name": "FS11",
+  "powerKw": 150,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2010-01",
+  "type": "item"
+}

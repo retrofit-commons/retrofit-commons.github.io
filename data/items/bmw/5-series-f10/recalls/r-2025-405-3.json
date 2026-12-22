@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 11097,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "For affected vehicles there is a concern involving water ingress and corrosion to the starter motor for where a short circuit cannot be ruled out. It is strongly recommended to park the vehicle outdoors and not in the immediate vicinity of buildings until the repair has been carried out"
+  ],
+  "code": "R/2025/405",
+  "date": "2025-10-27",
+  "name": "Replace the Engine Starter Motor",
+  "notes": "DVSA names the model as \"5 SERIES SALOON PHEV\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: BMW - 0012550600 0012560600 0012570600 0012620600 0012820600 0012840600.",
+  "remedy": "Replacement of the starter motor",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon",
+    {
+      "from": "2017-02-27",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2020-06-29"
+    }
+  ]
+}

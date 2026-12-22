@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "ActiveHybrid 5 automatic with integrated motor",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    }
+  ],
+  "transmissionType": "automatic",
+  "type": "item"
+}

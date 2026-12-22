@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "N47D20T1",
+  "displacementCc": 1995,
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/bmw",
+  "name": "N47D20T1",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    }
+  ],
+  "type": "item"
+}

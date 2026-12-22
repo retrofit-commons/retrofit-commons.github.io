@@ -1,0 +1,13 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/feature.schema.json",
+  "kind": "kinds/feature",
+  "name": "Turn signals in the head-up display",
+  "notes": "Needs a CIC, NBT or NBT Evo head unit and a KOMBI FPK_I12 or L6 BO cluster. Not supported with a fully digital cluster.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmercode.app/vehicles/f10/"
+    }
+  ],
+  "type": "item"
+}

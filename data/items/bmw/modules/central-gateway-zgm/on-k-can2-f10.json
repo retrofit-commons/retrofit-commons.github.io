@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "documented",
+  "notes": "A retrofit project says the F10 park assist module needs statuses on K-CAN2 by way of this gateway.",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/bmw/buses/k-can2",
+    "device": "items/bmw/modules/central-gateway-zgm"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/Viaszx/BMW_F10_Retrofit_PMA_from_F15"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

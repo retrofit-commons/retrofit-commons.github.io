@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5N41",
+  "drivetrain": "RWD",
+  "engineAsStated": "N57D30O1",
+  "identifies": "items/bmw/5-series-f10/configurations/gran-turismo-lci-530d-190kw-n57d30o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "530d",
+  "name": "5N41",
+  "powerKw": 190,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

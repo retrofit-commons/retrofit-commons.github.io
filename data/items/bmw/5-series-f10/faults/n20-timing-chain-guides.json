@@ -1,0 +1,38 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/bmw/engines/n20"
+  ],
+  "category": "fault",
+  "causes": [
+    "Plastic chain guides wear and can break up (c4r.co.uk)",
+    "Wear of the oil pump chain drive sprockets, attributed to a design flaw (thedriveradviser.com)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Engine timing drive",
+  "notes": "Years as stated: c4r.co.uk: 2011-2016. thedriveradviser.com: 2012-2015 520i and 528i sedans.. Models as stated: 520i, 528i. The two sources give different year ranges and different causes.",
+  "remedy": "Replace the chain, guides and tensioner (c4r.co.uk). A class action settlement reimbursed past repairs but has ended (thedriveradviser.com).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://c4r.co.uk/guides/bmw-5-series"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://thedriveradviser.com/bmw-f10-problems-you-should-know-about/"
+    }
+  ],
+  "symptoms": [
+    "Whine that rises with revs, or a rattle at start-up (c4r.co.uk)",
+    "Loud whining, slack chain, rough idle, misfires (thedriveradviser.com)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/520i-125kw",
+    "items/bmw/5-series-f10/variant/520i-135kw",
+    "items/bmw/5-series-f10/variant/520i-184bhp",
+    "items/bmw/5-series-f10/variant/528i-180kw",
+    "items/bmw/5-series-f10/variant/528i-190kw",
+    "items/bmw/5-series-f10/variant/528i-245bhp"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 13,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Electronically deployed tow hitch is automatically deployed by button located ion luggage compartment. The pivot uses a mechanical control link which is electrically adjusted. This is necessary to prevent a loosening or shaking loose of the end stop during driving. Due to a software error in the instrument cluster the driver may not in certain cases get prior warning if the adjustment fails. The consequences of this are that the ball hitch can shake loose from the end stop whilst driving. The control link can break due to the imposed load of the trailer and the hitch can pivot downwards causing loosening/detachment of the trailer and adversely affect the vehicle control"
+  ],
+  "code": "R/2013/149",
+  "date": "2013-12-20",
+  "name": "Towing ball hitch may detach",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0062330100.",
+  "remedy": "Recall affected vehicles and reprogramme the control unit/instrument cluster",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2013-06-28",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2013-11-12"
+    }
+  ]
+}

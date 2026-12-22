@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Soot build-up, worse with city driving and significant beyond about 100,000 km (motorhub.club)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Intake and emissions: EGR valve and cooler, intake manifold, swirl flaps, throttle body",
+  "remedy": "Periodic intake cleaning and longer highway runs (motorhub.club).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://motorhub.club/blog/bmw-f10-5-series-common-problems-reliability-guide/"
+    }
+  ],
+  "symptoms": [
+    "Reduced torque, limp mode, excessive smoke, check engine light (motorhub.club)",
+    "P0401 EGR insufficient flow (motorhub.club)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon"
+  ]
+}

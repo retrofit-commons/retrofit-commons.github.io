@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Blown fuse, a fault in the bus-controlled seat module, a short, or software (thedriveradviser.com)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Electrical: heated seats",
+  "notes": "Years as stated: Not stated.",
+  "remedy": "Check the fuses in the glovebox and boot fuse boxes. If those are fine, a dealer should diagnose it (thedriveradviser.com).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://thedriveradviser.com/bmw-f10-problems-you-should-know-about/"
+    }
+  ],
+  "symptoms": [
+    "Indicator lights stay off, no heat, or the seats cycle erratically (thedriveradviser.com)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon"
+  ]
+}

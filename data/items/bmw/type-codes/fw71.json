@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FW71",
+  "drivetrain": "RWD",
+  "engineAsStated": "N57D30T0",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-535d-220kw-n57d30t0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "535d",
+  "name": "FW71",
+  "powerKw": 220,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FP19",
+  "drivetrain": "RWD",
+  "engineAsStated": "N52B25U2",
+  "identifies": "items/bmw/5-series-f10/configurations/long-wheelbase-520li-130kw-n52b25u2",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "China",
+  "model": "520Li",
+  "name": "FP19",
+  "powerKw": 130,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f18.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

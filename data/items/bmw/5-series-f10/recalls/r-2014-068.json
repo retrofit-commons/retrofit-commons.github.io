@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2967,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The screws retaining the variable camshaft timing (VANOS) housing may loosen and under certain circumstances the heads may break off. This can lead to the VANOS leaking oil internally and adversely affect the valve timing adjustment. If found to deviating from targeted data the engine emergency mode will be activated. This will be indicated by a distinct change in engine running. The orange engine management warning lamp and a check message; On vehicles with N51/N52 engines this will appear at ignition recycle on N55 engine it will display immediately"
+  ],
+  "code": "R/2014/068",
+  "date": "2014-07-28",
+  "name": "Engine emergency mode may be activated during driving",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0011280300& 0011360300.",
+  "remedy": "Repalce bolted connection of the VANOS adjustment unit",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2009-09-01",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2011-11-30"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FR93",
+  "drivetrain": "RWD",
+  "engineAsStated": "N63B44O0",
+  "from": "2009-01",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-550i-300kw-n63b44o0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "550i",
+  "name": "FR93",
+  "powerKw": 300,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2009-11",
+  "type": "item"
+}

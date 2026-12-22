@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FZ92",
+  "drivetrain": "RWD",
+  "engineAsStated": "N55B30M0",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-activehybrid-nbsp-5-225kw-n55b30m0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "ActiveHybrid&nbsp;5",
+  "name": "FZ92",
+  "powerKw": 225,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

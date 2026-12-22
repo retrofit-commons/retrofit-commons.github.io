@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FS51",
+  "drivetrain": "RWD",
+  "engineAsStated": "N53B30O0",
+  "from": "2009-02",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-528i-190kw-n53b30o0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "528i",
+  "name": "FS51",
+  "powerKw": 190,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "to": "2009-11",
+  "type": "item"
+}

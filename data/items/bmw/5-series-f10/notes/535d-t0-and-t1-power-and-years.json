@@ -1,0 +1,37 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "535d T0 and T1 power and years",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_N57"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    }
+  ],
+  "text": "Wikipedia's F10 article and the model archive (F10) give N57D30T0 at 220 kW. Wikipedia's Gran Turismo article and Wikipedia's N57 article give 225 kW (302 hp) for the F07 T0 row. a UK buyer guide gives 313 bhp for the Touring 2010-2013 row, which does not match the 220 kW T0 figure. Wikipedia's N57 article dates T1 2011-2016 and the model archive (F11 LCI) gives T1 at 230 kW.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

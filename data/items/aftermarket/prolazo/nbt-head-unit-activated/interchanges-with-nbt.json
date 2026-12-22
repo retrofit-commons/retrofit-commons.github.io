@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/interchanges-with.schema.json",
+  "notes": "A replacement unit for the factory NBT.",
+  "relation": "relations/interchanges-with",
+  "roles": {
+    "first": "items/aftermarket/prolazo/nbt-head-unit-activated",
+    "second": "items/bmw/head-units/nbt"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.prolazo.com/chassis/f10"
+    }
+  ],
+  "type": "claim"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5C99",
+  "drivetrain": "AWD",
+  "engineAsStated": "N47D20T1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-lci-525d-nbsp-xdrive-160kw-n47d20t1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Russia",
+  "model": "525d&nbsp;xDrive",
+  "name": "5C99",
+  "powerKw": 160,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

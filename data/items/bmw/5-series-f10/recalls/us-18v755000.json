@@ -1,0 +1,51 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Internal EGR cooler leak lets coolant mix with diesel soot"
+  ],
+  "code": "18V755000",
+  "consequence": "Smouldering particles can melt the intake manifold, increasing fire risk.",
+  "evidence": "official",
+  "name": "Engine cooling and exhaust: EGR module with integrated cooler (US 18V755000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists, among the models queried here: 535D, model years 2014, 2015, 2016. NHTSA names models and model years, not body codes. Superseded in scope by NHTSA 21V907000, which includes vehicles recalled under this campaign.",
+  "remedy": "Dealers inspect and replace the EGR cooler as needed. If a leak has happened, the intake manifold is also replaced, free of charge. NHTSA gives the start as 13 May 2019.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=535d&modelYear=2014"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=535d&modelYear=2015"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=535d&modelYear=2016"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://thedriveradviser.com/bmw-f10-problems-you-should-know-about/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://c4r.co.uk/guides/bmw-5-series"
+    }
+  ],
+  "symptoms": [
+    "Powertrain malfunction message, smoke from under the bonnet, sudden power loss, rough idle (thedriveradviser.com, for 2014-2016 535d)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/535d-190kw",
+    "items/bmw/5-series-f10/variant/535d-220kw",
+    "items/bmw/5-series-f10/variant/535d-230kw",
+    "items/bmw/5-series-f10/variant/535d-313bhp",
+    {
+      "from": 2014,
+      "of": "items/bmw/5-series-f10/model-year",
+      "to": 2016
+    }
+  ]
+}

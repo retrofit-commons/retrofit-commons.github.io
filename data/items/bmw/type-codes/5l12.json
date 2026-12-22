@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5L12",
+  "drivetrain": "RWD",
+  "engineAsStated": "B47D20O0",
+  "identifies": "items/bmw/5-series-f10/configurations/touring-lci-518d-110kw-b47d20o0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "518d",
+  "name": "5L12",
+  "powerKw": 110,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

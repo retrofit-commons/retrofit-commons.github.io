@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "6-speed manual",
+  "notes": "Apart from the M5, the options were this or the 8-speed automatic. It was offered on the M5 in the United States and Canada.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    }
+  ],
+  "speeds": 6,
+  "transmissionType": "manual",
+  "type": "item"
+}

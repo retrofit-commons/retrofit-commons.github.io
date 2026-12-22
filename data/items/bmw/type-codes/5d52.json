@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5D52",
+  "drivetrain": "RWD",
+  "engineAsStated": "N57D30T1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-lci-535d-230kw-n57d30t1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "535d",
+  "name": "5D52",
+  "powerKw": 230,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

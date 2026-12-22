@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "528i US N52B30 power",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_N52"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "text": "Wikipedia's N52 article gives 180 kW (241 bhp) for the 2010-2011 US F10 528i. the model archive (F10) gives the United States code FR13 at 190 kW for N52B30O2.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

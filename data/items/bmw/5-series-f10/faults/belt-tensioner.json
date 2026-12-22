@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Worn tensioner pulley bearing or a failed tensioner spring (thedriveradviser.com)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Engine accessory drive: belt tensioner",
+  "notes": "Years as stated: Not stated.",
+  "remedy": "Replace the tensioner and then the belt (thedriveradviser.com).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://thedriveradviser.com/bmw-f10-problems-you-should-know-about/"
+    }
+  ],
+  "symptoms": [
+    "Grinding, chirping or rattling from the front of the engine. A failed spring causes screeching and rattling (thedriveradviser.com)",
+    "Car can stall within minutes after the alternator stops charging (thedriveradviser.com)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon"
+  ]
+}

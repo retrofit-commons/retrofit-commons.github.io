@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "535i N55 power and years",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_N55"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    }
+  ],
+  "text": "Wikipedia's N55 article gives 225 kW (302 bhp) for 2009-2019. Wikipedia's F10 article gives 2009-2017. a UK buyer guide gives 306 bhp for 2010-2017. The bimmerarchive pages give 225 kW.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

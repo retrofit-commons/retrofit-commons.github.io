@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FV71",
+  "drivetrain": "AWD",
+  "engineAsStated": "N57D30S1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-m550d-nbsp-xdrive-280kw-n57d30s1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "M550d&nbsp;xDrive",
+  "name": "FV71",
+  "powerKw": 280,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

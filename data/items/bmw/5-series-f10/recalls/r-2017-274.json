@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "If the retaining ring inside the steering gear has not been fitted correctly the sealing cap would not be fixed axially and might start moving. If the sealing cap has moved the ball return channel would not be fixed anymore and might move out of position possibly resulting in a ball jam accompanied by an extensively increased steering force and possibly lock"
+  ],
+  "code": "R/2017/274",
+  "date": "2017-09-21",
+  "name": "Steering rack might lock",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0032580200.",
+  "remedy": "Recall the vehicles that are likely to be affected to fit a new steering rack and ensure it is programmed correctly",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-08-11",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2017-08-28"
+    }
+  ]
+}
