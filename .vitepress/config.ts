@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process"
 import { mkdirSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 import { fileURLToPath } from "node:url"
@@ -5,12 +6,23 @@ import { defineConfig } from "vitepress"
 import { z } from "zod"
 import { loadData } from "../src/data.ts"
 import { sidebar } from "../src/pages.ts"
+import type { Release } from "../src/release.ts"
 import { documentSchema, fitmentSchema, hostSchema, partSchema } from "../src/schema.ts"
 
 const root = fileURLToPath(new URL("..", import.meta.url))
 const repository = "https://github.com/retrofit-commons/retrofit-commons.github.io"
 
+/** The newest release tag reachable from the commit being built, or null before the first release. */
+function latestRelease(): Release | null {
+  const format = "%(refname:short) %(creatordate:iso-strict)"
+  const line = execFileSync("git", ["for-each-ref", "--merged=HEAD", "--sort=-v:refname", "--count=1", `--format=${format}`, "refs/tags/v*"], { cwd: root, encoding: "utf8" }).trim()
+  const [tag, date] = line.split(" ")
+
+  return tag === undefined || date === undefined ? null : { tag, date }
+}
+
 export default defineConfig({
+  vite: { define: { __RELEASE__: JSON.stringify(latestRelease()) } },
   title: "Retrofit Commons",
   description: "Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment",
   lang: "en-GB",
@@ -22,7 +34,8 @@ export default defineConfig({
   },
   // A generated host page has no heading VitePress can read its title from.
   transformPageData({ params }) {
-    const name: unknown = params?.["name"]
+    const name: unknown = params?.name
+
     return typeof name === "string" ? { title: name } : {}
   },
   themeConfig: {
