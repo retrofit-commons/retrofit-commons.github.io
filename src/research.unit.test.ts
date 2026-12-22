@@ -108,7 +108,7 @@ void test("a record limited to a range is listed on its host, in words", (contex
   const model = loadModel(repository(context, recall([{ of: built, from: "2010-03", to: "2011-08" }])))
   const [row] = pageModel(model, skiff).tables[0]?.rows ?? []
   assert.equal(row?.applies, "depends")
-  assert.deepEqual(row.only, ["Build date 2010-03 to 2011-08"])
+  assert.deepEqual(row.fits, ["Build date 2010-03 to 2011-08"])
 })
 
 void test("an issue records what is noticed, why, the remedy, the risk, how bad, who says and on what evidence", (context) => {

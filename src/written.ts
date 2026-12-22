@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs"
 import { join } from "node:path"
-import type { Link } from "./derive.ts"
+import type { Link } from "./fits.ts"
 
 /** The sections made of hand-written pages. */
 export const writtenSections = ["systems", "hardware", "software"] as const

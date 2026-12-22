@@ -1,24 +1,17 @@
 import { z } from "zod"
-import { disputedEntries, nameKey, range, type Source, type SourceEntry, sources as sourcesSchema, type When, when as whenSchema } from "./definitions.ts"
+import { disputedEntries, nameKey, type Source, type SourceEntry, sources as sourcesSchema, type When, when as whenSchema } from "./definitions.ts"
 import { conflict, type Conflict, listed, positionsTaken, rulesOf, undecided } from "./exclusion.ts"
+import { fitting, type Link, type Phrase, phrase } from "./fits.ts"
 import type { Edge, Model, Node } from "./model.ts"
-import { isObject } from "./tree.ts"
-import { type Applies, anchorOf, applicability, decider, isHost, measureOf, notStated, ownerOf, paths, predicate, worlds } from "./when.ts"
-
-export interface Link {
-  text: string
-  link: string
-}
-
-/** Text and links in reading order. */
-export type Phrase = (Link | string)[]
+import { type Applies, anchorOf, applicability, decider, isHost, notStated, ownerOf, paths, predicate, worlds } from "./when.ts"
 
 export interface Row {
   record: Link
   applies: Applies
   /** The others the statement is about. */
   involves: Link[]
-  only: Phrase
+  /** Where it applies, in words. */
+  fits: Phrase
   /** A claim's attributes, such as its result and evidence, by name. */
   says: Record<string, string>
   /** Dimensions of the host that the record says nothing about. */
@@ -187,40 +180,6 @@ function link(model: Model, id: string): Link {
 
 const sorted = (model: Model, ids: Readonly<Iterable<string>>): Link[] => [...new Set(ids)].map((id) => link(model, id)).sort((first, second) => compare(first.text, second.text))
 
-const comparisons: Readonly<Record<string, string>> = { gt: "after", gte: "from", lt: "before", lte: "up to", eq: "is", neq: "is not" }
-
-/** A window of a measure, or one bound of it, in words. */
-function bounded(model: Model, path: string, words: string): Phrase {
-  return [`${measureOf(model, path)?.name ?? path} ${words}`]
-}
-
-/** A condition as words and links, so that no part of it is dropped or turned round. */
-function phrase(model: Model, when: unknown): Phrase {
-  const joined = (parts: readonly Phrase[], word: string): Phrase => parts.flatMap((part, index) => (index === 0 ? part : [word, ...part]))
-  if (Array.isArray(when)) return joined(when.map((path) => phrase(model, path)), ", ")
-  // Within its own item, a value or configuration needs no more than its name.
-  if (typeof when === "string") return [{ text: model.nodes.get(when)?.name ?? when, link: `/${when}` }]
-  if (!isObject(when)) return []
-  const window = range.safeParse(when)
-  if (window.success) {
-    const { of, from, to } = window.data
-    if (from === undefined) return bounded(model, of, `up to ${String(to)}`)
-
-    return bounded(model, of, to === undefined ? `from ${String(from)}` : `${String(from)} to ${String(to)}`)
-  }
-  if (when.kind === "compare" && isObject(when.left) && typeof when.left.key === "string") {
-    const { key } = when.left
-    if (measureOf(model, key) === undefined) return phrase(model, key)
-    const right = isObject(when.right) ? String(when.right.value) : ""
-
-    return bounded(model, key, `${comparisons[String(when.op)] ?? String(when.op)} ${right.replace("T00:00:00Z", "")}`)
-  }
-  if (when.kind === "not") return ["not ", ...phrase(model, when.operand)]
-  if (when.kind === "and" || when.kind === "or") return ["(", ...joined([phrase(model, when.left), phrase(model, when.right)], ` ${when.kind} `), ")"]
-
-  return ["see the record"]
-}
-
 /** What limits a statement: its own "when", and for a claim the value of its relation's scope. */
 function limits(model: Model, id: string): { scope: string[]; when: When | undefined; values: string[] } {
   const { when } = read.parse(model.nodes.get(id)?.data ?? {})
@@ -288,7 +247,10 @@ function tables(model: Model, id: string): Page["tables"] {
       values.filter((value) => value !== id && !scope.includes(value)),
     )
 
-    return [{ heading, row: { record: link(model, record.id), applies, involves, only: phrase(model, when ?? []), says: says(record), notStated: place ? notStated(model, condition ?? [], id) : [] } }]
+    const things = record.type === "claim" ? placedBy(model, record.id) : []
+    const fits = fitting(model, { at: id, scope, when, things, applies })
+
+    return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
   })
 
   return [...Map.groupBy(headed, ({ heading }) => heading)]
@@ -519,8 +481,17 @@ export interface Entry {
   /** What the grouping relation puts an item under. */
   group: string
   involves: Link[]
-  only: Phrase
+  /** Where it applies, in words. */
+  fits: Phrase
   says: Record<string, string>
+}
+
+/** Where a listed record applies. A claim or issue that nothing limits applies to all variants; a thing is not limited by being listed. */
+function listedFits(model: Model, node: Node): Phrase {
+  const when = read.parse(node.data).when
+  if (when !== undefined) return phrase(model, when)
+
+  return node.type === "claim" || node.type === "issue" ? ["All variants"] : []
 }
 
 /** Every record of one type, with what a list of them shows. */
@@ -532,7 +503,7 @@ export function listing(model: Model, type: Node["type"]): Entry[] {
       type: typeName(model, node),
       group: groupOf(model, node.id)?.name ?? "",
       involves: sorted(model, Object.values(claimEdge(model, node.id)?.roles ?? {}).flat()),
-      only: phrase(model, read.parse(node.data).when ?? []),
+      fits: listedFits(model, node),
       says: says(node),
     }))
     .sort((first, second) => compare(first.record.text, second.record.text))

@@ -222,7 +222,7 @@ Where something can be had only with something else, say so with `relations/avai
 { "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json", "type": "claim", "relation": "relations/available-only-with", "roles": { "thing": "items/acme/shift-light", "host": "items/acme/roadster" }, "when": ["items/acme/g6"], "evidence": "documented", "sources": ["https://example.com/options"] }
 ```
 
-CI derives the rest, through any number of steps, and the site shows on each page what it rules out and why. It rejects a thing that requires what cannot be had with it, a configuration that overfills a position or lists things that exclude each other, and a record whose `when` can never hold. Where a host was sold either way, such as with either gearbox, the answer stays "depends" until the gearbox is named.
+CI derives the rest, through any number of steps, and the site shows on each page what it rules out and why. It rejects a thing that requires what cannot be had with it, a configuration that overfills a position or lists things that exclude each other, and a record whose `when` can never hold. Where a host was sold either way, such as with either gearbox, the site states the condition, such as which gearbox it needs, and says yes or no only once the unit is narrowed.
 
 ### A part claim
 
@@ -281,7 +281,7 @@ An offer is a claim: the seller is an organisation, `date` is when the price was
 
 ### A recall
 
-The reference is the `code`, and `authority` is an organisation. A window of build dates or serials is a range of one of the car's measures (`built`, `chassis-number`, `engine-number`, `model-year`): `of`, with `from`, `to` or both, inclusive. A serial is up to ten capitals and digits, and both ends have one length. What is not known about a unit leaves the answer "depends".
+The reference is the `code`, and `authority` is an organisation. A window of build dates or serials is a range of one of the car's measures (`built`, `chassis-number`, `engine-number`, `model-year`): `of`, with `from`, `to` or both, inclusive. A serial is up to ten capitals and digits, and both ends have one length. What is not known about a unit leaves the answer open, and the page states the condition.
 
 `data/organisations/road-agency.json`
 
@@ -349,7 +349,7 @@ A claim, issue, resource or note narrows what it covers with `when`. A list of p
 { "kind": "not", "operand": { "kind": "compare", "op": "eq", "left": { "kind": "reference", "key": "items/acme/options/500" }, "right": { "kind": "booleanLiteral", "value": true } } }
 ```
 
-Name only what your source says. A dimension you leave out is shown as not stated, never as "fits all", and what is not known shows as "depends". If you fitted something yourself, mark it `fitted` and record the unit in `tested`: its paths in `of`, and the year.
+Name only what your source says. A record with no `when` is shown as applying to all variants, so name every limit your source states. A dimension left out of a `when` is shown as not stated. If you fitted something yourself, mark it `fitted` and record the unit in `tested`: its paths in `of`, and the year.
 
 ## Links between records
 

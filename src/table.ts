@@ -1,4 +1,5 @@
-import type { Entry, Link, Phrase, Row } from "./derive.ts"
+import type { Entry, Row } from "./derive.ts"
+import type { Link, Phrase } from "./fits.ts"
 
 interface Column {
   id: string
@@ -53,9 +54,8 @@ export function recordTable(rows: readonly Row[]): Table {
   return table(rows, [
     { id: "record", label: "Record", filter: false, cell: (row) => linked(row.record) },
     { id: "involves", label: "With", filter: true, cell: (row) => listed(row.involves) },
-    { id: "only", label: "Only", filter: true, cell: (row) => phrased(row.only) },
+    { id: "fits", label: "Fits", filter: true, cell: (row) => phrased(row.fits) },
     ...attributes<Row>(rows),
-    { id: "applies", label: "Applies", filter: true, cell: (row) => text(row.applies) },
     { id: "unstated", label: "Not stated", filter: true, cell: (row) => text(row.notStated.join(", ")) },
   ])
 }
@@ -67,7 +67,7 @@ export function listingTable(entries: readonly Entry[]): Table {
     { id: "type", label: "Type", filter: true, cell: (row) => text(row.type) },
     { id: "group", label: "Maker", filter: true, cell: (row) => text(row.group) },
     { id: "involves", label: "About", filter: true, cell: (row) => listed(row.involves) },
-    { id: "only", label: "Only", filter: true, cell: (row) => phrased(row.only) },
+    { id: "fits", label: "Fits", filter: true, cell: (row) => phrased(row.fits) },
     ...attributes<Entry>(entries),
   ])
 }
