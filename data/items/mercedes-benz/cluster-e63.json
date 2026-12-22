@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/display.schema.json",
+  "kind": "kinds/display",
+  "maker": "organisations/mercedes-benz",
+  "name": "Instrument cluster, E 63 AMG",
+  "notes": "Forum posts say it shows oil temperature and an AMG menu, and that swapping only the circuit board into another cluster does not give the AMG menu.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/766879-e63-instrument-cluster-e55.html"
+    }
+  ],
+  "type": "item"
+}

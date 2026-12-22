@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "An owner reports fitting an NTG2.5 unit with it to a 2004 E 55 AMG, and an owner of a 2003 W211 CDI believes their harness pack was this one.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/aftermarket/kabel-daviko/ntg25-harness"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-s211-2003-2009-e-55-e-63-sedan-wagon/469186-doing-ntg-1-ntg-2-5-conversion-but-question.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://forums.mbclub.co.uk/threads/ntg2-5-retrofitted-on-a-w211.92704/"
+    }
+  ],
+  "type": "claim"
+}

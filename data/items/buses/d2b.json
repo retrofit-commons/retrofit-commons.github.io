@@ -1,0 +1,13 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/bus.schema.json",
+  "kind": "kinds/bus",
+  "name": "D2B",
+  "notes": "Optical bus that MOST replaced.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_COMAND"
+    }
+  ],
+  "type": "item"
+}

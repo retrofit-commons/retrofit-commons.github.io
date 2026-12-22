@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "supply voltage too high"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Halogen headlight electrical supply",
+  "remedy": "software update reduced the voltage from 13.2 V to 12.8 V, per page",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.australiancar.reviews/recalls-faults-mercedes-w211-e-55-and-e-63-amg-2002-09/"
+    }
+  ],
+  "symptoms": [
+    "bulbs burn out early"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

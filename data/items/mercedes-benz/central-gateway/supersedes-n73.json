@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/supersedes.schema.json",
+  "notes": "For version coding.",
+  "relation": "relations/supersedes",
+  "roles": {
+    "newer": "items/mercedes-benz/central-gateway",
+    "older": "items/mercedes-benz/n73"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    }
+  ],
+  "type": "claim"
+}

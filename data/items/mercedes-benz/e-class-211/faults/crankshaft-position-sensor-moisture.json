@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "moisture"
+  ],
+  "evidence": "forum-reported",
+  "name": "Crankshaft position sensor",
+  "remedy": "replace the sensor and wiring harness; use the latest revision, according to posters",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.australiancar.reviews/recalls-faults-mercedes-w211-e-55-and-e-63-amg-2002-09/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "symptoms": [
+    "rough idle, hard starting, hesitation"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

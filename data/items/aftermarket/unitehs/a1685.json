@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/interface.schema.json",
+  "kind": "kinds/interface",
+  "maker": "organisations/unitehs",
+  "name": "Unitehs steering wheel stalk adapter for the E-Class from 2002",
+  "notes": "Converts CAN to analogue accessory, speed, reverse and light outputs. Some older Blaupunkt, Kenwood and JVC units are exceptions the seller does not list.",
+  "partNumbers": [
+    "A1685"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://12volt-shop.com/en/1685-mercedes-e-w211-alpine-pioneer-sony-blaupunkt-and.html"
+    }
+  ],
+  "type": "item"
+}

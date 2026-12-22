@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "involves": [
+    "items/mercedes-benz/audio-20"
+  ],
+  "name": "Audio 20 (MF2310) pinout",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://pinoutguide.com/Car-Stereo-Mercedes-Maybach-Smart/Mercedes_Benz_MF2310_pinout.shtml"
+    }
+  ],
+  "type": "resource",
+  "url": "https://pinoutguide.com/Car-Stereo-Mercedes-Maybach-Smart/Mercedes_Benz_MF2310_pinout.shtml",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

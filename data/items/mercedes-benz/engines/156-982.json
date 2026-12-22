@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "156.982",
+  "cylinders": 8,
+  "displacementCc": 6208,
+  "family": "M156",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "E 62 (156.982)",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/s211"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/models/w211"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "When COMAND NTG2.5 was factory fitted",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.mercedesmedic.com/identify-mercedes-comand-aps-head-unit/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    }
+  ],
+  "text": "Two reference pages give different years for the W211 and S211.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://www.mercedesmedic.com/identify-mercedes-comand-aps-head-unit/"
+          }
+        ],
+        "value": "2009 to 2012"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-22",
+            "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+          }
+        ],
+        "value": "2008 to 2011"
+      }
+    ]
+  },
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

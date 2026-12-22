@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "forum-reported",
+  "name": "Various, unresolved in thread",
+  "remedy": "no fix recorded for most items, per thread",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/46060-summary-w211-problems-fixes.html"
+    }
+  ],
+  "symptoms": [
+    "pulls to one side",
+    "road vibration through the steering wheel",
+    "FM static",
+    "creaking ventilated seats",
+    "panoramic roof creaking",
+    "rear sunshade not retracting",
+    "parktronic fault",
+    "oil level and oil pressure messages",
+    "battery failures",
+    "ESP and horn faults in cold weather",
+    "ball joints",
+    "ignition switch",
+    "rough idle on 3.2 V6"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

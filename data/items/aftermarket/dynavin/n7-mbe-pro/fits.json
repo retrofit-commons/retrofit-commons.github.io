@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "An owner reports fitting it to a 2009 E 350 4MATIC with Harman Kardon; the MOST wake-up signal, radio and voice control were still unresolved.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "part": "items/aftermarket/dynavin/n7-mbe-pro"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/687410-ntg2-5-aftermarket-replacement.html"
+    }
+  ],
+  "type": "claim"
+}

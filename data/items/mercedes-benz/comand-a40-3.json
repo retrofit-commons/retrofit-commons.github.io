@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "COMAND unit A40/3",
+  "notes": "The removal guide does not say which NTG generation it is.",
+  "partNumbers": [
+    "A2118276342",
+    "A2118700289",
+    "A2118204397"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.mercedesmedic.com/remove-comand-navi-stereo-w211-e-class/"
+    }
+  ],
+  "type": "item"
+}

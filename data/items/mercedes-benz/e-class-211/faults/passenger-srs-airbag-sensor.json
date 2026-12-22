@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "forum-reported",
+  "name": "SRS, passenger airbag sensor",
+  "remedy": "replaced under warranty twice, then once at owner's expense, according to the poster; model year not stated",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.sgmerc.com/topic/5322-common-faults-of-w211/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

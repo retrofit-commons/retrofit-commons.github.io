@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "forum-reported",
+  "name": "Sensotronic Brake Control (SBC) pump suction damper",
+  "notes": "Suction hose: A 211-420-88-26.",
+  "remedy": "replace the single damper with a suction hose with integral dampers, per the service described in DTB P-B-42.46/27e",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "symptoms": [
+    "intermittent buzzing on brake release"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

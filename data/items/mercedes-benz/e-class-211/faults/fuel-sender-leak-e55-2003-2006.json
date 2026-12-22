@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "plastic sender top cracks and seals fail, per owners; one poster suggests the tank pressure sensor or the moulded vent line instead, which is a theory"
+  ],
+  "evidence": "forum-reported",
+  "name": "Fuel tank level sender assembly, under the rear seat",
+  "notes": "Number as posted on a forum: 2008-020001. Years: 2003-2006. One owner reports a leak at about 52k miles after the 2008 recall, seal failure at 61k and sender failure at 65k, so the recall did not hold for that car.",
+  "remedy": "inspect the sender; replace it if cracked, or fit a metal reinforcing sleeve if not; the sleeve often breaks on fitting, so a new sender is usually needed, according to posters",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/363759-urgent-notice-03-06-e55-s-were-involved-fuel-sender-recall-bombs-3.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.australiancar.reviews/recalls-faults-mercedes-w211-e-55-and-e-63-amg-2002-09/"
+    }
+  ],
+  "symptoms": [
+    "fuel leak around the sender locking ring, gas smell (mainly after filling), cracked or warped plastic, seal or O-ring failure"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211/variant/e-55-amg-211-076",
+    "items/mercedes-benz/e-class-211/variant/e-55-amg-211-276"
+  ]
+}

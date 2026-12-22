@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "notes": "Option 384 is telephone prewiring combined with Tele Aid.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/tele-aid",
+    "host": "items/mercedes-benz/e-class-211"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/292735-list-e55-options.html"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/options/359"
+  ]
+}

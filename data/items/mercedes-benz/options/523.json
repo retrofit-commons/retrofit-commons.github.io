@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "code": "523",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Audio 20 CD radio",
+  "notes": "From a head unit version fact sheet.",
+  "recordedFor": "items/mercedes-benz/e-class-211",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    }
+  ],
+  "type": "item"
+}

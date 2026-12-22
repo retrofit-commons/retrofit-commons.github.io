@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "forum-reported",
+  "name": "Radiator (Valeo)",
+  "notes": "Years: 2004; early units made before about September 2003.",
+  "remedy": "check the radiator build date, according to the poster",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "symptoms": [
+    "coolant and transmission fluid mix"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

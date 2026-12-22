@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "documented",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/buses/most",
+    "device": "items/mercedes-benz/audio-gateway"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://ongr.wordpress.com/2009/05/24/what-to-sacrify-in-order-to-upgrade-to-ntg2-5/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://schlauhaus.biz/en/2020/11/19/w211-accessory-radio/"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

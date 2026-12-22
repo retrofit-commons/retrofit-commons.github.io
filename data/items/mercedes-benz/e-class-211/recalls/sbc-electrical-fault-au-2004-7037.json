@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "recall",
+  "code": "PRA 2004/7037",
+  "evidence": "official",
+  "name": "SBC may fall back to standard hydraulic braking (Australia PRA 2004/7037)",
+  "notes": "Register reference: PRA 2004/7037. Issued: June 2004. Years: 2002-2004, vehicles built before April 2004.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.australiancar.reviews/recalls-faults-mercedes-w211-e-55-and-e-63-amg-2002-09/"
+    }
+  ],
+  "symptoms": [
+    "system may switch unintentionally to standard hydraulic brakes, with a dashboard warning and an audible alert"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211/variant/e-55-amg-211-076",
+    "items/mercedes-benz/e-class-211/variant/e-55-amg-211-276"
+  ]
+}

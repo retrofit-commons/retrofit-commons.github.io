@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "service-action",
+  "evidence": "forum-reported",
+  "name": "Crankcase pressure regulator valve campaign, V8 AMG",
+  "notes": "Years: issued June 2008 per forum thread. The original poster's campaign number (200802005) was a guess and is not recorded. A reply says 14 cars need the valve and the scope covers only some cars.",
+  "remedy": "replace the crankcase pressure regulator valve, preventive for rough-idle complaints, per a forum reply",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/w211-amg/246930-new-recall-e63.html"
+    }
+  ],
+  "symptoms": [
+    "rough idle",
+    "crankcase pressure pushing the dipstick out"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211/variant/e-63-amg-211-077",
+    "items/mercedes-benz/e-class-211/variant/e-63-amg-211-277"
+  ]
+}

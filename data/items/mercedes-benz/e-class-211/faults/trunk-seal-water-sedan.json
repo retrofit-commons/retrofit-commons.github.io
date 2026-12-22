@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "seals fail with age"
+  ],
+  "evidence": "forum-reported",
+  "name": "Boot lid seals",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://mbworld.org/forums/e-class-w211/899308-common-w211-issues.html"
+    }
+  ],
+  "symptoms": [
+    "water ingress"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211/body/saloon"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/bus.schema.json",
+  "kind": "kinds/bus",
+  "name": "MOST",
+  "notes": "Fibre-optic ring.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_COMAND"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://schlauhaus.biz/en/2020/11/19/w211-accessory-radio/"
+    }
+  ],
+  "type": "item"
+}

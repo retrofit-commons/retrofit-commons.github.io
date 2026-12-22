@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "Audio 20 CD radio",
+  "notes": "The pinout page says it follows NTG2 pinouts.",
+  "partNumbers": [
+    "A2118209789",
+    "A2118701189"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://pinoutguide.com/Car-Stereo-Mercedes-Maybach-Smart/Mercedes_Benz_MF2310_pinout.shtml"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "angelovAlex/can-bus-w211",
+  "notes": "Arduino CAN code and PID reference files for the W211. No licence shown.",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/angelovAlex/can-bus-w211"
+    }
+  ],
+  "type": "resource",
+  "url": "https://github.com/angelovAlex/can-bus-w211",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

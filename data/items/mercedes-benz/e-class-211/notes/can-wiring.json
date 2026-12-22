@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "CAN connector assignments not read",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    }
+  ],
+  "text": "No source read gives the X30 node-to-connector mapping, the MOST ring order or whether the ignition switch module relays between CAN C and CAN B.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/e-class-211"
+  ]
+}

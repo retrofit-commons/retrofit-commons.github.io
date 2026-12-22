@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/engines/156-982",
+  "category": "fault",
+  "causes": [
+    "head bolts stretch and can snap"
+  ],
+  "evidence": "secondary-cites-bulletin",
+  "name": "Engine, cylinder head fastening",
+  "notes": "Years: engine production from 2006 to the first half of 2010. Service bulletin: LI01.30-P-051567 (April 2011), as cited. Engine number range is printed as 'up to 1569xx 60 060658' and is not clear. The page's general cause statement is not separately sourced.",
+  "remedy": "piston and rod replacement, new head bolts and hydraulic tappets, per the page",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.australiancar.reviews/recalls-faults-mercedes-w211-e-55-and-e-63-amg-2002-09/"
+    }
+  ],
+  "symptoms": [
+    "coolant and oil mix",
+    "in severe cases hydrolock and engine destruction"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211/variant/e-63-amg-211-077",
+    "items/mercedes-benz/e-class-211/variant/e-63-amg-211-277"
+  ]
+}
