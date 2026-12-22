@@ -10,10 +10,10 @@ body:
       label: Name
     validations:
       required: true
-  - type: dropdown
+  - type: input
     attributes:
       label: Category
-      options: [head-unit, interface, cable, fascia, amplifier, speaker, module, other]
+      description: A short lower-case name, such as head-unit, cable or control-board
     validations:
       required: true
   - type: input
@@ -24,8 +24,7 @@ body:
   - type: textarea
     attributes:
       label: Part numbers
-    validations:
-      required: true
+      description: Leave empty for a part that has none
   - type: textarea
     attributes:
       label: Notes and sources

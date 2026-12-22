@@ -1,5 +1,6 @@
 import { fileURLToPath } from "node:url"
 import { loadData } from "./src/data.ts"
+import { hostName } from "./src/pages.ts"
 
 export interface Row {
   id: string
@@ -13,14 +14,20 @@ declare const data: Row[]
 export { data }
 
 export default {
-  watch: ["./data/documents/*.json"],
+  watch: ["./data/{documents,hosts}/*.json"],
   load(): Row[] {
-    const { documents } = loadData(fileURLToPath(new URL(".", import.meta.url)))
+    const { documents, hosts: records } = loadData(fileURLToPath(new URL(".", import.meta.url)))
     return [...documents].map(([id, { title, publisher, hosts, source }]) => ({
       id,
       title,
       publisher,
-      hosts: hosts.map(({ make, model }) => `${make} ${model}`).join(", "),
+      hosts: hosts
+        .map((slug) => {
+          const host = records.get(slug)
+          if (host === undefined) throw new Error(`${id}: unknown host ${slug}`)
+          return hostName(host)
+        })
+        .join(", "),
       source,
     }))
   },

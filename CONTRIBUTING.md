@@ -36,10 +36,17 @@ A whole PDF is accepted only in `public/files/`, and only if its licence or publ
 
 ## Adding data
 
-Part files are `data/parts/<slug>.json`. Fitment files are `data/fitments/<slug>.json` and name a part by its slug. Document records are `data/documents/<slug>.json`. Start each record with a `$schema` line so your editor can check it:
+Each record is one JSON file named `<slug>.json`, where a slug is lower-case words joined by hyphens.
 
-- `https://retrofit-commons.github.io/schema/part.schema.json`
-- `https://retrofit-commons.github.io/schema/fitment.schema.json`
-- `https://retrofit-commons.github.io/schema/document.schema.json`
+| Folder | Holds | Refers to |
+| --- | --- | --- |
+| `data/hosts/` | one make and model: `kind`, `make`, `model`, `aliases` | |
+| `data/parts/` | one part | |
+| `data/fitments/` | one "I tried this part on this host" report, with the year, variant and options of that unit | a part and a host, by slug |
+| `data/documents/` | one manual, wiring diagram or guide | hosts, by slug |
 
-The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).
+Add the host record before anything that refers to it. Start each record with a `$schema` line so your editor can check it: `https://retrofit-commons.github.io/schema/<host|part|fitment|document>.schema.json`. The definitions are in [`src/schema.ts`](https://github.com/retrofit-commons/retrofit-commons.github.io/blob/main/src/schema.ts).
+
+## Adding a guide
+
+A guide for one host is `hosts/<host slug>/<topic>.md`, starting with a `# ` heading. A page about a subject that spans hosts is `systems/<topic>.md`. Both appear in the sidebar by themselves.

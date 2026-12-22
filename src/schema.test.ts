@@ -4,7 +4,9 @@ import { fitmentSchema } from "./schema.ts"
 
 const fitment = {
   part: "example-part",
-  host: { kind: "car", make: "Example", model: "X1", year: 2004, options: [] },
+  host: "example-x1",
+  year: 2004,
+  options: [],
   result: "works",
   evidence: "fitted",
   date: "2026-01-31",

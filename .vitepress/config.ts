@@ -1,9 +1,13 @@
 import { mkdirSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
+import { fileURLToPath } from "node:url"
 import { defineConfig } from "vitepress"
 import { z } from "zod"
-import { documentSchema, fitmentSchema, partSchema } from "../src/schema.ts"
+import { loadData } from "../src/data.ts"
+import { sidebar } from "../src/pages.ts"
+import { documentSchema, fitmentSchema, hostSchema, partSchema } from "../src/schema.ts"
 
+const root = fileURLToPath(new URL("..", import.meta.url))
 const repository = "https://github.com/retrofit-commons/retrofit-commons.github.io"
 
 export default defineConfig({
@@ -14,10 +18,15 @@ export default defineConfig({
   rewrites: {
     "README.md": "index.md",
     ":section/README.md": ":section/index.md",
-    "hosts/:make/README.md": "hosts/:make/index.md",
-    "hosts/:make/:model/README.md": "hosts/:make/:model/index.md",
+    ":section/:project/README.md": ":section/:project/index.md",
+  },
+  // A generated host page has no heading VitePress can read its title from.
+  transformPageData({ params }) {
+    const name: unknown = params?.["name"]
+    return typeof name === "string" ? { title: name } : {}
   },
   themeConfig: {
+    sidebar: sidebar(root, loadData(root).hosts),
     nav: [
       { text: "Hosts", link: "/hosts/" },
       { text: "Systems", link: "/systems/" },
@@ -35,7 +44,7 @@ export default defineConfig({
   buildEnd({ outDir }) {
     const directory = join(outDir, "schema")
     mkdirSync(directory, { recursive: true })
-    for (const [name, schema] of Object.entries({ part: partSchema, fitment: fitmentSchema, document: documentSchema })) {
+    for (const [name, schema] of Object.entries({ host: hostSchema, part: partSchema, fitment: fitmentSchema, document: documentSchema })) {
       writeFileSync(join(directory, `${name}.schema.json`), JSON.stringify(z.toJSONSchema(schema), null, 2))
     }
   },

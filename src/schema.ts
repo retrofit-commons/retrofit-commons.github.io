@@ -6,27 +6,29 @@ const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 export const partSchema = z.strictObject({
   $schema: z.url().optional(),
   name: text,
-  category: z.enum(["head-unit", "interface", "cable", "fascia", "amplifier", "speaker", "module", "other"]),
+  category: slug,
   manufacturer: text,
-  partNumbers: z.array(text).min(1),
+  partNumbers: z.array(text).min(1).optional(),
   notes: text.optional(),
   sources: z.array(z.url()),
 })
 
 export const hostSchema = z.strictObject({
+  $schema: z.url().optional(),
   kind: text,
   make: text,
   model: text,
-  variant: text.optional(),
-  year: z.int().min(1900).max(2100),
-  options: z.array(text),
+  aliases: z.array(text),
 })
 
 export const fitmentSchema = z
   .strictObject({
     $schema: z.url().optional(),
     part: slug,
-    host: hostSchema,
+    host: slug,
+    variant: text.optional(),
+    year: z.int().min(1900).max(2100),
+    options: z.array(text),
     result: z.enum(["works", "partial", "fails"]),
     evidence: z.enum(["fitted", "documented", "vendor-claim"]),
     date: z.iso.date(),
@@ -44,7 +46,7 @@ export const documentSchema = z.strictObject({
   kind: z.enum(["manual", "wiring-diagram", "fitting-guide", "other"]),
   publisher: text,
   reference: text.optional(),
-  hosts: z.array(z.strictObject({ make: text, model: text })).min(1),
+  hosts: z.array(slug).min(1),
   source: z.url(),
 })
 

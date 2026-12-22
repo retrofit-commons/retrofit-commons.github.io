@@ -11,5 +11,5 @@
     "skipLibCheck": true,
     "types": ["node"]
   },
-  "include": ["src", "compatibility.data.ts", "documents.data.ts", ".vitepress/config.ts"]
+  "include": ["src", "compatibility.data.ts", "documents.data.ts", "hosts/*.paths.ts", ".vitepress/config.ts"]
 }

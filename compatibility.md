@@ -11,7 +11,7 @@ import { data } from "./compatibility.data"
   </thead>
   <tbody>
     <tr v-for="row in data" :key="row.id">
-      <td>{{ row.host }}</td><td>{{ row.part }}</td><td>{{ row.result }}</td><td>{{ row.evidence }}</td><td>{{ row.date }}</td>
+      <td><a :href="row.hostLink">{{ row.host }}</a></td><td>{{ row.part }}</td><td>{{ row.result }}</td><td>{{ row.evidence }}</td><td>{{ row.date }}</td>
     </tr>
   </tbody>
 </table>
