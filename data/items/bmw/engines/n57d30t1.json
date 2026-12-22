@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "N57D30T1",
+  "displacementCc": 2993,
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/bmw",
+  "name": "N57D30T1",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+    }
+  ],
+  "type": "item"
+}

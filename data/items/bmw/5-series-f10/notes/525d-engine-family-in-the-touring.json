@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "525d engine family in the Touring",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    }
+  ],
+  "text": "A UK buyer guide gives N57 at 218 bhp for 525d 2012-2016. the model archive (F11 LCI) gives N47D20T1 at 160 kW. Wikipedia's F10 article gives N47D20 twin-turbo at 160 kW for 2011-2016.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

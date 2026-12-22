@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10567,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It is possible that engine oil can enter the brake servo via the brake vacuum pump and vacuum hose. If this occurs it could damage the brake servo membrane which may leak so causing a reduction in braking assistance and a requirement to apply increased pedal force to achieve the same braking efficiency"
+  ],
+  "code": "R/2010/151",
+  "date": "2010-11-11",
+  "name": "Possible reduction in brake servo assistance",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0034940100.",
+  "remedy": "Recall all affected vehicles for the fitment of a modified servo hose. In addition the checking of the brake servo for contamination and replacement if required",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2001-10-30",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2009-11-23"
+    }
+  ]
+}

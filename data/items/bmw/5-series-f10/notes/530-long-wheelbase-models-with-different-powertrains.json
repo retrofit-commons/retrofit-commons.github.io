@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "530 long-wheelbase models with different powertrains",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f18.html"
+    }
+  ],
+  "text": "Wikipedia's F10 article describes the 530Le as a plug-in hybrid with an N20 at 160 kW. the model archive (F18) lists a 525Li with N20B20M0 at 160 kW and a 530Li with N52B30O2 at 190 kW. These are different models, recorded separately.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

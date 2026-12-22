@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The fault relates to the SEG engine starter that was designed as a replacement part for vehicles affected by the VALEO engine starter recall (BMW 0012840600). It was found that for a specific production batch the wrong relay was installed due to a process error. There is a chance that the preload in the bolted joint securing the B+ lead to the starter may be lost for example due to corrosion or temperature fluctuations and that the joint may consequently come loose. If the screw connection on the B+ cable comes loose sparks may be created in the vicinity of the screw connection (only whilst the vehicle or the starter is in operation). It cannot be excluded that a thermal incident might occurs resulting from the ignition of a flammable load caused by sparks in the vicinity of the screw connection. In this case smoke is noticeable while driving or when exiting the vehicle"
+  ],
+  "code": "R/2026/408",
+  "date": "2026-11-09",
+  "name": "Check/Replace Starter Motor Gxx PHEV",
+  "notes": "DVSA names the model as \"5 SERIES SALOON\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: BMW - 0012880600.",
+  "remedy": "On the affected vehicles the starter motor will be checked and if necessary replaced again",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon",
+    {
+      "from": "2017-03-24",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2018-12-17"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FW32",
+  "drivetrain": "RWD",
+  "engineAsStated": "N57D30U0",
+  "from": "2009-09",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-525d-150kw-n57d30u0",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "525d",
+  "name": "FW32",
+  "powerKw": 150,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "to": "2009-11",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Internal glycol leak that mixes with soot, rarely smouldering (c4r.co.uk)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Engine cooling and exhaust: EGR cooler",
+  "notes": "Years as stated: 5 Series diesels built 2011-2017 (as reported). Same defect as NHTSA 18V755000 and 21V907000. c4r.co.uk also mentions R/2021/037 without a scope, so it is not recorded.",
+  "remedy": "Free replacement cooler at a BMW dealer, under the recall (c4r.co.uk).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://c4r.co.uk/guides/bmw-5-series"
+    }
+  ],
+  "symptoms": [
+    "Falling coolant with no visible leak, burning smell or warning light, though many cars show nothing (c4r.co.uk)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

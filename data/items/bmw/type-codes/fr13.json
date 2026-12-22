@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FR13",
+  "drivetrain": "RWD",
+  "engineAsStated": "N52B30O2",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-528i-190kw-n52b30o2",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "528i",
+  "name": "FR13",
+  "powerKw": 190,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

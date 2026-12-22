@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "LCI start date",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+    }
+  ],
+  "text": "Wikipedia's F10 article heading says the 2014 facelift and its body text says production from July 2013. a UK buyer guide gives July 2013 in one place and a registration cut-off around September 2013 elsewhere. The bimmerarchive LCI pages say 2013.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

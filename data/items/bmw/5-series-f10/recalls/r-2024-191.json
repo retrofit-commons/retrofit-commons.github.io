@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles overtime the aluminium screws can loosen or break on the adjustable variable camshaft timing (VANOS) units potentially resulting in engine emergency mode being activated"
+  ],
+  "code": "R/2024/191",
+  "date": "2024-05-01",
+  "name": "Replace VANOS bolts N51 N52 N55",
+  "notes": "DVSA names the model as \"5 SERIES SALOON\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0011520700.",
+  "remedy": "On affected vehicles the eight aluminium screws will be replaced if evidence of faulty screws is found then the VANOS adjustment unit will also be replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon",
+    {
+      "from": "2009-09-23",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2009-12-09"
+    }
+  ]
+}

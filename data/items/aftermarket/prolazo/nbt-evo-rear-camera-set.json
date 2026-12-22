@@ -1,0 +1,13 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/interface.schema.json",
+  "kind": "kinds/interface",
+  "name": "NBT and EVO rear camera set",
+  "notes": "Listed for F series cars with NBT or EVO; needs coding. The TRSVC and ICAM systems are not interchangeable.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.prolazo.com/chassis/f10"
+    }
+  ],
+  "type": "item"
+}

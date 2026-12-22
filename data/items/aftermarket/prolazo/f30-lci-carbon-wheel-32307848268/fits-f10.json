@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The seller says the F10 and F11 steering wheel mounting differs, so it does not interchange.",
+  "relation": "relations/fits",
+  "result": "fails",
+  "roles": {
+    "host": "items/bmw/5-series-f10",
+    "part": "items/aftermarket/prolazo/f30-lci-carbon-wheel-32307848268"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.prolazo.com/chassis/f10"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon",
+    "items/bmw/5-series-f10/body/touring"
+  ]
+}

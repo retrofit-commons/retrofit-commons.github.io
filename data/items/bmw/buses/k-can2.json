@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/bus.schema.json",
+  "kbitPerSecond": 500,
+  "kind": "kinds/bus",
+  "name": "K-CAN2",
+  "notes": "Second body CAN.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/Viaszx/BMW_F10_Retrofit_PMA_from_F15"
+    }
+  ],
+  "type": "item"
+}

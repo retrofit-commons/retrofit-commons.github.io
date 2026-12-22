@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6401,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "During a service visit the affected vehicles have been updated with software that could misinterpret certain input parameters for the engine management system"
+  ],
+  "code": "R/2022/084",
+  "date": "2022-03-28",
+  "name": "The obd software could misinterpret certain input parameters for the engine mangement system",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it.",
+  "remedy": "The control units will be reprogrammed with an improved version of software",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-10-14",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2018-06-25"
+    }
+  ]
+}

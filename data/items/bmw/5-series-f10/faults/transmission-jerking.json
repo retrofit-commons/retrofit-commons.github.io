@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Low fluid, a transmission fault or a software malfunction (thedriveradviser.com)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Transmission",
+  "notes": "Years as stated: Not stated. Models as stated: 6-speed manual, 8-speed ZF automatic. thedriveradviser.com also lists a 7-speed DCT for the M5.",
+  "remedy": "Check the fluid level. A software reset or update is done at a BMW service centre (thedriveradviser.com).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://thedriveradviser.com/bmw-f10-problems-you-should-know-about/"
+    }
+  ],
+  "symptoms": [
+    "Jerky downshifts, clunks, sudden speed drops, apparent gear slipping, possibly without a warning light (thedriveradviser.com)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon"
+  ]
+}

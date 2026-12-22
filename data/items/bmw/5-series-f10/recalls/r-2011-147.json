@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 557,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to the ingress of moisture it is possible that a short circuit can occur in the additional coolant pump for the exhaust turbocharger. The driver will be informed of the issue by a warning message on the display in the instrument panel. If not addressed it is possible for further heat build up in the pump which may cause the plug connection and housing to melt and in extreme cases a localised fire in the engine compartment or vehicle"
+  ],
+  "code": "R/2011/147",
+  "date": "2011-11-17",
+  "name": "Short circuit may occur",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0011830200.",
+  "remedy": "Recall all affected vehicles for the replacement of the additional coolant pump",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2007-11-16",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2011-02-02"
+    }
+  ]
+}

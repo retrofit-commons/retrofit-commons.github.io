@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/bmw/engines/n57"
+  ],
+  "category": "fault",
+  "causes": [
+    "Electrically actuated swirl flaps wear and develop play (c4r.co.uk)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Air intake: swirl flaps and inlet manifold",
+  "notes": "Models as stated: 530d, 535d. c4r.co.uk gives no model years for this item.",
+  "remedy": "Replace the inlet manifold (c4r.co.uk).",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://c4r.co.uk/guides/bmw-5-series"
+    }
+  ],
+  "symptoms": [
+    "Limp mode and engine warning light (c4r.co.uk)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/530d-180kw",
+    "items/bmw/5-series-f10/variant/530d-190kw",
+    "items/bmw/5-series-f10/variant/530d-245bhp",
+    "items/bmw/5-series-f10/variant/530d-258bhp",
+    "items/bmw/5-series-f10/variant/535d-190kw",
+    "items/bmw/5-series-f10/variant/535d-220kw",
+    "items/bmw/5-series-f10/variant/535d-230kw",
+    "items/bmw/5-series-f10/variant/535d-313bhp"
+  ]
+}

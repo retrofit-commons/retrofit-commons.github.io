@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1047,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that the airbag/SRS central sensor has been programmed with faulty software. If the vehicle is involved in a frontal or rearward collision then the airbag and seat belt tensioners may not be triggered which could lead to an increased risk of injury to the occupants"
+  ],
+  "code": "R/2016/265",
+  "date": "2016-11-16",
+  "name": "Front airbags and seat belt tensioners may fail to deploy when needed",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0065940200.",
+  "remedy": "Recall all affected vehicles for the replacement of the airbag/SRS central sensor",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2011-12-02",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2012-06-28"
+    }
+  ]
+}

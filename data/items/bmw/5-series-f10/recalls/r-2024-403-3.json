@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 20334,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Affected vehicles may have had a retrofit or conversion of the airbag using a previously recalled airbag variant which if deployed may do so with excessive force causing sharp metal fragments to be released this may cause serious injury possibly fatal to people in the vicinity. The original factory fitment airbag for the vehicle is not affected"
+  ],
+  "code": "R/2024/403",
+  "date": "2024-10-21",
+  "name": "Check Driver’s Airbag for Conversion Takata SDI & PSDI-5",
+  "notes": "DVSA names the model as \"5 SERIES TOURING\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: BMW – 0032550300 0032790300 (SDI airbag) 0032570300 0032810300 (PSDI-5 airbag).",
+  "remedy": "Vehicles will have the airbag checked and if necessary replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/touring",
+    {
+      "from": "2010-05-20",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2017-02-23"
+    }
+  ]
+}

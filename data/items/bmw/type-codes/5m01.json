@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5M01",
+  "drivetrain": "AWD",
+  "engineAsStated": "N63B44O1",
+  "identifies": "items/bmw/5-series-f10/configurations/gran-turismo-lci-550i-nbsp-xdrive-330kw-n63b44o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "550i&nbsp;xDrive",
+  "name": "5M01",
+  "powerKw": 330,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

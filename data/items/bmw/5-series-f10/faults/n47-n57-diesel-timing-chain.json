@@ -1,0 +1,40 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/bmw/engines/n47",
+    "items/bmw/engines/n57"
+  ],
+  "category": "fault",
+  "causes": [
+    "Worn chain guides let the chain stretch, blamed on long oil-change intervals (c4r.co.uk)",
+    "Narrow oil jets in the tensioners clog when oil changes are extended (motorhub.club)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Engine timing drive",
+  "notes": "Years as stated: c4r.co.uk: about 2010-2014 for 520d and 525d (N47). Models as stated: 520d, 525d. c4r.co.uk says the B47 from around 2014 has a better record. Variant detail for N57 is not given in the motorhub.club text.",
+  "remedy": "Replace the chain, guides and tensioner as a kit, which is a gearbox-out job (c4r.co.uk). motorhub.club advises an oil change about every 8,000 km and proactive chain replacement if history is unclear.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://c4r.co.uk/guides/bmw-5-series"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://motorhub.club/blog/bmw-f10-5-series-common-problems-reliability-guide/"
+    }
+  ],
+  "symptoms": [
+    "Rattle on cold start, later rough running or fault codes (c4r.co.uk)",
+    "Metallic noise from the rear of the engine, drivetrain warnings, P0016 (motorhub.club)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/520d-135kw",
+    "items/bmw/5-series-f10/variant/520d-140kw",
+    "items/bmw/5-series-f10/variant/520d-184bhp",
+    "items/bmw/5-series-f10/variant/520d-190bhp",
+    "items/bmw/5-series-f10/variant/525d-150kw",
+    "items/bmw/5-series-f10/variant/525d-160kw",
+    "items/bmw/5-series-f10/variant/525d-218bhp"
+  ]
+}

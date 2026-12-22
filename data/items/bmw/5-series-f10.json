@@ -1,0 +1,2534 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "F10",
+    "F11",
+    "F07",
+    "F18"
+  ],
+  "body": {
+    "gran-turismo": {
+      "code": "F07",
+      "name": "Gran Turismo",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "long-wheelbase": {
+      "code": "F18",
+      "name": "Long-wheelbase saloon (China)",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "F10",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "touring": {
+      "code": "F11",
+      "name": "Touring",
+      "notes": "The model archive and a UK buyer guide give the development code F11.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "gran-turismo-lci-520d-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-528i-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/528i-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-530d-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/530d-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-530d-nbsp-xdrive-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/530d-nbsp-xdrive-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-535d-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-535d-nbsp-xdrive-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-535i-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535i-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-535i-nbsp-xdrive-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535i-nbsp-xdrive-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-550i-330kw-n63b44o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550i-330kw",
+        "items/bmw/engines/n63b44o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-550i-nbsp-xdrive-300kw-n63t": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550i-nbsp-xdrive-300kw",
+        "items/bmw/engines/n63t"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-550i-nbsp-xdrive-330kw-n63b44o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550i-nbsp-xdrive-330kw",
+        "items/bmw/engines/n63b44o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "gran-turismo-lci-550ix-330kw-n63b44o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/gran-turismo",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550ix-330kw",
+        "items/bmw/engines/n63b44o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "long-wheelbase-520li-130kw-n52b25u2": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/520li-130kw",
+        "items/bmw/engines/n52b25u2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "long-wheelbase-520li-135kw-n20b20u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/520li-135kw",
+        "items/bmw/engines/n20b20u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "long-wheelbase-523li-150kw-n52b25o2": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/523li-150kw",
+        "items/bmw/engines/n52b25o2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "long-wheelbase-525li-160kw-n20b20m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/525li-160kw",
+        "items/bmw/engines/n20b20m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "long-wheelbase-528li-190kw-n52b30o2": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/528li-190kw",
+        "items/bmw/engines/n52b30o2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "long-wheelbase-530le-160kw-n20": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/530le-160kw",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+        }
+      ]
+    },
+    "long-wheelbase-530li-190kw-n52b30o2": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/530li-190kw",
+        "items/bmw/engines/n52b30o2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "long-wheelbase-535li-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/long-wheelbase",
+        "items/bmw/5-series-f10/variant/535li-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "saloon-518d-105kw-n47d20": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/518d-105kw",
+        "items/bmw/engines/n47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ]
+    },
+    "saloon-518d-110kw-b47d20": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/518d-110kw",
+        "items/bmw/engines/b47d20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ]
+    },
+    "saloon-520d-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/520d-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-520d-nbsp-efficientdynamics-nbsp-edition-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/520d-nbsp-efficientdynamics-nbsp-edition-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-520i-135kw-n20b20u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/520i-135kw",
+        "items/bmw/engines/n20b20u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-523i-150kw-n52b25o2": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/523i-150kw",
+        "items/bmw/engines/n52b25o2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-523i-150kw-n53b30u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/523i-150kw",
+        "items/bmw/engines/n53b30u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-525d-150kw-n57d30u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/525d-150kw",
+        "items/bmw/engines/n57d30u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-525d-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/525d-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-525d-nbsp-xdrive-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/525d-nbsp-xdrive-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-528i-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/528i-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-528i-190kw-n52b30o2": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/528i-190kw",
+        "items/bmw/engines/n52b30o2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-528i-190kw-n53b30o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/528i-190kw",
+        "items/bmw/engines/n53b30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-528i-nbsp-xdrive-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/528i-nbsp-xdrive-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-530d-180kw-n57d30o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/530d-180kw",
+        "items/bmw/engines/n57d30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-530d-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/530d-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-530d-nbsp-xdrive-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/530d-nbsp-xdrive-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-530i-190kw-n52b30o2": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/530i-190kw",
+        "items/bmw/engines/n52b30o2"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-530i-200kw-n53b30o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/530i-200kw",
+        "items/bmw/engines/n53b30o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-535d-220kw-n57d30t0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/535d-220kw",
+        "items/bmw/engines/n57d30t0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-535d-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/535d-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-535d-nbsp-xdrive-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-535i-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/535i-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-535i-nbsp-xdrive-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/535i-nbsp-xdrive-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-550i-300kw-n63b44o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/550i-300kw",
+        "items/bmw/engines/n63b44o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-550i-nbsp-xdrive-300kw-n63b44o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/550i-nbsp-xdrive-300kw",
+        "items/bmw/engines/n63b44o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-activehybrid-5-250kw-n55b30m0-activehybrid-5-automatic": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/activehybrid-5-250kw",
+        "items/bmw/engines/n55b30m0",
+        "items/bmw/transmissions/activehybrid-5-automatic"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_N55"
+        }
+      ]
+    },
+    "saloon-activehybrid-nbsp-5-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/activehybrid-nbsp-5-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "saloon-alpina-b5-bi-turbo-373kw": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/alpina-b5-bi-turbo-373kw"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ]
+    },
+    "saloon-alpina-d5-bi-turbo-257kw": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/alpina-d5-bi-turbo-257kw"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ]
+    },
+    "saloon-lci-518d-105kw-n47d20u1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/518d-105kw",
+        "items/bmw/engines/n47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-518d-110kw-b47d20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/518d-110kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520d-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520d-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520d-140kw-b47o": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-140kw",
+        "items/bmw/engines/b47o"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520d-nbsp-xdrive-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-nbsp-xdrive-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520d-nbsp-xdrive-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-nbsp-xdrive-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520i-125kw-n20b16u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520i-125kw",
+        "items/bmw/engines/n20b16u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-520i-135kw-n20b20u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520i-135kw",
+        "items/bmw/engines/n20b20u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-525d-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/525d-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-525d-nbsp-xdrive-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/525d-nbsp-xdrive-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-528i-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/528i-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-528i-nbsp-xdrive-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/528i-nbsp-xdrive-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-530d-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/530d-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-530d-nbsp-xdrive-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/530d-nbsp-xdrive-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-535d-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-535d-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-535d-nbsp-xdrive-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-535d-nbsp-xdrive-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-535i-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535i-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-535i-nbsp-xdrive-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535i-nbsp-xdrive-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-550i-330kw-n63b44o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550i-330kw",
+        "items/bmw/engines/n63b44o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-550i-nbsp-xdrive-330kw-n63b44o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550i-nbsp-xdrive-330kw",
+        "items/bmw/engines/n63b44o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-lci-m550d-nbsp-xdrive-280kw-n57d30s1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/m550d-nbsp-xdrive-280kw",
+        "items/bmw/engines/n57d30s1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "saloon-m5-412kw-s63b44t0-7-speed-dct": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/m5-412kw",
+        "items/bmw/engines/s63b44t0",
+        "items/bmw/transmissions/7-speed-dct"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_S63"
+        }
+      ]
+    },
+    "saloon-m5-competition-package-441kw-s63b44t0-7-speed-dct": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/m5-competition-package-441kw",
+        "items/bmw/engines/s63b44t0",
+        "items/bmw/transmissions/7-speed-dct"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ]
+    },
+    "saloon-m550d-nbsp-xdrive-280kw-n57d30s1": {
+      "of": [
+        "items/bmw/5-series-f10/body/saloon",
+        "items/bmw/5-series-f10/variant/m550d-nbsp-xdrive-280kw",
+        "items/bmw/engines/n57d30s1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "touring-518d-143bhp-n47": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/518d-143bhp",
+        "items/bmw/engines/n47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-518d-150bhp-b47": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/518d-150bhp",
+        "items/bmw/engines/b47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-520d-184bhp-n47": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/520d-184bhp",
+        "items/bmw/engines/n47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-520d-190bhp-b47": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/520d-190bhp",
+        "items/bmw/engines/b47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-520d-efficientdynamics-190bhp-b47": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/520d-efficientdynamics-190bhp",
+        "items/bmw/engines/b47"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-520i-184bhp-n20": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/520i-184bhp",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-525d-218bhp-n57": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/525d-218bhp",
+        "items/bmw/engines/n57"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-528i-245bhp-n20": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/528i-245bhp",
+        "items/bmw/engines/n20"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-530d-245bhp-n57": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/530d-245bhp",
+        "items/bmw/engines/n57"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-530d-258bhp-n57": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/530d-258bhp",
+        "items/bmw/engines/n57"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-535d-313bhp-n57": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/535d-313bhp",
+        "items/bmw/engines/n57"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-535i-306bhp-n55": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/535i-306bhp",
+        "items/bmw/engines/n55"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-550i-449bhp-n63": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/550i-449bhp",
+        "items/bmw/engines/n63"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    },
+    "touring-lci-518d-105kw-n47d20u1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/518d-105kw",
+        "items/bmw/engines/n47d20u1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-518d-110kw-b47d20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/518d-110kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-520d-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-520d-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-520d-nbsp-xdrive-135kw-n47d20o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-nbsp-xdrive-135kw",
+        "items/bmw/engines/n47d20o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-520d-nbsp-xdrive-140kw-b47d20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520d-nbsp-xdrive-140kw",
+        "items/bmw/engines/b47d20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-520i-135kw-n20b20u0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/520i-135kw",
+        "items/bmw/engines/n20b20u0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-525d-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/525d-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-525d-nbsp-xdrive-160kw-n47d20t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/525d-nbsp-xdrive-160kw",
+        "items/bmw/engines/n47d20t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-528i-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/528i-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-528i-nbsp-xdriv-180kw-n20b20o0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/528i-nbsp-xdriv-180kw",
+        "items/bmw/engines/n20b20o0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-530d-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/530d-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-530d-nbsp-xdrive-190kw-n57d30o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/530d-nbsp-xdrive-190kw",
+        "items/bmw/engines/n57d30o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-535d-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-535d-nbsp-xdrive-230kw-n57d30t1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-230kw",
+        "items/bmw/engines/n57d30t1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-535i-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535i-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-535i-nbsp-xdrive-225kw-n55b30m0": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/535i-nbsp-xdrive-225kw",
+        "items/bmw/engines/n55b30m0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-550i-330kw-n63b44o1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/550i-330kw",
+        "items/bmw/engines/n63b44o1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-lci-m550d-nbsp-xdrive-280kw-n57d30s1": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/phase/lci",
+        "items/bmw/5-series-f10/variant/m550d-nbsp-xdrive-280kw",
+        "items/bmw/engines/n57d30s1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "touring-m550d-381bhp-n57s-7-speed-dct": {
+      "of": [
+        "items/bmw/5-series-f10/body/touring",
+        "items/bmw/5-series-f10/variant/m550d-381bhp",
+        "items/bmw/engines/n57s",
+        "items/bmw/transmissions/7-speed-dct"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/bmw",
+  "name": "5 Series (F10)",
+  "phase": {
+    "lci": {
+      "name": "LCI (facelift)",
+      "notes": "Production from July 2013 according to one article. Changes listed for it: 518d added, revised 550i engine, bi-xenon headlights standard, new tail lights, better stop/start, coasting in the automatic, more driver assistance, a rear-seat tablet option, mirror indicators and a touchpad on the iDrive controller; the Gran Turismo got a revised tailgate with 60 litres more luggage space.",
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "518d-105kw": {
+      "drivetrain": "RWD",
+      "from": "2013",
+      "name": "518d",
+      "powerKw": 105,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ],
+      "to": "2014"
+    },
+    "518d-110kw": {
+      "drivetrain": "RWD",
+      "from": "2014",
+      "name": "518d",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ],
+      "to": "2016"
+    },
+    "518d-143bhp": {
+      "from": "2013",
+      "name": "518d",
+      "powerHp": 143,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2014"
+    },
+    "518d-150bhp": {
+      "from": "2014",
+      "name": "518d",
+      "powerHp": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2016"
+    },
+    "520d-135kw": {
+      "drivetrain": "RWD",
+      "name": "520d",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "520d-140kw": {
+      "drivetrain": "RWD",
+      "name": "520d",
+      "powerKw": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "520d-184bhp": {
+      "from": "2010",
+      "name": "520d",
+      "powerHp": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2014"
+    },
+    "520d-190bhp": {
+      "from": "2014",
+      "name": "520d",
+      "powerHp": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2017"
+    },
+    "520d-efficientdynamics-190bhp": {
+      "from": "2014",
+      "name": "520d EfficientDynamics",
+      "powerHp": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2017"
+    },
+    "520d-nbsp-efficientdynamics-nbsp-edition-135kw": {
+      "drivetrain": "RWD",
+      "name": "520d&nbsp;EfficientDynamics&nbsp;Edition",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "520d-nbsp-xdrive-135kw": {
+      "drivetrain": "AWD",
+      "name": "520d&nbsp;xDrive",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "520d-nbsp-xdrive-140kw": {
+      "drivetrain": "AWD",
+      "name": "520d&nbsp;xDrive",
+      "powerKw": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "520i-125kw": {
+      "drivetrain": "RWD",
+      "name": "520i",
+      "powerKw": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "520i-135kw": {
+      "drivetrain": "RWD",
+      "name": "520i",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "520i-184bhp": {
+      "from": "2011",
+      "name": "520i",
+      "powerHp": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2016"
+    },
+    "520li-130kw": {
+      "drivetrain": "RWD",
+      "name": "520Li",
+      "powerKw": 130,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "520li-135kw": {
+      "drivetrain": "RWD",
+      "name": "520Li",
+      "powerKw": 135,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "523i-150kw": {
+      "drivetrain": "RWD",
+      "from": "2009-01",
+      "name": "523i",
+      "powerKw": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ],
+      "to": "2010-02"
+    },
+    "523li-150kw": {
+      "drivetrain": "RWD",
+      "name": "523Li",
+      "powerKw": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "525d-150kw": {
+      "drivetrain": "RWD",
+      "from": "2009-02",
+      "name": "525d",
+      "powerKw": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ],
+      "to": "2009-12"
+    },
+    "525d-160kw": {
+      "drivetrain": "RWD",
+      "name": "525d",
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "525d-218bhp": {
+      "from": "2012",
+      "name": "525d",
+      "powerHp": 218,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2016"
+    },
+    "525d-nbsp-xdrive-160kw": {
+      "drivetrain": "AWD",
+      "name": "525d&nbsp;xDrive",
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "525li-160kw": {
+      "drivetrain": "RWD",
+      "name": "525Li",
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "528i-180kw": {
+      "drivetrain": "RWD",
+      "name": "528i",
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "528i-190kw": {
+      "drivetrain": "RWD",
+      "from": "2009-02",
+      "name": "528i",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ],
+      "to": "2009-11"
+    },
+    "528i-245bhp": {
+      "from": "2011",
+      "name": "528i",
+      "powerHp": 245,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2016"
+    },
+    "528i-nbsp-xdriv-180kw": {
+      "drivetrain": "AWD",
+      "name": "528i&nbsp;xdriv",
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    },
+    "528i-nbsp-xdrive-180kw": {
+      "drivetrain": "AWD",
+      "name": "528i&nbsp;xDrive",
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "528li-190kw": {
+      "drivetrain": "RWD",
+      "name": "528Li",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "530d-180kw": {
+      "drivetrain": "RWD",
+      "from": "2009-01",
+      "name": "530d",
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ],
+      "to": "2010-01"
+    },
+    "530d-190kw": {
+      "name": "530d",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "530d-245bhp": {
+      "from": "2010",
+      "name": "530d",
+      "powerHp": 245,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2013"
+    },
+    "530d-258bhp": {
+      "from": "2014",
+      "name": "530d",
+      "powerHp": 258,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2017"
+    },
+    "530d-nbsp-xdrive-190kw": {
+      "drivetrain": "AWD",
+      "name": "530d&nbsp;xDrive",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "530i-190kw": {
+      "drivetrain": "RWD",
+      "from": "2009-02",
+      "name": "530i",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ],
+      "to": "2009-11"
+    },
+    "530i-200kw": {
+      "drivetrain": "RWD",
+      "name": "530i",
+      "powerKw": 200,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "530le-160kw": {
+      "name": "530Le",
+      "powerHp": 210,
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+        }
+      ]
+    },
+    "530li-190kw": {
+      "drivetrain": "RWD",
+      "name": "530Li",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "535d-190kw": {
+      "drivetrain": "RWD",
+      "name": "535d",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "535d-220kw": {
+      "drivetrain": "RWD",
+      "name": "535d",
+      "powerKw": 220,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "535d-230kw": {
+      "drivetrain": "RWD",
+      "name": "535d",
+      "powerKw": 230,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "535d-313bhp": {
+      "from": "2010",
+      "name": "535d",
+      "powerHp": 313,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2017"
+    },
+    "535d-nbsp-xdrive-190kw": {
+      "drivetrain": "AWD",
+      "name": "535d&nbsp;xDrive",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        }
+      ]
+    },
+    "535d-nbsp-xdrive-230kw": {
+      "drivetrain": "AWD",
+      "name": "535d&nbsp;xDrive",
+      "powerKw": 230,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "535i-225kw": {
+      "drivetrain": "RWD",
+      "from": "2009-01",
+      "name": "535i",
+      "powerKw": 225,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ],
+      "to": "2010-01"
+    },
+    "535i-306bhp": {
+      "from": "2010",
+      "name": "535i",
+      "powerHp": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2017"
+    },
+    "535i-nbsp-xdrive-225kw": {
+      "drivetrain": "AWD",
+      "name": "535i&nbsp;xDrive",
+      "powerKw": 225,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "535li-225kw": {
+      "drivetrain": "RWD",
+      "name": "535Li",
+      "powerKw": 225,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f18.html"
+        }
+      ]
+    },
+    "550i-300kw": {
+      "drivetrain": "RWD",
+      "from": "2009-01",
+      "name": "550i",
+      "powerKw": 300,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ],
+      "to": "2009-12"
+    },
+    "550i-330kw": {
+      "drivetrain": "RWD",
+      "name": "550i",
+      "powerKw": 330,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "550i-449bhp": {
+      "from": "2010",
+      "name": "550i",
+      "powerHp": 449,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2017"
+    },
+    "550i-nbsp-xdrive-300kw": {
+      "drivetrain": "AWD",
+      "name": "550i&nbsp;xDrive",
+      "powerKw": 300,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "550i-nbsp-xdrive-330kw": {
+      "drivetrain": "AWD",
+      "name": "550i&nbsp;xDrive",
+      "powerKw": 330,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "550ix-330kw": {
+      "drivetrain": "AWD",
+      "name": "550ix",
+      "powerKw": 330,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+        }
+      ]
+    },
+    "activehybrid-5-250kw": {
+      "from": "2011",
+      "name": "ActiveHybrid 5",
+      "powerKw": 250,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_N55"
+        }
+      ],
+      "to": "2016",
+      "torqueNm": 450
+    },
+    "activehybrid-nbsp-5-225kw": {
+      "drivetrain": "RWD",
+      "name": "ActiveHybrid&nbsp;5",
+      "powerKw": 225,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        }
+      ]
+    },
+    "alpina-b5-bi-turbo-373kw": {
+      "name": "Alpina B5 Bi-Turbo",
+      "powerHp": 500,
+      "powerKw": 373,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ],
+      "torqueNm": 700
+    },
+    "alpina-d5-bi-turbo-257kw": {
+      "name": "Alpina D5 Bi-Turbo",
+      "powerHp": 345,
+      "powerKw": 257,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ],
+      "torqueNm": 700
+    },
+    "m5-412kw": {
+      "from": "2012",
+      "name": "M5",
+      "powerKw": 412,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_S63"
+        }
+      ],
+      "to": "2016",
+      "torqueNm": 680
+    },
+    "m5-competition-package-441kw": {
+      "from": "2014",
+      "name": "M5 Competition Package",
+      "powerKw": 441,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+        }
+      ],
+      "to": "2014",
+      "torqueNm": 700
+    },
+    "m550d-381bhp": {
+      "from": "2012",
+      "name": "M550d",
+      "powerHp": 381,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://bimmer.ai/bmw-chassis/f11/"
+        }
+      ],
+      "to": "2016"
+    },
+    "m550d-nbsp-xdrive-280kw": {
+      "drivetrain": "AWD",
+      "name": "M550d&nbsp;xDrive",
+      "powerKw": 280,
+      "sources": [
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "url": "https://www.bimmerarchive.org/e-code/f11-lci.html"
+        }
+      ]
+    }
+  }
+}

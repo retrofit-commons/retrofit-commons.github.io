@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "kind": "kinds/transmission",
+  "maker": "organisations/bmw",
+  "name": "8-speed automatic (Gran Turismo)",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo"
+    }
+  ],
+  "speeds": 8,
+  "transmissionType": "automatic",
+  "type": "item"
+}

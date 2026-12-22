@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "5C12",
+  "drivetrain": "RWD",
+  "engineAsStated": "N47D20U1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-lci-518d-105kw-n47d20u1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "518d",
+  "name": "5C12",
+  "powerKw": 105,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

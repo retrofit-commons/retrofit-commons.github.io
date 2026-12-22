@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "Engine code typos as printed",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f07-lci.html"
+    }
+  ],
+  "text": "The model archive (F10 LCI) prints 'B47O' for 5E58 (other B47 rows read B47D20O0). the model archive (F07 LCI) prints 'N63T' for 5M81 at 300 kW. These are recorded as printed and not corrected.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

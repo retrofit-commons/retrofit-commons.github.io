@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Retrofitting the F15 park assist module to an F10",
+  "resourceType": "guide",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/Viaszx/BMW_F10_Retrofit_PMA_from_F15"
+    }
+  ],
+  "type": "resource",
+  "url": "https://github.com/Viaszx/BMW_F10_Retrofit_PMA_from_F15",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-22",
+  "name": "550i pre-LCI power",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(F10)"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    }
+  ],
+  "text": "Wikipedia's F10 article, Wikipedia's N63 article and the model archive (F10) give 300 kW (408 PS). a UK buyer guide gives 449 bhp for 2010-2017 as one row, without a phase split.",
+  "type": "note",
+  "when": [
+    "items/bmw/5-series-f10"
+  ]
+}

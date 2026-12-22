@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FP38",
+  "drivetrain": "RWD",
+  "engineAsStated": "N52B25O2",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-523i-150kw-n52b25o2",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Thailand",
+  "model": "523i",
+  "name": "FP38",
+  "powerKw": 150,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

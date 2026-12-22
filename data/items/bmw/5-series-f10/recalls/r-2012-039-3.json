@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 128701,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The positive battery cable routed from the vehicle battery to the engine bay consists of one cable in the luggage compartment and one cable in the underbody. Both cable are connected by a screw connection and covered by a plastic cover. In single cases the plastic cover may have been fitted incorrectly during the vehicle production. Over time an incorrectly fitted cover could cause the screw connections to come loose leading to an increased resistance also humidity may affect the connection and cause high resistance and drop in current. This can lead to the vehicle not starting and in extreme cases the connection could over heat leading to the possibility of a fire in the luggage area"
+  ],
+  "code": "R/2012/039",
+  "date": "2012-05-24",
+  "name": "Risk of fire",
+  "notes": "DVSA names the model as \"M5\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0061560300.",
+  "remedy": "The clips on the battery will be checked the cover replaced and sealed",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/m5-412kw",
+    "items/bmw/5-series-f10/variant/m5-competition-package-441kw",
+    "items/bmw/5-series-f10/variant/m550d-381bhp",
+    "items/bmw/5-series-f10/variant/m550d-nbsp-xdrive-280kw",
+    {
+      "from": "2005-02-01",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2009-12-31"
+    }
+  ]
+}

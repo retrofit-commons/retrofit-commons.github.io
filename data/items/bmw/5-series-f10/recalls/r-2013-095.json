@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 21502,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to a fault with an internal connection within the Fuel Filter Heater (FFH) it is possible that during temperatures below freezing the FFH can remain permanently activated. This will normally cause the FFH to overheat which will result in the inability to start the vehicle due to a flat battery. This can occur even when the ignition is turned off. However in extreme cases it could cause a vehicle fire"
+  ],
+  "code": "R/2013/095",
+  "date": "2013-09-10",
+  "name": "Possibility of fire",
+  "notes": "DVSA names the model as \"5 SERIES\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 001345200.",
+  "remedy": "Recall all affected vehicles to replace the FFH",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2009-05-01",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2009-11-30"
+    }
+  ]
+}

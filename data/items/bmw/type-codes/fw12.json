@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "FW12",
+  "drivetrain": "RWD",
+  "engineAsStated": "N47D20O1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-520d-135kw-n47d20o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Europe",
+  "model": "520d",
+  "name": "FW12",
+  "powerKw": 135,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

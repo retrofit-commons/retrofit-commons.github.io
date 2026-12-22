@@ -1,0 +1,38 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Rear driveshaft CV joint may fatigue and break"
+  ],
+  "code": "17V067000",
+  "consequence": "A broken CV joint can cause loss of propulsion and increase crash risk.",
+  "evidence": "official",
+  "name": "Power train: rear driveshaft constant velocity (CV) joint (US 17V067000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists, among the models queried here: 535I, 535I GRAN TURISMO, 550I GRAN TURISMO, model years 2011. NHTSA names models and model years, not body codes. The same summary covers 1 Series, 3 Series, Z4 and 7 Series models, which are not recorded here.",
+  "remedy": "Dealers inspect the rear driveshaft CV joint and, based on its production date, replace it, free of charge. NHTSA gives the start as 21 April 2017.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=535i%20Gran%20Turismo&modelYear=2011"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=535i&modelYear=2011"
+    },
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=550i%20Gran%20Turismo&modelYear=2011"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/535i-225kw",
+    "items/bmw/5-series-f10/variant/535i-306bhp",
+    {
+      "from": 2011,
+      "of": "items/bmw/5-series-f10/model-year",
+      "to": 2011
+    }
+  ]
+}

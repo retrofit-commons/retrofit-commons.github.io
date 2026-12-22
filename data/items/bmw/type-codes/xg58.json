@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "XG58",
+  "drivetrain": "RWD",
+  "engineAsStated": "N47D20T1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-525d-160kw-n47d20t1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "Thailand",
+  "model": "525d",
+  "name": "XG58",
+  "powerKw": 160,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10.html"
+    }
+  ],
+  "steering": "right",
+  "type": "item"
+}

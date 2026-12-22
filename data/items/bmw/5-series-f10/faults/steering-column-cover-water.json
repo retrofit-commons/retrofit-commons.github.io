@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Steering column cover grommet loses its seal, and the firewall design lets water collect (thedriveradviser.com)"
+  ],
+  "evidence": "trade_or_press",
+  "name": "Body: steering column cover grommet and firewall drainage",
+  "notes": "Years as stated: Not stated. thedriveradviser.com says it is mainly older F10s.. Models as stated: 520, 523, 528, 535, 550, M5.",
+  "remedy": "Replace the cover, then fit waterproof adhesive and drill drain holes in the firewall. thedriveradviser.com says sealant alone is only a stopgap.",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://thedriveradviser.com/bmw-f10-problems-you-should-know-about/"
+    }
+  ],
+  "symptoms": [
+    "Water in the cabin and soaked floor, most noticeable in rain or when washing (thedriveradviser.com)"
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/variant/m5-412kw"
+  ]
+}

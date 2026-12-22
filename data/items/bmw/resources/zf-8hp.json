@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "involves": [
+    "items/bmw/transmissions/zf-8hp45",
+    "items/bmw/transmissions/zf-8hp50",
+    "items/bmw/transmissions/zf-8hp70"
+  ],
+  "name": "ZF 8HP transmission applications",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/ZF_8HP"
+    }
+  ],
+  "type": "resource",
+  "url": "https://en.wikipedia.org/wiki/ZF_8HP"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/type-code.schema.json",
+  "code": "KN93",
+  "drivetrain": "RWD",
+  "engineAsStated": "N63B44O1",
+  "identifies": "items/bmw/5-series-f10/configurations/saloon-lci-550i-330kw-n63b44o1",
+  "kind": "kinds/type-code",
+  "maker": "organisations/bmw",
+  "market": "USA",
+  "model": "550i",
+  "name": "KN93",
+  "powerKw": 330,
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://www.bimmerarchive.org/e-code/f10-lci.html"
+    }
+  ],
+  "steering": "left",
+  "type": "item"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9948,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A possible degradation of airbag propellant tablets could lead to an over-aggressive combustion in the event the airbag is activated which may cause the inflator body to rupture"
+  ],
+  "code": "R/2023/016",
+  "date": "2023-01-24",
+  "name": "A possible degradation of the propellant tablets could lead to an over-aggressive combustion in the event the airbag is activated which may cause the inflator body to rupture",
+  "notes": "DVSA names the model as \"5 SERIES TOURING\" and states a build window; it does not state the generation or body code, so a car is covered only if the DVSA or the maker confirms it. Manufacturer reference: 0032390300 0032420300.",
+  "remedy": "On affected vehicles the drivers airbag module will be replaced",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-22",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/touring",
+    {
+      "from": "2013-06-12",
+      "of": "items/bmw/5-series-f10/built",
+      "to": "2017-02-23"
+    }
+  ]
+}
