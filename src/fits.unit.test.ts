@@ -105,3 +105,16 @@ void test("a requirement with its own condition is stated with it", (context) =>
   assert.equal(fits(model, skiff), "Needs option 500 where Long")
   assert.equal(fits(model, `${skiff}/hull/short`), "Yes")
 })
+
+void test("a page of a kind that expects a statement says when it is not established", (context) => {
+  const offered = relation({ label: "availability", inverse: "option availability", scope: "host", subject: "thing", object: "host", roles: { thing: { into: ["item"] }, host: { into: ["item"] } }, attributes: { status: { type: "text" } } })
+  const kind = { type: "kind", name: "Factory option", codeWord: "option", expects: ["relations/availability"] }
+  const table = (model: Model): { note: string | undefined; rows: number } | undefined => {
+    const found = pageModel(model, code).tables.find(({ heading }) => heading === "Availability")
+
+    return found === undefined ? undefined : { note: found.note, rows: found.rows.length }
+  }
+  assert.deepEqual(table(load(context, { "relations/availability.json": offered, "kinds/option.json": kind })), { note: "Not established.", rows: 0 })
+  const stated = { "relations/availability.json": offered, "kinds/option.json": kind, "claims/a.json": claim("availability", { thing: code, host: skiff }, { status: "optional" }) }
+  assert.deepEqual(table(load(context, stated)), { note: "Not established for any other market, edition or variant.", rows: 1 })
+})

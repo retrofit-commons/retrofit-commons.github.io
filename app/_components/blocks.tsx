@@ -117,10 +117,11 @@ export function Checks({ page }: Readonly<{ page: Page }>): ReactNode {
 
 /** What is recorded about it, each table sorted and filtered on its own. */
 export function Statements({ page }: Readonly<{ page: Page }>): ReactNode {
-  return page.tables.map(({ heading, rows }) => (
+  return page.tables.map(({ heading, rows, note }) => (
     <section key={heading}>
       <Heading text={heading} />
-      <DataTable table={recordTable(rows)} prefix={`${anchor(heading)}.`} />
+      {rows.length === 0 ? null : <DataTable table={recordTable(rows)} prefix={`${anchor(heading)}.`} />}
+      {note === undefined ? null : <Text size="sm">{note}</Text>}
     </section>
   ))
 }

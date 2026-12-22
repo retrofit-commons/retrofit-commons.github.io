@@ -341,6 +341,28 @@ Ranges of one measure are alternatives, and ranges of different measures must al
 
 Start each commit message with a type, such as `feat: add a tow bar fitting guide`. `feat` is for something new, records included, and `fix` or `docs` for a correction. Add `!` after the type when a change breaks existing records.
 
+## Saying whether an option was offered
+
+A claim of `relations/availability` says whether a thing was `standard`, `optional` or `not-offered` on a host, in which `market` and by which `edition` of the source, such as one brochure or price guide. Narrow it with `when` to the bodies, phases and variants the source covers. A thing the source does not mention is left out, not recorded as `not-offered`: the site then says it is not established.
+
+`data/items/acme/options/500/availability-2030.json`
+
+```json
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "type": "claim",
+  "relation": "relations/availability",
+  "roles": { "thing": "items/acme/options/500", "host": "items/acme/roadster" },
+  "status": "optional",
+  "market": "United Kingdom",
+  "edition": "Price list of January 2030",
+  "evidence": "documented",
+  "sources": ["https://example.com/price-list"]
+}
+```
+
+An option names in `checkedWith` the resource that says how to tell whether a unit has it, such as the maker's data card.
+
 ## Saying what something applies to
 
 A claim, issue, resource or note narrows what it covers with `when`. A list of paths is any of within one dimension, or among items that take the same positions or are of one kind that takes none, and all of across them: two bodies and one variant means either body, with that variant. Where that cannot say it, write a trilean predicate instead, whose leaves are paths:

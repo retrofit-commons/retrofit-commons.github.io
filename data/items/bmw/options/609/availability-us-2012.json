@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Model year 2012",
+  "evidence": "documented",
+  "market": "United States",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/bmw/3-series-f30",
+    "thing": "items/bmw/options/609"
+  },
+  "sources": [
+    {
+      "archive": "http://web.archive.org/web/20211029064539/https://s3.amazonaws.com/bmwmedia.iconicweb.com/mediasite/specs/2012_3_Series_Sedan_MSRP_and_Equipment_Jan_2012.pdf",
+      "retrieved": "2026-12-22",
+      "title": "BMW of North America ordering and pricing guide, model year 2012, 3 Series Sedan",
+      "url": "https://s3.amazonaws.com/bmwmedia.iconicweb.com/mediasite/specs/2012_3_Series_Sedan_MSRP_and_Equipment_Jan_2012.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-f30/body/saloon",
+    "items/bmw/3-series-f30/variant/328i-180kw",
+    "items/bmw/3-series-f30/variant/335i-225kw",
+    "items/bmw/3-series-f30/phase/pre-lci"
+  ]
+}

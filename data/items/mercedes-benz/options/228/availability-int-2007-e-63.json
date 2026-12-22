@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Brochure of October 2007",
+  "evidence": "documented",
+  "market": "International",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-211",
+    "thing": "items/mercedes-benz/options/228"
+  },
+  "sources": [
+    {
+      "archive": "http://web.archive.org/web/20240727170743/https://autocatalogarchive.com/wp-content/uploads/2017/08/Mercedes-Clase-E-2007-INT.pdf",
+      "retrieved": "2026-12-22",
+      "title": "The E-Class, international brochure, went to press 4 October 2007",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2017/08/Mercedes-Clase-E-2007-INT.pdf"
+    }
+  ],
+  "status": "not-offered",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/e-class-211/phase/facelift",
+    "items/mercedes-benz/e-class-211/variant/e-63-amg-211-077",
+    "items/mercedes-benz/e-class-211/variant/e-63-amg-211-277"
+  ]
+}

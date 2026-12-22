@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Mercedes-Benz vehicle data card",
+  "notes": "The factory's list of the option codes a car was delivered with, supplied in its maintenance booklet. Cars made after about 2010 may have none, and what was fitted later is not on it.",
+  "resourceType": "guide",
+  "sources": [
+    {
+      "archive": "http://web.archive.org/web/20160509072509/http://www.mercedes.gen.in:80/Downloads/Mercedes%20Benz%20Vehicle%20Data%20Card%20Guide.pdf",
+      "retrieved": "2026-12-22",
+      "title": "Guide to Mercedes Benz Vehicle Data Cards, by Brian W. Rice",
+      "url": "https://www.mercedes.gen.in/Downloads/Mercedes%20Benz%20Vehicle%20Data%20Card%20Guide.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://www.mercedes.gen.in/Downloads/Mercedes%20Benz%20Vehicle%20Data%20Card%20Guide.pdf"
+}

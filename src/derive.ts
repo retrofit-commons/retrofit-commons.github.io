@@ -34,7 +34,8 @@ export interface Page {
   url: string
   sources: Source[]
   links: { heading: string; items: Link[] }[]
-  tables: { heading: string; rows: Row[] }[]
+  /** Each with a note where it is expected to state something it may not have. */
+  tables: { heading: string; rows: Row[]; note?: string }[]
   /** What cannot be had with it, gathered by why. */
   ruledOut: { why: Phrase; things: Link[] }[]
 }
@@ -253,9 +254,20 @@ function tables(model: Model, id: string): Page["tables"] {
     return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
   })
 
-  return [...Map.groupBy(headed, ({ heading }) => heading)]
-    .sort(([first], [second]) => compare(first, second))
-    .map(([heading, entries]) => ({ heading, rows: entries.map(({ row }) => row).sort((first, second) => compare(first.record.text, second.record.text)) }))
+  const listedTables: Page["tables"] = [...Map.groupBy(headed, ({ heading }) => heading)].map(([heading, entries]) => ({
+    heading,
+    rows: entries.map(({ row }) => row).sort((first, second) => compare(first.record.text, second.record.text)),
+  }))
+
+  return expected(model, target, listedTables).sort((first, second) => compare(first.heading, second.heading))
+}
+
+/** The tables, with those the target's kind expects, each saying how far it is established. */
+function expected(model: Model, target: Node, found: Page["tables"]): Page["tables"] {
+  const headings = (model.kinds.get(target.kind ?? "")?.expects ?? []).map((id) => capitalised(model.relations.get(id)?.label ?? ""))
+  const missing = headings.filter((heading) => found.every((table) => table.heading !== heading)).map((heading) => ({ heading, rows: [], note: "Not established." }))
+
+  return [...found.map((table) => (headings.includes(table.heading) ? { ...table, note: "Not established for any other market, edition or variant." } : table)), ...missing]
 }
 
 /** The things a claim says go on a host. */
