@@ -2,11 +2,13 @@ import { execFileSync } from "node:child_process"
 import { mkdirSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
+import { withPwa } from "@vite-pwa/vitepress"
 import sharp from "sharp"
 import { defineConfig } from "vitepress"
 import { z } from "zod"
 import { loadData } from "../src/data.ts"
 import { sidebar } from "../src/pages.ts"
+import { iconSvg, icons, manifest, touchIcon } from "../src/pwa.ts"
 import type { Release } from "../src/release.ts"
 import { schemas } from "../src/schema.ts"
 import { cardPath, cardSvg, siteName, socialTags } from "../src/social.ts"
@@ -23,7 +25,7 @@ function latestRelease(): Release | null {
   return tag === undefined || date === undefined ? null : { tag, date }
 }
 
-export default defineConfig({
+const config = defineConfig({
   vite: { define: { __RELEASE__: JSON.stringify(latestRelease()) } },
   title: siteName,
   description: "Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment",
@@ -31,6 +33,15 @@ export default defineConfig({
   // GitHub Pages serves "page.html" at "/page", so links need no extension.
   cleanUrls: true,
   srcExclude: ["AGENTS.md", "CLAUDE.md"],
+  head: [["link", { rel: "apple-touch-icon", href: `/${touchIcon.file}` }]],
+  // Makes the site installable and readable offline. A new version takes over without asking.
+  pwa: {
+    registerType: "autoUpdate",
+    manifest: { ...manifest, icons: [...manifest.icons] },
+    /* Link preview images and hosted documents are too heavy to copy to every visitor.
+       No fallback page: it would answer a link to a hosted document or a schema with the home page. */
+    workbox: { globPatterns: ["**/*.{html,js,css,json,woff2,svg,png}"], globIgnores: ["og/**", "files/**"], navigateFallback: null },
+  },
   rewrites: {
     "README.md": "index.md",
     ":section/README.md": ":section/index.md",
@@ -68,7 +79,10 @@ export default defineConfig({
     editLink: { pattern: `${repository}/edit/main/:path` },
   },
   // Publishes the schemas that record files name in "$schema".
-  buildEnd({ outDir }) {
+  async buildEnd({ outDir }) {
+    // Drawn here, before the service worker is generated, so that it caches them.
+    mkdirSync(join(outDir, "icons"), { recursive: true })
+    await Promise.all([...icons, touchIcon].map(async ({ file, size }) => sharp(Buffer.from(iconSvg)).resize(size, size).png().toFile(join(outDir, file))))
     const directory = join(outDir, "schema")
     mkdirSync(directory, { recursive: true })
     for (const [name, schema] of Object.entries(schemas)) {
@@ -76,3 +90,5 @@ export default defineConfig({
     }
   },
 })
+
+export default withPwa(config)
