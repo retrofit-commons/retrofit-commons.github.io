@@ -1,6 +1,6 @@
 import { siteName } from "./social.ts"
 
-const background = "#1b1b1f"
+const background = "#242424"
 const foreground = "#a8b1ff"
 
 interface Icon {

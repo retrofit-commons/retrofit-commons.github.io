@@ -36,6 +36,7 @@ pnpm dev
 - `src/exclusion.ts` derives what cannot be had together from positions and from the relationships' effects, and `src/contradictions.ts` rejects records that contradict it.
 - `src/derive.ts` derives page models, lists and navigation. `src/site.ts` gives every page its address. None of `src/` depends on the site generator; `app/` only displays what it returns.
 - `app/[[...slug]]/page.tsx` renders every address, with one component for each type of record. A guide is its own page, with what is recorded about it around its text.
+- The interface is [Mantine](https://mantine.dev), and `app/_theme/theme.ts` holds what differs from its defaults. Use a component prop or the theme first; `.css.ts` files (vanilla-extract) hold only what neither can say. `app/layout.tsx` imports the styles of the components in use, so a new component needs its stylesheet there.
 - A page carries only its own branch of the sidebar, and a table draws a fixed number of rows at a time, so that a page's size does not grow with the number of records; `app/navigation.json/` holds the whole tree.
 - `scripts/finish-export.ts` indexes the export with Pagefind and writes the service worker.
 - `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.

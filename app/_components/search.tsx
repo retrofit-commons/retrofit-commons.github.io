@@ -1,8 +1,9 @@
 "use client"
 
-import type { ReactNode } from "react"
+import { Button, Mark, Modal, NavLink, Text, TextInput } from "@mantine/core"
+import { useDisclosure, useHotkeys } from "@mantine/hooks"
 import { Search as SearchIcon } from "lucide-react"
-import { useEffect, useRef, useState } from "react"
+import { type ReactNode, useState } from "react"
 import { type Hit, search } from "../../src/search.ts"
 
 const limit = 12
@@ -15,30 +16,13 @@ async function pagefind(): Promise<unknown> {
 }
 
 export function Search(): ReactNode {
-  const dialog = useRef<HTMLDialogElement>(null)
-  const input = useRef<HTMLInputElement>(null)
+  const [opened, { open, close }] = useDisclosure(false)
   const [term, setTerm] = useState("")
   const [found, setFound] = useState<Hit[] | string>([])
 
-  const open = (): void => {
-    dialog.current?.showModal()
-    input.current?.focus()
-  }
-
-  useEffect(() => {
-    const key = (event: KeyboardEvent): void => {
-      const typing = event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement || event.target instanceof HTMLTextAreaElement
-      if (((event.ctrlKey || event.metaKey) && event.key === "k") || (event.key === "/" && !typing)) {
-        event.preventDefault()
-        open()
-      }
-    }
-    window.addEventListener("keydown", key)
-
-    return () => {
-      window.removeEventListener("keydown", key)
-    }
-  }, [])
+  // The first works while typing in a field, where "/" is a character like any other.
+  useHotkeys([["mod+K", open]], [])
+  useHotkeys([["/", open]])
 
   const type = (value: string): void => {
     setTerm(value)
@@ -59,28 +43,19 @@ export function Search(): ReactNode {
 
   return (
     <>
-      <button type="button" className="search-button" onClick={open}>
-        <SearchIcon size={16} aria-hidden="true" />
-        <span>Search</span>
-      </button>
-      <dialog ref={dialog} className="search" aria-label="Search" onClick={(event) => { if (event.target === dialog.current) dialog.current.close() }}>
-        <form method="dialog">
-          <input ref={input} type="search" aria-label="Search the site" placeholder="Search" value={term} onChange={(event) => { type(event.target.value) }} />
-          <button type="submit">Close</button>
-        </form>
-        {typeof found === "string" ? <p>{found}</p> : null}
-        {Array.isArray(found) && term !== "" && found.length === 0 ? <p>Nothing found.</p> : null}
-        <ul>
-          {(Array.isArray(found) ? found : []).map((each) => (
-            <li key={each.path}>
-              <a href={each.path}>
-                <strong>{each.title}</strong>
-                <span>{each.excerpt.map((piece, index) => (piece.match ? <mark key={index}>{piece.text}</mark> : piece.text))}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </dialog>
+      <Button variant="default" size="xs" aria-label="Search" onClick={open} leftSection={<SearchIcon size={16} aria-hidden="true" />} styles={{ section: { marginInlineEnd: 0 } }}>
+        <Text inherit visibleFrom="sm" ml={6}>
+          Search
+        </Text>
+      </Button>
+      <Modal opened={opened} onClose={close} title="Search" size="lg">
+        <TextInput data-autofocus type="search" aria-label="Search the site" placeholder="Search" value={term} onChange={(event) => { type(event.target.value) }} />
+        {typeof found === "string" ? <Text mt="sm">{found}</Text> : null}
+        {Array.isArray(found) && term !== "" && found.length === 0 ? <Text mt="sm">Nothing found.</Text> : null}
+        {(Array.isArray(found) ? found : []).map((each) => (
+          <NavLink key={each.path} href={each.path} label={each.title} description={each.excerpt.map((piece, index) => (piece.match ? <Mark key={index}>{piece.text}</Mark> : piece.text))} />
+        ))}
+      </Modal>
     </>
   )
 }

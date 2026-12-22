@@ -1,10 +1,47 @@
+import { ColorSchemeScript, mantineHtmlProps } from "@mantine/core"
 import type { Metadata, Viewport } from "next"
 import type { ReactNode } from "react"
 import { touchIcon } from "../src/pwa.ts"
 import { siteDescription, siteName, siteUrl } from "../src/social.ts"
 import { ServiceWorker } from "./_components/service-worker.tsx"
-import { themeScript } from "./_components/theme.ts"
-import "./globals.css"
+import { Providers } from "./_theme/providers.tsx"
+import { colorSchemeKey } from "./_theme/scheme.ts"
+// Only the styles of the components the site uses, in the order Mantine gives them, since every page carries them all.
+import "@mantine/core/styles/baseline.css"
+import "@mantine/core/styles/default-css-variables.css"
+import "@mantine/core/styles/global.css"
+import "@mantine/core/styles/ScrollArea.css"
+import "@mantine/core/styles/UnstyledButton.css"
+import "@mantine/core/styles/VisuallyHidden.css"
+import "@mantine/core/styles/Paper.css"
+import "@mantine/core/styles/Popover.css"
+import "@mantine/core/styles/CloseButton.css"
+import "@mantine/core/styles/Group.css"
+import "@mantine/core/styles/Loader.css"
+import "@mantine/core/styles/Overlay.css"
+import "@mantine/core/styles/ModalBase.css"
+import "@mantine/core/styles/Input.css"
+import "@mantine/core/styles/Flex.css"
+import "@mantine/core/styles/ActionIcon.css"
+import "@mantine/core/styles/Alert.css"
+import "@mantine/core/styles/Anchor.css"
+import "@mantine/core/styles/AppShell.css"
+import "@mantine/core/styles/Burger.css"
+import "@mantine/core/styles/Button.css"
+import "@mantine/core/styles/Code.css"
+import "@mantine/core/styles/Divider.css"
+import "@mantine/core/styles/List.css"
+import "@mantine/core/styles/Mark.css"
+import "@mantine/core/styles/Menu.css"
+import "@mantine/core/styles/Modal.css"
+import "@mantine/core/styles/NavLink.css"
+import "@mantine/core/styles/Pagination.css"
+import "@mantine/core/styles/Table.css"
+import "@mantine/core/styles/TableOfContents.css"
+import "@mantine/core/styles/Text.css"
+import "@mantine/core/styles/Title.css"
+import "@mantine/core/styles/Tooltip.css"
+import "@mantine/core/styles/Typography.css"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -13,16 +50,17 @@ export const metadata: Metadata = {
   icons: { apple: `/${touchIcon.file}` },
 }
 
-export const viewport: Viewport = { themeColor: "#1b1b1f", width: "device-width", initialScale: 1 }
+export const viewport: Viewport = { themeColor: "#242424", width: "device-width", initialScale: 1 }
 
 export default function Layout({ children }: Readonly<{ children: ReactNode }>): ReactNode {
   return (
-    // The script below sets the chosen theme on this element before React reads it.
-    <html lang="en-GB" suppressHydrationWarning>
+    <html lang="en-GB" {...mantineHtmlProps}>
+      <head>
+        {/* Sets the chosen scheme before the first paint, so that it does not flash. */}
+        <ColorSchemeScript defaultColorScheme="auto" localStorageKey={colorSchemeKey} />
+      </head>
       <body>
-        {/* The site's own fixed text, run before the first paint so that a chosen theme does not flash. */}
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        {children}
+        <Providers>{children}</Providers>
         <ServiceWorker />
       </body>
     </html>

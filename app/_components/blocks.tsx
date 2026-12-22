@@ -1,8 +1,11 @@
+import { Alert, Anchor, Box, List, ListItem, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableTr, Text, Title } from "@mantine/core"
+import { TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
 import type { Source } from "../../src/definitions.ts"
 import type { Page } from "../../src/derive.ts"
 import { recordTable } from "../../src/table.ts"
 import { DataTable } from "./data-table.tsx"
+import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
 
 /* The parts a record's page is made of. All text in them is from contributors and is shown as text. */
@@ -10,19 +13,28 @@ import { Phrase } from "./phrase.tsx"
 const anchor = (heading: string): string => heading.toLowerCase().replaceAll(/[^a-z0-9]+/g, "-")
 
 function Heading({ text }: Readonly<{ text: string }>): ReactNode {
-  return <h2 id={anchor(text)}>{text}</h2>
+  return (
+    <Title order={2} id={anchor(text)} mt="xl" mb="sm">
+      {text}
+    </Title>
+  )
 }
 
 /** A source as its title or address, with when it was read and its archived copy. */
 function Cited({ source: { url, title, retrieved, archive } }: Readonly<{ source: Source }>): ReactNode {
   return (
     <span>
-      <a href={url}>{title ?? url}</a>
+      <Anchor href={url} inherit>
+        {title ?? url}
+      </Anchor>
       {retrieved === undefined ? "" : `, read ${retrieved}`}
       {archive === undefined ? null : (
         <>
           {" ("}
-          <a href={archive}>archived</a>)
+          <Anchor href={archive} inherit>
+            archived
+          </Anchor>
+          )
         </>
       )}
     </span>
@@ -32,62 +44,61 @@ function Cited({ source: { url, title, retrieved, archive } }: Readonly<{ source
 /** What it is: its type, its facts and what limits it. */
 export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
   return (
-    <div className="context">
-      <table>
-        <tbody>
-          <tr>
-            <th>Type</th>
-            <td>{page.type}</td>
-          </tr>
+    <TableScrollContainer minWidth={0} type="native" mb="md">
+      <Table variant="vertical">
+        <TableTbody>
+          <TableTr>
+            <TableTh>Type</TableTh>
+            <TableTd>{page.type}</TableTd>
+          </TableTr>
           {page.facts.map(({ label, value, disputed }) => (
-            <tr key={label}>
-              <th>{label}</th>
-              <td>
+            <TableTr key={label}>
+              <TableTh>{label}</TableTh>
+              <TableTd>
                 {value}
                 {disputed === undefined ? null : (
-                  <ul>
+                  <List size="sm" withPadding>
                     {disputed.map((each) => (
-                      <li key={each.value}>
+                      <ListItem key={each.value}>
                         {each.value}: {each.sources.map((source) => <Cited key={source.url} source={source} />)}
-                      </li>
+                      </ListItem>
                     ))}
-                  </ul>
+                  </List>
                 )}
-              </td>
-            </tr>
+              </TableTd>
+            </TableTr>
           ))}
           {page.only.length === 0 ? null : (
-            <tr>
-              <th>Only</th>
-              <td>
+            <TableTr>
+              <TableTh>Only</TableTh>
+              <TableTd>
                 <Phrase parts={page.only} />
-              </td>
-            </tr>
+              </TableTd>
+            </TableTr>
           )}
-        </tbody>
-      </table>
-    </div>
+        </TableTbody>
+      </Table>
+    </TableScrollContainer>
   )
 }
 
 export function Warning({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.warning === "" ? null : (
-    <p className="alert">
-      <strong>Warning: </strong>
+    <Alert color="yellow" title="Warning" icon={<TriangleAlert size={18} aria-hidden="true" />} my="md">
       {page.warning}
-    </p>
+    </Alert>
   )
 }
 
 export function Notes({ page }: Readonly<{ page: Page }>): ReactNode {
-  return page.notes === "" ? null : <p>{page.notes}</p>
+  return page.notes === "" ? null : <Text my="md">{page.notes}</Text>
 }
 
 export function Address({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.url === "" ? null : (
-    <p>
-      <a href={page.url}>{page.url}</a>
-    </p>
+    <Box my="md">
+      <Anchor href={page.url}>{page.url}</Anchor>
+    </Box>
   )
 }
 
@@ -95,11 +106,11 @@ export function Checks({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.checks.length === 0 ? null : (
     <>
       <Heading text="Check" />
-      <ul>
+      <List withPadding>
         {page.checks.map((check) => (
-          <li key={check}>{check}</li>
+          <ListItem key={check}>{check}</ListItem>
         ))}
-      </ul>
+      </List>
     </>
   )
 }
@@ -119,20 +130,22 @@ export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.ruledOut.length === 0 ? null : (
     <section>
       <Heading text="Ruled out" />
-      <ul>
+      <List size="sm" withPadding>
         {page.ruledOut.map(({ why, things }) => (
-          <li key={things.map(({ link }) => link).join(" ")}>
+          <ListItem key={things.map(({ link }) => link).join(" ")}>
             {things.map(({ text, link }, index) => (
               <span key={link}>
                 {index === 0 ? "" : ", "}
-                <a href={link}>{text}</a>
+                <Anchor href={link} inherit>
+                  {text}
+                </Anchor>
               </span>
             ))}
             {": because "}
             <Phrase parts={why} />
-          </li>
+          </ListItem>
         ))}
-      </ul>
+      </List>
     </section>
   )
 }
@@ -141,13 +154,7 @@ export function Related({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.links.map(({ heading, items }) => (
     <section key={heading}>
       <Heading text={heading} />
-      <ul>
-        {items.map(({ text, link }) => (
-          <li key={link}>
-            <a href={link}>{text}</a>
-          </li>
-        ))}
-      </ul>
+      <LinkList links={items} />
     </section>
   ))
 }
@@ -156,13 +163,13 @@ export function Sources({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.sources.length === 0 ? null : (
     <>
       <Heading text="Sources" />
-      <ul>
+      <List withPadding>
         {page.sources.map((source) => (
-          <li key={source.url}>
+          <ListItem key={source.url}>
             <Cited source={source} />
-          </li>
+          </ListItem>
         ))}
-      </ul>
+      </List>
     </>
   )
 }

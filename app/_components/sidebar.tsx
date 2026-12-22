@@ -1,8 +1,8 @@
 "use client"
 
-import type { ReactNode } from "react"
+import { ActionIcon, Box, Flex, List, NavLink, Text } from "@mantine/core"
 import { ChevronDown, ChevronRight } from "lucide-react"
-import { useState } from "react"
+import { type ReactNode, useState } from "react"
 import { type Branch, childrenAt } from "../../src/navigation.ts"
 
 let loading: Promise<Branch[]> | undefined
@@ -24,7 +24,7 @@ async function full(): Promise<Branch[]> {
 }
 
 function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly string[]; path: string }>): ReactNode {
-  const [open, setOpen] = useState(item.closed !== true || trail.length === 0)
+  const [open, setOpen] = useState(item.closed !== true)
   const [children, setChildren] = useState(item.items)
   const here = [...trail, item.text]
   const toggle = (): void => {
@@ -35,43 +35,46 @@ function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly s
 
   return (
     <li>
-      <div className="branch">
-        <button type="button" aria-expanded={open} aria-label={item.link === undefined ? undefined : `Show pages under ${item.text}`} onClick={toggle}>
-          <Chevron size={14} aria-hidden="true" />
-          {item.link === undefined ? <span>{item.text}</span> : null}
-        </button>
-        {item.link === undefined ? null : <Leaf item={item} link={item.link} path={path} />}
-      </div>
-      {open && children !== undefined ? <Tree items={children} trail={here} path={path} /> : null}
+      {item.link === undefined ? (
+        <NavLink component="button" type="button" aria-expanded={open} label={item.text} leftSection={<Chevron size={14} aria-hidden="true" />} onClick={toggle} />
+      ) : (
+        <Flex align="center">
+          <ActionIcon size="sm" aria-expanded={open} aria-label={`Show pages under ${item.text}`} onClick={toggle}>
+            <Chevron size={14} aria-hidden="true" />
+          </ActionIcon>
+          <Leaf item={item} link={item.link} path={path} />
+        </Flex>
+      )}
+      {open && children !== undefined ? (
+        <Box pl="sm">
+          <Tree items={children} trail={here} path={path} />
+        </Box>
+      ) : null}
     </li>
   )
 }
 
 function Leaf({ item, link, path }: Readonly<{ item: Branch; link: string; path: string }>): ReactNode {
-  return (
-    <a href={link} aria-current={link === path ? "page" : undefined}>
-      {item.text}
-    </a>
-  )
+  return <NavLink href={link} label={item.text} active={link === path} aria-current={link === path ? "page" : undefined} />
 }
 
 function Tree({ items, trail, path }: Readonly<{ items: readonly Branch[]; trail: readonly string[]; path: string }>): ReactNode {
   return (
-    <ul>
+    <List listStyleType="none" spacing={0}>
       {items.map((item) =>
         item.items === undefined && item.closed !== true ? (
-          <li key={item.link ?? item.text}>{item.link === undefined ? item.text : <Leaf item={item} link={item.link} path={path} />}</li>
+          <li key={item.link ?? item.text}>{item.link === undefined ? <Text size="sm">{item.text}</Text> : <Leaf item={item} link={item.link} path={path} />}</li>
         ) : (
           <Group key={item.link ?? item.text} item={item} trail={trail} path={path} />
         ),
       )}
-    </ul>
+    </List>
   )
 }
 
 export function Sidebar({ items, path }: Readonly<{ items: readonly Branch[]; path: string }>): ReactNode {
   return (
-    <nav className="sidebar" aria-label="Pages">
+    <nav aria-label="Pages">
       <Tree items={items} trail={[]} path={path} />
     </nav>
   )

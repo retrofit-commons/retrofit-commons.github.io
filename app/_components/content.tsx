@@ -1,23 +1,38 @@
-import type { ReactNode } from "react"
+import { Anchor, Box, Code, Flex, Text, Title } from "@mantine/core"
 import { Pencil } from "lucide-react"
+import type { ReactNode } from "react"
+import { wrapped } from "../_theme/elements.css.ts"
 import { entries, recordPage, type Content, type Written } from "../../src/site.ts"
 import { pagesIn } from "../../src/written.ts"
 import { listingTable } from "../../src/table.ts"
 import { Address, Checks, Context, Notes, Related, Sources, Statements, Warning } from "./blocks.tsx"
 import { DataTable } from "./data-table.tsx"
+import { LinkList } from "./link-list.tsx"
 import { Markdown } from "./markdown.tsx"
 import { Outline } from "./outline.tsx"
 import { RecordBody } from "./records.tsx"
-import { repository } from "./shell.tsx"
+import { repository } from "./repository.ts"
 
 function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
   return (
-    <p className="edit" data-pagefind-ignore>
-      <a href={`${repository}/edit/main/${written.file}`}>
+    <Box mt="xl" data-pagefind-ignore>
+      <Anchor href={`${repository}/edit/main/${written.file}`} size="sm" display="inline-flex">
         <Pencil size={14} aria-hidden="true" />
-        Edit this page
-      </a>
-    </p>
+        &nbsp;Edit this page
+      </Anchor>
+    </Box>
+  )
+}
+
+/** A page's content beside its outline. Text is held to a readable width; tables take what there is. */
+function Frame({ children, outline = false, wide = false, searched = true }: Readonly<{ children: ReactNode; outline?: boolean; wide?: boolean; searched?: boolean }>): ReactNode {
+  return (
+    <Flex gap="xl" align="flex-start">
+      <Box component="article" flex={1} miw={0} maw={wide ? undefined : "60rem"} data-pagefind-body={searched ? true : undefined}>
+        {children}
+      </Box>
+      {outline ? <Outline /> : null}
+    </Flex>
   )
 }
 
@@ -26,7 +41,7 @@ function Guide({ id, written, path }: Readonly<{ id: string; written: Written; p
   const page = recordPage(id)
 
   return (
-    <article data-pagefind-body>
+    <Frame outline wide={page.tables.length > 0}>
       <Context page={page} />
       <Markdown source={written.markdown} path={path} />
       <Warning page={page} />
@@ -37,73 +52,61 @@ function Guide({ id, written, path }: Readonly<{ id: string; written: Written; p
       <Related page={page} />
       <Sources page={page} />
       <EditLink written={written} />
-    </article>
+    </Frame>
   )
 }
 
 function PageList({ section }: Readonly<{ section: string }>): ReactNode {
   const pages = pagesIn(process.cwd(), section)
-  if (pages.length === 0) return <p>No pages yet.</p>
 
-  return (
-    <ul>
-      {pages.map(({ text, link }) => (
-        <li key={link}>
-          <a href={link}>{text}</a>
-        </li>
-      ))}
-    </ul>
-  )
+  return pages.length === 0 ? <Text>No pages yet.</Text> : <LinkList links={pages} />
 }
 
 export function PageContent({ content, path, title }: Readonly<{ content: Content; path: string; title: string }>): ReactNode {
   if (content.type === "record") {
+    const page = recordPage(content.id)
+
     return (
-      <>
-        <article data-pagefind-body>
-          <h1>{title}</h1>
-          <RecordBody page={recordPage(content.id)} />
-        </article>
-        <Outline />
-      </>
+      <Frame outline wide={page.tables.length > 0}>
+        <Title order={1} mb="md">
+          {title}
+        </Title>
+        <RecordBody page={page} />
+      </Frame>
     )
   }
-  if (content.type === "guide") {
-    return (
-      <>
-        <Guide id={content.id} written={content.written} path={path} />
-        <Outline />
-      </>
-    )
-  }
+  if (content.type === "guide") return <Guide id={content.id} written={content.written} path={path} />
   if (content.type === "licences") {
     return (
-      <article>
-        <h1>{title}</h1>
-        <p>
-          Which licence covers what is set out under <a href="/#licences">Licences</a> on the home page.
-        </p>
+      <Frame searched={false}>
+        <Title order={1} mb="md">
+          {title}
+        </Title>
+        <Text>
+          Which licence covers what is set out under <Anchor href="/#licences">Licences</Anchor> on the home page.
+        </Text>
         {content.texts.map(({ name, text }) => (
           <section key={name}>
-            <h2 id={name.toLowerCase()}>{name}</h2>
-            <pre>{text}</pre>
+            <Title order={2} id={name.toLowerCase()} mt="xl" mb="sm">
+              {name}
+            </Title>
+            <Code block className={wrapped}>
+              {text}
+            </Code>
           </section>
         ))}
-      </article>
+      </Frame>
     )
   }
   const { written, records, section } = content
 
   return (
-    <>
-      {/* A list of records is left out of search, which finds each record on its own page. */}
-      <article data-pagefind-body={records === undefined ? true : undefined}>
-        <Markdown source={written.markdown} path={path} />
-        {records === undefined ? null : <DataTable table={listingTable(entries(records))} />}
-        {section === undefined ? null : <PageList section={section} />}
-        <EditLink written={written} />
-      </article>
-      {records === undefined ? <Outline /> : null}
-    </>
+    // A list of records is left out of search, which finds each record on its own page.
+    <Frame outline={records === undefined} wide={records !== undefined} searched={records === undefined}>
+      <Markdown source={written.markdown} path={path} />
+      {records === undefined ? null : <DataTable table={listingTable(entries(records))} />}
+      {section === undefined ? null : <PageList section={section} />}
+      <EditLink written={written} />
+    </Frame>
   )
 }
