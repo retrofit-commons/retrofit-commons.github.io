@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs"
 import { basename, join } from "node:path"
+import { isObject } from "./is-object.ts"
 
 // The Finder writes ".DS_Store" into any folder it opens, and ".gitkeep" holds an empty folder.
 const ignored = new Set([".DS_Store", ".gitkeep"])
@@ -23,10 +24,6 @@ interface Folder {
 }
 
 type Branch = Folder | { kind: "leaf"; value: unknown; files: string[] }
-
-export function isObject(value: unknown): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray(value)
-}
 
 function parse(file: string, source: string): unknown {
   try {

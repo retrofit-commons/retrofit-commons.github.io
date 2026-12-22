@@ -1,0 +1,73 @@
+import assert from "node:assert/strict"
+import { type TestContext, test } from "node:test"
+import { tables } from "./derive.ts"
+import type { Phrase } from "./fits.ts"
+import { loadModel, type Model } from "./model.ts"
+import { boats, claim, item, relation, repository } from "./test-support.ts"
+import { groupsOf, narrow, pastedOptions, pick, query } from "./unit.ts"
+
+const skiff = "items/acme/skiff"
+const radio = "items/acme/radio"
+const aerial = "items/acme/options/500"
+const horn = "items/acme/options/6nh"
+
+const files = {
+  ...boats,
+  "kinds/option.json": { type: "kind", name: "Factory option", codeWord: "option" },
+  "relations/fits.json": relation({ effect: { type: "places" }, label: "fits", inverse: "takes", scope: "host", subject: "part", object: "host", roles: { part: { into: ["item"] }, host: { into: ["item"] } } }),
+  "relations/requires.json": relation({ effect: { type: "requires" }, label: "requires", inverse: "required by", subject: "dependent", object: "needed", roles: { dependent: { into: ["item"] }, needed: { into: ["item"] } } }),
+  "relations/recorded-on.json": relation({ field: "recordedFor", subject: "option", object: "host", roles: { option: { into: ["kinds/option"] }, host: { into: ["item"] } } }),
+  "relations/excludes.json": relation({ effect: { type: "excludes" }, subject: "first", object: "second", roles: { first: { into: ["item"] }, second: { into: ["item"] } } }),
+  "items/acme/options/500.json": item("option", "Aerial", { code: "500", recordedFor: skiff }),
+  "items/acme/options/6nh.json": item("option", "Horn", { code: "6NH", recordedFor: skiff }),
+  "claims/a.json": claim("fits", { part: radio, host: skiff }),
+  "claims/b.json": claim("requires", { dependent: radio, needed: aerial }),
+  "claims/c.json": claim("excludes", { first: aerial, second: horn }),
+}
+
+const load = (context: TestContext): Model => loadModel(repository(context, files))
+const words = (parts: Phrase): string => parts.map((part) => (typeof part === "string" ? part : part.text)).join("")
+const fits = (model: Model, id: string): string[] => tables(model, id).flatMap(({ rows }) => rows.filter((row) => row.record.link === "/claims/a").map((row) => words(row.fits)))
+
+void test("a host offers a choice of each dimension, of what fills each position and of its options", (context) => {
+  const groups = groupsOf(load(context), skiff)
+  assert.deepEqual(groups.map(({ key }) => key), ["hull", "era", "motor", "options"])
+  assert.deepEqual(groups.map(({ choices }) => choices.map(({ value }) => value)), [["long", "short"], ["new", "old"], ["m1", "m2"], ["6nh", "500"]])
+})
+
+void test("choices are written in one fixed order, and read back from an address", (context) => {
+  const groups = groupsOf(load(context), skiff)
+  const chosen = pick(groups, new URLSearchParams("options=6nh,500,999&motor=m1&hull=short&vin=ABC123&motor=nothing"))
+  assert.deepEqual(chosen, [`${skiff}/hull/short`, "items/acme/m1", horn, aerial])
+  assert.equal(query(groups, chosen), "hull=short&motor=m1&options=6nh,500")
+})
+
+void test("a chosen option settles what needed it", (context) => {
+  const model = load(context)
+  assert.deepEqual(fits(model, skiff), ["Needs option 500"])
+  const unit = narrow(model, skiff, [aerial])
+  assert.deepEqual(fits(unit.model, unit.at), ["Yes"])
+})
+
+void test("what every matching configuration shares is inferred, and a single match is named", (context) => {
+  const unit = narrow(load(context), skiff, [`${skiff}/hull/short`])
+  assert.deepEqual(unit.inferred, [`${skiff}/era/old`, "items/acme/m1"])
+  assert.equal(unit.configuration, `${skiff}/configurations/short-old`)
+})
+
+void test("a combination that is only unrecorded is not a clash", (context) => {
+  const unit = narrow(load(context), skiff, [`${skiff}/hull/short`, "items/acme/m2"])
+  assert.equal(unit.clash, undefined)
+  assert.equal(unit.configuration, undefined)
+})
+
+void test("a clash names two of the choices and why", (context) => {
+  const unit = narrow(load(context), skiff, [`${skiff}/hull/short`, aerial, horn])
+  assert.deepEqual([unit.clash?.first, unit.clash?.second], [aerial, horn])
+  assert.match(words(unit.clash?.why ?? []), /incompatible/)
+})
+
+void test("pasted codes keep only the host's own, and nothing else of the text", (context) => {
+  const groups = groupsOf(load(context), skiff)
+  assert.deepEqual(pastedOptions(groups, "Serial ABC123\nCodes: 6NH, 500 / 807 500X"), [horn, aerial])
+})

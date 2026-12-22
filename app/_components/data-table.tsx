@@ -1,6 +1,6 @@
 "use client"
 
-import { Group, NativeSelect, Pagination, Table, Text, UnstyledButton } from "@mantine/core"
+import { Checkbox, Group, NativeSelect, Pagination, Table, Text, UnstyledButton } from "@mantine/core"
 import {
   type ColumnDef,
   columnFilteringFeature,
@@ -18,7 +18,7 @@ import {
   useTable,
 } from "@tanstack/react-table"
 import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
-import { type ReactNode, useEffect, useMemo, useState } from "react"
+import { Fragment, type ReactNode, useEffect, useMemo, useState } from "react"
 import { facetValues, hasValue } from "../../src/filter.ts"
 import type { Cell, Table as TableData } from "../../src/table.ts"
 import { LinkList } from "./link-list.tsx"
@@ -43,9 +43,17 @@ interface State {
   sorting: SortingState
   filters: ColumnFiltersState
   pagination: PaginationState
+  /** Whether rows are gathered by where they fit. */
+  grouped: boolean
 }
 
-const untouched: State = { sorting: [], filters: [], pagination: { pageIndex: 0, pageSize } }
+const untouched: State = { sorting: [], filters: [], pagination: { pageIndex: 0, pageSize }, grouped: false }
+
+/** The column whose values long lists can be gathered by. */
+const conditions = "fits"
+
+/** A list this long is offered grouping: a shorter one is read at a glance. */
+const longList = 10
 
 function Shown({ cell }: Readonly<{ cell: Cell }>): ReactNode {
   if (cell.shown !== undefined) return <Phrase parts={cell.shown} />
@@ -70,17 +78,19 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
       }),
       sorting: sort === null ? [] : [{ id: sort.replace(/^-/, ""), desc: sort.startsWith("-") }],
       pagination: { pageIndex: Math.max(Number(query.get(`${prefix}page`) ?? 1) - 1, 0) || 0, pageSize },
+      grouped: query.get(`${prefix}by`) === conditions,
     })
   }, [columns, prefix])
 
   const change = (next: State): void => {
     setState(next)
     const url = new URL(window.location.href)
-    for (const name of [...columns.map(({ id }) => id), "sort", "page"]) url.searchParams.delete(`${prefix}${name}`)
+    for (const name of [...columns.map(({ id }) => id), "sort", "page", "by"]) url.searchParams.delete(`${prefix}${name}`)
     for (const { id, value } of next.filters) url.searchParams.set(`${prefix}${id}`, String(value))
     const [sorted] = next.sorting
     if (sorted !== undefined) url.searchParams.set(`${prefix}sort`, `${sorted.desc ? "-" : ""}${sorted.id}`)
     if (next.pagination.pageIndex > 0) url.searchParams.set(`${prefix}page`, String(next.pagination.pageIndex + 1))
+    if (next.grouped) url.searchParams.set(`${prefix}by`, conditions)
     window.history.replaceState(window.history.state, "", url)
   }
 
@@ -102,7 +112,7 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
     columns: definitions,
     // A page number from the address must outlast the rows being worked out.
     autoResetPageIndex: false,
-    state: { sorting: state.sorting, columnFilters: state.filters, pagination: state.pagination },
+    state: { sorting: state.grouped ? [{ id: conditions, desc: false }, ...state.sorting.filter(({ id }) => id !== conditions)] : state.sorting, columnFilters: state.filters, pagination: state.pagination },
     onSortingChange: (updater) => { change({ ...state, sorting: apply(updater, state.sorting), pagination: untouched.pagination }) },
     onColumnFiltersChange: (updater) => { change({ ...state, filters: apply(updater, state.filters), pagination: untouched.pagination }) },
     onPaginationChange: (updater) => { change({ ...state, pagination: apply(updater, state.pagination) }) },
@@ -112,9 +122,17 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
   const shown = table.getRowModel().rows
   const matching = table.getPrePaginatedRowModel().rows.length
   const pages = table.getPageCount()
+  const at = columns.findIndex(({ id }) => id === conditions)
+  const groupable = at !== -1 && rows.length > longList
+  const heading = (index: number): string | undefined => {
+    const value = shown[index]?.original[at]?.values.join(", ")
+
+    return state.grouped && value !== shown[index - 1]?.original[at]?.values.join(", ") ? value : undefined
+  }
 
   return (
     <>
+      {groupable ? <Checkbox size="xs" mb="xs" label="Group by where it fits" checked={state.grouped} onChange={(event) => { change({ ...state, grouped: event.currentTarget.checked, pagination: untouched.pagination }) }} /> : null}
       <Table.ScrollContainer minWidth={0} type="native">
         <Table fz="sm">
           <Table.Thead>
@@ -159,15 +177,26 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
                 <Table.Td colSpan={columns.length}>Nothing matches these filters.</Table.Td>
               </Table.Tr>
             ) : (
-              shown.map((row) => (
-                <Table.Tr key={row.id}>
-                  {row.original.map((cell, index) => (
-                    <Table.Td key={columns[index]?.id}>
-                      <Shown cell={cell} />
-                    </Table.Td>
-                  ))}
-                </Table.Tr>
-              ))
+              shown.map((row, position) => {
+                const gathered = heading(position)
+
+                return (
+                  <Fragment key={row.id}>
+                    {gathered === undefined ? null : (
+                      <Table.Tr>
+                        <Table.Th colSpan={columns.length}>{gathered}</Table.Th>
+                      </Table.Tr>
+                    )}
+                    <Table.Tr>
+                      {row.original.map((cell, index) => (
+                        <Table.Td key={columns[index]?.id}>
+                          <Shown cell={cell} />
+                        </Table.Td>
+                      ))}
+                    </Table.Tr>
+                  </Fragment>
+                )
+              })
             )}
           </Table.Tbody>
         </Table>

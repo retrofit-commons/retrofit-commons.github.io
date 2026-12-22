@@ -35,7 +35,9 @@ const { count, size, warnings } = await generateSW({
   globIgnores: ["pagefind/pagefind-{ui,modular-ui,component}*"],
   runtimeCaching: [
     // The network first, so that a page in reach is never stale.
-    { urlPattern: ({ request }: { request: Request }) => request.mode === "navigate", handler: "NetworkFirst", options: { cacheName: "pages" } },
+    { urlPattern: ({ request }: { request: Request }) => request.mode === "navigate", handler: "NetworkFirst", options: { cacheName: "pages", matchOptions: { ignoreSearch: true } } },
+    // What a host's pages work their tables out from, fresh where the network is in reach.
+    { urlPattern: ({ url }: { url: URL }) => url.pathname.startsWith("/units/"), handler: "NetworkFirst", options: { cacheName: "units" } },
     // Pagefind names these files by their content.
     { urlPattern: /\/pagefind\/(index|fragment)\//, handler: "CacheFirst", options: { cacheName: "search" } },
   ],

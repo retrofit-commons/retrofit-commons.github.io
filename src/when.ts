@@ -2,7 +2,7 @@ import { type ComputedValue, createSyncEvaluator, type PredicateNode, type SyncR
 import { conflict, type Decide, listed, positionsTaken, type Reason, type World } from "./exclusion.ts"
 import { identifier, type Kind, period, type Range, type When } from "./definitions.ts"
 import type { Model, Node } from "./model.ts"
-import { isObject } from "./tree.ts"
+import { isObject } from "./is-object.ts"
 
 export type Applies = "yes" | "no" | "depends"
 

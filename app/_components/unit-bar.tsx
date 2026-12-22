@@ -1,0 +1,192 @@
+"use client"
+
+import { Alert, Anchor, Button, Chip, Group, Menu, MultiSelect, Popover, Select, Stack, Text, Textarea, TextInput } from "@mantine/core"
+import { Bookmark, ClipboardPaste, TriangleAlert, Trash2 } from "lucide-react"
+import { type ReactNode, useState } from "react"
+import type { Model } from "../../src/model.ts"
+import { type SavedUnit, savedUnits } from "../../src/unit-address.ts"
+import { type Group as Choices, pastedOptions, query, type Unit } from "../../src/unit.ts"
+import { listed } from "../../src/exclusion.ts"
+import { Phrase } from "./phrase.tsx"
+
+/** As many choices as read at a glance as chips; more are searched in a list. */
+const mostChips = 6
+
+const storageKey = "units"
+
+function stored(): SavedUnit[] {
+  try {
+    return savedUnits(window.localStorage.getItem(storageKey))
+  } catch {
+    // Storage may be refused, or hold what another version wrote.
+    return []
+  }
+}
+
+interface Props {
+  model: Model
+  id: string
+  host: string
+  groups: readonly Choices[]
+  chosen: readonly string[]
+  unit: Unit
+  onChoose: (chosen: readonly string[]) => void
+}
+
+/** The named addresses kept in this browser. */
+function Saved({ host, groups, chosen }: Readonly<Pick<Props, "host" | "groups" | "chosen">>): ReactNode {
+  const [units, setUnits] = useState<readonly SavedUnit[]>([])
+  const [name, setName] = useState("")
+  const keep = (next: readonly SavedUnit[]): void => {
+    setUnits(next)
+    try {
+      window.localStorage.setItem(storageKey, JSON.stringify(next))
+    } catch {
+      // The list then lasts as long as the page.
+    }
+  }
+  const save = (): void => {
+    const written = query(groups, chosen)
+    keep([...stored().filter((unit) => unit.name !== name), { name, address: `/${host}?${written}` }])
+    setName("")
+  }
+
+  return (
+    <Menu onOpen={() => { setUnits(stored()) }} closeOnItemClick={false}>
+      <Menu.Target>
+        <Button variant="default" size="xs" leftSection={<Bookmark size={14} aria-hidden="true" />}>
+          Saved units
+        </Button>
+      </Menu.Target>
+      <Menu.Dropdown>
+        {units.map((unit) => (
+          <Group key={unit.name} gap={4} wrap="nowrap">
+            <Menu.Item component="a" href={unit.address}>
+              {unit.name}
+            </Menu.Item>
+            <Button variant="subtle" color="gray" size="compact-xs" aria-label={`Forget ${unit.name}`} onClick={() => { keep(units.filter((each) => each !== unit)) }}>
+              <Trash2 size={14} aria-hidden="true" />
+            </Button>
+          </Group>
+        ))}
+        {units.length === 0 ? <Menu.Label>None saved in this browser</Menu.Label> : null}
+        {chosen.length === 0 ? null : (
+          <Group gap={4} p="xs" wrap="nowrap">
+            <TextInput size="xs" aria-label="Name of this unit" placeholder="Name this unit" value={name} onChange={(event) => { setName(event.currentTarget.value) }} />
+            <Button size="compact-sm" disabled={name === ""} onClick={save}>
+              Save
+            </Button>
+          </Group>
+        )}
+      </Menu.Dropdown>
+    </Menu>
+  )
+}
+
+/** Fills the options from pasted text, keeping only the codes the host records. The text itself is dropped. */
+function Paste({ groups, chosen, onChoose }: Readonly<Pick<Props, "groups" | "chosen" | "onChoose">>): ReactNode {
+  const [text, setText] = useState("")
+  const [opened, setOpened] = useState(false)
+  const take = (): void => {
+    onChoose([...new Set([...chosen, ...pastedOptions(groups, text)])])
+    setText("")
+    setOpened(false)
+  }
+
+  return (
+    <Popover opened={opened} onChange={setOpened} width="20rem" trapFocus>
+      <Popover.Target>
+        <Button variant="default" size="xs" leftSection={<ClipboardPaste size={14} aria-hidden="true" />} onClick={() => { setOpened(!opened) }}>
+          Paste option codes
+        </Button>
+      </Popover.Target>
+      <Popover.Dropdown>
+        <Stack gap="xs">
+          <Textarea autosize minRows={3} maxRows={8} aria-label="Option codes" placeholder="Codes from a data card or vehicle order" value={text} onChange={(event) => { setText(event.currentTarget.value) }} />
+          <Text size="xs" c="dimmed">
+            Only codes recorded here are taken. Nothing else you paste is kept, and no VIN.
+          </Text>
+          <Button size="xs" disabled={text === ""} onClick={take}>
+            Use these codes
+          </Button>
+        </Stack>
+      </Popover.Dropdown>
+    </Popover>
+  )
+}
+
+export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Readonly<Props>): ReactNode {
+  const page = model.nodes.get(id)
+  const fixedPaths = new Set(page?.owner === undefined ? [] : page.type === "configuration" ? listed(page) : [id])
+  // What the page is of is not asked again.
+  const asked = groups.filter((group) => group.many || !group.choices.some(({ path }) => fixedPaths.has(path)))
+  const set = (group: Choices, paths: readonly string[]): void => {
+    const own = new Set(group.choices.map(({ path }) => path))
+    onChoose([...chosen.filter((path) => !own.has(path)), ...paths])
+  }
+  const label = (path: string): string => groups.flatMap((group) => group.choices).find((choice) => choice.path === path)?.label ?? model.nodes.get(path)?.name ?? path
+  const { clash, configuration, inferred } = unit
+  if (asked.length === 0) return null
+
+  return (
+    <Stack gap="xs" my="md" data-pagefind-ignore>
+      <Group gap="md" align="flex-end">
+        {asked.map((group) => {
+          const picked = group.choices.filter(({ path }) => chosen.includes(path)).map(({ path }) => path)
+          if (group.many) {
+            return <MultiSelect key={group.key} size="xs" miw="16rem" label={group.name} searchable clearable limit={50} data={group.choices.map((choice) => ({ value: choice.path, label: choice.label }))} value={picked} onChange={(next) => { set(group, next) }} />
+          }
+          if (group.choices.length > mostChips) {
+            return <Select key={group.key} size="xs" label={group.name} searchable clearable data={group.choices.map((choice) => ({ value: choice.path, label: choice.label }))} value={picked[0] ?? null} onChange={(next) => { set(group, next === null ? [] : [next]) }} />
+          }
+
+          return (
+            <Stack key={group.key} gap={4}>
+              <Text size="xs" fw={500}>
+                {group.name}
+              </Text>
+              <Group gap={4} role="group" aria-label={group.name}>
+                {group.choices.map((choice) => (
+                  <Chip key={choice.path} size="xs" checked={picked.includes(choice.path)} onChange={(checked) => { set(group, checked ? [choice.path] : []) }}>
+                    {choice.label}
+                  </Chip>
+                ))}
+              </Group>
+            </Stack>
+          )
+        })}
+      </Group>
+      <Group gap="xs">
+        <Paste groups={groups} chosen={chosen} onChoose={onChoose} />
+        <Saved host={host} groups={groups} chosen={chosen} />
+        {chosen.length === 0 ? null : (
+          <Button variant="subtle" size="xs" onClick={() => { onChoose([]) }}>
+            Clear
+          </Button>
+        )}
+      </Group>
+      {inferred.length === 0 ? null : <Text size="sm">Follows from your choices: {inferred.map((path) => label(path)).join(", ")}</Text>}
+      {configuration === undefined || configuration === id ? null : (
+        <Text size="sm">
+          <Anchor href={`/${configuration}`} inherit>
+            The one recorded configuration with these
+          </Anchor>
+        </Text>
+      )}
+      {clash === undefined ? null : (
+        <Alert color="yellow" icon={<TriangleAlert size={18} aria-hidden="true" />} title={`${label(clash.first)} and ${label(clash.second)} clash`}>
+          <Text size="sm">
+            Because <Phrase parts={clash.why} />.
+          </Text>
+          <Group gap="xs" mt="xs">
+            {[clash.first, clash.second].map((path) => (
+              <Button key={path} size="compact-xs" variant="default" onClick={() => { onChoose(chosen.filter((each) => each !== path)) }}>
+                Drop {label(path)}
+              </Button>
+            ))}
+          </Group>
+        </Alert>
+      )}
+    </Stack>
+  )
+}

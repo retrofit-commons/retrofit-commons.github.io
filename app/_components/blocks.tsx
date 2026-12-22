@@ -1,24 +1,15 @@
-import { Alert, Anchor, Box, List, ListItem, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableTr, Text, Title } from "@mantine/core"
+import { Alert, Anchor, Box, List, ListItem, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableTr, Text } from "@mantine/core"
 import { TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
 import type { Source } from "../../src/definitions.ts"
 import type { Page } from "../../src/derive.ts"
-import { recordTable } from "../../src/table.ts"
-import { DataTable } from "./data-table.tsx"
+import { Heading } from "./heading.tsx"
+import { HostTables } from "./host-tables.tsx"
 import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
+import { Tables } from "./tables.tsx"
 
 /* The parts a record's page is made of. All text in them is from contributors and is shown as text. */
-
-const anchor = (heading: string): string => heading.toLowerCase().replaceAll(/[^a-z0-9]+/g, "-")
-
-function Heading({ text }: Readonly<{ text: string }>): ReactNode {
-  return (
-    <Title order={2} id={anchor(text)} mt="xl" mb="sm">
-      {text}
-    </Title>
-  )
-}
 
 /** A source as its title or address, with when it was read and its archived copy. */
 function Cited({ source: { url, title, retrieved, archive } }: Readonly<{ source: Source }>): ReactNode {
@@ -115,15 +106,9 @@ export function Checks({ page }: Readonly<{ page: Page }>): ReactNode {
   )
 }
 
-/** What is recorded about it, each table sorted and filtered on its own. */
+/** What is recorded about it. A host's pages work theirs out in the browser, so that they are not all carried twice over in every page. */
 export function Statements({ page }: Readonly<{ page: Page }>): ReactNode {
-  return page.tables.map(({ heading, rows, note }) => (
-    <section key={heading}>
-      <Heading text={heading} />
-      {rows.length === 0 ? null : <DataTable table={recordTable(rows)} prefix={`${anchor(heading)}.`} />}
-      {note === undefined ? null : <Text size="sm">{note}</Text>}
-    </section>
-  ))
+  return page.host === undefined ? <Tables tables={page.tables} /> : <HostTables host={page.host} id={page.id} />
 }
 
 /** What cannot be had with it, and why. */

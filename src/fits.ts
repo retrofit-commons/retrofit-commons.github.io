@@ -1,7 +1,7 @@
 import { range, type When } from "./definitions.ts"
 import { listed, positionsTaken, rulesOf } from "./exclusion.ts"
 import type { Edge, Model, Node } from "./model.ts"
-import { isObject } from "./tree.ts"
+import { isObject } from "./is-object.ts"
 import { type Applies, applicability, group, isHost, measureOf, ownerOf } from "./when.ts"
 
 export interface Link {

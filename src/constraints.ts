@@ -2,7 +2,7 @@ import { createSyncEvaluator, type SyncResolvers } from "trilean"
 import { z } from "zod"
 import { matches, nameKey, type Relation, when } from "./definitions.ts"
 import type { Edge, Model, Node } from "./model.ts"
-import { isObject } from "./tree.ts"
+import { isObject } from "./is-object.ts"
 import { ownerOf, paths, requiredPaths } from "./when.ts"
 
 const fail = (model: Model, source: string, message: string): never => {
