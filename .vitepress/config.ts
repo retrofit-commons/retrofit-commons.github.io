@@ -1,13 +1,15 @@
 import { execFileSync } from "node:child_process"
 import { mkdirSync, writeFileSync } from "node:fs"
-import { join } from "node:path"
+import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
+import sharp from "sharp"
 import { defineConfig } from "vitepress"
 import { z } from "zod"
 import { loadData } from "../src/data.ts"
 import { sidebar } from "../src/pages.ts"
 import type { Release } from "../src/release.ts"
 import { documentSchema, fitmentSchema, hostSchema, partSchema } from "../src/schema.ts"
+import { cardPath, cardSvg, siteName, socialTags } from "../src/social.ts"
 
 const root = fileURLToPath(new URL("..", import.meta.url))
 const repository = "https://github.com/retrofit-commons/retrofit-commons.github.io"
@@ -23,7 +25,7 @@ function latestRelease(): Release | null {
 
 export default defineConfig({
   vite: { define: { __RELEASE__: JSON.stringify(latestRelease()) } },
-  title: "Retrofit Commons",
+  title: siteName,
   description: "Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment",
   lang: "en-GB",
   srcExclude: ["AGENTS.md", "CLAUDE.md"],
@@ -37,6 +39,16 @@ export default defineConfig({
     const name: unknown = params?.name
 
     return typeof name === "string" ? { title: name } : {}
+  },
+  // Tags each page and draws its preview image into the build output.
+  async transformHead({ pageData, description, siteConfig }) {
+    if (pageData.isNotFound === true) return []
+    const page = { relativePath: pageData.relativePath, title: pageData.title === "" ? siteName : pageData.title, description }
+    const image = join(siteConfig.outDir, cardPath(page.relativePath))
+    mkdirSync(dirname(image), { recursive: true })
+    await sharp(Buffer.from(cardSvg(page))).png().toFile(image)
+
+    return socialTags(page)
   },
   themeConfig: {
     sidebar: sidebar(root, loadData(root).hosts),
