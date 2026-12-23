@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2016-2018 Mercedes-Benz GLC300 and GLC300 4Matic, 2018 GLC350e and GLC63 AMG 4Matic and 2017-2018 GLC43 AMG 4Matic vehicles.  The seat belt latch plates (the parts that insert into the buckles) for the outboard rear seats may retract into the interior paneling, preventing the occupants from being able to use the seat belts."
+  ],
+  "code": "18V683000",
+  "consequence": "If the rear seat passengers cannot fasten their seat belts, they have an increased risk of injury in the event of a crash.",
+  "date": "2018-10",
+  "evidence": "official",
+  "name": "seat belts: rear/other (US 18V683000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLC43, AMG GLC63, GLC 300, GLC 350 E, GLC300, model years 2016, 2017, 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will install felt strips between the C-pillar and rear side paneling, free of charge.  The recall began November 2, 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2018100002.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V683000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/glc-x253/model-year",
+      "to": 2018
+    }
+  ]
+}

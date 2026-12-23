@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain model year 2015 S550 Hybrid vehicles manufactured May 13, 2013 to April 22, 2015.  In the affected vehicles, after driving in electric mode, the fuel pump output may be insufficient to restart the gasoline engine and the vehicle will stall."
+  ],
+  "code": "15V647000",
+  "consequence": "A vehicle stall increases the risk of a crash.",
+  "date": "2015-10",
+  "evidence": "official",
+  "name": "fuel system, gasoline: delivery (US 15V647000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S550E, model years 2015. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will update the fuel system control unit software, free of charge.  The recall is expected to begin in November 2015.  Owners may contact Mercedes-Benz customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=15V647000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2015
+    }
+  ]
+}

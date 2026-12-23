@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2021 E350, E450, E450 Wagon, and AMG E63 vehicles.  The parking control unit may fail to display the rearview camera image and cause the parking sensors to misidentify or fail to detect objects."
+  ],
+  "code": "21V228000",
+  "consequence": "An inoperative rearview camera display and/or parking sensors can reduce the driver's view and awareness of what is behind the vehicle, increasing the risk of a crash.",
+  "date": "2021-04",
+  "evidence": "official",
+  "name": "back over prevention: warnings (US 21V228000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG E63, E 350, E 450, model years 2021. NHTSA names models and model years, not body codes.",
+  "remedy": "All affected vehicles are still within MBUSA's control.  MBUSA will replace the parking control unit, free of charge.  The recall began April 8, 2021.  Owner may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=21V228000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/e-class-213/model-year",
+      "to": 2021
+    }
+  ]
+}

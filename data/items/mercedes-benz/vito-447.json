@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W447"
+  ],
+  "body": {
+    "van": {
+      "code": "W447",
+      "name": "Van",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Vito (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Vito and V-Class (W447)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Vito (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+    }
+  ],
+  "type": "item"
+}

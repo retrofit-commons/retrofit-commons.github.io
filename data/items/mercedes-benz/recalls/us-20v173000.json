@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2018-2019 S560 and Maybach S560 vehicles equipped with 4.0L 8-cylinder gasoline-engines.  Two engine oil plugs may not withstand high engine loads while driving, possibly resulting in an engine oil leak."
+  ],
+  "code": "20V173000",
+  "consequence": "An engine oil leak can spill on to the road and cause slippery road conditions.  Additionally, if the engine runs out of oil it can cause an engine stall while driving.  Either of these scenarios can increase the risk of a crash.",
+  "date": "2020-03",
+  "evidence": "official",
+  "name": "engine (US 20V173000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S 560 4MATIC, S560, model years 2018, 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will reinforce the engine oil plugs by adding a retaining plate, free of charge.  The recall began August 11, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020060018.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V173000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2019
+    }
+  ]
+}

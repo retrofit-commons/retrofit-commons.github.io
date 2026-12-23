@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2015 C300 4Matic and C400 4Matic vehicles manufactured March 28, 2014, to September 18, 2014.  If the steering coupling interlock mechanism is not locked in place, the sliding shaft, which is part of the steering column, could become disengaged from the steering coupling socket due to vibrations, steering thrust, or load feedback from the road surface."
+  ],
+  "code": "14V598000",
+  "consequence": "If the sliding shaft becomes disengaged from the steering coupling socket, the driver may experience noises, steering backlash, and in a worst case, loss of steering control, which may increase the risk of a crash.",
+  "date": "2014-09",
+  "evidence": "official",
+  "name": "steering (US 14V598000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C300, C400, model years 2015. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA has notified owners, and dealers will inspect the steering coupling interlock mechanism to verify that it is in the locked position, free of charge.  The recall began on October 1, 2014.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2014090008.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=14V598000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2015
+    }
+  ]
+}

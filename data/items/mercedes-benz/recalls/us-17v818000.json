@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2017 AMG GT & AMG GT-C Roadster and 2018 AMG GT-S & GT Roadster vehicles equipped with AMG Performance Seats.  The passenger occupant classification system (OCS) might not function properly, possibly causing the passenger frontal air bag to be incorrectly deactivated or incorrectly activated in the event of a crash."
+  ],
+  "code": "17V818000",
+  "consequence": "A passenger air bag that is incorrectly activated or deactivated in the event of a crash increases the risk of injury due to potential incorrect airbag deployment or non-deployment.",
+  "date": "2017-12",
+  "evidence": "official",
+  "name": "air bags: sensor (US 17V818000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GT, AMG GT S, model years 2017, 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will update the OCS software, and if necessary, replace the passenger seat cushion, free of charge.  Owners will be notified of the recall in January 2018 and they will receive a second letter when the parts become available, currently expected to be in February 2018.  Owners may contact MBUSA customer service at 1-877-496-3691.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=17V818000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/amg-gt-c190/model-year",
+      "to": 2018
+    }
+  ]
+}

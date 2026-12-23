@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2019 Metris vans [platform 447 (VS20)] with gasoline engines and automatic transmissions.  The driveshaft may not be attached to the intermediate bearing correctly, causing excessive wear to the driveshaft joint and excessive vibrations."
+  ],
+  "code": "20V340000",
+  "consequence": "Damage to the driveshaft joint could result in a loss of drive, increasing the risk of a crash.  Excessive vibrations may cause the frontal air bags to deploy unexpectedly, increasing the risk of injury.",
+  "date": "2020-06",
+  "evidence": "official",
+  "name": "air bags (US 20V340000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for METRIS, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners and dealers will inspect the drive shaft, replacing it as necessary, free of charge.  This recall began August 11, 2020.  Owners may contact DVUSA customer service at 1-877-762-8267.  DVUSA's number for this recall is VS3DREIGE.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V340000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/vito-447/model-year",
+      "to": 2019
+    }
+  ]
+}

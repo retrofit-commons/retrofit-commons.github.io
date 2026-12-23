@@ -1,0 +1,67 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W205",
+    "S205",
+    "C205",
+    "A205"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A205",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W205) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C205",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W205) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S205",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W205) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W205",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W205) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C-Class (W205)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz C-Class (W205) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+    }
+  ],
+  "type": "item"
+}

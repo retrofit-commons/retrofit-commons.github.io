@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling a 2019 S450 vehicle. The A, B, and C pillar covers may have been improperly installed, possibly affecting the deployment of the side curtain air bags and allowing the covers to detach in the event of a crash."
+  ],
+  "code": "19V584000",
+  "consequence": "If a side curtain air bag does not deploy as intended, or the pillar covers detach during a crash, there is an increased risk of injury.",
+  "date": "2019-08",
+  "evidence": "official",
+  "name": "structure: body (US 19V584000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S 450, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify the owner, and a dealer will inspect the pillar covers, reinstalling them as necessary, free of charge.  The recall began September 13, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019080006.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V584000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2019
+    }
+  ]
+}

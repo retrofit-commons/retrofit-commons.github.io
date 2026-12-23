@@ -32,5 +32,13 @@ export const carModels: readonly CarModels[] = [
   { car: "items/mercedes-benz/g-class-463", model: /^(?:AMG )?G ?(?:550|63)\b/u, from: 2019, to: 2024 },
   { car: "items/mercedes-benz/cla-c118", model: /^(?:AMG )?CLA ?(?:250|35|45)(?!.*EV)/u, from: 2020, to: 2025 },
   { car: "items/mercedes-benz/glb-x247", model: /^(?:AMG )?GLB ?(?:250|35)/u, from: 2020, to: 2026 },
+  { car: "items/mercedes-benz/e-class-213", model: /^(?:AMG )?E[- ]?(?:CLASS|300|350|400|43|450|53|63)(?!\d)/u, from: 2017, to: 2023 },
+  { car: "items/mercedes-benz/glc-x253", model: /^(?:AMG )?GLC[- ]?(?:CLASS|300|350|43|63)/u, from: 2016, to: 2022 },
+  { car: "items/mercedes-benz/amg-gt-c190", model: /^(?:AMG ?)?GT(?: S| C| R)?$|^AMG GT(?: S| C| R)?$/u, from: 2016, to: 2021 },
+  { car: "items/mercedes-benz/vito-447", model: /^METRIS/u, from: 2016, to: 2023 },
+  { car: "items/mercedes-benz/c-class-205", model: /^(?:AMG )?C[- ]?(?:CLASS|300|350|43|400|450|63)(?!\d)/u, from: 2015, to: 2021 },
+  { car: "items/mercedes-benz/gla-x156", model: /^(?:AMG )?GLA[- ]?(?:CLASS|250|45)/u, from: 2015, to: 2020 },
+  { car: "items/mercedes-benz/cla-c117", model: /^(?:AMG )?CLA[- ]?(?:CLASS|250|45)(?!.*EV)/u, from: 2014, to: 2019 },
+  { car: "items/mercedes-benz/s-class-222", model: /^(?:AMG |MAYBACH )?S[- ]?(?:CLASS|450|550|560|600|63|65)(?!\d)/u, from: 2014, to: 2020 },
   { car: "items/mercedes-benz/e-class-211", model: /^(?:E[- ]?CLASS|E ?(?:280|300|320|350|500|550|55|63)(?!\d))/u, from: 2003, to: 2009 },
 ]

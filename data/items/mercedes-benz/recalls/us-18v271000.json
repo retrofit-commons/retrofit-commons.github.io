@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2017 Mercedes-Benz E300 4Matic, E300, E43 AMG, and E400 vehicles.  The headlight horizontal adjustment screws on these vehicles may not be properly sealed behind a non-removable sealing cap to keep headlights from being readjusted.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\""
+  ],
+  "code": "18V271000",
+  "consequence": "If the headlight's horizontal aim is altered, a misaimed headlight may lead to an insufficiently illuminated roadway, which may increase the risk of a crash.",
+  "date": "2018-04",
+  "evidence": "official",
+  "name": "exterior lighting: headlights (US 18V271000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG E43, E300, E400, model years 2017. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will retrofit the sealing caps for the headlights, free of charge.  The recall is expected to begin in June 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2018050012.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V271000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/e-class-213/model-year",
+      "to": 2017
+    }
+  ]
+}

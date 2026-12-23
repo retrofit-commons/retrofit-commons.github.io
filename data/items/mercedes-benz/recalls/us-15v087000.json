@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2015 C300 and C400 vehicles manufactured from June 18, 2014, through September 5, 2014, that fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"  The affected vehicles were assembled with horizontal adjustment mechanisms that allow the owner to change the horizontal adjustment used during the manufacturing process, instead of the proper sealing caps."
+  ],
+  "code": "15V087000",
+  "consequence": "If the original horizontal adjustment is used to alter the low beam aim, the misaimed headlamp may not properly illuminated the road or cause increased glare to oncoming drivers, which increases the risk of a crash.",
+  "date": "2015-02",
+  "evidence": "official",
+  "name": "exterior lighting: headlights (US 15V087000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C300, C400, model years 2015. NHTSA names models and model years, not body codes.",
+  "remedy": "Mercedes-Benz will notify owners, and dealers will replace the horizontal adjustment mechanisms on the headlamps with sealing caps on the affected vehicles. The recall began May 23, 2016. Owners may contact Mercedes at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=15V087000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2015
+    }
+  ]
+}

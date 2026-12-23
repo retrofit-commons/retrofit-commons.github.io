@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2019 CLA250 and CLA250 4MATIC vehicles.  The right side door locks may not have been properly manufactured.  As a result, the right-side doors may not be able to be opened from outside of the vehicle."
+  ],
+  "code": "19V219000",
+  "consequence": "In the event of a crash, if the right side doors cannot be opened from the outside, it could increase the risk of injury.",
+  "date": "2019-03",
+  "evidence": "official",
+  "name": "latches/locks/linkages: doors (US 19V219000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLA 250, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the door locks, free of charge.  The recall began May 3, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019030020.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V219000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/cla-c117/model-year",
+      "to": 2019
+    }
+  ]
+}

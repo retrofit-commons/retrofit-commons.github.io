@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA LLC (MBUSA) is recalling certain 2018 AMG GT, AMG GT C, GLC43 AMG 4Matic, GLC300, GLC300 4Matic and GLC350e 4Matic vehicles.  The housing for the driver side air bag inflator may have been made with defective steel.  In the event of an air bag deployment, the defective steel may cause the inflator to improperly inflate the driver-side air bag and potentially rupture."
+  ],
+  "code": "18V208000",
+  "consequence": "In the event of a crash involving driver air bag deployment, an improperly inflated air bag and/or an inflator rupture with sharp metal fragments might result in serious injury or death to the driver or to occupants.",
+  "date": "2018-03",
+  "evidence": "official",
+  "name": "air bags: frontal (US 18V208000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLC43, AMG GT, AMG GT C, GLC 300, GLC 350 E, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the front driver air bag module, free of charge.  The recall is expected to begin May 29, 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V208000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

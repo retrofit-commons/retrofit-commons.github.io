@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2019 C300 vehicles.  The center console lock-system might not lock properly.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 201, \"Occupant Protection In Interior Impact.\""
+  ],
+  "code": "20V608000",
+  "consequence": "In the event of a rear-end crash, the center console lid may open, increasing the risk of injury to occupants.",
+  "date": "2020-10",
+  "evidence": "official",
+  "name": "latches/locks/linkages (US 20V608000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C 300, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will check the center console storage compartment, and replace it, if necessary, free of charge.  The recall began October 30, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020100006.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V608000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2019
+    }
+  ]
+}

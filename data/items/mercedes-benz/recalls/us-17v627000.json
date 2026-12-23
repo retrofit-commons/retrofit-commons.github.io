@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling these vehicles: 2014-2018 CLA250, CLA250 4Matic, CLA45 AMG 4Matic, 2015-2018 GLA250, GLA250 4Matic, GLA45 AMG 4Matic, C300 4Matic, C63S AMG, 2012-2014 C250, C350, C300 4Matic, E550 4Matic, 2013-2014 C63 AMG, 2012-2015 C250 Coupe, C350 Coupe, C63 AMG Coupe, 2013-2015 C350 4Matic Coupe, GLK250 4Matic BlueTec, GLK350, GLK350 4Matic, 2016-2017 C350e, C43 AMG, 2015 C400 4Matic, 2016-2018 C63 AMG, GLC300, GLC300 4Matic, 2017-2018 C300 Coupe, C300 4Matic Coupe, C43 AMG, C63 AMG Coupe, C63S AMG Coupe, C300 Cabriolet, C300 4Matic Cabriolet, C43 AMG Cabriolet, C63 AMG Cabriolet, C63S AMG Cabriolet, GLC300 4Matic Coupe, GLC43 AMG, GLC43 AMG Coupe, 2014 E350 Coupe, E350 4Matic Coupe, E350 Cabriolet, E400 Hybrid, 2015-2017 E400 Coupe, E400 4Matic Coupe, E400 Cabriolet, 2014-2017 E550 Coupe, E550 Cabriolet, B250e, 2014-2016 E250 BlueTec, E63 AMG 4Matic Wagon, 2012-2013 E350 BlueTec, 2012-2016 E350, E350 4Matic, 2015-2016 E400, E400 4Matic, 2012 E63 AMG, 2014-2015 E250 4Matic BlueTec, 2013-2016 E350 Wagon, 2017 GLC300d 4Matic, and 2018 GLC350e 4Matic.  The driver's air bag may unexpectedly deploy due to insufficient grounding of the steering components if an electrostatic discharge occurs and the air bag clockspring is broken."
+  ],
+  "code": "17V627000",
+  "consequence": "If the driver air bag inadvertently deploys, it can increase the risk of injury and a crash.",
+  "date": "2017-10",
+  "evidence": "official",
+  "name": "air bags: frontal (US 17V627000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C43, AMG C63, AMG C63S, AMG CLA45, AMG GLA45, AMG GLC43, C 300, C300, C350, C350E, C400, CLA 250, CLA250, E400, GLA 250, GLC 300, GLC 350 E, GLC300, model years 2014, 2015, 2016, 2017, 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will add sufficient grounding to the steering components, free of charge.  The recall began in December 6, 2017.  Owners may contact MBUSA customer service at 1-877-496-3691.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=17V627000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

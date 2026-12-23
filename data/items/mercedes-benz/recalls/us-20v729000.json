@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2019-2020 Mercedes-Benz Metris right-hand drive vehicles.  The screwed fittings between the rigid steel brake lines routed through the underbody of the vehicle and the brake hoses in the area of the front and rear axles may not have been correctly installed."
+  ],
+  "code": "20V729000",
+  "consequence": "The connection between the brake line and the brake hose may leak, causing a sudden loss of brake fluids, impacting braking performance and increasing the risk of a crash.",
+  "date": "2020-11",
+  "evidence": "official",
+  "name": "service brakes, hydraulic: foundation components (US 20V729000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for METRIS, model years 2019, 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and dealers will check the affected fittings at the connection points of the brake lines to the brake hoses, correcting them as necessary, free of charge.  The recall began December 10, 2020.  Owners may contact DVUSA customer service at 1-877-762-8267.  DVUSA's number for this recall is VS2BREMPOS.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V729000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/vito-447/model-year",
+      "to": 2020
+    }
+  ]
+}

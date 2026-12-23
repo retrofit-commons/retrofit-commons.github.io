@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2014-2020 C-Class, CLA, GLA, S-Class, GLC, and GLE vehicles.  Please refer to MBUSA's recall report for specific vehicle details.  The front roof panel located between the windshield and the panoramic sunroof may not have been bonded correctly to the vehicle during a prior repair, allowing the front panel to detach from the vehicle."
+  ],
+  "code": "23V854000",
+  "consequence": "A detached roof panel can become a road hazard, increasing the risk of a crash.",
+  "date": "2023-12",
+  "evidence": "official",
+  "name": "structure: body (US 23V854000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C43, AMG C63, AMG CLA45, AMG GLA45, AMG GLC43, AMG GLC63, AMG S63, AMG S65, C 300, C 350 E, C300, C350E, C400, C450, CLA 250, CLA250, GLA 250, GLC 300, GLC 350 E, GLC300, GLC350E, S 560 4MATIC, S550, S550E, S600, model years 2014, 2015, 2016, 2017, 2018, 2019, 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will replace the front panel, free of charge.  Owner notification letters were mailed on August 2, 2024. Owner notification letters will be mailed in phases, on, March 22,2024, and August 2, 2024.  Owners may contact MBUSA customer service at 1-800-367-6372.  This recall is an expansion of NHTSA recall number 21V-197.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=23V854000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W222",
+    "V222",
+    "C217",
+    "A217"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A217",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W222) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C217",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W222) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W222",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W222) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V222",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W222) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W222)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz S-Class (W222) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)"
+    }
+  ],
+  "type": "item"
+}

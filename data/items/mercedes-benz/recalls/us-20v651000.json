@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2020 GLC300, GLC350e, GLC43 AMG, and GLC63 AMG vehicles.  The power steering control unit wiring harness may have been damaged during the production process, possibly resulting in a loss of power steering assist or an electrical short-circuit."
+  ],
+  "code": "20V651000",
+  "consequence": "A loss of power steering assist can increase the risk of a crash.  Additionally, If the wiring harness short-circuits, there is an increased risk of a fire.",
+  "date": "2020-10",
+  "evidence": "official",
+  "name": "steering: electric power assist system (US 20V651000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLC43, AMG GLC63, GLC 300, GLC 350 E, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the wiring harness, and replace it if necessary, free of charge.  The recall began December 11, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020110012.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V651000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/glc-x253/model-year",
+      "to": 2020
+    }
+  ]
+}

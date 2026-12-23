@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2018 Mercedes Benz C43 AMG, C63S AMG, E63 S AMG Sedan, and E63S AMG Stationwagon vehicles fitted with AMG performance seats.  The backrest rail and backrest fitting may not be properly welded on the driver and front passenger seats."
+  ],
+  "code": "18V150000",
+  "consequence": "The incorrect welding may result in the seats failing in the event of a crash, increasing the risk of injury.",
+  "date": "2018-03",
+  "evidence": "official",
+  "name": "seats: front assembly (US 18V150000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C43, AMG C63S, AMG E63S, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the welds of the backrest frames, replacing the backrests as necessary, free of charge.  The recall is expected to begin May 4, 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2018060001.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V150000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-213"
+  ]
+}
