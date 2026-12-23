@@ -3,7 +3,7 @@ import { type TestContext, test } from "node:test"
 import { loadModel, type Model } from "./model.ts"
 import { boats, has, repository } from "./test-support.ts"
 import type { When } from "./definitions.ts"
-import { applicability, notStated } from "./when.ts"
+import { applicability, decider, notStated, worlds } from "./when.ts"
 
 const skiff = "items/acme/skiff"
 const short = `${skiff}/hull/short`
@@ -50,4 +50,15 @@ void test("says which dimensions a statement has not established", (context) => 
   const data = model(context)
   assert.deepEqual(notStated(data, [skiff], skiff), ["Hull", "Era"])
   assert.deepEqual(notStated(data, [long], skiff), ["Era"])
+})
+
+void test("one question of one world is worked out once", (context) => {
+  const data = model(context)
+  const decide = decider(data)
+  const [world] = worlds(data, short)
+  assert.ok(world)
+  const when = [radio]
+  assert.equal(decide(when, world, new Set()), decide(when, world, new Set()))
+  // What is already being decided can change the answer, so it is part of the question.
+  assert.notEqual(decide(when, world, new Set()), decide(when, world, new Set(["a claim"])))
 })
