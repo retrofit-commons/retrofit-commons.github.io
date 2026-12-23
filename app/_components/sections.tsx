@@ -1,6 +1,6 @@
 "use client"
 
-import { Chip, Group, SegmentedControl, Tabs, VisuallyHidden } from "@mantine/core"
+import { Box, SegmentedControl, Tabs, VisuallyHidden } from "@mantine/core"
 import { createContext, type ReactNode, use, useCallback, useEffect, useMemo, useState } from "react"
 import { anchor, Heading, type OutlineHeading } from "./heading.tsx"
 
@@ -11,6 +11,9 @@ const asParam = "view.as"
 const hideParam = "view.hide"
 
 interface View {
+  /** The section shown where they are one to a tab. */
+  chosen: string | undefined
+  choose: (id: string) => void
   /** The sections that can be tabs, or none where a page has too few to choose between. Any other section is on the page as it is. */
   sections: readonly OutlineHeading[]
   /** Whether the sections are one below another, not one to a tab. */
@@ -20,7 +23,7 @@ interface View {
   show: (next: Readonly<{ stacked: boolean; hidden: readonly string[] }>) => void
 }
 
-const Viewed = createContext<View>({ sections: [], stacked: false, hidden: [], show: () => undefined })
+const Viewed = createContext<View>({ chosen: undefined, choose: () => undefined, sections: [], stacked: false, hidden: [], show: () => undefined })
 
 function remembered(): boolean {
   try {
@@ -59,8 +62,7 @@ export function Sections({ sections, children }: Readonly<{ sections: readonly O
     return () => { window.removeEventListener("hashchange", read) }
   }, [sections])
 
-  const choose = useCallback((id: string | null): void => {
-    if (id === null) return
+  const choose = useCallback((id: string): void => {
     setChosen(id)
     window.history.replaceState(window.history.state, "", `${window.location.pathname}${window.location.search}#${id}`)
   }, [])
@@ -81,24 +83,25 @@ export function Sections({ sections, children }: Readonly<{ sections: readonly O
     }
   }, [])
 
-  const view = useMemo(() => ({ sections, stacked, hidden, show }), [sections, stacked, hidden, show])
+  const view = useMemo(() => ({ chosen, choose, sections, stacked, hidden, show }), [chosen, choose, sections, stacked, hidden, show])
 
   if (sections.length < 2) return children
 
   return (
     <Viewed value={view}>
-      {/* Left to React's Activity, a closed panel would not be in the page as built, where search reads it. */}
-      <Tabs value={chosen} onChange={choose} keepMountedMode="display-none">
+      {/* Stacked, a click switches its own table on or off, so there is no one tab to choose, nor to follow the focus. */}
+      <Tabs value={stacked ? null : (chosen ?? null)} onChange={(id) => { if (!stacked && id !== null) choose(id) }} activateTabWithKeyboard={!stacked}>
         {children}
       </Tabs>
     </Viewed>
   )
 }
 
-/** The choice of view, and the sections' names: tabs to pick one, or switches for each while stacked. */
+/** The choice of view, and a tab for each section: one is picked, or while stacked each is switched on and off. */
 export function SectionList(): ReactNode {
   const { sections, stacked, hidden, show } = use(Viewed)
   if (sections.length === 0) return null
+  const toggle = (id: string): void => { show({ stacked, hidden: hidden.includes(id) ? hidden.filter((each) => each !== id) : [...hidden, id] }) }
 
   return (
     <div data-pagefind-ignore>
@@ -113,47 +116,37 @@ export function SectionList(): ReactNode {
         ]}
         onChange={(value) => { show({ stacked: value === stackedName, hidden }) }}
       />
-      {stacked ? (
-        <Chip.Group multiple value={sections.map(({ id }) => id).filter((id) => !hidden.includes(id))} onChange={(on) => { show({ stacked, hidden: sections.map(({ id }) => id).filter((id) => !on.includes(id)) }) }}>
-          <Group gap="xs" my="md" role="group" aria-label="Tables shown">
-            {sections.map(({ id, value }) => (
-              <Chip key={id} value={id} size="sm">
-                {value}
-              </Chip>
-            ))}
-          </Group>
-        </Chip.Group>
-      ) : (
-        <Tabs.List aria-label="Sections of this page" my="md">
-          {sections.map(({ id, value }) => (
-            <Tabs.Tab key={id} id={`${id}-tab`} value={id} data-section={id}>
+      <Tabs.List aria-label="Sections of this page" aria-multiselectable={stacked ? true : undefined} my="md">
+        {sections.map(({ id, value }) => {
+          const on = !hidden.includes(id)
+          // A tab marks only the one chosen, so while stacked each is marked as switched on or off here.
+          const marked = stacked ? { "data-active": on ? true : undefined, "aria-selected": on, tabIndex: 0, onClick: () => { toggle(id) } } : {}
+
+          return (
+            <Tabs.Tab key={id} id={`${id}-tab`} value={id} data-section={id} {...marked}>
               {value}
             </Tabs.Tab>
-          ))}
-        </Tabs.List>
-      )}
+          )
+        })}
+      </Tabs.List>
     </div>
   )
 }
 
-/** One section under its heading. As a tab's panel, the tab shows the name and the heading is left for search and screen readers. */
+/** One section under its heading. Shown one to a tab, the tab shows the name and the heading is left for search and screen readers. */
 export function Section({ heading, searched = true, children }: Readonly<{ heading: string; searched?: boolean; children: ReactNode }>): ReactNode {
-  const { sections, stacked, hidden } = use(Viewed)
+  const { chosen, sections, stacked, hidden } = use(Viewed)
   const id = anchor(heading)
   const viewed = sections.some((section) => section.id === id)
-  const ignore = searched ? undefined : true
+  const tabbed = viewed && !stacked
+  const shown = !viewed || (stacked ? !hidden.includes(id) : chosen === id)
   const title = <Heading text={heading} />
-  if (!viewed || stacked) return (
-    <section data-tabled={viewed ? true : undefined} data-pagefind-ignore={ignore} hidden={viewed && hidden.includes(id)}>
-      {title}
-      {children}
-    </section>
-  )
 
   return (
-    <Tabs.Panel value={id} data-tabled data-pagefind-ignore={ignore}>
-      <VisuallyHidden component="div">{title}</VisuallyHidden>
+    // Hidden by its style, so that search still reads it from the page as built.
+    <Box component="section" data-tabled={viewed ? true : undefined} data-pagefind-ignore={searched ? undefined : true} display={shown ? undefined : "none"}>
+      {tabbed ? <VisuallyHidden component="div">{title}</VisuallyHidden> : title}
       {children}
-    </Tabs.Panel>
+    </Box>
   )
 }
