@@ -1,0 +1,556 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W169",
+    "C169"
+  ],
+  "body": {
+    "five-door": {
+      "code": "W169",
+      "name": "Five-door hatchback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "three-door": {
+      "code": "C169",
+      "name": "Three-door hatchback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "a-150-169-031-266-920-716-520": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-150-169-031",
+        "items/mercedes-benz/engines/266-920",
+        "items/mercedes-benz/transmissions/716-520"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-150-169-331-266-920-716-520": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-150-169-331",
+        "items/mercedes-benz/engines/266-920",
+        "items/mercedes-benz/transmissions/716-520"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-160-169-031-266-920-716-520": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-160-169-031",
+        "items/mercedes-benz/engines/266-920",
+        "items/mercedes-benz/transmissions/716-520"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-160-cdi-169-006-640-942-716-522": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-006",
+        "items/mercedes-benz/engines/640-942",
+        "items/mercedes-benz/transmissions/716-522"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-160-cdi-169-306-640-942-716-522": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-306",
+        "items/mercedes-benz/engines/640-942",
+        "items/mercedes-benz/transmissions/716-522"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-170-169-032-266-940-716-520": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-170-169-032",
+        "items/mercedes-benz/engines/266-940",
+        "items/mercedes-benz/transmissions/716-520"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-170-169-332-266-940-716-520": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-170-169-332",
+        "items/mercedes-benz/engines/266-940",
+        "items/mercedes-benz/transmissions/716-520"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-180-169-032-266-940-716-520": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-180-169-032",
+        "items/mercedes-benz/engines/266-940",
+        "items/mercedes-benz/transmissions/716-520"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-180-cdi-169-007-640-940-711-640": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-007",
+        "items/mercedes-benz/engines/640-940",
+        "items/mercedes-benz/transmissions/711-640"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-180-cdi-169-307-640-940-711-640": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-307",
+        "items/mercedes-benz/engines/640-940",
+        "items/mercedes-benz/transmissions/711-640"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-200-169-033-266-960-716-521": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-200-169-033",
+        "items/mercedes-benz/engines/266-960",
+        "items/mercedes-benz/transmissions/716-521"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-200-169-333-266-960-716-521": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-200-169-333",
+        "items/mercedes-benz/engines/266-960",
+        "items/mercedes-benz/transmissions/716-521"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-200-cdi-169-008-640-941-711-640": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-200-cdi-169-008",
+        "items/mercedes-benz/engines/640-941",
+        "items/mercedes-benz/transmissions/711-640"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-200-cdi-169-308-640-941-711-640": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-200-cdi-169-308",
+        "items/mercedes-benz/engines/640-941",
+        "items/mercedes-benz/transmissions/711-640"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-200-turbo-169-034-266-980-711-641": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-200-turbo-169-034",
+        "items/mercedes-benz/engines/266-980",
+        "items/mercedes-benz/transmissions/711-641"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-200-turbo-169-334-266-980-711-641": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/three-door",
+        "items/mercedes-benz/a-class-w169/variant/a-200-turbo-169-334",
+        "items/mercedes-benz/engines/266-980",
+        "items/mercedes-benz/transmissions/711-641"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    },
+    "a-class-e-cell-169-090": {
+      "of": [
+        "items/mercedes-benz/a-class-w169/body/five-door",
+        "items/mercedes-benz/a-class-w169/variant/a-class-e-cell-169-090"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "A-Class (W169)",
+  "phase": {
+    "facelift": {
+      "from": "2008",
+      "name": "Facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012"
+    },
+    "pre-facelift": {
+      "from": "2004",
+      "name": "Pre-facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008"
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/w169"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "a-150-169-031": {
+      "code": "169.031",
+      "from": "2004-07",
+      "name": "A 150",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2009-04",
+      "torqueNm": 140
+    },
+    "a-150-169-331": {
+      "code": "169.331",
+      "from": "2004-10",
+      "name": "A 150",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 140
+    },
+    "a-160-169-031": {
+      "code": "169.031",
+      "from": "2009-04",
+      "name": "A 160",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012-05",
+      "torqueNm": 140
+    },
+    "a-160-cdi-169-006": {
+      "code": "169.006",
+      "from": "2004-09",
+      "name": "A 160 CDI",
+      "powerKw": 60,
+      "powerPs": 82,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012-05",
+      "torqueNm": 180
+    },
+    "a-160-cdi-169-306": {
+      "code": "169.306",
+      "from": "2004-10",
+      "name": "A 160 CDI",
+      "powerKw": 60,
+      "powerPs": 82,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 180
+    },
+    "a-170-169-032": {
+      "code": "169.032",
+      "from": "2004-07",
+      "name": "A 170",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2009-04",
+      "torqueNm": 155
+    },
+    "a-170-169-332": {
+      "code": "169.332",
+      "from": "2004-10",
+      "name": "A 170",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 155
+    },
+    "a-180-169-032": {
+      "code": "169.032",
+      "from": "2009-04",
+      "name": "A 180",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012-04",
+      "torqueNm": 155
+    },
+    "a-180-cdi-169-007": {
+      "code": "169.007",
+      "from": "2004-06",
+      "name": "A 180 CDI",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012-04",
+      "torqueNm": 250
+    },
+    "a-180-cdi-169-307": {
+      "code": "169.307",
+      "from": "2004-10",
+      "name": "A 180 CDI",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 250
+    },
+    "a-200-169-033": {
+      "code": "169.033",
+      "from": "2004-07",
+      "name": "A 200",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012-04",
+      "torqueNm": 185
+    },
+    "a-200-169-333": {
+      "code": "169.333",
+      "from": "2004-09",
+      "name": "A 200",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 185
+    },
+    "a-200-cdi-169-008": {
+      "code": "169.008",
+      "from": "2004-07",
+      "name": "A 200 CDI",
+      "powerKw": 103,
+      "powerPs": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2012-04",
+      "torqueNm": 300
+    },
+    "a-200-cdi-169-308": {
+      "code": "169.308",
+      "from": "2004-10",
+      "name": "A 200 CDI",
+      "powerKw": 103,
+      "powerPs": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 300
+    },
+    "a-200-turbo-169-034": {
+      "code": "169.034",
+      "from": "2005-09",
+      "name": "A 200 Turbo",
+      "powerKw": 142,
+      "powerPs": 193,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2010-12",
+      "torqueNm": 280
+    },
+    "a-200-turbo-169-334": {
+      "code": "169.334",
+      "from": "2005-08",
+      "name": "A 200 Turbo",
+      "powerKw": 142,
+      "powerPs": 193,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2008-05",
+      "torqueNm": 280
+    },
+    "a-class-e-cell-169-090": {
+      "code": "169.090",
+      "from": "2010-03",
+      "name": "A-Class E-CELL",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w169"
+        }
+      ],
+      "to": "2011-12"
+    }
+  }
+}

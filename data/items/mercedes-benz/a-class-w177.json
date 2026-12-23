@@ -1,0 +1,604 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W177",
+    "V177"
+  ],
+  "body": {
+    "hatchback": {
+      "code": "W177",
+      "name": "Hatchback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "V177",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "a-160-177-082-282-914-700-423": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-160-177-082",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/700-423"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-180-177-084-282-914-700-423": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-177-084",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/700-423"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-180-177-184-282-914": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
+        "items/mercedes-benz/engines/282-914"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "a-180-d-177-003-608-915-700-420": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+        "items/mercedes-benz/engines/608-915",
+        "items/mercedes-benz/transmissions/700-420"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-180-d-177-103-608-915": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+        "items/mercedes-benz/engines/608-915"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "a-200-177-087-282-914-700-421": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-177-087",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/700-421"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-200-177-187-282-914": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
+        "items/mercedes-benz/engines/282-914"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "a-200-d-177-012-654-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-d-177-012",
+        "items/mercedes-benz/engines/654-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-220-177-044-260-920-724-033": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-220-177-044",
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/724-033"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-220-177-144-260-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-220-177-144",
+        "items/mercedes-benz/engines/260-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "a-220-4matic-177-045-260-920-724-044": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-045",
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/724-044"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-220-4matic-177-145-260-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-145",
+        "items/mercedes-benz/engines/260-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "a-220-d-177-014-654-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-220-d-177-014",
+        "items/mercedes-benz/engines/654-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-250-177-046-260-920-724-033": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-250-177-046",
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/724-033"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-250-177-146-260-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-250-177-146",
+        "items/mercedes-benz/engines/260-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "a-250-4matic-177-047-260-920-724-044": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-250-4matic-177-047",
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/724-044"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-250-4matic-177-147-260-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-250-4matic-177-147",
+        "items/mercedes-benz/engines/260-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    },
+    "amg-a-35-4matic-177-051-260-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-051",
+        "items/mercedes-benz/engines/260-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "amg-a-35-4matic-177-151-260-920": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-151",
+        "items/mercedes-benz/engines/260-920"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "A-Class (W177)",
+  "phase": {
+    "facelift": {
+      "from": "2022",
+      "name": "Facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "pre-facelift": {
+      "from": "2018",
+      "name": "Pre-facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "to": "2022"
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/w177"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/v177"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "a-160-177-082": {
+      "code": "177.082",
+      "from": "2018-07",
+      "name": "A 160",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 180
+    },
+    "a-180-177-084": {
+      "code": "177.084",
+      "from": "2018-07",
+      "name": "A 180",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "torqueNm": 200
+    },
+    "a-180-177-184": {
+      "code": "177.184",
+      "from": "2019-04",
+      "name": "A 180",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2025-06",
+      "torqueNm": 200
+    },
+    "a-180-d-177-003": {
+      "code": "177.003",
+      "from": "2018-05",
+      "name": "A 180 d",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "to": "2020-10",
+      "torqueNm": 260
+    },
+    "a-180-d-177-103": {
+      "code": "177.103",
+      "from": "2018-09",
+      "name": "A 180 d",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2020-10",
+      "torqueNm": 260
+    },
+    "a-200-177-087": {
+      "code": "177.087",
+      "from": "2018-05",
+      "name": "A 200",
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "torqueNm": 250
+    },
+    "a-200-177-187": {
+      "code": "177.187",
+      "from": "2018-09",
+      "name": "A 200",
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2025-06",
+      "torqueNm": 250
+    },
+    "a-200-d-177-012": {
+      "code": "177.012",
+      "from": "2018-11",
+      "name": "A 200 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-220-177-044": {
+      "code": "177.044",
+      "from": "2018-07",
+      "name": "A 220",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "to": "2019-10",
+      "torqueNm": 300
+    },
+    "a-220-177-144": {
+      "code": "177.144",
+      "from": "2019-01",
+      "name": "A 220",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2022",
+      "torqueNm": 300
+    },
+    "a-220-4matic-177-045": {
+      "code": "177.045",
+      "drivetrain": "all-wheel drive",
+      "from": "2018-07",
+      "name": "A 220 4MATIC",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "torqueNm": 300
+    },
+    "a-220-4matic-177-145": {
+      "code": "177.145",
+      "drivetrain": "all-wheel drive",
+      "from": "2018-09",
+      "name": "A 220 4MATIC",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2025-06",
+      "torqueNm": 300
+    },
+    "a-220-d-177-014": {
+      "code": "177.014",
+      "from": "2018-11",
+      "name": "A 220 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ]
+    },
+    "a-250-177-046": {
+      "code": "177.046",
+      "from": "2018-05",
+      "name": "A 250",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 350
+    },
+    "a-250-177-146": {
+      "code": "177.146",
+      "from": "2018-09",
+      "name": "A 250",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 350
+    },
+    "a-250-4matic-177-047": {
+      "code": "177.047",
+      "drivetrain": "all-wheel drive",
+      "from": "2018-07",
+      "name": "A 250 4MATIC",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "torqueNm": 350
+    },
+    "a-250-4matic-177-147": {
+      "code": "177.147",
+      "drivetrain": "all-wheel drive",
+      "from": "2018-09",
+      "name": "A 250 4MATIC",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2025-06",
+      "torqueNm": 350
+    },
+    "amg-a-35-4matic-177-051": {
+      "code": "177.051",
+      "drivetrain": "all-wheel drive",
+      "from": "2018-12",
+      "name": "AMG A 35 4MATIC",
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w177"
+        }
+      ],
+      "torqueNm": 400
+    },
+    "amg-a-35-4matic-177-151": {
+      "code": "177.151",
+      "drivetrain": "all-wheel drive",
+      "from": "2019-03",
+      "name": "AMG A 35 4MATIC",
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v177"
+        }
+      ],
+      "to": "2025-06",
+      "torqueNm": 400
+    }
+  }
+}

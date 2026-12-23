@@ -1,0 +1,848 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W176"
+  ],
+  "body": {
+    "hatchback": {
+      "code": "W176",
+      "name": "Hatchback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "a-160-176-041-270-910-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-160-176-041",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-160-176-041-270-910-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-160-176-041",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-160-cdi-176-011-607-951-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-160-cdi-176-011",
+        "items/mercedes-benz/engines/607-951",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-160-d-176-011-607-951-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-160-d-176-011",
+        "items/mercedes-benz/engines/607-951",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-176-042-270-910-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-176-042",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-176-042-270-910-711-643": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-176-042",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/711-643"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-176-042-270-910-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-176-042",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-176-042-270-910-724-002": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-176-042",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/724-002"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-cdi-176-000-651-901-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-cdi-176-000",
+        "items/mercedes-benz/engines/651-901",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-cdi-176-007-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-cdi-176-007",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-cdi-176-012-607-951-711-632": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-cdi-176-012",
+        "items/mercedes-benz/engines/607-951",
+        "items/mercedes-benz/transmissions/711-632"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-180-d-176-012-607-951-711-632": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-180-d-176-012",
+        "items/mercedes-benz/engines/607-951",
+        "items/mercedes-benz/transmissions/711-632"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-176-043-270-910-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-176-043",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-176-043-270-910-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-176-043",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-176-043-270-910-724-002": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-176-043",
+        "items/mercedes-benz/engines/270-910",
+        "items/mercedes-benz/transmissions/724-002"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-cdi-176-001-651-901-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-cdi-176-001",
+        "items/mercedes-benz/engines/651-901",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-cdi-176-001-651-901-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-cdi-176-001",
+        "items/mercedes-benz/engines/651-901",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-cdi-176-008-651-930-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-cdi-176-008",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-cdi-176-008-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-cdi-176-008",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-cdi-4matic-176-002-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-cdi-4matic-176-002",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-d-176-008-651-930-711-6": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-d-176-008",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/711-6"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-d-176-008-651-930-724-003": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-d-176-008",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-003"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-200-d-4matic-176-002-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-200-d-4matic-176-002",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-220-4matic-176-047-270-920-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-220-4matic-176-047",
+        "items/mercedes-benz/engines/270-920",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-220-cdi-176-003-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-220-cdi-176-003",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-220-cdi-4matic-176-005-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-220-cdi-4matic-176-005",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-220-d-176-003-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-220-d-176-003",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-220-d-4matic-176-005-651-930-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-220-d-4matic-176-005",
+        "items/mercedes-benz/engines/651-930",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-250-176-044-270-920-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-250-176-044",
+        "items/mercedes-benz/engines/270-920",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-250-176-050-270-920-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-250-176-050",
+        "items/mercedes-benz/engines/270-920",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-250-4matic-176-046-270-920-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-250-4matic-176-046",
+        "items/mercedes-benz/engines/270-920",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "a-250-4matic-176-051-270-920-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/a-250-4matic-176-051",
+        "items/mercedes-benz/engines/270-920",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    },
+    "amg-a-45-4matic-176-052-133-980-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/amg-a-45-4matic-176-052",
+        "items/mercedes-benz/engines/133-980",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "A-Class (W176)",
+  "phase": {
+    "facelift": {
+      "from": "2015",
+      "name": "Facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018"
+    },
+    "pre-facelift": {
+      "from": "2012",
+      "name": "Pre-facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015"
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/w176"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "a-160-176-041": {
+      "code": "176.041",
+      "from": "2015",
+      "name": "A 160",
+      "powerKw": 75,
+      "powerPs": 102,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018",
+      "torqueNm": 180
+    },
+    "a-160-cdi-176-011": {
+      "code": "176.011",
+      "from": "2013-09",
+      "name": "A 160 CDI",
+      "powerKw": 66,
+      "powerPs": 90,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09",
+      "torqueNm": 240
+    },
+    "a-160-d-176-011": {
+      "code": "176.011",
+      "from": "2015-09",
+      "name": "A 160 d",
+      "powerKw": 66,
+      "powerPs": 90,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 240
+    },
+    "a-180-176-042": {
+      "code": "176.042",
+      "from": "2012-07",
+      "name": "A 180",
+      "powerKw": 90,
+      "powerPs": 122,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 200
+    },
+    "a-180-cdi-176-000": {
+      "code": "176.000",
+      "from": "2012-07",
+      "name": "A 180 CDI",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2013-12",
+      "torqueNm": 250
+    },
+    "a-180-cdi-176-007": {
+      "code": "176.007",
+      "from": "2014",
+      "name": "A 180 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015"
+    },
+    "a-180-cdi-176-012": {
+      "code": "176.012",
+      "from": "2012-07",
+      "name": "A 180 CDI",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09",
+      "torqueNm": 260
+    },
+    "a-180-d-176-012": {
+      "code": "176.012",
+      "from": "2015-09",
+      "name": "A 180 d",
+      "powerKw": 80,
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 260
+    },
+    "a-200-176-043": {
+      "code": "176.043",
+      "from": "2012-07",
+      "name": "A 200",
+      "powerKw": 115,
+      "powerPs": 156,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 250
+    },
+    "a-200-cdi-176-001": {
+      "code": "176.001",
+      "from": "2012-07",
+      "name": "A 200 CDI",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2014-06",
+      "torqueNm": 300
+    },
+    "a-200-cdi-176-008": {
+      "code": "176.008",
+      "from": "2014-03",
+      "name": "A 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09"
+    },
+    "a-200-cdi-4matic-176-002": {
+      "code": "176.002",
+      "drivetrain": "all-wheel drive",
+      "from": "2014-03",
+      "name": "A 200 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09"
+    },
+    "a-200-d-176-008": {
+      "code": "176.008",
+      "from": "2015-09",
+      "name": "A 200 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05"
+    },
+    "a-200-d-4matic-176-002": {
+      "code": "176.002",
+      "drivetrain": "all-wheel drive",
+      "from": "2015-09",
+      "name": "A 200 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05"
+    },
+    "a-220-4matic-176-047": {
+      "code": "176.047",
+      "drivetrain": "all-wheel drive",
+      "from": "2014-10",
+      "name": "A 220 4MATIC",
+      "powerKw": 135,
+      "powerPs": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 300
+    },
+    "a-220-cdi-176-003": {
+      "code": "176.003",
+      "from": "2012-11",
+      "name": "A 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09"
+    },
+    "a-220-cdi-4matic-176-005": {
+      "code": "176.005",
+      "drivetrain": "all-wheel drive",
+      "from": "2014-03",
+      "name": "A 220 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09"
+    },
+    "a-220-d-176-003": {
+      "code": "176.003",
+      "from": "2015-09",
+      "name": "A 220 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05"
+    },
+    "a-220-d-4matic-176-005": {
+      "code": "176.005",
+      "drivetrain": "all-wheel drive",
+      "from": "2015-09",
+      "name": "A 220 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05"
+    },
+    "a-250-176-044": {
+      "code": "176.044",
+      "from": "2012-06",
+      "name": "A 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09"
+    },
+    "a-250-176-050": {
+      "code": "176.050",
+      "from": "2015",
+      "name": "A 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018"
+    },
+    "a-250-4matic-176-046": {
+      "code": "176.046",
+      "drivetrain": "all-wheel drive",
+      "from": "2013-06",
+      "name": "A 250 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2015-09"
+    },
+    "a-250-4matic-176-051": {
+      "code": "176.051",
+      "drivetrain": "all-wheel drive",
+      "from": "2015",
+      "name": "A 250 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018"
+    },
+    "amg-a-45-4matic-176-052": {
+      "code": "176.052",
+      "drivetrain": "all-wheel drive",
+      "from": "2013-03",
+      "name": "AMG A 45 4MATIC",
+      "powerKw": 265,
+      "powerPs": 360,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 450
+    }
+  }
+}
