@@ -24,17 +24,18 @@ for (const file of globSync("**/*.txt", { cwd: out })) {
 rmSync(join(out, "_not-found.html"), { force: true })
 rmSync(join(out, "_not-found"), { recursive: true, force: true })
 
-// An outline is built from a page's data and its headings are drawn from the same data: the two must list the same sections.
+// An outline and tabs are built from a page's data and its headings are drawn from the same data: together they must list the same sections.
 const matches = (text: string, pattern: Readonly<RegExp>): string[] => [...text.matchAll(pattern)].map((match) => match[1] ?? "")
 for (const file of globSync("**/*.html", { cwd: out })) {
   const page = readFileSync(join(out, file), "utf8")
   const article = /<article[^>]*>[\s\S]*<\/article>/.exec(page)?.[0] ?? ""
   const sections = matches(article, /<h2[^>]* id="([^"]*)"/g)
   const nav = /<nav[^>]*aria-label="On this page"[^>]*>[\s\S]*?<\/nav>/.exec(page)?.[0]
-  const listed = matches(nav ?? "", /href="#([^"]*)"/g)
+  const tabs = matches(article, /data-section="([^"]*)"/g)
+  const listed = [...matches(nav ?? "", /href="#([^"]*)"/g), ...tabs]
   // A page that search reads is one that has an outline when it has sections enough to need one.
   const needed = sections.length > 1 && /<article[^>]*data-pagefind-body/.test(article)
-  if ((nav !== undefined || needed) && listed.join(" ") !== sections.join(" ")) throw new Error(`${file}: the outline lists "${listed.join(" ")}" but the page has "${sections.join(" ")}"`)
+  if ((nav !== undefined || tabs.length > 0 || needed) && listed.join(" ") !== sections.join(" ")) throw new Error(`${file}: the outline and tabs list "${listed.join(" ")}" but the page has "${sections.join(" ")}"`)
 }
 
 execFileSync("pagefind", ["--site", out], { stdio: "inherit" })

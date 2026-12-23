@@ -1,12 +1,13 @@
-import type { ReactNode } from "react"
+import { Fragment, type ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
 import type { Node } from "../../src/model.ts"
 import { Compared } from "./compared.tsx"
 import { Address, Checks, Context, Notes, Related, RuledOut, Sources, Statements, Warning } from "./blocks.tsx"
 import { anchor, type OutlineHeading } from "./heading.tsx"
+import { SectionList } from "./sections.tsx"
 
 type Props = Readonly<{ page: Page }>
-type Part = (props: Props) => ReactNode
+type Part = (props: Props & Readonly<{ list?: boolean }>) => ReactNode
 
 /** The section headings each part draws, for the parts that draw any. */
 const drawn: ReadonlyMap<Part, (page: Page) => readonly string[]> = new Map<Part, (page: Page) => readonly string[]>([
@@ -50,5 +51,14 @@ export function partHeadings(parts: readonly Part[], page: Page): OutlineHeading
 
 export function Parts({ parts, page }: Readonly<{ parts: readonly Part[]; page: Page }>): ReactNode {
   // The list for a page is fixed, so a place in it names a part.
-  return parts.map((Body, place) => <Body key={String(place)} page={page} />)
+  const first = parts.find((part) => (drawn.get(part)?.(page).length ?? 0) > 0)
+  // A host's tables come with its pickers, which stay above the tabs, so they place the list themselves.
+  const theirs = first === Statements && page.host !== undefined
+
+  return parts.map((Body, place) => (
+    <Fragment key={String(place)}>
+      {Body === first && !theirs ? <SectionList /> : null}
+      <Body page={page} list={Body === first && theirs} />
+    </Fragment>
+  ))
 }

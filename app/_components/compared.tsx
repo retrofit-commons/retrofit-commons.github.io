@@ -1,13 +1,12 @@
 import { Anchor, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableThead, TableTr, Text } from "@mantine/core"
 import type { ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
-import { Heading } from "./heading.tsx"
+import { Section } from "./sections.tsx"
 
 /** A page's thing beside its siblings, showing only what differs. */
 export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.compare.map(({ heading, columns, rows, more }) => (
-    <section key={heading} data-pagefind-ignore>
-      <Heading text={heading} />
+    <Section key={heading} heading={heading} searched={false}>
       {columns.length === 0 ? (
         <Text size="sm">Nothing recorded differs.</Text>
       ) : (
@@ -45,6 +44,6 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
         </TableScrollContainer>
       )}
       {more === 0 ? null : <Text size="sm">{more} more not shown.</Text>}
-    </section>
+    </Section>
   ))
 }
