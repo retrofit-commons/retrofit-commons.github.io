@@ -8,6 +8,14 @@ const modelsListing = "-1002-2155"
 export interface Found { from: string }
 interface Lanes { near: string[], rest: string[], nearNext: boolean }
 
+/** Whether a page is one of the given pages or was found, at any remove, through one of them. */
+export const foundUnder = (manifest: ReadonlyMap<string, Found>, key: string, roots: ReadonlySet<string>): boolean => {
+  if (roots.has(key)) return true
+  const from = manifest.get(key)?.from
+
+  return from !== undefined && foundUnder(manifest, from, roots)
+}
+
 /** The section a page was first found under: the page at the head of its chain of discovery. */
 const sectionOf = (manifest: ReadonlyMap<string, Found>, key: string): string => {
   const from = manifest.get(key)?.from

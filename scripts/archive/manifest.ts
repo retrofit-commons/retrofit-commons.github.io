@@ -6,7 +6,7 @@ const found = { url: z.url(), from: z.string() }
 const entry = z.discriminatedUnion("status", [
   z.strictObject({ ...found, status: z.literal("pending") }),
   z.strictObject({ ...found, status: z.literal("fetched"), rows: z.number().optional() }),
-  z.strictObject({ ...found, status: z.literal("excluded"), reason: z.enum(["media-not-imported", "site-help", "not-found"]), type: z.string().optional() }),
+  z.strictObject({ ...found, status: z.literal("excluded"), reason: z.enum(["media-not-imported", "site-help", "not-found", "personal-data"]), type: z.string().optional() }),
 ])
 export type Entry = z.infer<typeof entry>
 

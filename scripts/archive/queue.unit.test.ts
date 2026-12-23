@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { createQueue } from "./queue.ts"
+import { createQueue, foundUnder } from "./queue.ts"
 
 const order = (entries: readonly [string, string][]): (string | undefined)[] => {
   const queue = createQueue(new Map(entries.map(([key, from]) => [key, { from }])))
@@ -26,4 +26,9 @@ void test("a page asked for, its tabs and what they link to come before anything
   const queue = createQueue(manifest, new Set(["9"]))
   for (const key of ["a", "9", "9-1002-2155", "90"]) queue.add(key)
   assert.deepEqual(Array.from({ length: queue.size() }, queue.next), ["9", "9-1002-2155", "90", "a"])
+})
+
+void test("a page is under a root however many pages lie between them", () => {
+  const manifest = new Map([["1", { from: "section" }], ["a", { from: "1" }], ["b", { from: "a" }]])
+  assert.deepEqual(["1", "a", "b"].map((key) => foundUnder(manifest, key, new Set(["a"]))), [false, true, true])
 })
