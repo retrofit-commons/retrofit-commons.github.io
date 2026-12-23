@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { callToAction, cardPath, cardSvg, pageUrl, siteUrl, socialMetadata, wrap } from "./social.ts"
+import { cardPath, cardSvg, pageUrl, siteUrl, socialMetadata, wrap } from "./social.ts"
 
 void test("addresses a page and its preview image by its path", () => {
   assert.equal(pageUrl("/"), `${siteUrl}/`)
@@ -26,17 +26,14 @@ void test("wraps text and marks what it leaves out", () => {
   assert.deepEqual(wrap(text, narrow, lines), ["one", "two…"])
 })
 
-void test("asks the reader of a preview card to act, below the longest text", () => {
+void test("keeps the longest text inside the preview image", () => {
+  const longTitle = 10
   const enoughToOverflow = 100
-  const long = "word ".repeat(enoughToOverflow)
-  const svg = cardSvg({ title: long, description: long })
+  const svg = cardSvg({ title: "word ".repeat(longTitle), description: "word ".repeat(enoughToOverflow) })
   const baselines = [...svg.matchAll(/<text [^>]*y="([\d.]+)"/g)].map(([, y]) => Number(y))
-  const buttonTop = Number(/<rect x="[^"]*" y="([\d.]+)"/.exec(svg)?.[1])
   const height = Number(/height="(\d+)"/.exec(svg)?.[1])
 
-  assert.ok(svg.includes(callToAction))
-  assert.ok(baselines.slice(0, -1).every((y) => y < buttonTop))
-  assert.ok((baselines.at(-1) ?? 0) < height)
+  assert.ok(baselines.every((y) => y < height))
 })
 
 void test("keeps page text from being read as markup", () => {
