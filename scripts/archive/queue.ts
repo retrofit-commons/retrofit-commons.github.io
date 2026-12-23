@@ -5,8 +5,8 @@
 /** The top-level sections that describe vehicles by series: passenger cars, and commercial vehicles. */
 const vehicleSections = new Set(["4146", "15759503"])
 
-/** A span of years in an address, such as "2009---2013". A lone year, as in "since 1946", is not one. */
-const span = /\d{4}-+(\d{4})/u
+/** The year an address ends with, as in "2009---2013" or "car-1889". The year in "since-1946" says when a chapter starts, not how new its pages are. */
+const ending = /(?<!since-)(?<!\d)(\d{4})\.xhtml$/u
 
 export interface Found { from: string, url: string }
 
@@ -18,11 +18,11 @@ export const foundUnder = (manifest: ReadonlyMap<string, Found>, key: string, ro
   return from !== undefined && foundUnder(manifest, from, roots)
 }
 
-/** The last year a page covers: the end of the span in its own address, or else in that of the nearest page it was found through. */
+/** The last year a page covers: the one its own address ends with, or else that of the nearest page it was found through. */
 const lastYear = (manifest: ReadonlyMap<string, Found>, key: string): number | undefined => {
   const found = manifest.get(key)
   if (found === undefined) return undefined
-  const year = span.exec(new URL(found.url).pathname)?.[1]
+  const year = ending.exec(new URL(found.url).pathname)?.[1]
 
   return year === undefined ? lastYear(manifest, found.from) : Number(year)
 }
