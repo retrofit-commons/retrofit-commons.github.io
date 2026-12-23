@@ -1,0 +1,75 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "260 D (W 138), 1936 - 1940",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/260-D-W-138-1936---1940.xhtml?oid=4294"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "260-d": {
+      "boreAndStroke": "90 x 100 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": ": 1100 kg | : 1030 kg",
+      "clutch": "1: dry single-disc clutch",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "20.5",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 138",
+      "displacement": "2545 cc (tax classification: 2527 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 138",
+      "finalDriveRatio": ": 1: 6.125 | : 1: 3.97",
+      "footBrake": "hydraulic, acting on front- and rear wheels",
+      "frame": "box-section pressed-steel low-bed frame",
+      "frontSprings": "transverse springs",
+      "frontSuspension": ": 1 upper and 1 lower transverse spring | : 1 upper and 1 lower transverse spring, lever-type shock absorbers",
+      "fuelConsumption": "1: 11 l",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": ": in the rear / 50 l | : in the engine compartment / 38 l",
+      "gearRatios": ": 1: I. 5.27; II. 2.52; III. 1.50; IV. 1.0 | : 1: I: 3.33; II: 1.71; III: 1.0; S: 0.73",
+      "gearShift": "1: shift lever in centre of vehicle",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": ": 1: 4-speed manual transmission ZF | : 1: 3-speed gearwheel thrust transmission with additional overdrive",
+      "grossWeight": ": 2125 kg | : 2100 kg",
+      "height": ": 1610 mm | : 1600 mm",
+      "kerbWeight": ": saloon: 1550 kg; pullman saloon: 1680 kg | : pullman saloon: 1530 kg",
+      "length": ": 4580 mm (Pullman 4790 mm) | : 4390 mm (Pullman 4550 mm)",
+      "maximumSpeed": ": 1: 94 km/h | : 1: 90 km/h",
+      "name": "260 D",
+      "parkingBrake": ": mechanical; acting on drive shaft, from 1938 on rear wheels | : mechanical; external band brake mounted at the differential case",
+      "prices": ": chassis: RM 5,800.- sedan (4 doors): RM 6,800.- convertible B: RM 8,500.- convertible D: RM 9,500.- Pullman limousine: RM 7,600.- Pullman landaulet: RM 7,900.- taxi limousine: RM 6,750.- taxi landaulet: RM 6,950.- | : Pullman landaulet: RM 7,900.-",
+      "productionPeriod": ": 1937 - 1940 | : 1936 - 1937",
+      "ratedOutput": "45 hp at 3000 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/260-D--W-138-1937---1940.xhtml?oid=4295"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/260-D--W-138-1936---1937.xhtml?oid=4297"
+        }
+      ],
+      "steering": "ZF-Ross worm-and-lever steering",
+      "track": ": 1370 / 1390 mm; from 1938: 1382 / 1412 mm | : 1340 / 1380 mm",
+      "tyres": ": 5.50-17; from 02.1938: 6.50-16 | : 5.25-17 or 5.50-17",
+      "unitsProduced": "a total of 1967 (both bodywork versions)",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "drop-centre rim 4.00 E x 16 and 4.50 E x 16",
+      "wheelbase": "3050 mm",
+      "wheels": "disc wheels",
+      "width": ": 1710 mm | : 1630 mm"
+    }
+  }
+}
