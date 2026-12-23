@@ -149,13 +149,35 @@ function groupOf(model: Model, id: string): Node | undefined {
 
 const claimEdge = (model: Model, id: string): Edge | undefined => indexOf(model).claimEdges.get(id)
 
+/**
+ * What another dimension of the item says of a value and not of those sharing its name, such as the body each is made as.
+ * It is read from the configurations that list them, so a value no configuration lists has nothing to say.
+ */
+function madeAs(model: Model, node: Node, others: readonly Node[]): string[] {
+  const owned = indexOf(model).owned.get(node.owner ?? "") ?? []
+  const configurations = owned.filter((each) => each.type === "configuration").map((each) => listed(each))
+  const dimensions = Object.keys(model.kinds.get(model.nodes.get(node.owner ?? "")?.kind ?? "")?.dimensions ?? {})
+  const withIt = (value: Node, dimension: string): string => {
+    const found = configurations.filter((members) => members.includes(value.id)).flatMap((members) => members.filter((path) => model.nodes.get(path)?.dimension === dimension))
+
+    return [...new Set(found.map((path) => labelOf(model, path)))].sort((first, second) => first.localeCompare(second, "en-GB")).join(" or ")
+  }
+
+  return dimensions.flatMap((dimension) => {
+    if (dimension === node.dimension) return []
+    const mine = withIt(node, dimension)
+
+    return mine !== "" && others.some((other) => withIt(other, dimension) !== mine) ? [mine] : []
+  })
+}
+
 /** A dimension value's or configuration's name, with what tells it from another of the same name. */
 function valueName(model: Model, node: Node): string {
-  const shared = (indexOf(model).owned.get(node.owner ?? "") ?? []).some((other) => other.id !== node.id && other.dimension === node.dimension && nameKey(other.name) === nameKey(node.name))
-  if (!shared) return node.name
+  const others = (indexOf(model).owned.get(node.owner ?? "") ?? []).filter((other) => other.id !== node.id && other.dimension === node.dimension && nameKey(other.name) === nameKey(node.name))
+  if (others.length === 0) return node.name
   const { code, from, to } = node.data
   const window = typeof from !== "number" && typeof from !== "string" ? "" : (typeof to === "number" || typeof to === "string" ? `${String(from)} to ${String(to)}` : `from ${String(from)}`)
-  const told = [typeof code === "string" ? code : "", window].filter((word) => word !== "")
+  const told = [...madeAs(model, node, others), typeof code === "string" ? code : "", window].filter((word) => word !== "")
 
   return `${node.name} (${told.length === 0 ? node.id.slice(node.id.lastIndexOf("/") + 1) : told.join(", ")})`
 }
