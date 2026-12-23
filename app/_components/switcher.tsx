@@ -1,6 +1,6 @@
 "use client"
 
-import { Anchor, Button, Group, Select, Stack, Text } from "@mantine/core"
+import { Accordion, Anchor, Button, Group, Input, Select, Stack, Text, Title } from "@mantine/core"
 import { type ReactNode, useMemo } from "react"
 import type { Model } from "../../src/model.ts"
 import { changes, type Option, type Row, switcher } from "../../src/siblings.ts"
@@ -18,14 +18,14 @@ function go(link: string): void {
 
 function Buttons({ row }: Readonly<{ row: Row }>): ReactNode {
   return (
-    <Group gap={4}>
+    <Group gap="xs">
       {row.options.map((option) =>
         option.to === undefined ? (
-          <Button key={option.label} size="compact-xs" variant="default" disabled title={words(option)}>
+          <Button key={option.label} size="xs" variant="default" disabled title={words(option)}>
             {option.label}
           </Button>
         ) : (
-          <Button key={option.label} component="a" href={`/${option.to}`} size="compact-xs" variant={option.current ? "filled" : "default"} aria-current={option.current ? "page" : undefined}>
+          <Button key={option.label} component="a" href={`/${option.to}`} size="xs" variant={option.current ? "filled" : "default"} aria-current={option.current ? "page" : undefined}>
             {option.label}
           </Button>
         ),
@@ -37,9 +37,8 @@ function Buttons({ row }: Readonly<{ row: Row }>): ReactNode {
 function List({ row }: Readonly<{ row: Row }>): ReactNode {
   return (
     <Select
-      size="xs"
+      label={row.name}
       maw="24rem"
-      aria-label={row.name}
       searchable
       allowDeselect={false}
       value={row.options.find(({ current }) => current)?.label ?? null}
@@ -53,22 +52,24 @@ function List({ row }: Readonly<{ row: Row }>): ReactNode {
 }
 
 /** The reasons beside each greyed choice, and what else a choice changes, written out for a screen with no pointer to hover. */
-function Notes({ row }: Readonly<{ row: Row }>): ReactNode {
-  if (row.options.length > mostButtons) return null
+function notes(row: Row): ReactNode {
   const greyed = row.options.filter((option) => option.to === undefined)
   const changing = row.options.filter((option) => option.also.length > 0)
+  if (greyed.length === 0 && changing.length === 0) return undefined
 
   return (
     <>
       {greyed.map((option) => (
-        <Text key={option.label} size="xs" c="dimmed">
+        <span key={option.label}>
           {option.label}: <Phrase parts={option.why ?? []} />
-        </Text>
+          <br />
+        </span>
       ))}
       {changing.map((option) => (
-        <Text key={option.label} size="xs" c="dimmed">
+        <span key={option.label}>
           {option.label} also changes {option.also.join(", ")}
-        </Text>
+          <br />
+        </span>
       ))}
     </>
   )
@@ -94,18 +95,21 @@ function Differences({ model, id, rows }: Readonly<{ model: Model; id: string; r
     )
 
   return (
-    <Stack gap={4}>
-      <Text size="sm" fw={700}>
+    <Stack gap="xs">
+      <Title order={2} size="h4">
         What changes
-      </Text>
+      </Title>
+      <Accordion multiple variant="contained">
       {neighbours.map(({ name, label, to }) => {
         const { gained, lost, reworded, newlyPossible, newlyRuledOut } = changes(model, id, to)
 
         return (
-          <div key={`${name} ${label}`}>
-            <Text size="sm" fw={500}>
+          <Accordion.Item key={`${name} ${label}`} value={`${name} ${label}`}>
+            <Accordion.Control>
               {name} {label} instead
-            </Text>
+            </Accordion.Control>
+            <Accordion.Panel>
+              <Stack gap="xs">
             {[gained, lost, reworded, newlyPossible, newlyRuledOut].every((each) => each.length === 0) ? <Text size="sm">Nothing recorded differs.</Text> : null}
             {listed("Only there", gained)}
             {listed("Only here", lost)}
@@ -119,9 +123,12 @@ function Differences({ model, id, rows }: Readonly<{ model: Model; id: string; r
                 : {there} there, {here} here
               </Text>
             ))}
-          </div>
+              </Stack>
+            </Accordion.Panel>
+          </Accordion.Item>
         )
       })}
+      </Accordion>
     </Stack>
   )
 }
@@ -132,16 +139,16 @@ export function Switcher({ model, id }: Readonly<{ model: Model; id: string }>):
   if (rows.length === 0) return null
 
   return (
-    <Stack gap="xs" my="md" data-pagefind-ignore>
-      {rows.map((row) => (
-        <div key={row.name}>
-          <Text size="xs" fw={500} mb={2}>
-            {row.name}
-          </Text>
-          {row.options.length > mostButtons ? <List row={row} /> : <Buttons row={row} />}
-          <Notes row={row} />
-        </div>
-      ))}
+    <Stack gap="md" my="md" data-pagefind-ignore>
+      {rows.map((row) =>
+        row.options.length > mostButtons ? (
+          <List key={row.name} row={row} />
+        ) : (
+          <Input.Wrapper key={row.name} label={row.name} labelElement="div" description={notes(row)} inputWrapperOrder={["label", "input", "description"]}>
+            <Buttons row={row} />
+          </Input.Wrapper>
+        ),
+      )}
       <Differences model={model} id={id} rows={rows} />
     </Stack>
   )
