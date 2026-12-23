@@ -1,14 +1,17 @@
 "use client"
 
-import { Box, SegmentedControl, Tabs, VisuallyHidden } from "@mantine/core"
+import { Box, Checkbox, Group, SegmentedControl, Tabs, VisuallyHidden } from "@mantine/core"
 import { createContext, type ReactNode, use, useCallback, useEffect, useMemo, useState } from "react"
+import { viewPrefix } from "../../src/unit-address.ts"
 import { anchor, Heading, type OutlineHeading } from "./heading.tsx"
 
 /** Where the view last chosen is kept in this browser, for an address that names none. */
 const storageKey = "view"
 const stackedName = "stacked"
-const asParam = "view.as"
-const hideParam = "view.hide"
+const tabsName = "tabs"
+const asParam = `${viewPrefix}as`
+const tabParam = `${viewPrefix}tab`
+const hideParam = `${viewPrefix}hide`
 
 interface View {
   /** The section shown where they are one to a tab. */
@@ -20,7 +23,7 @@ interface View {
   stacked: boolean
   /** The sections switched off while stacked. */
   hidden: readonly string[]
-  show: (next: Readonly<{ stacked: boolean; hidden: readonly string[] }>) => void
+  show: (next: Readonly<Partial<State>>) => void
 }
 
 const Viewed = createContext<View>({ chosen: undefined, choose: () => undefined, sections: [], stacked: false, hidden: [], show: () => undefined })
@@ -34,54 +37,65 @@ function remembered(): boolean {
   }
 }
 
-/** Holds the sections of a page as tabs or stacked. The open tab is named by the address's fragment, and a stacked view by its query. */
+interface State {
+  stacked: boolean
+  chosen: string | undefined
+  hidden: readonly string[]
+}
+
+/** Puts how the tables are viewed in the address, in place of any fragment, which would otherwise say which tab is open. */
+function write({ stacked, chosen, hidden }: Readonly<State>): void {
+  const url = new URL(window.location.href)
+  url.searchParams.set(asParam, stacked ? stackedName : tabsName)
+  if (chosen !== undefined) url.searchParams.set(tabParam, chosen)
+  if (hidden.length === 0) url.searchParams.delete(hideParam)
+  else url.searchParams.set(hideParam, hidden.join(","))
+  url.hash = ""
+  window.history.replaceState(window.history.state, "", url)
+}
+
+/** Holds the sections of a page as tabs or stacked. The view is kept in the address's query, and a fragment naming a section opens it. */
 export function Sections({ sections, children }: Readonly<{ sections: readonly OutlineHeading[]; children: ReactNode }>): ReactNode {
-  const [chosen, setChosen] = useState(sections[0]?.id)
-  const [stacked, setStacked] = useState(false)
-  const [hidden, setHidden] = useState<readonly string[]>([])
+  const [state, setState] = useState<State>({ stacked: false, chosen: sections[0]?.id, hidden: [] })
+  const { stacked, chosen, hidden } = state
 
   // The address is read after mounting so that the built page and the first render agree.
   useEffect(() => {
+    if (sections.length < 2) return undefined
+    const known = (id: string | null): id is string => sections.some((section) => section.id === id)
     const query = new URLSearchParams(window.location.search)
-    setStacked(query.get(asParam) === stackedName || remembered())
-    setHidden(query.get(hideParam)?.split(",") ?? [])
-  }, [])
+    const as = query.get(asParam)
+    const tab = query.get(tabParam)
+    const found: State = { stacked: as === null ? remembered() : as === stackedName, chosen: known(tab) ? tab : sections[0]?.id, hidden: query.get(hideParam)?.split(",") ?? [] }
+    setState(found)
+    // A view that is not the plain one is written out, so that the address shows what is on the page.
+    if (found.stacked && window.location.hash === "") write(found)
 
-  useEffect(() => {
-    const read = (): void => {
+    const follow = (): void => {
       const id = window.location.hash.slice(1)
-      if (!sections.some((section) => section.id === id)) return
-      setChosen(id)
-      setHidden((before) => before.filter((each) => each !== id))
+      if (!known(id)) return
+      setState((before) => ({ ...before, chosen: id, hidden: before.hidden.filter((each) => each !== id) }))
       // The section is hidden until the choice is drawn.
       window.requestAnimationFrame(() => (document.getElementById(`${id}-tab`) ?? document.getElementById(id))?.scrollIntoView())
     }
-    read()
-    window.addEventListener("hashchange", read)
+    follow()
+    window.addEventListener("hashchange", follow)
 
-    return () => { window.removeEventListener("hashchange", read) }
+    return () => { window.removeEventListener("hashchange", follow) }
   }, [sections])
 
-  const choose = useCallback((id: string): void => {
-    setChosen(id)
-    window.history.replaceState(window.history.state, "", `${window.location.pathname}${window.location.search}#${id}`)
-  }, [])
-
   const show = useCallback<View["show"]>((next) => {
-    setStacked(next.stacked)
-    setHidden(next.hidden)
-    const url = new URL(window.location.href)
-    url.searchParams.delete(asParam)
-    url.searchParams.delete(hideParam)
-    if (next.stacked) url.searchParams.set(asParam, stackedName)
-    if (next.stacked && next.hidden.length > 0) url.searchParams.set(hideParam, next.hidden.join(","))
-    window.history.replaceState(window.history.state, "", url)
+    const after = { ...state, ...next }
+    setState(after)
+    write(after)
     try {
-      window.localStorage.setItem(storageKey, next.stacked ? stackedName : "tabs")
+      window.localStorage.setItem(storageKey, after.stacked ? stackedName : tabsName)
     } catch {
       // The choice then lasts as long as the page.
     }
-  }, [])
+  }, [state])
+
+  const choose = useCallback((id: string): void => { show({ chosen: id }) }, [show])
 
   const view = useMemo(() => ({ chosen, choose, sections, stacked, hidden, show }), [chosen, choose, sections, stacked, hidden, show])
 
@@ -101,21 +115,25 @@ export function Sections({ sections, children }: Readonly<{ sections: readonly O
 export function SectionList(): ReactNode {
   const { sections, stacked, hidden, show } = use(Viewed)
   if (sections.length === 0) return null
-  const toggle = (id: string): void => { show({ stacked, hidden: hidden.includes(id) ? hidden.filter((each) => each !== id) : [...hidden, id] }) }
+  const toggle = (id: string): void => { show({ hidden: hidden.includes(id) ? hidden.filter((each) => each !== id) : [...hidden, id] }) }
+
+  const off = sections.filter(({ id }) => hidden.includes(id)).length
 
   return (
     <div data-pagefind-ignore>
+      <Group gap="md" mt="md">
       <SegmentedControl
         size="xs"
-        mt="md"
         aria-label="How the tables are shown"
-        value={stacked ? stackedName : "tabs"}
+        value={stacked ? stackedName : tabsName}
         data={[
-          { value: "tabs", label: "Tabs" },
+          { value: tabsName, label: "Tabs" },
           { value: stackedName, label: "Stacked" },
         ]}
-        onChange={(value) => { show({ stacked: value === stackedName, hidden }) }}
+        onChange={(value) => { show({ stacked: value === stackedName }) }}
       />
+      {stacked ? <Checkbox size="xs" label="All tables" checked={off === 0} indeterminate={off > 0 && off < sections.length} onChange={() => { show({ hidden: off === 0 ? sections.map(({ id }) => id) : [] }) }} /> : null}
+      </Group>
       <Tabs.List aria-label="Sections of this page" aria-multiselectable={stacked ? true : undefined} my="md">
         {sections.map(({ id, value }) => {
           const on = !hidden.includes(id)
