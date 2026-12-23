@@ -4,13 +4,14 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "A particle in the fuel rail might lead to a leak between the fuel rail and the fuel injector"
+    "A particle can stop the rail sealing against an injector"
   ],
   "code": "R/2022/061",
+  "consequence": "Fuel may leak",
   "date": "2022-03-24",
-  "name": "A particle in the fuel rail might lead to a leak between the fuel rail and the injector (R/2022/061)",
+  "name": "Fuel rail particle may cause a leak (R/2022/061)",
   "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC2165. It does not state the series, so confirm the car is covered.",
-  "remedy": "Replace the fuel rail and fuel injectors on the affected vehicles",
+  "remedy": "Fit a new fuel rail and injectors",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",

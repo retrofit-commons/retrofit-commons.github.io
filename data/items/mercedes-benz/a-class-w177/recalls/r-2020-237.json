@@ -4,13 +4,13 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "The air conditioning system on the affected vehicles might erroneously be filled with the incorrect refrigerant"
+    "The system may hold R-134a instead of R-1234yf"
   ],
   "code": "R/2020/237",
   "date": "2020-10-13",
-  "name": "VEHICLES MAY BE FILLED WITH THE REFRIGERANT R-134a INSTEAD OF R-1234yf (R/2020/237)",
+  "name": "Wrong refrigerant may have been filled (R/2020/237)",
   "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC2028. It does not state the series, so confirm the car is covered.",
-  "remedy": "Replace the refrigerant in the air conditioning system on the affected vehicles",
+  "remedy": "Exchange the refrigerant",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",

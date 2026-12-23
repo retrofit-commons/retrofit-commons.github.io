@@ -4,13 +4,13 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "The driver might temporarily not be able to deactivate the high beam with the high beam lever"
+    "A software fault can temporarily stop the lever cancelling high beam"
   ],
   "code": "R/2019/105",
   "date": "2019-04-10",
-  "name": "The driver might temporarily not be able to deactivate the high beam with the high beam lever (R/2019/105)",
+  "name": "High beam may not switch off with the stalk (R/2019/105)",
   "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC1911. It does not state the series, so confirm the car is covered.",
-  "remedy": "The software is to be updated on affected vehicles",
+  "remedy": "Reflash the affected software",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",

@@ -4,13 +4,14 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "The ECO Start-Stop function may be disabled and cause the vehicle to stall"
+    "A reset of the CPC control unit may disable ECO Start-Stop"
   ],
   "code": "R/2019/108",
+  "consequence": "The engine may stall",
   "date": "2019-04-17",
-  "name": "A reset in the cpc control unit could occur whilst driving (R/2019/108)",
-  "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC1912. It does not state the series, so confirm the car is covered.",
-  "remedy": "The affected vehicles are to be recalled and the software updated",
+  "name": "CPC control unit may reset while driving (R/2019/108)",
+  "notes": "Manufacturer reference SRPC1912. DVSA names only A CLASS and its build window covers both the W176 and the W177, so which series is affected is not known; confirm the car is covered. The affected figure counts every model in the recall.",
+  "remedy": "Reflash the affected software",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",

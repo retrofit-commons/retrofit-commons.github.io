@@ -4,13 +4,13 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "The behaviour of the emergency call system might not meet specifications"
+    "The emergency call function may not work as specified"
   ],
   "code": "R/2021/111",
   "date": "2021-05-10",
-  "name": "The behaviour of the emergency call system might not meet specifications (R/2021/111)",
+  "name": "Emergency call system may misbehave (R/2021/111)",
   "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC2111.",
-  "remedy": "Update the software of the communication module for the emergency call system",
+  "remedy": "Reflash the eCall communication module",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
