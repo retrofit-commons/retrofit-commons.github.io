@@ -22,14 +22,116 @@
     },
     "variant": {
       "fields": {
+        "acceleration": {
+          "type": "text"
+        },
+        "boreAndStroke": {
+          "type": "text"
+        },
+        "camshaftDrive": {
+          "type": "text"
+        },
+        "chassisWeight": {
+          "type": "text"
+        },
+        "clutch": {
+          "type": "text"
+        },
         "code": {
+          "type": "text"
+        },
+        "combustionPrinciple": {
+          "type": "text"
+        },
+        "compressionRatio": {
+          "type": "text"
+        },
+        "cylinderArrangement": {
+          "type": "text"
+        },
+        "designName": {
+          "type": "text"
+        },
+        "displacement": {
+          "type": "text"
+        },
+        "drivenWheels": {
+          "type": "text"
+        },
+        "driveshaft": {
           "type": "text"
         },
         "drivetrain": {
           "type": "text"
         },
+        "engineLayout": {
+          "type": "text"
+        },
+        "engineType": {
+          "type": "text"
+        },
+        "finalDriveRatio": {
+          "type": "text"
+        },
+        "footBrake": {
+          "type": "text"
+        },
+        "frame": {
+          "type": "text"
+        },
         "from": {
           "type": "period"
+        },
+        "frontSprings": {
+          "type": "text"
+        },
+        "frontSuspension": {
+          "type": "text"
+        },
+        "fuelConsumption": {
+          "type": "text"
+        },
+        "fuelConsumptionBasis": {
+          "type": "text"
+        },
+        "fuelSystem": {
+          "type": "text"
+        },
+        "fuelTank": {
+          "type": "text"
+        },
+        "gearRatios": {
+          "type": "text"
+        },
+        "gearShift": {
+          "type": "text"
+        },
+        "gearboxAvailability": {
+          "type": "text"
+        },
+        "gearboxDesign": {
+          "type": "text"
+        },
+        "gearing": {
+          "type": "text"
+        },
+        "grossWeight": {
+          "type": "text"
+        },
+        "height": {
+          "type": "text"
+        },
+        "kerbWeight": {
+          "type": "text"
+        },
+        "length": {
+          "type": "text"
+        },
+        "maximumSpeed": {
+          "type": "text"
+        },
+        "parkingBrake": {
+          "type": "text"
         },
         "powerHp": {
           "type": "number"
@@ -43,6 +145,33 @@
         "powerRpm": {
           "type": "text"
         },
+        "prices": {
+          "type": "text"
+        },
+        "productionPeriod": {
+          "type": "text"
+        },
+        "productionPeriodNote": {
+          "type": "text"
+        },
+        "ratedOutput": {
+          "type": "text"
+        },
+        "ratedTorque": {
+          "type": "text"
+        },
+        "rearSprings": {
+          "type": "text"
+        },
+        "rearSuspension": {
+          "type": "text"
+        },
+        "shockAbsorbers": {
+          "type": "text"
+        },
+        "steering": {
+          "type": "text"
+        },
         "to": {
           "type": "period"
         },
@@ -50,6 +179,36 @@
           "type": "number"
         },
         "torqueRpm": {
+          "type": "text"
+        },
+        "track": {
+          "type": "text"
+        },
+        "tyres": {
+          "type": "text"
+        },
+        "unitsProduced": {
+          "type": "text"
+        },
+        "valveOperation": {
+          "type": "text"
+        },
+        "valves": {
+          "type": "text"
+        },
+        "weightBasis": {
+          "type": "text"
+        },
+        "wheelRims": {
+          "type": "text"
+        },
+        "wheelbase": {
+          "type": "text"
+        },
+        "wheels": {
+          "type": "text"
+        },
+        "width": {
           "type": "text"
         }
       },
