@@ -12,12 +12,13 @@ void test("vehicle index pages come first, then vehicles newest first, then ever
     ["index", "4146", "since-1946"],
     ["new", "index", "R-2009---2013"],
     ["model", "old", "R-20"],
+    ["single", "4146", "R-wagon-1889"],
     ["story", "326", "story-2020---2021"],
   ])
   const queue = createQueue(pages)
-  for (const key of ["story", "old", "model", "new", "index"]) queue.add(key)
+  for (const key of ["story", "single", "old", "model", "new", "index"]) queue.add(key)
   assert.equal(queue.size(), pages.size - 2)
-  assert.deepEqual(Array.from({ length: queue.size() + 1 }, queue.next), ["index", "new", "old", "model", "story", undefined])
+  assert.deepEqual(Array.from({ length: queue.size() + 1 }, queue.next), ["index", "new", "old", "model", "single", "story", undefined])
 })
 
 void test("a page not in the manifest is an error", () => {
