@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C257"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C257",
+      "name": "4-door coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLS (C257) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS_(C257)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CLS (C257)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CLS (C257) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS_(C257)"
+    }
+  ],
+  "type": "item"
+}

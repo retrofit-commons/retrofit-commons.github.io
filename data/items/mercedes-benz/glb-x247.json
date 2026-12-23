@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X247"
+  ],
+  "body": {
+    "suv": {
+      "code": "X247",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLB (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLB (X247)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLB (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+    }
+  ],
+  "type": "item"
+}

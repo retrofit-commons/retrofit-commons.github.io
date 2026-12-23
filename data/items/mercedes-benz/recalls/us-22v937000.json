@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2022 AMG G63 4x4-squared vehicles.  The rear axle differential housing may crack, leaking oil onto the road.  In addition, the rear axle differential housing may break, resulting in a loss of rear wheel control and drive power."
+  ],
+  "code": "22V937000",
+  "consequence": "A loss of rear wheel control and drive power can increase the risk of a crash.  In addition, differential oil that leaks onto the road can increase the risk of a crash.",
+  "date": "2022-12",
+  "evidence": "official",
+  "name": "power train: driveline (US 22V937000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG G63, model years 2022. NHTSA names models and model years, not body codes.",
+  "remedy": "Owners are advised not to drive their vehicles until the vehicle has been remedied.  Dealers will inspect and replace the rear axle, as necessary, free of charge.  The MBUSA Customer Assistance Center will assist owners to make arrangements with their authorized Mercedes-Benz dealer to have the vehicle towed for inspection.  Towing and loaner vehicles or alternate transportation, where available, will be offered at no cost to the customer.  Owner notification letters were mailed May 12, 2023.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2023040001.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=22V937000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2022,
+      "of": "items/mercedes-benz/g-class-463/model-year",
+      "to": 2022
+    }
+  ]
+}

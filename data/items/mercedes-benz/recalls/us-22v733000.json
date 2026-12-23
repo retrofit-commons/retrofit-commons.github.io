@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2019-2022 CLS450 Coupe and AMG E53, 2019-2021 AMG CLS53 Coupe, and 2021-2022 E450 vehicles.  The 12-Volt battery in the trunk may not be properly secured, which, in the event of a crash, can cause electrical connection failure, disabling various safety features including, emergency call (eCall) system, electric seat adjustment, hazard warning lights, and automatic door locks."
+  ],
+  "code": "22V733000",
+  "consequence": "The inability to operate safety features (eCall system, hazard lights, electric seats, or automatic door locks) can increase the risk of injury during a crash.",
+  "date": "2022-09",
+  "evidence": "official",
+  "name": "electrical system: 12v/24v/48v battery (US 22V733000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLS53, CLS 450, model years 2019, 2020, 2021, 2022. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will secure the 12V battery, free of charge.  Owner notification letters were mailed January 20, 2023.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2022100009.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=22V733000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/cls-c257/model-year",
+      "to": 2022
+    }
+  ]
+}

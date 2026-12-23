@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2024 AMG GLB 35 4MATIC vehicles.  The brake hoses on the rear axle may have been improperly routed, which could allow chafing, and result in a brake fluid leak."
+  ],
+  "code": "24V592000",
+  "consequence": "A brake fluid leak can cause a loss of brakes and increase the risk of a crash.",
+  "date": "2024-08",
+  "evidence": "official",
+  "name": "service brakes, hydraulic: foundation components (US 24V592000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLB35, model years 2024. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and reroute the rear axle brake hoses as necessary, free of charge.  Owner notification letters were mailed September 11, 2024.  Owner may contact MBUSA customer service at 1-877-496-3691.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24V592000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2024,
+      "of": "items/mercedes-benz/glb-x247/model-year",
+      "to": 2024
+    }
+  ]
+}
