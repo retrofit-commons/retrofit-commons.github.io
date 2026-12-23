@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2019 CLS450, CLS450 4MATIC, and CLS53 AMG vehicles.  The horizontal adjustment screw may not be effectively sealed, allowing the headlights to be improperly adjusted.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, & Associated Equipment.\""
+  ],
+  "code": "18V911000",
+  "consequence": "If the headlights are not properly adjusted, the driver may have reduced visibility, increasing the risk of a crash.",
+  "date": "2018-12",
+  "evidence": "official",
+  "name": "exterior lighting: headlights (US 18V911000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLS53, CLS 450, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA has notified owners, and dealers will inspect the horizontal headlight adjustment screws, sealing them as necessary, free of charge.  The recall began March 15, 2019. Owners may contact Mercedes-Benz customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019020007.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V911000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/cls-c257/model-year",
+      "to": 2019
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X290"
+  ],
+  "body": {
+    "coupe": {
+      "code": "X290",
+      "name": "4-door coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "AMG GT 4-Door Coupé (X290)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+    }
+  ],
+  "type": "item"
+}

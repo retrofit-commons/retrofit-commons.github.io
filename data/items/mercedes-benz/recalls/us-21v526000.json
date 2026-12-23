@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2020 GLB 250 vehicles.  The accessory power outlet for the second-row seating may have excessive voltage due to an incorrect voltage converter socket."
+  ],
+  "code": "21V526000",
+  "consequence": "Excessive voltage through the accessory power outlet to a connected device can increase the risk of a fire.",
+  "date": "2021-07",
+  "evidence": "official",
+  "name": "electrical system: wiring (US 21V526000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLB 250, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and replace the voltage converter, as necessary, free of charge.  Owner notification letters were mailed on September 3, 2021.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2021080005.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=21V526000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/glb-x247/model-year",
+      "to": 2020
+    }
+  ]
+}

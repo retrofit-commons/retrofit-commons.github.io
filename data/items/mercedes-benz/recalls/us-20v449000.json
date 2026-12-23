@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2019 C300, C300 Coupe, CLS450, E450 Coupe and S450, 2017-2019 E300, 2018 E400 Coupe, E400 Stationwagon, and 2018-2019 S560 vehicles that have previously had the instrument cluster replaced.  The software in the replaced instrument cluster may cause the seat belt warning system to not operate properly, only displaying a solid warning light if either the driver or passenger seat belt is unfastened, instead of a blinking light with an audible tone."
+  ],
+  "code": "20V449000",
+  "consequence": "Without the audible tone and blinking warning light to remind the front seat occupants that their seat belts are not buckled, they may forget to buckle their seat belt, increasing their risk of injury in the event of a crash.",
+  "date": "2020-07",
+  "evidence": "official",
+  "name": "electrical system: software (US 20V449000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLS 450, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will update the instrument cluster software, free of charge.  The recall began September 8, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020080015.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V449000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/cls-c257/model-year",
+      "to": 2019
+    }
+  ]
+}

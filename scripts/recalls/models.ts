@@ -28,5 +28,9 @@ export const carModels: readonly CarModels[] = [
   { car: "items/mercedes-benz/gle-w167", model: /\bGLE ?\d/u, from: 2020 },
   { car: "items/mercedes-benz/gls-x167", model: /\bGLS ?\d/u, from: 2020 },
   { car: "items/mercedes-benz/a-class-w177", model: /^(?:AMG )?A[- ]?(?:CLASS|220|35)/u, from: 2019 },
+  { car: "items/mercedes-benz/cls-c257", model: /^(?:AMG )?CLS ?(?:450|53)/u, from: 2019, to: 2023 },
+  { car: "items/mercedes-benz/g-class-463", model: /^(?:AMG )?G ?(?:550|63)\b/u, from: 2019, to: 2024 },
+  { car: "items/mercedes-benz/cla-c118", model: /^(?:AMG )?CLA ?(?:250|35|45)(?!.*EV)/u, from: 2020, to: 2025 },
+  { car: "items/mercedes-benz/glb-x247", model: /^(?:AMG )?GLB ?(?:250|35)/u, from: 2020, to: 2026 },
   { car: "items/mercedes-benz/e-class-211", model: /^(?:E[- ]?CLASS|E ?(?:280|300|320|350|500|550|55|63)(?!\d))/u, from: 2003, to: 2009 },
 ]

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2023 E450, E350, AMG E63 S, AMG E53, CLS450, AMG GT53, and AMG GT43 vehicles.  Due to a software error, the exit warning system audio and visual warnings may fail to alert occupants about approaching vehicles."
+  ],
+  "code": "23V574000",
+  "consequence": "Failure to alert occupants of an approaching vehicle can increase the risk of a crash or injury.",
+  "date": "2023-08",
+  "evidence": "official",
+  "name": "electrical system: adas (US 23V574000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLS 450, model years 2023. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will update the exit warning system software, free of charge.  Owner notification letters were mailed September 8, 2023.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2023080005.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=23V574000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2023,
+      "of": "items/mercedes-benz/cls-c257/model-year",
+      "to": 2023
+    }
+  ]
+}

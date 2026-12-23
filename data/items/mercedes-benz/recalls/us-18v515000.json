@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2018 Mercedes-Benz E300, E300 4Matic, E43 AMG 4Matic, E400 4Matic, E63S AMG 4Matic+, and 2019 CLS450 4Matic vehicles.  The Occupant Classification System (OCS) may not be properly calibrated, resulting in the front passenger air bag not being deactivated if a child seat is in the front seat."
+  ],
+  "code": "18V515000",
+  "consequence": "If a child seat is in the front seat and the passenger air bag is not deactivated, in the event of a crash, it can increase the risk of injury.",
+  "date": "2018-08",
+  "evidence": "official",
+  "name": "air bags: sensor (US 18V515000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLS 450, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the front passenger seat cushion, free of charge.  The recall began November 26, 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V515000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/cls-c257/model-year",
+      "to": 2019
+    }
+  ]
+}

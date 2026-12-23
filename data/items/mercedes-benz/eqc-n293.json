@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "N293"
+  ],
+  "body": {
+    "suv": {
+      "code": "N293",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQC"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQC (N293)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQC (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQC"
+    }
+  ],
+  "type": "item"
+}
