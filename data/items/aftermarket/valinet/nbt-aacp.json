@@ -4,7 +4,7 @@
   "licence": "PolyForm Noncommercial 1.0.0 and GPL-3.0-only",
   "maker": "organisations/valinet",
   "name": "NBT CarPlay / Android Auto (valinet)",
-  "notes": "Wired CarPlay and Android Auto through the head unit's USB port. The myNBT Apps Manager installs this project's releases. Off-the-shelf wireless CarPlay adapters do not work; wired-to-wireless Android Auto adapters can. Needs SSH root access, which the stock unit does not allow, REMOTE_HMI and TERMINAL_UI coded on in HU_NBT, and an ENET cable to the OBD port. It is experimental and writes to the head unit, which can be left unusable.",
+  "notes": "Wired CarPlay and Android Auto through the head unit's USB port. Off-the-shelf wireless CarPlay adapters do not work; wired-to-wireless Android Auto adapters can. Needs SSH root access, which the stock unit does not allow, REMOTE_HMI and TERMINAL_UI coded on in HU_NBT, and an ENET cable to the OBD port. It is experimental and writes to the head unit, which can be left unusable.",
   "sources": [
     {
       "retrieved": "2026-12-23",

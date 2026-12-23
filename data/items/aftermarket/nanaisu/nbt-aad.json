@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/software.schema.json",
+  "kind": "kinds/software",
+  "licence": "PolyForm Noncommercial 1.0.0",
+  "maker": "organisations/nanaisu",
+  "name": "NBT-AAD",
+  "notes": "Runs Android Auto natively on the NBT Evo head unit, written for the Toyota Supra J29. The projects for the original NBT reuse parts of its code. It needs SSH access to the head unit and changes files on it, which can leave the unit unusable.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/blob/e9da2164dae20ac0306600ee33f622084f96ceaf/README.md"
+    }
+  ],
+  "type": "item"
+}

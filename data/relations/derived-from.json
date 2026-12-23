@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "evidence": {
+    "allowed": [
+      "documented",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "owner-report",
+      "forum-claim"
+    ]
+  },
+  "inverse": "basis of",
+  "label": "derived from",
+  "object": "original",
+  "roles": {
+    "derivative": {
+      "into": [
+        "item"
+      ]
+    },
+    "original": {
+      "into": [
+        "item"
+      ]
+    }
+  },
+  "subject": "derivative",
+  "type": "relation"
+}

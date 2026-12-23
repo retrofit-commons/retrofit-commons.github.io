@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/derived-from.schema.json",
+  "evidence": "documented",
+  "notes": "Its reader, nbt_boost, is built with code from or based on NBT-AAD.",
+  "relation": "relations/derived-from",
+  "roles": {
+    "derivative": "items/aftermarket/kammelleon/boost-and-torque",
+    "original": "items/aftermarket/nanaisu/nbt-aad"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/NOTICE.md"
+    }
+  ],
+  "type": "claim"
+}

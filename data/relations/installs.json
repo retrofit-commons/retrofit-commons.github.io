@@ -1,0 +1,36 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
+  "evidence": {
+    "allowed": [
+      "documented",
+      "owner-report",
+      "forum-claim"
+    ],
+    "required": true,
+    "sourced": [
+      "documented",
+      "owner-report",
+      "forum-claim"
+    ]
+  },
+  "inverse": "installed by",
+  "label": "installs",
+  "object": "installed",
+  "roles": {
+    "installed": {
+      "count": {
+        "min": 1
+      },
+      "into": [
+        "kinds/software"
+      ]
+    },
+    "installer": {
+      "into": [
+        "kinds/software"
+      ]
+    }
+  },
+  "subject": "installer",
+  "type": "relation"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/derived-from.schema.json",
+  "evidence": "documented",
+  "notes": "Its phone installer and head unit restart are JavaScript ports of JayJay3071's installer.",
+  "relation": "relations/derived-from",
+  "roles": {
+    "derivative": "items/aftermarket/kammelleon/apps-manager",
+    "original": "items/aftermarket/jayjay3071/nbt-android-auto"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/NOTICE.md"
+    }
+  ],
+  "type": "claim"
+}
