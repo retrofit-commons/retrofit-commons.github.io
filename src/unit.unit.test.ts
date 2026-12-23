@@ -4,7 +4,7 @@ import { tables } from "./derive.ts"
 import type { Phrase } from "./fits.ts"
 import { loadModel, type Model } from "./model.ts"
 import { boats, claim, item, relation, repository } from "./test-support.ts"
-import { groupsOf, narrow, pastedOptions, pick, query } from "./unit.ts"
+import { groupsOf, narrow, pastedOptions, pick, query, savedAddress } from "./unit.ts"
 
 const skiff = "items/acme/skiff"
 const radio = "items/acme/radio"
@@ -13,6 +13,8 @@ const horn = "items/acme/options/6nh"
 
 const files = {
   ...boats,
+  "items/acme/m1.json": item("motor", "M1", { code: "M1" }),
+  "items/acme/m2.json": item("motor", "M2", { code: "M2" }),
   "kinds/option.json": { type: "kind", name: "Factory option", codeWord: "option" },
   "relations/fits.json": relation({ effect: { type: "places" }, label: "fits", inverse: "takes", scope: "host", subject: "part", object: "host", roles: { part: { into: ["item"] }, host: { into: ["item"] } } }),
   "relations/requires.json": relation({ effect: { type: "requires" }, label: "requires", inverse: "required by", subject: "dependent", object: "needed", roles: { dependent: { into: ["item"] }, needed: { into: ["item"] } } }),
@@ -86,4 +88,18 @@ void test("two things a unit is said to have come with, in one full position, ar
   const both = loadModel(repository(context, { ...files, ...extra, "claims/f.json": claim("came", { part: "items/acme/two", host: skiff }) }))
   assert.deepEqual(fitsOf(both, `${skiff}/configurations/short-old`), ["Dash not established", "Dash not established"])
   assert.deepEqual(fitsOf(both, skiff), ["Dash not established", "Dash not established"])
+})
+
+void test("a chosen part that has a code still narrows the configurations", (context) => {
+  const model = load(context)
+  assert.equal(narrow(model, skiff, ["items/acme/m2"]).configuration, `${skiff}/configurations/long-new`)
+  assert.equal(narrow(model, skiff, [`${skiff}/hull/short`, "items/acme/m2"]).unrecorded, true)
+})
+
+void test("a saved unit keeps the page it was saved from and the choices made there", (context) => {
+  const groups = groupsOf(load(context), skiff)
+  const address = savedAddress(`${skiff}/configurations/short-old`, groups, [aerial])
+  assert.equal(address, `/${skiff}/configurations/short-old?options=500`)
+  assert.deepEqual(pick(groups, new URL(address, "https://example.com").searchParams), [aerial])
+  assert.equal(savedAddress(skiff, groups, []), `/${skiff}`)
 })

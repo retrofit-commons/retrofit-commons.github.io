@@ -99,16 +99,26 @@ function Differences({ model, id, rows }: Readonly<{ model: Model; id: string; r
         What changes
       </Text>
       {neighbours.map(({ name, label, to }) => {
-        const { gained, lost } = changes(model, id, to)
+        const { gained, lost, reworded, newlyPossible, newlyRuledOut } = changes(model, id, to)
 
         return (
           <div key={`${name} ${label}`}>
             <Text size="sm" fw={500}>
               {name} {label} instead
             </Text>
-            {gained.length === 0 && lost.length === 0 ? <Text size="sm">Nothing recorded differs.</Text> : null}
+            {[gained, lost, reworded, newlyPossible, newlyRuledOut].every((each) => each.length === 0) ? <Text size="sm">Nothing recorded differs.</Text> : null}
             {listed("Only there", gained)}
             {listed("Only here", lost)}
+            {listed("Possible there and not here", newlyPossible)}
+            {listed("Ruled out there", newlyRuledOut)}
+            {reworded.map(({ record, here, there }) => (
+              <Text key={record.link} size="sm">
+                <Anchor href={record.link} inherit>
+                  {record.text}
+                </Anchor>
+                : {there} there, {here} here
+              </Text>
+            ))}
           </div>
         )
       })}

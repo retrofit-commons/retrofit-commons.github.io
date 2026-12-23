@@ -43,7 +43,7 @@ void test("what changes between two configurations is what applies to one and no
   const model = load(context)
   const found = changes(model, config("one"), config("two"))
   assert.deepEqual([found.gained.map(({ text }) => text), found.lost.map(({ text }) => text)], [["Radio fits Skiff"], []])
-  assert.deepEqual(changes(model, config("two"), config("three")), { gained: [], lost: [] })
+  assert.deepEqual(changes(model, config("two"), config("three")), { gained: [], lost: [], reworded: [], newlyPossible: [], newlyRuledOut: [] })
 })
 
 void test("a dimension's page lists its configurations by only what differs between them", (context) => {

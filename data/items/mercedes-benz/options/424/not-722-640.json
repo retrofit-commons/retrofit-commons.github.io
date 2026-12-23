@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/incompatible-with.schema.json",
+  "notes": "The source describes SEQUENTRONIC as an automated version of the 716.6 manual, so it is not fitted to a 722 automatic.",
+  "relation": "relations/incompatible-with",
+  "roles": {
+    "first": "items/mercedes-benz/options/424",
+    "second": "items/mercedes-benz/transmissions/722-640"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://sportlichleicht.com/transmissions/716-6"
+    }
+  ],
+  "type": "claim"
+}

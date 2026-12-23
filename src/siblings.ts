@@ -3,7 +3,7 @@ import { configuredPositions, type Link, type Phrase } from "./fits.ts"
 import { labelOf } from "./label.ts"
 import type { Model, Node } from "./model.ts"
 import { reasonAgainst } from "./unit.ts"
-import { reasoned, tables } from "./derive.ts"
+import { reasoned, ruledOut, tables } from "./derive.ts"
 
 /* What sets a configuration apart from the others of its host. */
 
@@ -109,13 +109,31 @@ function unrecorded(model: Model, { host, key, label, known, anchor, all, here }
 export interface Changes {
   gained: Link[]
   lost: Link[]
+  /** Records of both, worded differently on each. */
+  reworded: { record: Link; here: string; there: string }[]
+  /** Things that can be had on one and not the other, apart from the parts the configurations are made of. */
+  newlyPossible: Link[]
+  newlyRuledOut: Link[]
 }
 
-/** What is recorded of one configuration and not of the other: parts, faults and whatever else its page lists. */
-export function changes(model: Model, from: string, to: string): Changes {
-  const listedOn = (id: string): Map<string, Link> => new Map(tables(model, id).flatMap(({ rows }) => rows.map(({ record }) => [record.link, record] as const)))
-  const [before, after] = [listedOn(from), listedOn(to)]
-  const only = (first: ReadonlyMap<string, Link>, second: ReadonlyMap<string, Link>): Link[] => [...first].flatMap(([link, record]) => (second.has(link) ? [] : [record]))
+const asText = (phrased: Phrase): string => phrased.map((part) => (typeof part === "string" ? part : part.text)).join("")
 
-  return { gained: only(after, before), lost: only(before, after) }
+const missingFrom = (first: ReadonlyMap<string, Link>, second: ReadonlyMap<string, Link>): Link[] => [...first].flatMap(([link, record]) => (second.has(link) ? [] : [record]))
+
+/** What is recorded of one configuration and not of the other, or otherwise: parts, faults, where they fit, and what cannot be had. */
+export function changes(model: Model, from: string, to: string): Changes {
+  const listedOn = (id: string): Map<string, { record: Link; fits: string }> => new Map(tables(model, id).flatMap(({ rows }) => rows.map(({ record, fits }) => [record.link, { record, fits: asText(fits) }] as const)))
+  const made = configuredPositions(model, model.nodes.get(from)?.owner ?? "")
+  const ruled = (id: string): Map<string, Link> =>
+    new Map(ruledOut(model, id).flatMap(({ things }) => things.filter(({ link }) => positionsTaken(model, link.slice(1)).every((position) => !made.has(position))).map((thing) => [thing.link, thing] as const)))
+  const [before, after] = [listedOn(from), listedOn(to)]
+  const records = (entries: typeof before): Map<string, Link> => new Map([...entries].map(([link, { record }]) => [link, record]))
+  const [here, there] = [ruled(from), ruled(to)]
+  const reworded = [...before].flatMap(([link, { record, fits }]) => {
+    const other = after.get(link)
+
+    return other === undefined || other.fits === fits ? [] : [{ record, here: fits, there: other.fits }]
+  })
+
+  return { gained: missingFrom(records(after), records(before)), lost: missingFrom(records(before), records(after)), reworded, newlyPossible: missingFrom(here, there), newlyRuledOut: missingFrom(there, here) }
 }

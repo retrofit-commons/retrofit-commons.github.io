@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json",
+  "evidence": "documented",
+  "notes": "The address table names it the convertible soft top module.",
+  "relation": "relations/available-only-with",
+  "roles": {
+    "host": "items/bmw/3-series-e46",
+    "thing": "items/bmw/modules/convertible-soft-top-module-e46-0x9c"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-22",
+      "url": "https://github.com/piersholt/wilhelm-docs"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-e46/body/convertible"
+  ]
+}

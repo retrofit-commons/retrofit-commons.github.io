@@ -101,12 +101,14 @@ export interface Unit {
   inferred: string[]
   /** The only recorded configuration that has everything chosen, where there is one. */
   configuration: string | undefined
+  /** Whether no recorded configuration has everything chosen, though no record says it cannot be had. */
+  unrecorded: boolean
   /** Two of the choices that cannot be had together, and why. */
   clash: { first: string; second: string; droppable: string[]; why: Phrase } | undefined
 }
 
 /** What the page of `id` already says of the unit. */
-function fixed(model: Model, id: string): string[] {
+export function fixedBy(model: Model, id: string): string[] {
   const node = model.nodes.get(id)
   if (node?.owner === undefined) return []
 
@@ -117,9 +119,10 @@ function fixed(model: Model, id: string): string[] {
 export function narrow(model: Model, id: string, chosen: readonly string[]): Unit {
   const node = model.nodes.get(id)
   const host = node?.owner ?? id
-  if (chosen.length === 0) return { model, at: id, inferred: [], configuration: undefined, clash: undefined }
-  const all = [...new Set([...fixed(model, id), ...chosen])]
-  const made = all.filter((path) => model.nodes.get(path)?.data.code === undefined || model.nodes.get(path)?.owner === host)
+  if (chosen.length === 0) return { model, at: id, inferred: [], configuration: undefined, unrecorded: false, clash: undefined }
+  const all = [...new Set([...fixedBy(model, id), ...chosen])]
+  // Options are chosen besides what a configuration is made of; an engine or gearbox has a code too, and is part of it.
+  const made = all.filter((path) => model.kinds.get(model.nodes.get(path)?.kind ?? "")?.codeWord === undefined)
   const matching = [...model.nodes.values()].filter((each) => each.type === "configuration" && each.owner === host && made.every((path) => listed(each).includes(path)))
   const [first, ...others] = made.length === 0 ? [] : matching
   const inferred = first === undefined ? [] : listed(first).filter((path) => !all.includes(path) && others.every((each) => listed(each).includes(path)))
@@ -127,7 +130,9 @@ export function narrow(model: Model, id: string, chosen: readonly string[]): Uni
   const unit: Node = { id: at, name: "This unit", type: "configuration", owner: host, data: { of: [...all, ...inferred] } }
   const narrowed: Model = { ...model, nodes: new Map([...model.nodes, [at, unit]]) }
 
-  return { model: narrowed, at, inferred, configuration: first !== undefined && others.length === 0 ? first.id : undefined, clash: clashOf(model, host, fixed(model, id), chosen) }
+  const clash = clashOf(model, host, fixedBy(model, id), chosen)
+
+  return { model: narrowed, at, inferred, configuration: first !== undefined && others.length === 0 ? first.id : undefined, unrecorded: made.length > 0 && matching.length === 0 && clash === undefined, clash }
 }
 
 /** Why the paths cannot all be had on the host, where records give a reason. An unrecorded combination gives none. */
@@ -156,4 +161,11 @@ export function unitKeys(model: Model): string[] {
   const hosts = [...model.kinds.values()].filter((kind) => kind.host === true)
 
   return [...new Set([...hosts.flatMap((kind) => [...Object.keys(kind.dimensions ?? {}), ...Object.keys(kind.positions ?? {})]), options])]
+}
+
+/** The address that brings a unit back: the page it was saved from, which fixes what that page is of, with the choices made on it. */
+export function savedAddress(id: string, groups: readonly Group[], chosen: readonly string[]): string {
+  const written = query(groups, chosen)
+
+  return written === "" ? `/${id}` : `/${id}?${written}`
 }

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { type TestContext, test } from "node:test"
-import { pageModel } from "./derive.ts"
+import { listing, pageModel } from "./derive.ts"
 import type { Phrase } from "./fits.ts"
 import { loadModel, type Model } from "./model.ts"
 import { boats, claim, type Files, item, relation, repository } from "./test-support.ts"
@@ -136,4 +136,11 @@ void test("a relation that only states a condition gives no yes", (context) => {
   assert.equal(fits(model, `${skiff}/hull/long`), "All variants")
   const [row] = pageModel(model, skiff).tables.flatMap(({ rows }) => rows)
   assert.deepEqual(row?.says, { Status: "not offered" })
+})
+
+void test("a list words a claim as its host's page does, and says nothing of where a claim about no host fits", (context) => {
+  const model = load(context, { "claims/a.json": goes(radio), "claims/b.json": claim("requires", { dependent: radio, needed: code }) })
+  const listed = new Map(listing(model, "claim").map((entry) => [entry.record.link, words(entry.fits)]))
+  assert.equal(listed.get("/claims/a"), "Needs option 500")
+  assert.equal(listed.get("/claims/b"), "")
 })

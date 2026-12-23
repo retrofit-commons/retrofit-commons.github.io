@@ -375,7 +375,7 @@ A claim, issue, resource or note narrows what it covers with `when`. A list of p
 { "kind": "not", "operand": { "kind": "compare", "op": "eq", "left": { "kind": "reference", "key": "items/acme/options/500" }, "right": { "kind": "booleanLiteral", "value": true } } }
 ```
 
-Name only what your source says. A record with no `when` is shown as applying to all variants, so name every limit your source states. A dimension left out of a `when` is shown as not stated. If you fitted something yourself, mark it `fitted` and record the unit in `tested`: its paths in `of`, and the year.
+Name only what your source says. A dimension you leave out is shown as not stated, never as "fits all": the Fits column says "All variants" only to mean that nothing recorded limits the record, so name every limit your source states. If you fitted something yourself, mark it `fitted` and record the unit in `tested`: its paths in `of`, and the year.
 
 ## Links between records
 
