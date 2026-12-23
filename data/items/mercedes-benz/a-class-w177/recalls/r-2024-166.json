@@ -4,13 +4,14 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "On affected vehicles the backup function of the steering software might not meet specifications. As a result the steering power support might be impaired and a loss of steerability cannot be ruled out"
+    "The steering software's fallback may be out of specification"
   ],
   "code": "R/2024/166",
+  "consequence": "Power assistance may be impaired and steering may be lost",
   "date": "2024-05-06",
-  "name": "Backup function of steering software (R/2024/166)",
+  "name": "Steering backup function may be faulty (R/2024/166)",
   "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC2404 /5499117. It does not state the series, so confirm the car is covered. Also listed as KBA 013692.",
-  "remedy": "Update the software of the electric steering on the affected vehicles",
+  "remedy": "Reflash the electric steering",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",

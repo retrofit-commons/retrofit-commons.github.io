@@ -4,13 +4,14 @@
   "authority": "organisations/driver-and-vehicle-standards-agency",
   "category": "recall",
   "causes": [
-    "Seat belt locking pawls may break in the event of an accident which in the most unfavourable circumstances may lead to the seat belt buckle detaching"
+    "Locking pawls in the buckle can break in a crash"
   ],
   "code": "R/2008/126",
+  "consequence": "The buckle can come apart",
   "date": "2008-10-14",
-  "name": "Seat belt buckle could detach.",
+  "name": "Seat belt buckle may detach",
   "notes": "DVSA names the model as \"A CLASS\" and does not state the generation, so check the reference against the car with Mercedes-Benz. Manufacturer reference: p127. The data gives no build window. A German buyer's guide dates a seat belt recall to cars built from 7 to 13 August 2008.",
-  "remedy": "Recall the vehicles that are likely to be affected to check the seat belt batch number and replace the seat belt where necessary.",
+  "remedy": "Check the belt batch number and fit a new belt if it is affected",
   "sources": [
     {
       "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
