@@ -57,3 +57,18 @@ void test("a page of a thing is set beside its siblings by only the facts that d
   const [table] = pageModel(made, "items/acme/radio").compare
   assert.deepEqual([table?.columns, table?.rows.map(({ record, values }) => `${record.text} ${values.join(" ")}`)], [["Code"], ["Pump P1", "Radio R1"]])
 })
+
+void test("what changes includes an option recorded on the host that one of the two rules out", (context) => {
+  const model = loadModel(
+    repository(context, {
+      ...files,
+      "kinds/option.json": { type: "kind", name: "Option" },
+      "relations/recorded-on.json": relation({ effect: { type: "records" }, field: "recordedFor", label: "recorded on", inverse: "has option", subject: "option", object: "host", roles: { option: { into: ["kinds/option"] }, host: { into: ["kinds/boat"] } } }),
+      "relations/incompatible.json": relation({ effect: { type: "excludes" }, symmetric: true, label: "cannot go with", inverse: "cannot go with", subject: "first", object: "second", roles: { first: { into: ["item"] }, second: { into: ["item"] } } }),
+      "items/acme/options/500.json": item("option", "Shifter", { recordedFor: skiff }),
+      "claims/clash.json": claim("incompatible", { first: "items/acme/options/500", second: "items/acme/m2" }),
+    }),
+  )
+  const found = changes(model, config("one"), config("two"))
+  assert.deepEqual([found.newlyRuledOut.map(({ text }) => text), found.newlyPossible], [["Shifter"], []])
+})

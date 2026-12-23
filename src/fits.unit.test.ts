@@ -144,3 +144,9 @@ void test("a list words a claim as its host's page does, and says nothing of whe
   assert.equal(listed.get("/claims/a"), "Needs option 500")
   assert.equal(listed.get("/claims/b"), "")
 })
+
+void test("a choice the page already meets is dropped whole, not turned into the other half", (context) => {
+  const model = load(context, { "claims/a.json": goes(radio, { when: [`${skiff}/hull/long`, `${skiff}/hull/short`, `${skiff}/era/new`] }) })
+  assert.equal(fits(model, `${skiff}/hull/long`), "New only")
+  assert.equal(fits(model, `${skiff}/configurations/long-new`), "Yes")
+})
