@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "COMAND APS (A-Class W169)",
+  "notes": "Option 512 is the version with a 6-DVD changer. A retailer dates the NTG2 generation to about 2004 to 2008 and NTG2.5 to about 2008 to 2011. A seller gives this number for the NTG2.5 unit of 2008 to 2012 cars.",
+  "partNumbers": [
+    "A 169 900 78 00"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://braybrooks.co.uk/head-unit-version-fact-sheet/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://njoy.ch/en/product/ntg2-5-basemercedes-has-169900-78-00/"
+    }
+  ],
+  "type": "item"
+}

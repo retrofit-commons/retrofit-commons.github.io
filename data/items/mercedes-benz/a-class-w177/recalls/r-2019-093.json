@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2476,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Shock absorbers that are too long may have been installed. As a result the brake hoses may be under too much tension"
+  ],
+  "code": "R/2019/093",
+  "date": "2019-03-29",
+  "name": "Brake hose may leak brake fluid (R/2019/093)",
+  "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC1903.",
+  "remedy": "The rear axle shock absorbers and rear axle brake hoses are to be checked and replaced if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-01",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2018-11-30"
+    }
+  ]
+}

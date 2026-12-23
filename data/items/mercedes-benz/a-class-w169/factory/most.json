@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w169/buses/most",
+    "host": "items/mercedes-benz/a-class-w169"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.soundlabsgroup.com.au/p/dynavin-most-fibre-optic-amplifier-interface.html"
+    }
+  ],
+  "type": "claim"
+}

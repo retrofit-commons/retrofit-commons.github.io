@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 38,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "code": "R/2016/124",
+  "consequence": "Limp-home mode or loss of drive",
+  "date": "2016-09",
+  "name": "Dual-clutch weld may be faulty",
+  "notes": "DVSA names only A CLASS; matched to the W176 by the build window. The affected figure counts every model in the recall.",
+  "remedy": "Replace the dual clutch",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (Open Government Licence)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-10-01",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2015-11-30"
+    },
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ]
+}

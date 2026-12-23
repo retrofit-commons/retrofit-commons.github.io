@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "UK price list effective from March 2024 production",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "notes": "AMG Line Premium Plus, A 35 Premium Plus and A 45 S Plus only.",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w177",
+    "thing": "items/mercedes-benz/a-class-w177/options/p79"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim"
+}

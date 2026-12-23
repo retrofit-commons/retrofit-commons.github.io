@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Emergency call software not to specification"
+  ],
+  "code": "R/2018/203",
+  "date": "2018-08-24",
+  "name": "Communication module software incorrect specification for emergency call system (R/2018/203)",
+  "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC1824.",
+  "remedy": "Update software on affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-01-01",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2018-04-30"
+    }
+  ]
+}

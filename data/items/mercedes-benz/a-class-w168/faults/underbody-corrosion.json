@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "checks": [
+    "Remove the underbody covers and inspect the structure behind them"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Corrosion of rear longitudinal members, sills, wheel arches and fuel tank",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "guteautoschlechteauto.de, A-Class W168 weak points",
+      "url": "https://guteautoschlechteauto.de/mercedes-benz/a-klasse-w168"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Wikipedia (German), Mercedes-Benz Baureihe 168",
+      "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_168"
+    }
+  ],
+  "symptoms": [
+    "Rust hidden behind the underbody covers",
+    "Rust on rear wheel arches, door edges and tailgate",
+    "Corroded fuel tank"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

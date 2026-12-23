@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Rear springs break and rear axle bearings wear",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "carwiki.de, A-Class problems and recalls",
+      "url": "https://carwiki.de/mercedes-a-klasse-probleme/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Wikipedia (German), Mercedes-Benz Baureihe 168",
+      "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_168"
+    }
+  ],
+  "symptoms": [
+    "Broken rear spring",
+    "Knocking or play at the rear axle"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

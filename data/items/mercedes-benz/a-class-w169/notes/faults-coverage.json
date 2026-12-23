@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Where the W169 fault records come from",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://what-breaks.com/mercedes-benz/a-klasse-w169"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.runningroo.com.au/mercedes-w169-722-8-cvt-transmission-common-problems-symptoms/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.autobild.de/artikel/mercedes-a-klasse-gebraucht-schwachstellen-maengel-staerken-28110171.html"
+    }
+  ],
+  "text": "Faults come from buyer's guides, a parts seller and a specialist site, none of them a maker's document.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "code": "P79",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Driving Assistance package, P79 (automatic transmission only)",
+  "recordedFor": "items/mercedes-benz/a-class-w177",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+    }
+  ],
+  "type": "item"
+}

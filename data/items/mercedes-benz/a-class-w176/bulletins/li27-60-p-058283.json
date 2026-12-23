@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "bulletin",
+  "code": "LI27.60-P-058283",
+  "evidence": "vendor-claim",
+  "name": "No reverse gear (early 7G-DCT)",
+  "notes": "As summarised by a third party, not read from the Mercedes original. Applies to series 176 among others.",
+  "remedy": "Update the transmission control software, then normalise, adapt and road test",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes 724.0 7G-DCT guide (Transmission Audit)",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/724-0/"
+    }
+  ],
+  "symptoms": [
+    "No reverse; fault codes 074600 or 077600"
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2013-05"
+    }
+  ]
+}

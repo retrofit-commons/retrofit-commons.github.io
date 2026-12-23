@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "What the W169 option list covers",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    }
+  ],
+  "text": "Option codes come from the German price lists valid from 13 February 2006 and 1 February 2010. Standard equipment, upholstery, paint, wheel designs, other packages and other markets were not recorded. Some options listed here were standard in the ELEGANCE or AVANTGARDE line, and BlueEFFICIENCY versions are not separate variants, so an option the 2010 list withholds from them alone, such as 810 or the tow bar, is shown for the whole model.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Faults rest on buying guides",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "c4r: Mercedes-Benz A-Class guide",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    }
+  ],
+  "text": "Fault records come from two third-party buying guides, not from the maker or an authority.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

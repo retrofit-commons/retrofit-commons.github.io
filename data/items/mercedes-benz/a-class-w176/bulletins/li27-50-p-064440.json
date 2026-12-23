@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "bulletin",
+  "code": "LI27.50-P-064440",
+  "evidence": "vendor-claim",
+  "name": "Scratching or grinding when shifting from D to R cold",
+  "notes": "As summarised by a third party, not read from the Mercedes original. Applies to series 176 among others.",
+  "remedy": "Confirm by workshop test; replace the output shaft and oil pump gear",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes 724.0 7G-DCT guide (Transmission Audit)",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/724-0/"
+    }
+  ],
+  "symptoms": [
+    "Grinding noise shifting D to R when cold"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

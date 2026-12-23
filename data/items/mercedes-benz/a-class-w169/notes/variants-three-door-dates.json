@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "When the three-door variants ended",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/w169"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 January 2009",
+      "url": "https://www.yumpu.com/de/document/view/21380549/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01012009"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    }
+  ],
+  "text": "One variant table ends every three-door variant in May 2008, but the price lists of January 2009 (marked as a draft, with the A 150 and A 170) and February 2010 (with the A 160 and A 180) still list the three-door. End dates are therefore left out. No type code was found for the three-door A 160 and A 180, and their engines are taken to be those of the five-door cars with the same output.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

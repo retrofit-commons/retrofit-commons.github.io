@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "service-action",
+  "evidence": "forum-reported",
+  "name": "Goodwill check of the fuel tank and rear axle for corrosion",
+  "notes": "A single forum report from December 2009. No campaign reference is known and it was not a recall.",
+  "remedy": "One owner of a 2003 A 140 long-wheelbase reports a free inspection, a new tank as goodwill and a new rear axle for a contribution of 80 euros",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "elchfans.de forum, goodwill on tank and rear axle",
+      "url": "https://www.elchfans.de/threads/achtung-kulanz-auf-tank-und-hinterachse.33539/"
+    }
+  ],
+  "symptoms": [
+    "Corrosion at the seam of the fuel tank",
+    "Corrosion on the rear axle"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

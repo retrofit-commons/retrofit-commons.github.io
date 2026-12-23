@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3890,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "code": "R/2015/099",
+  "consequence": "Loss of drive",
+  "date": "2015-07",
+  "name": "Drive shaft may separate from the outer joint hub",
+  "notes": "DVSA names only A CLASS; matched to the W176 by the build window. The affected figure counts every model in the recall.",
+  "remedy": "Replace snap rings and outboard boots on both sides",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (Open Government Licence)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2011-09-01",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2013-06-30"
+    }
+  ]
+}

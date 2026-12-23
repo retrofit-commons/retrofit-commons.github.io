@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "ESP",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "ESP control unit (A-Class W168)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "elchfans.de forum, W168 CAN bus problem",
+      "url": "https://www.elchfans.de/threads/can-bus-problem.19287/"
+    }
+  ],
+  "type": "item"
+}

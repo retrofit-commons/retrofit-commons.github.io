@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 380,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A weld seam on the height adjustment of the left front seat might be insufficiently welded"
+  ],
+  "code": "R/2019/371",
+  "date": "2020-01-14",
+  "name": "A weld seam on the height adjustment of the left front seat might be insufficiently welded (R/2019/371)",
+  "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC1955.",
+  "remedy": "Replace the tilt adjuster of the left front seat on the affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-10-16",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2018-11-30"
+    }
+  ]
+}

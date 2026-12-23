@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "What the recall search covered",
+  "noteType": "gap",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "text": "DVSA data is as archived on 6 December 2026. Rows labelled only A CLASS with a build window reaching May 2018 are included. NHTSA was queried by model name and model year. The KBA database was not searched directly; only recalls reported in the press are recorded.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

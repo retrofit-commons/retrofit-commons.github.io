@@ -2,7 +2,8 @@
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
   "aliases": [
     "W177",
-    "V177"
+    "V177",
+    "Z177"
   ],
   "body": {
     "hatchback": {
@@ -24,6 +25,22 @@
           "url": "https://sportlichleicht.com/models/v177"
         }
       ]
+    },
+    "saloon-long": {
+      "code": "Z177",
+      "name": "Long-wheelbase saloon (China)",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz A-Class (W177) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W177)"
+        }
+      ]
     }
   },
   "configurations": {
@@ -41,6 +58,21 @@
         }
       ]
     },
+    "a-160-d-hatchback-6-speed-manual-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-160-d",
+        "items/mercedes-benz/engines/om608-de15-a-160-d",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
     "a-180-177-084-282-914-700-423": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/hatchback",
@@ -55,16 +87,83 @@
         }
       ]
     },
-    "a-180-177-184-282-914": {
+    "a-180-177-084-282-914-700-423-6-speed-manual-w177": {
       "of": [
-        "items/mercedes-benz/a-class-w177/body/saloon",
-        "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
-        "items/mercedes-benz/engines/282-914"
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-177-084",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-180-177-084-282-914-700-423-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-177-084",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-180-177-184-282-914-6-speed-manual-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-180-177-184-282-914-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
         }
       ]
     },
@@ -82,16 +181,233 @@
         }
       ]
     },
-    "a-180-d-177-103-608-915": {
+    "a-180-d-177-003-608-915-700-420-6-speed-manual-w177": {
       "of": [
-        "items/mercedes-benz/a-class-w177/body/saloon",
-        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
-        "items/mercedes-benz/engines/608-915"
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+        "items/mercedes-benz/engines/608-915",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-180-d-177-003-608-915-700-420-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+        "items/mercedes-benz/engines/608-915",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-180-d-177-103-608-915-6-speed-manual-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+        "items/mercedes-benz/engines/608-915",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-180-d-177-103-608-915-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+        "items/mercedes-benz/engines/608-915",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-180-d-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-facelift",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-180-d-facelift-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-facelift",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-180-d-om654-hatchback-6-speed-manual-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-180-d-om654-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-180-d-om654-saloon-6-speed-manual-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-180-d-om654-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-180-facelift-hatchback-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-180-facelift",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
+        }
+      ]
+    },
+    "a-180-facelift-saloon-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-180-facelift",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
         }
       ]
     },
@@ -109,16 +425,113 @@
         }
       ]
     },
-    "a-200-177-187-282-914": {
+    "a-200-177-087-282-914-700-421-6-speed-manual-w177": {
       "of": [
-        "items/mercedes-benz/a-class-w177/body/saloon",
-        "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
-        "items/mercedes-benz/engines/282-914"
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-177-087",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-200-177-087-282-914-700-421-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-177-087",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        }
+      ]
+    },
+    "a-200-177-187-282-914-6-speed-manual-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/6-speed-manual-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-200-177-187-282-914-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
+        "items/mercedes-benz/engines/282-914",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-200-4matic-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-4matic",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-200-4matic-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-4matic",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ]
     },
@@ -126,12 +539,138 @@
       "of": [
         "items/mercedes-benz/a-class-w177/body/hatchback",
         "items/mercedes-benz/a-class-w177/variant/a-200-d-177-012",
-        "items/mercedes-benz/engines/654-920"
+        "items/mercedes-benz/engines/654-920",
+        "items/mercedes-benz/transmissions/724-1"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-200-d-4matic-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-d-4matic",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-200-d-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-d-facelift",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ]
+    },
+    "a-200-d-facelift-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-d-facelift",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ]
+    },
+    "a-200-d-saloon-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-d-saloon",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-200-facelift-hatchback-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-200-facelift",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
+        }
+      ]
+    },
+    "a-200-facelift-saloon-7g-dct-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-200-facelift",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
         }
       ]
     },
@@ -149,16 +688,23 @@
         }
       ]
     },
-    "a-220-177-144-260-920": {
+    "a-220-177-144-260-920-7g-dct-w177": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/saloon",
         "items/mercedes-benz/a-class-w177/variant/a-220-177-144",
-        "items/mercedes-benz/engines/260-920"
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
         }
       ]
     },
@@ -176,16 +722,53 @@
         }
       ]
     },
-    "a-220-4matic-177-145-260-920": {
+    "a-220-4matic-177-145-260-920-7g-dct-w177": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/saloon",
         "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-145",
-        "items/mercedes-benz/engines/260-920"
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-220-4matic-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-220-4matic-facelift",
+        "items/mercedes-benz/engines/m260-de20-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-220-4matic-facelift-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-220-4matic-facelift",
+        "items/mercedes-benz/engines/m260-de20-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ]
     },
@@ -193,12 +776,73 @@
       "of": [
         "items/mercedes-benz/a-class-w177/body/hatchback",
         "items/mercedes-benz/a-class-w177/variant/a-220-d-177-014",
-        "items/mercedes-benz/engines/654-920"
+        "items/mercedes-benz/engines/654-920",
+        "items/mercedes-benz/transmissions/724-1"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-220-d-4matic-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-220-d-4matic",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-220-d-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-220-d-facelift",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-220-d-saloon-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-220-d-saloon",
+        "items/mercedes-benz/engines/om654q-de20",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
         }
       ]
     },
@@ -216,16 +860,23 @@
         }
       ]
     },
-    "a-250-177-146-260-920": {
+    "a-250-177-146-260-920-7g-dct-w177": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/saloon",
         "items/mercedes-benz/a-class-w177/variant/a-250-177-146",
-        "items/mercedes-benz/engines/260-920"
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
         }
       ]
     },
@@ -243,42 +894,248 @@
         }
       ]
     },
-    "a-250-4matic-177-147-260-920": {
+    "a-250-4matic-177-147-260-920-7g-dct-w177": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/saloon",
         "items/mercedes-benz/a-class-w177/variant/a-250-4matic-177-147",
-        "items/mercedes-benz/engines/260-920"
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
         }
       ]
     },
-    "amg-a-35-4matic-177-051-260-920": {
+    "a-250-4matic-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-250-4matic-facelift",
+        "items/mercedes-benz/engines/m260-de20-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-250-4matic-facelift-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-250-4matic-facelift",
+        "items/mercedes-benz/engines/m260-de20-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "a-250-e-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-250-e-facelift",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ]
+    },
+    "a-250-e-facelift-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-250-e-facelift",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ]
+    },
+    "a-250-e-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/a-250-e",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "a-250-e-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/a-250-e",
+        "items/mercedes-benz/engines/m282-de14-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ]
+    },
+    "amg-a-35-4matic-177-051-260-920-7g-dct-w177": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/hatchback",
         "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-051",
-        "items/mercedes-benz/engines/260-920"
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/w177"
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
         }
       ]
     },
-    "amg-a-35-4matic-177-151-260-920": {
+    "amg-a-35-4matic-177-151-260-920-7g-dct-w177": {
       "of": [
         "items/mercedes-benz/a-class-w177/body/saloon",
         "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-151",
-        "items/mercedes-benz/engines/260-920"
+        "items/mercedes-benz/engines/260-920",
+        "items/mercedes-benz/transmissions/7g-dct-w177"
       ],
       "sources": [
         {
           "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v177"
+          "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
+        }
+      ]
+    },
+    "amg-a-35-facelift-hatchback-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/amg-a-35-facelift",
+        "items/mercedes-benz/engines/m260-de20-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ]
+    },
+    "amg-a-35-facelift-saloon-724-1": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/saloon",
+        "items/mercedes-benz/a-class-w177/variant/amg-a-35-facelift",
+        "items/mercedes-benz/engines/m260-de20-al",
+        "items/mercedes-benz/transmissions/724-1"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ]
+    },
+    "amg-a-45-4matic-hatchback-amg-speedshift-dct-8g-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/amg-a-45-4matic",
+        "items/mercedes-benz/engines/m139-de20-al",
+        "items/mercedes-benz/transmissions/amg-speedshift-dct-8g-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ]
+    },
+    "amg-a-45-s-4matic-hatchback-amg-speedshift-dct-8g-w177": {
+      "of": [
+        "items/mercedes-benz/a-class-w177/body/hatchback",
+        "items/mercedes-benz/a-class-w177/variant/amg-a-45-s-4matic",
+        "items/mercedes-benz/engines/m139-de20-al",
+        "items/mercedes-benz/transmissions/amg-speedshift-dct-8g-w177"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
         }
       ]
     }
@@ -289,12 +1146,17 @@
   "name": "A-Class (W177)",
   "phase": {
     "facelift": {
-      "from": "2022",
+      "from": "2022-10",
       "name": "Facelift",
       "sources": [
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ]
     },
@@ -305,9 +1167,14 @@
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ],
-      "to": "2022"
+      "to": "2022-10"
     }
   },
   "sources": [
@@ -337,6 +1204,21 @@
       "to": "2022-10",
       "torqueNm": 180
     },
+    "a-160-d": {
+      "from": "2019-05",
+      "name": "A 160 d",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "to": "2020-10",
+      "torqueNm": 240
+    },
     "a-180-177-084": {
       "code": "177.084",
       "from": "2018-07",
@@ -347,8 +1229,14 @@
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ],
+      "to": "2022-10",
       "torqueNm": 200
     },
     "a-180-177-184": {
@@ -396,6 +1284,59 @@
       "to": "2020-10",
       "torqueNm": 260
     },
+    "a-180-d-facelift": {
+      "from": "2022-10",
+      "name": "A 180 d (facelift)",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "torqueNm": 280
+    },
+    "a-180-d-om654": {
+      "from": "2020-10",
+      "name": "A 180 d (OM 654q)",
+      "powerKw": 85,
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 280
+    },
+    "a-180-facelift": {
+      "from": "2022-10",
+      "name": "A 180 (48 V, facelift)",
+      "powerKw": 100,
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
+        }
+      ],
+      "torqueNm": 230
+    },
     "a-200-177-087": {
       "code": "177.087",
       "from": "2018-05",
@@ -406,8 +1347,14 @@
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ],
+      "to": "2022-10",
       "torqueNm": 250
     },
     "a-200-177-187": {
@@ -425,16 +1372,115 @@
       "to": "2025-06",
       "torqueNm": 250
     },
+    "a-200-4matic": {
+      "drivetrain": "all-wheel drive",
+      "from": "2020-10",
+      "name": "A 200 4MATIC",
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 250
+    },
     "a-200-d-177-012": {
       "code": "177.012",
       "from": "2018-11",
       "name": "A 200 d",
+      "powerKw": 110,
+      "powerPs": 150,
       "sources": [
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
-      ]
+      ],
+      "to": "2022-10",
+      "torqueNm": 320
+    },
+    "a-200-d-4matic": {
+      "drivetrain": "all-wheel drive",
+      "from": "2019-10",
+      "name": "A 200 d 4MATIC",
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 320
+    },
+    "a-200-d-facelift": {
+      "from": "2022-10",
+      "name": "A 200 d (facelift)",
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ],
+      "torqueNm": 320
+    },
+    "a-200-d-saloon": {
+      "from": "2020-12",
+      "name": "A 200 d",
+      "powerKw": 110,
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 320
+    },
+    "a-200-facelift": {
+      "from": "2022-10",
+      "name": "A 200 (48 V, facelift)",
+      "powerKw": 120,
+      "powerPs": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
+        }
+      ],
+      "torqueNm": 270
     },
     "a-220-177-044": {
       "code": "177.044",
@@ -477,8 +1523,14 @@
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ],
+      "to": "2020-10",
       "torqueNm": 300
     },
     "a-220-4matic-177-145": {
@@ -497,16 +1549,90 @@
       "to": "2025-06",
       "torqueNm": 300
     },
+    "a-220-4matic-facelift": {
+      "drivetrain": "all-wheel drive",
+      "from": "2022-10",
+      "name": "A 220 4MATIC (48 V, facelift)",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "torqueNm": 300
+    },
     "a-220-d-177-014": {
       "code": "177.014",
       "from": "2018-11",
       "name": "A 220 d",
+      "powerKw": 140,
+      "powerPs": 190,
       "sources": [
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
-      ]
+      ],
+      "to": "2022-10",
+      "torqueNm": 400
+    },
+    "a-220-d-4matic": {
+      "drivetrain": "all-wheel drive",
+      "from": "2019-10",
+      "name": "A 220 d 4MATIC",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 400
+    },
+    "a-220-d-facelift": {
+      "from": "2022-10",
+      "name": "A 220 d (facelift)",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "torqueNm": 400
+    },
+    "a-220-d-saloon": {
+      "from": "2020-12",
+      "name": "A 220 d",
+      "powerKw": 140,
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 400
     },
     "a-250-177-046": {
       "code": "177.046",
@@ -549,8 +1675,14 @@
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ],
+      "to": "2022-10",
       "torqueNm": 350
     },
     "a-250-4matic-177-147": {
@@ -569,6 +1701,60 @@
       "to": "2025-06",
       "torqueNm": 350
     },
+    "a-250-4matic-facelift": {
+      "drivetrain": "all-wheel drive",
+      "from": "2022-10",
+      "name": "A 250 4MATIC (48 V, facelift)",
+      "powerKw": 165,
+      "powerPs": 224,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "torqueNm": 350
+    },
+    "a-250-e": {
+      "from": "2019-08",
+      "name": "A 250 e",
+      "powerKw": 160,
+      "powerPs": 218,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 450
+    },
+    "a-250-e-facelift": {
+      "from": "2022-12",
+      "name": "A 250 e (facelift)",
+      "powerKw": 160,
+      "powerPs": 218,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ],
+      "torqueNm": 450
+    },
     "amg-a-35-4matic-177-051": {
       "code": "177.051",
       "drivetrain": "all-wheel drive",
@@ -580,8 +1766,14 @@
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/w177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
         }
       ],
+      "to": "2022-10",
       "torqueNm": 400
     },
     "amg-a-35-4matic-177-151": {
@@ -599,6 +1791,67 @@
       ],
       "to": "2025-06",
       "torqueNm": 400
+    },
+    "amg-a-35-facelift": {
+      "drivetrain": "all-wheel drive",
+      "from": "2022-10",
+      "name": "AMG A 35 4MATIC (48 V, facelift)",
+      "powerKw": 225,
+      "powerPs": 306,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ],
+      "torqueNm": 400
+    },
+    "amg-a-45-4matic": {
+      "drivetrain": "all-wheel drive",
+      "from": "2019-08",
+      "name": "AMG A 45 4MATIC+",
+      "powerKw": 285,
+      "powerPs": 387,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        }
+      ],
+      "to": "2022-10",
+      "torqueNm": 480
+    },
+    "amg-a-45-s-4matic": {
+      "drivetrain": "all-wheel drive",
+      "from": "2019-08",
+      "name": "AMG A 45 S 4MATIC+",
+      "powerKw": 310,
+      "powerPs": 421,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+          "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+          "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
+        },
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+          "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+        }
+      ],
+      "torqueNm": 500
     }
   }
 }

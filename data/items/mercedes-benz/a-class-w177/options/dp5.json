@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "code": "DP5",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Smartphone Connect package (2018 list); AMG A 35 Premium Plus (2020 list)",
+  "recordedFor": "items/mercedes-benz/a-class-w177",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+    }
+  ],
+  "type": "item"
+}

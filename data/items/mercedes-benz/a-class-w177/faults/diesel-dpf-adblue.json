@@ -1,0 +1,42 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Repeated short journeys"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Diesel particulate filter and AdBlue warnings",
+  "remedy": "Regenerate the filter; replace AdBlue parts or sensors as diagnosed",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "c4r: Mercedes-Benz A-Class guide",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Engine or AdBlue warning",
+    "Reduced power"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-177-012",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-177-014",
+    "items/mercedes-benz/a-class-w177/variant/a-160-d",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-saloon",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-saloon"
+  ]
+}

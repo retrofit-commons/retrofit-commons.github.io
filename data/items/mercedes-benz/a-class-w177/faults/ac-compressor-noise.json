@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Air-conditioning compressor rattle on cold start",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    }
+  ],
+  "symptoms": [
+    "Rattle or grinding on cold start"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Oil sludge from short journeys",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    }
+  ],
+  "symptoms": [
+    "Sludge from condensed combustion gases"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

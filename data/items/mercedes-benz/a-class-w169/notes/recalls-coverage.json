@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "What the W169 recall records cover",
+  "noteType": "gap",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "text": "UK recalls come from the DVSA data archived on 6 December 2026, which names the series and not the generation. The KBA recall database page returned no searchable entries, so German recalls are recorded from press and maker pages. A web search for NHTSA recalls of the W169 found none.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ],
+  "category": "fault",
+  "causes": [
+    "Injectors work loose and leak"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "OM640 injector seal leaks",
+  "remedy": "Replace all the injectors together",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://what-breaks.com/mercedes-benz/a-klasse-w169"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.autobild.de/artikel/mercedes-a-klasse-gebraucht-schwachstellen-maengel-staerken-28110171.html"
+    }
+  ],
+  "symptoms": [
+    "Puffing or knocking noise",
+    "Soot or tar around the injectors",
+    "Diesel smell in the cabin"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ]
+}

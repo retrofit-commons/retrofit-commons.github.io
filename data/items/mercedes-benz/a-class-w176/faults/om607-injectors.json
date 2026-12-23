@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/607-951"
+  ],
+  "category": "fault",
+  "evidence": "vendor-claim",
+  "name": "OM607 diesel injector wear or leaks",
+  "remedy": "Check injector correction values and replace the faulty injector",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "KFZ Dietrich, A-Klasse W176 typical problems",
+      "url": "https://kfz-dietrich.com/blog/mercedes-a-klasse-w176-typische-probleme-diagnose/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "C4R, Mercedes-Benz A-Class known problems",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Knocking, rough running or loss of power"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

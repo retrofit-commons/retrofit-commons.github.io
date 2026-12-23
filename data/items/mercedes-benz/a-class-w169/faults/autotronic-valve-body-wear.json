@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/722-800",
+    "items/mercedes-benz/transmissions/722-801",
+    "items/mercedes-benz/transmissions/722-802"
+  ],
+  "category": "fault",
+  "causes": [
+    "Metal debris wears the valve bores and pressure leaks"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "AUTOTRONIC valve body wear and belt slip",
+  "remedy": "Inspect pulleys, belt, fluid and debris and replace the valve body as needed",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.runningroo.com.au/mercedes-w169-722-8-cvt-transmission-common-problems-symptoms/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/722-8/"
+    }
+  ],
+  "symptoms": [
+    "Ratio faults or belt slip",
+    "Fault codes P0730 or P0896"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/transmissions/722-800",
+    "items/mercedes-benz/transmissions/722-801",
+    "items/mercedes-benz/transmissions/722-802"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "notes": "The source names the W169 as one of the \"W211 and following\" models that share this network layout.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/buses/can-b",
+    "host": "items/mercedes-benz/a-class-w169"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    }
+  ],
+  "type": "claim"
+}

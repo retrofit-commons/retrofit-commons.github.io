@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Which W169 control units are on which bus",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.auto-diagnostics.info/mercedes_can_bus"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.soundlabsgroup.com.au/p/dynavin-most-fibre-optic-amplifier-interface.html"
+    }
+  ],
+  "text": "No source opened states which W169 control units are on CAN B or CAN C, or whether a separate central gateway is fitted. The one connection recorded is a retailer's statement about the factory amplifier.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

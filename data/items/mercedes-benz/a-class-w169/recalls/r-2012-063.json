@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 51,
+  "affects": [
+    "items/mercedes-benz/transmissions/722-800",
+    "items/mercedes-benz/transmissions/722-801",
+    "items/mercedes-benz/transmissions/722-802"
+  ],
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A frictional connection (clutch within the gearbox) may go out of tolerance and produce a chattering noise. This will be followed by a warning message appearing in the instrument cluster and symptoms similar to a slipping clutch."
+  ],
+  "code": "R/2012/063",
+  "date": "2012-05-18",
+  "name": "Transmission may not operate correctly",
+  "notes": "DVSA names the model as \"A CLASS\" and does not state the generation, so check the reference against the car with Mercedes-Benz. Manufacturer reference: P189.",
+  "remedy": "Recall the vehicles that are likely to be affected to check the thrust link belt of the continuously variable transmission. Where necessary the transmission will be replaced.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2011-02-01",
+      "of": "items/mercedes-benz/a-class-w169/built",
+      "to": "2011-06-30"
+    }
+  ]
+}

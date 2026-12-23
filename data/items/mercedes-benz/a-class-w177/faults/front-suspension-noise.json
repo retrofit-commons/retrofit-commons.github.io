@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Strut top mounts, drop links or bushes"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Front suspension creak or clonk",
+  "remedy": "Diagnose on a ramp",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    }
+  ],
+  "symptoms": [
+    "Creak or clonk over bumps"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

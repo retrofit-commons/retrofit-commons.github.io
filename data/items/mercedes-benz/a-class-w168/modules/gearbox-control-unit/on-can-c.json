@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "forum-claim",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/mercedes-benz/buses/can-c",
+    "device": "items/mercedes-benz/a-class-w168/modules/gearbox-control-unit"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "elchfans.de forum, W168 CAN bus problem",
+      "url": "https://www.elchfans.de/threads/can-bus-problem.19287/"
+    }
+  ],
+  "type": "claim"
+}

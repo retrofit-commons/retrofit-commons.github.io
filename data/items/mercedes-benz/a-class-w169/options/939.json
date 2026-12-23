@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "checkedWith": "items/mercedes-benz/resources/data-card",
+  "code": "939",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Storage box under the front passenger seat",
+  "recordedFor": "items/mercedes-benz/a-class-w169",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    }
+  ],
+  "type": "item"
+}

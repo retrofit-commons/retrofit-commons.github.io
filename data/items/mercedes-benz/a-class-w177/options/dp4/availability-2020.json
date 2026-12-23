@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "UK price list effective from December 2020 production",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w177",
+    "thing": "items/mercedes-benz/a-class-w177/options/dp4"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-051",
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-151"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Price list valid from 13 February 2006",
+  "evidence": "documented",
+  "market": "Germany",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w169",
+    "thing": "items/mercedes-benz/a-class-w169/options/280"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w169/phase/pre-facelift",
+    "items/mercedes-benz/a-class-w169/variant/a-150-169-031",
+    "items/mercedes-benz/a-class-w169/variant/a-150-169-331",
+    "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-006",
+    "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-306",
+    "items/mercedes-benz/a-class-w169/variant/a-170-169-032",
+    "items/mercedes-benz/a-class-w169/variant/a-170-169-332",
+    "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-007",
+    "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-307",
+    "items/mercedes-benz/a-class-w169/variant/a-200-169-033",
+    "items/mercedes-benz/a-class-w169/variant/a-200-169-333"
+  ]
+}

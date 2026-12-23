@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Price list effective 1 September 2014",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w176",
+    "thing": "items/mercedes-benz/a-class-w176/options/293"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2014 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2014-UK.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w176/phase/pre-facelift",
+    "items/mercedes-benz/a-class-w176/variant/a-180-cdi-176-012",
+    "items/mercedes-benz/a-class-w176/variant/a-200-cdi-176-008",
+    "items/mercedes-benz/a-class-w176/variant/a-220-cdi-176-003",
+    "items/mercedes-benz/a-class-w176/variant/a-180-176-042",
+    "items/mercedes-benz/a-class-w176/variant/a-200-176-043",
+    "items/mercedes-benz/a-class-w176/variant/a-250-176-044",
+    "items/mercedes-benz/a-class-w176/variant/a-250-4matic-176-046",
+    "items/mercedes-benz/a-class-w176/variant/amg-a-45-4matic-176-052"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "checkedWith": "items/mercedes-benz/resources/data-card",
+  "code": "249",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Automatically dimming interior mirror",
+  "recordedFor": "items/mercedes-benz/a-class-w169",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    }
+  ],
+  "type": "item"
+}

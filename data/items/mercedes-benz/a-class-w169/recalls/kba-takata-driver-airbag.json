@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1016017,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "code": "9196001",
+  "consequence": "Uncontrolled deployment that can throw metal fragments",
+  "date": "2020-08",
+  "name": "Driver airbag gas generator (Takata)",
+  "notes": "Manufacturer codes 9196001 and 9196004. The affected number is worldwide, with up to 132832 in Germany. Warning: airbag work is for trained technicians.",
+  "remedy": "Replacement of the driver airbag by a dealer",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.mercedes-fans.de/magazin/news/mercedes-benz-massenrueckruf-fuer-a-klasse-w169-2004-2012-fehler-beim-fahrerairbag-1-million-mercedes-sind-betroffen.16319"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

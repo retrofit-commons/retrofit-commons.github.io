@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "VGS",
+  "kind": "kinds/module",
+  "location": "Inside the gearbox, on the valve body",
+  "maker": "organisations/mercedes-benz",
+  "name": "AUTOTRONIC transmission control unit (VGS)",
+  "notes": "Made by TEMIC and built into the valve body of the gearbox. Writing to or replacing a control unit needs workshop diagnostic equipment and can disable the car.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/722-8/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.runningroo.com.au/mercedes-w169-722-8-cvt-transmission-common-problems-symptoms/"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 22,
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Camera software might not meet production specification, delaying the rearview image"
+  ],
+  "code": "20V046",
+  "date": "2020-04",
+  "name": "US recall: rearview camera image delay (20V046)",
+  "remedy": "Update the rearview camera software",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "MBUSA campaign 2020030018 bulletin",
+      "url": "https://static.nhtsa.gov/odi/rcl/2020/RCRIT-20V046-6142.pdf"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2019
+    }
+  ]
+}

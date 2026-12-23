@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "vendor-claim",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/mercedes-benz/a-class-w168/buses/d2b",
+    "device": "items/mercedes-benz/a-class-w168/head-units/audio-10-cd-mf2910"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "original-autoradio.de, W168 CD radios",
+      "url": "https://www.original-autoradio.de/to-vehicle-model/fzg-mercedes/mb-fzg-a-class/mb-a-w168/mb-a-w168-radio/mb-a-w168-cd-radio/?language=en"
+    }
+  ],
+  "type": "claim"
+}

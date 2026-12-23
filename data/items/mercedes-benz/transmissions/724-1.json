@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "code": "724.1",
+  "kind": "kinds/transmission",
+  "maker": "organisations/mercedes-benz",
+  "name": "8G-DCT (724.1)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/transmissions/724-1"
+    }
+  ],
+  "speeds": 8,
+  "transmissionType": "dual-clutch automatic",
+  "type": "item"
+}

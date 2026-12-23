@@ -1,0 +1,48 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "notes": "Standard unless COMAND Online was ordered.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w176/head-units/audio-20-facelift",
+    "host": "items/mercedes-benz/a-class-w176"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2015 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2015-UK.pdf"
+    }
+  ],
+  "type": "claim",
+  "when": {
+    "kind": "and",
+    "left": {
+      "kind": "compare",
+      "left": {
+        "key": "items/mercedes-benz/a-class-w176/phase/facelift",
+        "kind": "reference"
+      },
+      "op": "eq",
+      "right": {
+        "kind": "booleanLiteral",
+        "value": true
+      }
+    },
+    "right": {
+      "kind": "not",
+      "operand": {
+        "kind": "compare",
+        "left": {
+          "key": "items/mercedes-benz/a-class-w176/options/531",
+          "kind": "reference"
+        },
+        "op": "eq",
+        "right": {
+          "kind": "booleanLiteral",
+          "value": true
+        }
+      }
+    }
+  }
+}

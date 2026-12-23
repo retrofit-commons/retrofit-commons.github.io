@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/engines/282-914",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "M282 thermostat housing coolant leak",
+  "remedy": "Fit a new thermostat housing",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "c4r: Mercedes-Benz A-Class guide",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Coolant loss",
+    "Low-coolant warning",
+    "Temperature fluctuation"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/a-160-177-082",
+    "items/mercedes-benz/a-class-w177/variant/a-180-177-084",
+    "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
+    "items/mercedes-benz/a-class-w177/variant/a-200-177-087",
+    "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
+    "items/mercedes-benz/a-class-w177/variant/a-200-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-250-e",
+    "items/mercedes-benz/a-class-w177/variant/a-180-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-250-e-facelift"
+  ]
+}

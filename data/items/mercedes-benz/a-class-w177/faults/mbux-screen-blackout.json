@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/a-class-w177/head-units/mbux-ntg6",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "MBUX screen goes blank, freezes or starts slowly",
+  "remedy": "Software update; possibly a new screen or control unit",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "c4r: Mercedes-Benz A-Class guide",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Intermittent blank screen",
+    "Loss of navigation, reversing camera and audio controls"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

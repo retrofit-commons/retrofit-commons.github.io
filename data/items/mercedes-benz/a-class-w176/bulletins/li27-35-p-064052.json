@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "bulletin",
+  "code": "LI27.35-P-064052",
+  "evidence": "vendor-claim",
+  "name": "Electric auxiliary oil pump fault",
+  "notes": "As summarised by a third party, not read from the Mercedes original. Applies to series 176 among others.",
+  "remedy": "Replace the electric auxiliary oil pump",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes 724.0 7G-DCT guide (Transmission Audit)",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/724-0/"
+    }
+  ],
+  "symptoms": [
+    "Codes 06A600 with 060A00 together; delayed or failed engagement, loss of drive"
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2014-08",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2016-03"
+    }
+  ]
+}

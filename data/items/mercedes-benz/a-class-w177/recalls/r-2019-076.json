@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 41,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The flat conductor of the starter wiring harness might not have been routed according to specifications"
+  ],
+  "code": "R/2019/076",
+  "date": "2019-03-27",
+  "name": "Starter wiring harness flat conductor may not have been routed correctly (R/2019/076)",
+  "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC1902. Also listed as KBA 8386.",
+  "remedy": "On affected vehicles the flat conductor will be checked and replaced if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://mbpassion.de/2019/01/rueckruf-fuer-die-a-klasse-wegen-moeglichen-problemen-am-starter-leitungssatz/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-04-01",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2018-06-30"
+    }
+  ]
+}

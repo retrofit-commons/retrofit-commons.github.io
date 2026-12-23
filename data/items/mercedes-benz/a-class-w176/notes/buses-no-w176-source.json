@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "No bus layout found for the W176",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Fuse assignment, Mercedes A-Klasse W176 2013-2018",
+      "url": "https://kfz-sicherungen.com/mercedes-benz/a-klasse-w176.html"
+    }
+  ],
+  "text": "Searches for the W176 and W246 CAN, MOST and control unit network layout found no source naming which buses the car has or which unit sits on which. A fuse chart names control units but no buses. No bus or connected-to records are made; layouts of older Mercedes cars were not carried over.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

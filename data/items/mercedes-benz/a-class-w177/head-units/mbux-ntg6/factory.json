@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w177/head-units/mbux-ntg6",
+    "host": "items/mercedes-benz/a-class-w177"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Tencent Keen Lab, Mercedes-Benz MBUX security research report",
+      "url": "https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz A-Class (W177) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W177)"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w177/phase/pre-facelift"
+  ]
+}

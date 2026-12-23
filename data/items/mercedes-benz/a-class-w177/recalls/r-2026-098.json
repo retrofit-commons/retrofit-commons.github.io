@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 19,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that on certain CLA (174 platform) A-Class (177 platform) and GLA (247 platform) vehicles the bowden cable of the release mechanism of one or more doors might not have been properly mounted"
+  ],
+  "code": "R/2026/098",
+  "date": "2026-04-15",
+  "name": "Interior Door Handle Release (R/2026/098)",
+  "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC2601 / 7296003. It does not state the series, so confirm the car is covered.",
+  "remedy": "As a precautionary measure Mercedes-Benz AG via its Mercedes-Benz service partners will check the bowden cables of the doors on the affected vehicles and mount them correctly if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2025-04-15",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2025-09-20"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 108971,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "code": "R/2021/110",
+  "date": "2021-05",
+  "name": "Emergency call system may not behave to specification (R/2021/110)",
+  "notes": "Manufacturer reference SRPC2102. DVSA files this number under A CLASS and A CLASS (177). The affected figure counts every model in the recall.",
+  "remedy": "Update the communication module software",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (Open Government Licence)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-01-04",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2021-01-29"
+    }
+  ]
+}

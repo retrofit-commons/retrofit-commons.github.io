@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ],
+  "category": "fault",
+  "causes": [
+    "Soot builds up, especially with short trips"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "OM640 EGR valve clogging",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://what-breaks.com/mercedes-benz/a-klasse-w169"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "symptoms": [
+    "Weak throttle response",
+    "Rough idle",
+    "Warning light"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ]
+}

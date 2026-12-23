@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/270-910",
+    "items/mercedes-benz/engines/270-920"
+  ],
+  "category": "fault",
+  "causes": [
+    "Chain elongation or tensioner wear, mostly reported on early cars"
+  ],
+  "evidence": "vendor-claim",
+  "name": "Timing chain stretch on M270 petrol engines",
+  "remedy": "Replace chain, tensioner, guides and adjusters",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "KFZ Dietrich, A-Klasse W176 typical problems",
+      "url": "https://kfz-dietrich.com/blog/mercedes-a-klasse-w176-typische-probleme-diagnose/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "C4R, Mercedes-Benz A-Class known problems",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Rattle for a few seconds after a cold start",
+    "Fault codes P0016 or P0017, rough idle"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

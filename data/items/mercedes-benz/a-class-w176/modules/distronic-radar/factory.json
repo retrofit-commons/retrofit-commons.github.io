@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w176/modules/distronic-radar",
+    "host": "items/mercedes-benz/a-class-w176"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2014 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2014-UK.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Fuse assignment, Mercedes A-Klasse W176 2013-2018",
+      "url": "https://kfz-sicherungen.com/mercedes-benz/a-klasse-w176.html"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w176/options/239"
+  ]
+}

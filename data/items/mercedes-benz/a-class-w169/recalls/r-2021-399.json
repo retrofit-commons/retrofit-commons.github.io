@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6014,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "As a result of a directive from Germany's Federal Motor Transport Authority (KBA) changes are required to certain specific calibration functions within the engine management systems of certain vehicles."
+  ],
+  "code": "R/2021/399",
+  "date": "2021-12-13",
+  "name": "Update to improve emissions",
+  "notes": "DVSA names the model as \"A CLASS\" and does not state the generation, so check the reference against the car with Mercedes-Benz. Manufacturer reference: SRPC2158.",
+  "remedy": "Conduct an update to the diesel engine control unit software.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2010-05-13",
+      "of": "items/mercedes-benz/a-class-w169/built",
+      "to": "2012-05-02"
+    }
+  ]
+}

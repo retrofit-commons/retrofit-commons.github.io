@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Faulty door locks",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "symptoms": [
+    "A lock pin does not move",
+    "Loud rattling from the lock"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

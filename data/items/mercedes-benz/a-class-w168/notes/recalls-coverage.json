@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "What the recall data covers",
+  "noteType": "gap",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "ADAC car catalogue, A-Class 168, recalls",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/168-facelift/994372/"
+    }
+  ],
+  "text": "UK entries come from the DVSA data as archived on 6 December 2026, which names the model A CLASS and not the generation. R/2021/277 and R/2021/279 (airbag propellant, built from 30 August 2004) start after European production of this car ended and are not recorded here. German entries are as ADAC reports them; the KBA database itself was not searched.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

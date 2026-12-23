@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "service-action",
+  "evidence": "owner-report",
+  "name": "Tail lamp position service measure",
+  "notes": "An owners' FAQ lists a service measure about the plastic clip holding the tail lamps at the side, not the seal. In the thread it links, the owner of a car built in December 2013 was told of a service measure to renew the rear lamp seals. No number or official dates were found.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Motor-Talk: Mercedes A-Klasse W176 FAQ",
+      "url": "https://www.motor-talk.de/faq/mercedes-a-klasse-w176-q164.html"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Motor-Talk W176: Kundendienstmassnahme hintere Rueckleuchtendichtung",
+      "url": "https://www.motor-talk.de/forum/kundendienstmassnahme-hintere-rueckleuchtendichtung-t5528260.html"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

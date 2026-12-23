@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/166-940",
+    "items/mercedes-benz/engines/166-960",
+    "items/mercedes-benz/engines/166-990",
+    "items/mercedes-benz/engines/166-995"
+  ],
+  "category": "fault",
+  "consequence": "A broken chain can wreck the engine",
+  "evidence": "secondary-unsourced",
+  "name": "M166 timing chain stretches",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "guteautoschlechteauto.de, A-Class W168 weak points",
+      "url": "https://guteautoschlechteauto.de/mercedes-benz/a-klasse-w168"
+    }
+  ],
+  "symptoms": [
+    "Rattle on cold start",
+    "Uneven running"
+  ],
+  "type": "issue"
+}

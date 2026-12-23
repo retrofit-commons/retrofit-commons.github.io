@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2020-2021 CLA, 2019-2022 A-Class, 2022-2023 C-Class, 2024 CLE, 2020-2026 GLA/GLB, and 2023-2024 GLC vehicles. Please refer to MBUSA's recall report for specific model information. The micro-switch in the driver's door lock may corrode and fail to detect an open door, preventing the electronic parking brake or \"Auto-Park\" feature from engaging automatically. This may result in a vehicle rollaway"
+  ],
+  "code": "26V481000",
+  "consequence": "A vehicle rollaway increases the risk of a crash or injury",
+  "date": "2026-07-24",
+  "name": "US recall: latches/locks/linkages / doors (26V481000)",
+  "notes": "United States. NHTSA returned it for: A 220, A 220 4MATIC, AMG A35.",
+  "remedy": "Dealers will replace the driver's door lock, free of charge. Owner notification letters were mailed September 18, 2026. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Owners may contact MBUSA customer service at 1-800-367-6372. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning July 31, 2026",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "NHTSA recalls API",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mercedes-benz&model=A%20220&modelYear=2022"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2022
+    }
+  ]
+}

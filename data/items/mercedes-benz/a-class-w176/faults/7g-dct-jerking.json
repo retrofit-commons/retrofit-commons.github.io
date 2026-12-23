@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "fault",
+  "evidence": "owner-report",
+  "name": "Jerky low-speed behaviour from the 7G-DCT",
+  "remedy": "Update software and reset clutch adaptation before replacing parts",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "KFZ Dietrich, A-Klasse W176 typical problems",
+      "url": "https://kfz-dietrich.com/blog/mercedes-a-klasse-w176-typische-probleme-diagnose/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "C4R, Mercedes-Benz A-Class known problems",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Juddering when pulling away or crawling",
+    "Harsh or delayed 1-2 shift, limp mode"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

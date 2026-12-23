@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 78608,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "code": "R/2018/130",
+  "consequence": "Clock spring failure; the driver airbag may deploy without a crash",
+  "date": "2018-06",
+  "name": "Steering column earth may be insufficient (R/2018/130)",
+  "notes": "DVSA names only A CLASS; matched to the W176 by the build window. The affected figure counts every model in the recall.",
+  "remedy": "Improve the earthing of the steering column components",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (Open Government Licence)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "warning": "Airbags and pretensioners can injure or kill. Do not work on restraint systems without training and the manufacturer's procedure.",
+  "when": [
+    {
+      "from": "2011-11-01",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2017-07-31"
+    }
+  ]
+}

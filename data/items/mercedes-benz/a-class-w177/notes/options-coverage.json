@@ -1,0 +1,38 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Which option codes are not recorded",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, December 2022 production",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2022/12/Mercedes-Clase-A-2022-UK-.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, March 2024 production",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/02/Mercedes-Clase-A-2024-UK.pdf"
+    }
+  ],
+  "text": "Codes come from United Kingdom price lists. Paint, upholstery and wheel codes are not recorded, the December 2022 list gave no package codes, and no other market was checked.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "bulletin",
+  "code": "LI27.60-P-058317",
+  "evidence": "vendor-claim",
+  "name": "Jolting or failure to shift in higher gears",
+  "notes": "As summarised by a third party, not read from the Mercedes original. The summary does not say which model series it covers. It gives no build range.",
+  "remedy": "Update the software, normalise and adapt the gear actuator, then test all gears",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes 724.0 7G-DCT guide (Transmission Audit)",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/724-0/"
+    }
+  ],
+  "symptoms": [
+    "Intermittent refusal to shift and jolting; fault codes 092177 or 092100"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

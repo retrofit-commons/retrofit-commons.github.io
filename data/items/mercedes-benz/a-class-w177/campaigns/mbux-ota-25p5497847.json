@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "service-action",
+  "code": "25P5497847",
+  "date": "2025-07-11",
+  "name": "MBUX software update over the air (Live Traffic and Point of Interest)",
+  "notes": "United States, model years 2019 to 2023, 86568 vehicles across several platforms including 177.",
+  "remedy": "Over-the-air MBUX software update; software object number A 247 904 70 00 shows it succeeded",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "MBUSA service campaign notification 25P5497847",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020675-0001.pdf"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2023
+    }
+  ]
+}

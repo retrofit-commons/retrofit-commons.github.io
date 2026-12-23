@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/266-920",
+    "items/mercedes-benz/engines/266-940",
+    "items/mercedes-benz/engines/266-960",
+    "items/mercedes-benz/engines/266-980"
+  ],
+  "category": "fault",
+  "causes": [
+    "Ageing coils, each serving two cylinders"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "M266 ignition coil ageing",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://what-breaks.com/mercedes-benz/a-klasse-w169"
+    }
+  ],
+  "symptoms": [
+    "Misfires, typically above about 2800 rpm",
+    "Engine warning light",
+    "Limp mode"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/engines/266-920",
+    "items/mercedes-benz/engines/266-940",
+    "items/mercedes-benz/engines/266-960",
+    "items/mercedes-benz/engines/266-980"
+  ]
+}

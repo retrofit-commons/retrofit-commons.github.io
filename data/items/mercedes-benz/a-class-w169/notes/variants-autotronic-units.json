@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Which AUTOTRONIC code each car has",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://beefytools.com/mercedes-cvt-automatic-transmission-722-8/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/722-8/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    }
+  ],
+  "text": "The codes 722.800 (diesel) and 722.801 (petrol) come from two third-party sites. One also lists 722.802 for the A 200 Turbo without saying when. The other gives its split for facelift cars only, so it is less certain for earlier cars. BlueEFFICIENCY versions were manual only and are not separate variants here.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}
