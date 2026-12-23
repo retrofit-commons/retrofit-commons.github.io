@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W220",
+    "V220"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W220",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W220) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W220)"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V220",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W220) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W220)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W220)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz S-Class (W220) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W220)"
+    }
+  ],
+  "type": "item"
+}

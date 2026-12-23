@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C199",
+    "R199"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C199",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SLR McLaren (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren"
+        }
+      ]
+    },
+    "roadster": {
+      "code": "R199",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SLR McLaren (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SLR McLaren (C199, R199)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz SLR McLaren (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren"
+    }
+  ],
+  "type": "item"
+}

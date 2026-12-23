@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C209",
+    "A209"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A209",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLK-Class (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK-Class"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C209",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLK-Class (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK-Class"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CLK-Class (C209, A209)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CLK-Class (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK-Class"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "VEHICLE DESCRIPTION:  PASSENGER VEHICLES.   A WRONG CLAMP MAY HAVE BEEN INSTALLED ON THE WINDOW AIR BAG UNITS."
+  ],
+  "code": "98V256000",
+  "consequence": "THE WINDOW AIR BAG MAY NOT FULLY DEPLOY IN A SIDE-IMPACT COLLISION, INCREASING THE RISK OF INJURY TO THE VEHICLE OCCUPANT.",
+  "date": "1998-10",
+  "evidence": "official",
+  "name": "air bags: side/window (US 98V256000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for E CLASS, model years 1999. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL INSPECT THE WINDOW AIR BAG UNITS AND, IF THE WRONG OR INCORRECTLY INSTALLED CLAMP IS FOUND, THE ENTIRE UNIT WILL BE REPLACED.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=98V256000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1999,
+      "of": "items/mercedes-benz/e-class-210/model-year",
+      "to": 1999
+    }
+  ]
+}

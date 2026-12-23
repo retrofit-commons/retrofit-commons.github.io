@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "ON CERTAIN PASSENGER VEHICLES, CORROSION MAY OCCUR IN THE INNER STEEL PORTIONS OF THE ACTIVE BODY CONTROL'S (ABC) HIGH-PRESSURE DISTRIBUTION HOSE DUE TO EXTENSIVE EXPOSURE TO HEAT AND HUMIDITY.  OVER TIME, CORROSION MAY DETERIORATE THE INNER STEEL PORTIONS OF THE HOSE."
+  ],
+  "code": "04V228000",
+  "consequence": "THIS MAY RESULT IN ABC HYDRAULIC FLUID LEAKAGE.  UNDER SOME CIRCUMSTANCES, LEAKING HYDRAULIC FLUID MAY COME IN CONTACT WITH HOT ENGINE COMPONENTS AND LEAD TO A POSSIBILITY OF FIRE.",
+  "date": "2004-05",
+  "evidence": "official",
+  "name": "suspension (US 04V228000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CL600, S600, model years 2001, 2002, 2003, 2004. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL INSTALL NEW, CORROSION RESISTANT ABC HIGH-PRESSURE DISTRIBUTION HOSES.      THE RECALL BEGAN AUGUST 31, 2004.  OWNERS SHOULD CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=04V228000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cl-class-c215",
+    "items/mercedes-benz/s-class-220"
+  ]
+}

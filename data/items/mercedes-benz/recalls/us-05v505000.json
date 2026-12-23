@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "ON CERTAIN PASSENGER VEHICLES, FAILURE OF ONE OF THE SIDE BRAKE LIGHTS CAN OCCUR. THE BASE OF THE SOCKET CAN BE SUBJECT TO THERMAL DEFORMATION OVER TIME."
+  ],
+  "code": "05V505000",
+  "consequence": "THIS DEFORMATION CAN CAUSE MOVEMENT IN THE SOCKET-TO-BULB CONNECTION, WHICH COULD LEAD TO A LOOSENING OF THE ELECTRICAL CONTACTS IN THE SOCKET, AND FAILURE OF THE BULB TO ILLUMINATE.",
+  "date": "2005-11",
+  "evidence": "official",
+  "name": "exterior lighting: brake lights (US 05V505000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SLK, model years 1998, 1999, 2000, 2001, 2002, 2003, 2004. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL REPLACE THE REAR LAMP MODULES.  THE RECALL BEGAN ON SEPTEMBER 12, 2006, TO APPROXIMATELY 8,200 OWNERS.  PHASE II MAILING IS SCHEDULE ON OR ABOUT NOVEMBER 3, 2006, AND PHASE III MAILING IS SCHEDULE FOR JANUARY 2007 FOR THE REMAINING OWNERS.  OWNERS OF VEHICLES WITH THE UPDATED TRIM (POST-FACE LIFT) WILL GET AN INTERIM NOTICE DURING NOVEMBER 2006, ASKING THEM TO SCHEDULE AN APPOINTMENT FOR REAR TAIL LAMP REPLACEMENT LATER IN 2007.  HOWEVER, IF THEY EXPERIENCE AN ACTUAL REAR LAMP FAILURE BEFORE THEY RECEIVE THAT NOTICE, THEY SHOULD COME TO THEIR DEALER IMMEDIATELY FOR A FREE REPAIR.  OWNERS MAY CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=05V505000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1998,
+      "of": "items/mercedes-benz/slk-r170/model-year",
+      "to": 2004
+    }
+  ]
+}

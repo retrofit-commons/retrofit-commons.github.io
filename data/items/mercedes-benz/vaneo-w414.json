@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W414"
+  ],
+  "body": {
+    "mpv": {
+      "code": "W414",
+      "name": "Compact MPV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Vaneo (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vaneo"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Vaneo (W414)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Vaneo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vaneo"
+    }
+  ],
+  "type": "item"
+}
