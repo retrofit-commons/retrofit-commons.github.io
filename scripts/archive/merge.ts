@@ -1,0 +1,67 @@
+/** Adding what the archive says about a variant to what is already recorded, without choosing between sources that disagree. */
+import { z } from "zod"
+import type { Fields } from "./fields.ts"
+
+const source = z.union([z.string(), z.looseObject({ url: z.string() })])
+type Source = z.infer<typeof source>
+const disputed = z.object({ disputed: z.array(z.strictObject({ value: z.unknown(), sources: z.array(source) })) })
+const variantRecord = z.looseObject({ name: z.string(), code: z.string().optional(), sources: z.array(source).optional() })
+const carRecord = z.looseObject({ variant: z.record(z.string(), variantRecord) })
+/** A car's file, checked but returned as it was read, so that its keys stay in their order. */
+export const isCar = (json: unknown): json is z.infer<typeof carRecord> => carRecord.safeParse(json).success
+export type Variant = z.infer<typeof variantRecord>
+
+const urlOf = (entry: Source): string => typeof entry === "string" ? entry : entry.url
+
+/** Names that differ only in spelling or in how the special protection models are described are one name. */
+const normalisedName = (name: string): string => name.toLowerCase()
+  .replace(/\(special protection model[^)]*\)/u, "")
+  .replaceAll("compressor", "kompressor")
+  .replace(/[^a-z0-9]/gu, "")
+
+/**
+ * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so the name has to agree too.
+ */
+export const matchVariant = (variants: Readonly<Record<string, Variant>>, name: string, code: string | number | undefined): string | undefined => {
+  const matches = Object.entries(variants).filter(([, variant]) => variant.code === code && normalisedName(variant.name) === normalisedName(name))
+  if (matches.length > 1) throw new Error(`${name} (${String(code)}) matches ${matches.map(([key]) => key).join(" and ")}`)
+
+  return matches[0]?.[0]
+}
+
+export type PageSource = Exclude<Source, string>
+
+/**
+ * The variant with what the archive's pages say and those pages as sources. A fact that differs from what another source says becomes disputed; one that only the archive says is replaced.
+ */
+export const mergeVariant = (variant: Readonly<Variant>, fields: Readonly<Fields>, pages: readonly PageSource[]): Variant => {
+  const urls = new Set(pages.map(({ url }) => url))
+  const fromArchive = (entry: Source): boolean => urls.has(urlOf(entry))
+  const others = (variant.sources ?? []).filter((entry) => !fromArchive(entry))
+  const onlyArchive = others.length === 0
+  const merged: Variant = { ...variant, sources: [...others, ...pages] }
+  for (const [field, value] of Object.entries(fields)) {
+    const current = merged[field]
+    const split = disputed.safeParse(current)
+    if (split.success) {
+      const rest = split.data.disputed.map((said) => ({ value: said.value, sources: said.sources.filter((entry) => !fromArchive(entry)) })).filter((said) => said.sources.length > 0)
+      const agreed = rest.some((said) => said.value === value)
+      const next = agreed ? rest.map((said) => said.value === value ? { value, sources: [...said.sources, ...pages] } : said) : [...rest, { value, sources: [...pages] }]
+      const [only] = next
+      merged[field] = next.length === 1 && only !== undefined ? only.value : { disputed: next }
+    }
+    else if (current === undefined || current === value || onlyArchive) merged[field] = value
+    // The name and the code identify the variant, so matching has already settled them.
+    else if (field !== "code") merged[field] = { disputed: [{ value: current, sources: others }, { value, sources: [...pages] }] }
+  }
+
+  return merged
+}
+
+/** Whether a record states a value, on its own or as one side of a dispute. */
+export const states = (recorded: unknown, value: string | number): boolean => {
+  if (recorded === value) return true
+  const split = disputed.safeParse(recorded)
+
+  return split.success && split.data.disputed.some((said) => said.value === value)
+}

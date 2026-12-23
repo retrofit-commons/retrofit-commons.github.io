@@ -10,7 +10,14 @@ export interface Property {
 }
 export interface Crumb { oid: string, name: string }
 
-const entities: Readonly<Record<string, string>> = { amp: "&", apos: "'", gt: ">", lt: "<", nbsp: " ", quot: "\"" }
+/** The names of the characters from no-break space onwards, in the order of their code points. */
+const latin1 = "nbsp iexcl cent pound curren yen brvbar sect uml copy ordf laquo not shy reg macr deg plusmn sup2 sup3 acute micro para middot cedil sup1 ordm raquo frac14 frac12 frac34 iquest Agrave Aacute Acirc Atilde Auml Aring AElig Ccedil Egrave Eacute Ecirc Euml Igrave Iacute Icirc Iuml ETH Ntilde Ograve Oacute Ocirc Otilde Ouml times Oslash Ugrave Uacute Ucirc Uuml Yacute THORN szlig agrave aacute acirc atilde auml aring aelig ccedil egrave eacute ecirc euml igrave iacute icirc iuml eth ntilde ograve oacute ocirc otilde ouml divide oslash ugrave uacute ucirc uuml yacute thorn yuml".split(" ")
+const firstLatin1 = 160
+
+const entities: Readonly<Record<string, string>> = {
+  ...Object.fromEntries(latin1.map((name, index) => [name, String.fromCodePoint(firstLatin1 + index)])),
+  amp: "&", apos: "'", gt: ">", lt: "<", nbsp: " ", quot: "\"", ndash: "–", mdash: "—", lsquo: "‘", rsquo: "’", sbquo: "‚", ldquo: "“", rdquo: "”", bdquo: "„", hellip: "…", bull: "•", prime: "′", Prime: "″", trade: "™", euro: "€", minus: "−", le: "≤", ge: "≥", rarr: "→", larr: "←", Scaron: "Š", scaron: "š", OElig: "Œ", oelig: "œ",
+}
 const hexadecimal = 16
 const decimal = 10
 
@@ -18,7 +25,12 @@ const decimal = 10
 export const textOf = (html: string): string => html
   .replace(/<[^>]*>/gu, " ")
   .replace(/&(#x?)?([0-9a-z]+);/giu, (whole, number: string | undefined, name: string) => {
-    if (number === undefined) return entities[name] ?? whole
+    if (number === undefined) {
+      const character = entities[name]
+      if (character === undefined) throw new Error(`unknown character reference ${whole}`)
+
+      return character
+    }
 
     return String.fromCodePoint(Number.parseInt(name, number.endsWith("x") ? hexadecimal : decimal))
   })

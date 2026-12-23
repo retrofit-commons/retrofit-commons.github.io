@@ -28,5 +28,6 @@ void test("the title and the trail of pages are read", () => {
   assert.equal(titleOf(html), "R 20")
   assert.deepEqual(crumbsOf(html), [{ oid: "1", name: "Cars" }, { oid: "2", name: "Roadster" }])
   assert.equal(titleOf("<p></p>"), undefined)
-  assert.equal(textOf("a&amp;b &unknown;"), "a&b &unknown;")
+  assert.equal(textOf("a&amp;b 15&deg;"), "a&b 15°")
+  assert.throws(() => textOf("&unknown;"), /unknown character reference/u)
 })

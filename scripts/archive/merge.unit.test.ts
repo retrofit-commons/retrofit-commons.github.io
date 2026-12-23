@@ -1,0 +1,30 @@
+import assert from "node:assert/strict"
+import { test } from "node:test"
+import { matchVariant, mergeVariant, states } from "./merge.ts"
+
+const page = { url: "https://example.com/archive", retrieved: "2030-01-01" }
+const other = "https://example.com/other"
+const recorded = 90
+const archived = 92
+
+void test("a variant is found by its code and name together", () => {
+  const variants = { a: { name: "R 20", code: "1" }, b: { name: "R 20 Guard", code: "1" }, c: { name: "R 20 Kompressor", code: "2" } }
+  assert.equal(matchVariant(variants, "R 20 Guard (special protection model B4)", "1"), "b")
+  assert.equal(matchVariant(variants, "R 20 Compressor", "2"), "c")
+  assert.equal(matchVariant(variants, "R 30", "1"), undefined)
+  assert.throws(() => matchVariant({ a: variants.a, z: variants.a }, "R 20", "1"), /matches a and z/u)
+})
+
+void test("a fact another source states differently becomes disputed, and importing again changes nothing", () => {
+  const merged = mergeVariant({ name: "R", sources: [other], powerKw: recorded }, { powerKw: archived, wheelbase: "1 mm" }, [page])
+  assert.deepEqual(merged.powerKw, { disputed: [{ value: recorded, sources: [other] }, { value: archived, sources: [page] }] })
+  assert.equal(merged.wheelbase, "1 mm")
+  assert.ok(states(merged.powerKw, archived))
+  assert.deepEqual(mergeVariant(merged, { powerKw: archived, wheelbase: "1 mm" }, [page]), merged)
+})
+
+void test("a fact only the archive states is replaced, and a dispute it leaves is resolved", () => {
+  assert.equal(mergeVariant({ name: "R", sources: [page], powerKw: recorded }, { powerKw: archived }, [page]).powerKw, archived)
+  const merged = mergeVariant({ name: "R", sources: [other], powerKw: recorded }, { powerKw: archived }, [page])
+  assert.equal(mergeVariant(merged, { powerKw: recorded }, [page]).powerKw, recorded)
+})
