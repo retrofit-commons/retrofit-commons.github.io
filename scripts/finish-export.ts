@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process"
 import { copyFileSync, existsSync, globSync, mkdirSync, readFileSync, rmSync } from "node:fs"
 import { basename, join } from "node:path"
 import { generateSW } from "workbox-build"
+import { headProblems } from "../src/head-check.ts"
 
 const out = "out"
 /** A list of every record grows with the records, so the worker takes files far larger than its default. */
@@ -28,6 +29,9 @@ rmSync(join(out, "_not-found"), { recursive: true, force: true })
 const matches = (text: string, pattern: Readonly<RegExp>): string[] => [...text.matchAll(pattern)].map((match) => match[1] ?? "")
 for (const file of globSync("**/*.html", { cwd: out })) {
   const page = readFileSync(join(out, file), "utf8")
+  // The hosted documents are served as they are, and are not pages of the site.
+  const problems = file.startsWith("files/") ? [] : headProblems(page, (path) => existsSync(join(out, path)))
+  if (problems.length > 0) throw new Error(`${file}: ${problems.join("; ")}`)
   const article = /<article[^>]*>[\s\S]*<\/article>/.exec(page)?.[0] ?? ""
   const sections = matches(article, /<h2[^>]* id="([^"]*)"/g)
   const nav = /<nav[^>]*aria-label="On this page"[^>]*>[\s\S]*?<\/nav>/.exec(page)?.[0]
@@ -45,7 +49,7 @@ execFileSync("pagefind", ["--site", out], { stdio: "inherit" })
 const { count, size, warnings } = await generateSW({
   globDirectory: out,
   // "*.html" is the pages at the root, which are the home page and the lists.
-  globPatterns: ["*.html", "_next/**/*.{js,css,woff2}", "icons/*.png", "manifest.webmanifest", "pagefind/pagefind*.{js,pagefind}", "pagefind/pagefind-entry.json", "pagefind/wasm.*.pagefind", "pagefind/*.pf_meta"],
+  globPatterns: ["*.html", "_next/**/*.{js,css,woff2}", "icons/*.{png,svg}","manifest.webmanifest", "pagefind/pagefind*.{js,pagefind}", "pagefind/pagefind-entry.json", "pagefind/wasm.*.pagefind", "pagefind/*.pf_meta"],
   globIgnores: ["pagefind/pagefind-{ui,modular-ui,component}*"],
   runtimeCaching: [
     // The network first, so that a page in reach is never stale.

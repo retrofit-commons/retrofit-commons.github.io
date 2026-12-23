@@ -61,10 +61,14 @@ function escapeXml(text: string): string {
   return text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
 }
 
+/** What a preview card asks its reader to do. */
+export const callToAction = "Explore the details →"
+
 const margin = 80
-const banner = { size: 34, top: 130 }
-const title = { size: 76, leading: 88, width: 24, lines: 2, top: 250 }
-const body = { size: 36, leading: 50, width: 56, lines: 3, gap: 30 }
+const banner = { size: 34, top: 100 }
+const title = { size: 76, leading: 88, width: 24, lines: 2, top: 210 }
+const body = { size: 36, leading: 50, width: 56, lines: 3, gap: 20 }
+const button = { size: 32, top: 532, width: 400, height: 68, baseline: 577 }
 
 /** The SVG drawing of one page's preview image. */
 export function cardSvg(page: Readonly<Pick<SocialPage, "title" | "description">>): string {
@@ -81,6 +85,8 @@ export function cardSvg(page: Readonly<Pick<SocialPage, "title" | "description">
     text(page.title === siteName ? [] : [siteName], banner.top, 0, `font-size="${String(banner.size)}" fill="#a8b1ff"`),
     text(titleLines, title.top, title.leading, `font-size="${String(title.size)}" font-weight="bold" fill="#ffffff"`),
     text(wrap(page.description, body.width, body.lines), bodyTop, body.leading, `font-size="${String(body.size)}" fill="#c9c9d1"`),
+    `<rect x="${String(margin)}" y="${String(button.top)}" width="${String(button.width)}" height="${String(button.height)}" rx="12" fill="#a8b1ff"/>`,
+    `<text x="${String(margin + button.width / 2)}" y="${String(button.baseline)}" text-anchor="middle" font-size="${String(button.size)}" font-weight="bold" fill="#1b1b1f">${callToAction}</text>`,
     `</g></svg>`,
   ].join("")
 }

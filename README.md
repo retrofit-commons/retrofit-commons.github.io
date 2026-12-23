@@ -44,7 +44,8 @@ pnpm dev
 - `scripts/finish-export.ts` indexes the export with Pagefind and writes the service worker.
 - `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.
 - `public/files/` holds the documents that may be redistributed.
-- The built site is an installable web app. The app and the list pages read offline from the first visit, and any other page once it has been opened. `src/pwa.ts` holds its manifest and icon, and the build draws the icon images and each page's link preview image.
+- The built site is an installable web app. The app and the list pages read offline from the first visit, and any other page once it has been opened. `src/pwa.ts` holds its manifest, icon and favicon, and the build draws the icon images and each page's link preview image.
+- `src/headline.ts` shortens long page titles for search results and link previews, keeping different titles different; the page itself shows the full title. The build fails if `src/head-check.ts` finds a long title or a missing favicon in an exported page.
 - `.github/workflows/ci.yml` checks pull requests. On each push to `main` it releases, then deploys to GitHub Pages, so the site links to the release it was built from.
 
 ## Conventions

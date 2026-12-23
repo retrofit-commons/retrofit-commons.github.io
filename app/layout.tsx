@@ -1,7 +1,7 @@
 import { ColorSchemeScript, mantineHtmlProps } from "@mantine/core"
 import type { Metadata, Viewport } from "next"
 import type { ReactNode } from "react"
-import { touchIcon } from "../src/pwa.ts"
+import { favicon, touchIcon } from "../src/pwa.ts"
 import { siteDescription, siteName, siteUrl } from "../src/social.ts"
 import { site } from "../src/site.ts"
 import { unitKeys } from "../src/unit.ts"
@@ -13,9 +13,9 @@ import "@mantine/core/styles.css"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: siteName, template: `%s | ${siteName}` },
+  title: siteName,
   description: siteDescription,
-  icons: { apple: `/${touchIcon.file}` },
+  icons: { icon: { url: `/${favicon.file}`, type: favicon.type }, apple: `/${touchIcon.file}` },
 }
 
 export const viewport: Viewport = { themeColor: "#242424", width: "device-width", initialScale: 1 }
