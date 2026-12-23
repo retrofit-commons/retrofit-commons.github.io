@@ -6,7 +6,7 @@ const source = z.union([z.string(), z.looseObject({ url: z.string() })])
 type Source = z.infer<typeof source>
 const disputed = z.object({ disputed: z.array(z.strictObject({ value: z.unknown(), sources: z.array(source) })) })
 const variantRecord = z.looseObject({ name: z.string(), code: z.string().optional(), sources: z.array(source).optional() })
-const carRecord = z.looseObject({ variant: z.record(z.string(), variantRecord) })
+const carRecord = z.looseObject({ variant: z.record(z.string(), variantRecord).optional() })
 /** A car's file, checked but returned as it was read, so that its keys stay in their order. */
 export const isCar = (json: unknown): json is z.infer<typeof carRecord> => carRecord.safeParse(json).success
 export type Variant = z.infer<typeof variantRecord>

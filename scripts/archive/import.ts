@@ -44,20 +44,23 @@ for (const host of new Set(pages.map((page) => page.series.host))) {
   const [{ series } = {}] = ofHost
   const record: unknown = existsSync(host) || series?.maker === undefined ? JSON.parse(readFileSync(host, "utf8")) : newCar(series, series.maker)
   if (!isCar(record)) throw new Error(`${host} is not a car with variants`)
+  // A car recorded before any of its variants has none yet.
+  record.variant ??= {}
+  const variants = record.variant
   const described = Map.groupBy(ofHost, (page) => {
-    const found = matchVariant(record.variant, page.name, page.fields.code)
+    const found = matchVariant(variants, page.name, page.fields.code)
     if (found !== undefined) return found
     const key = newKey(page.name, page.fields.code)
     // A recorded variant under this key with another name or code is a different variant.
-    const taken = record.variant[key]
+    const taken = variants[key]
     if (taken !== undefined) throw new Error(`${page.url}: ${key} is already ${taken.name}`)
 
     return key
   })
   for (const [key, phases] of described) {
-    const variant = record.variant[key] ?? { name: phases[0]?.name ?? key }
+    const variant = variants[key] ?? { name: phases[0]?.name ?? key }
     const inOrder = phases.toSorted((first, second) => first.series.years.localeCompare(second.series.years))
-    record.variant[key] = mergeVariant(variant, combinePhases(inOrder.map((page) => ({ years: page.series.years, fields: page.fields }))), inOrder.map(({ url }) => ({ url, retrieved: retrieved(variant, url) })))
+    variants[key] = mergeVariant(variant, combinePhases(inOrder.map((page) => ({ years: page.series.years, fields: page.fields }))), inOrder.map(({ url }) => ({ url, retrieved: retrieved(variant, url) })))
   }
   // The car cites each series page it is made from.
   const cited = sourced.parse(record.sources ?? [])

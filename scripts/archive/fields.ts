@@ -6,6 +6,9 @@ const technical = "PKW_TECH_DATA_PKW_"
 const textFields: Readonly<Record<string, string>> = {
   PKW_KONSTBEZ: "designName",
   PKW_BAUREIHE: "code",
+  PKW_AUFBAU: "structure",
+  PKW_TUERENANZAHL: "doors",
+  PKW_BETATYPBM: "typeRemark",
   PKW_PRODJAHRE: "productionPeriod",
   PKW_PRODJAHRBM: "productionPeriodNote",
   [`${technical}GROUP1_PKW_MOTOR`]: "combustionPrinciple",
