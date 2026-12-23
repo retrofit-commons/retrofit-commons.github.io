@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling a certain 2023 EQS 450+ vehicle.  The mounting brackets near the roof may have sharp edges that can damage the side-curtain air bag during deployment.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 214, \"Side Impact Protection,\" and 226, \"Ejection Mitigation.\""
+  ],
+  "code": "24V960000",
+  "consequence": "An air bag that is damaged during deployment can increase the risk of injury in a crash.",
+  "date": "2024-12",
+  "evidence": "official",
+  "name": "air bags: critical fasteners (US 24V960000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for EQS 450+, model years 2023. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and if necessary, replace the window airbags, and mounting brackets, free of charge.  Owner notification letters were mailed February 7, 2025.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2025010005.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24V960000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2023,
+      "of": "items/mercedes-benz/eqs-v297/model-year",
+      "to": 2023
+    }
+  ]
+}

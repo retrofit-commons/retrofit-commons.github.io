@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling one 2020 GLE450 4MATIC vehicle.  The third-row seating headrests were manufactured with insufficient padding and a securing rod that may not hold the headrest in place, affecting the adjustment and operation of the headrest."
+  ],
+  "code": "19V867000",
+  "consequence": "The headrest may not properly protect the occupant in the event of a crash, increasing their risk of injury.",
+  "date": "2019-12",
+  "evidence": "official",
+  "name": "seats: mid/rear assembly (US 19V867000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLE 450, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify dealers, and MBUSA will replace the third row headrests on the affected vehicle, free of charge.  The recall is expected to begin February 4, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V867000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2020
+    }
+  ]
+}

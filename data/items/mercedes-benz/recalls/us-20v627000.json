@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA LLC. (MBUSA) is recalling certain 2020 GLE 350 vehicles.  The connection of the locking ring between the front and rear part of the drive shaft might not have been installed correctly, possibly resulting in a loss of power transfer between the transfer case and the rear axle differential."
+  ],
+  "code": "20V627000",
+  "consequence": "If the transfer case disconnects from the rear axle differential the vehicle could stall, increasing the risk of a crash.",
+  "date": "2020-10",
+  "evidence": "official",
+  "name": "power train: driveline (US 20V627000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLE 350, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "The affected vehicles are still in dealer inventory, therefore no owners will be notified.  Dealers will replace the drive shaft, free of charge.  Both vehicles were repaired in December 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020100020.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V627000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2020
+    }
+  ]
+}

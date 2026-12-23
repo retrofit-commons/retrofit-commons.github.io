@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2026 GLA 250 vehicles. The bowden cable may have been incorrectly installed, which can prevent the door from opening from inside the vehicle."
+  ],
+  "code": "26V134000",
+  "consequence": "A door that cannot be opened may trap occupants inside the vehicle, which can increase the risk of injury.",
+  "date": "2026-03",
+  "evidence": "official",
+  "name": "latches/locks/linkages: doors (US 26V134000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLA 250, model years 2026. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and repair the bowden cable assembly as necessary, free of charge. Owner notification letters were mailed May 1, 2026. Owners may contact MBUSA customer service at 1-800-367-6372. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning March 13, 2026.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V134000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2026,
+      "of": "items/mercedes-benz/gla-h247/model-year",
+      "to": 2026
+    }
+  ]
+}

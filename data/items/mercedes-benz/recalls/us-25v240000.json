@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2024 E 350 4MATIC, E 450 4MATIC All-Terrain, and E 450 4MATIC vehicles.  The 12-Volt and 48-Volt ground connections for the electrical wiring harness may not be secured properly, resulting in the ground connections overheating."
+  ],
+  "code": "25V240000",
+  "consequence": "Overheated ground connections can increase the risk of a fire.",
+  "date": "2025-04",
+  "evidence": "official",
+  "name": "electrical system: wiring (US 25V240000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for E 350, E 450, model years 2024. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and repair the 12-Volt and 48-Volt ground connections as necessary, free of charge.  Owner notification letters were mailed May 7, 2025.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25V240000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2024,
+      "of": "items/mercedes-benz/e-class-214/model-year",
+      "to": 2024
+    }
+  ]
+}

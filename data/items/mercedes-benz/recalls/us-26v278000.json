@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2026 CLA 350 4MATIC (EV) and  CLA 250+ (EV) vehicles. The front passenger seat belt retractor may have been manufactured with a defect that prevents the deactivation of the child seat safety function (Automatic Locking Retractor). As a result, the seat belt may remain in a locked position and cannot be extended."
+  ],
+  "code": "26V278000",
+  "consequence": "A passenger who is unable to fasten their seat belt is not properly restrained, increasing their risk of injury in a crash.",
+  "date": "2026-05",
+  "evidence": "official",
+  "name": "seat belts: front (US 26V278000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLA 250+ (EV), CLA 350 4MATIC (EV), model years 2026. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will replace the front passenger seat belt, free of charge. Owner notification letters were mailed July 24, 2026. Owners may contact MBUSA customer service at 1-800-367-6372. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning May 8, 2026.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V278000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2026,
+      "of": "items/mercedes-benz/cla-c178/model-year",
+      "to": 2026
+    }
+  ]
+}

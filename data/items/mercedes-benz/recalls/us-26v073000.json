@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2023-2024 EQB 250+, 2022-2024 EQB 300 4MATIC, and EQB 350 4MATIC vehicles. The high voltage battery may fail internally and lead to a vehicle fire while parked or driving."
+  ],
+  "code": "26V073000",
+  "consequence": "A vehicle fire while parked or driving can increase the risk of injury.",
+  "date": "2026-02",
+  "evidence": "official",
+  "name": "electrical system: propulsion system (US 26V073000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for EQB 250+, EQB 300 4MATIC, EQB 350 4MATIC, model years 2022, 2023, 2024. NHTSA names models and model years, not body codes.",
+  "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Also, owners are advised to only charge their vehicles to a maximum of 80% battery capacity until the remedy has been completed. Dealers will replace the high voltage battery, free of charge. Interim letters, notifying owners of the safety risk, were mailed March 13, 2026. Additional letters will be sent once the final remedy is available. This recall replaces recalls 25V050 and 25V894. Vehicles previously repaired under recall 25V050 or 25V894 will need to have the new remedy completed. Owners may contact MBUSA customer service at 1-800-367-6372. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning February 13, 2026.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V073000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2022,
+      "of": "items/mercedes-benz/eqb-x243/model-year",
+      "to": 2024
+    }
+  ]
+}

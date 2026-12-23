@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2020 GLE350, GLE350 4MATIC, GLS450 4MATIC, and GLE450 4MATIC vehicles.  The air conditioner drain hoses may have been incorrectly installed, causing water to drain from the air conditioner into the passenger compartment."
+  ],
+  "code": "19V587000",
+  "consequence": "If a significant volume of water enters the driver and passenger side foot wells, it might cause corrosion and/or short circuits to the electrical components in the area, increasing the risk of fire.  In addition, the emergency call (eCall) feature may be disabled; the vehicle may not be able to be unlocked and/or started; and the engine limp-home mode might be activated during driving.  These features increase the risk of an injury or crash.",
+  "date": "2019-08",
+  "evidence": "official",
+  "name": "equipment: appliance (US 19V587000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLE 350, GLE 450, GLS 450, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect and correct the air conditioner drain hoses, as necessary, free of charge.  The recall began September 6, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019080005.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V587000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167"
+  ]
+}

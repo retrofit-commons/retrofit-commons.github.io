@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2021-2022 S 500, Maybach S 580 4MATIC, 2021-2023 S 580 4MATIC, 2022 S 680 4MATIC, and 2023 S 580e 4MATIC vehicles.  The front brake hoses may rupture and leak brake fluid."
+  ],
+  "code": "25V116000",
+  "consequence": "A brake fluid leak can extend the distance needed to stop the vehicle, increasing the risk of a crash.",
+  "date": "2025-02",
+  "evidence": "official",
+  "name": "service brakes, hydraulic: foundation components (US 25V116000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S 500, S 500 4MATIC, S 580, S 580 4MATIC, S 580 E, S 680 4MATIC, model years 2021, 2022, 2023. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will replace the front brake hoses, free of charge.  Owner notification letters were mailed April 25, 2025.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2025030007.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25V116000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/s-class-223/model-year",
+      "to": 2023
+    }
+  ]
+}

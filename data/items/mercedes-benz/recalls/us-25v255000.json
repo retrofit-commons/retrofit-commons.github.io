@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2023-2024 C-Class, E-Class, S-Class, SL, GLC, EQE SUV, EQE, EQS SUV, and EQS vehicles that were incorrectly repaired under recall 24V-115.  An incorrect fuse box that was not designed for the vehicle may have been installed."
+  ],
+  "code": "25V255000",
+  "consequence": "An incorrect fuse box can result in a sudden loss of drive power or a loss of critical safety functions such as the restraint systems or instrument cluster, increasing the risk of a crash or injury.  Additionally, there could be an increased risk of a fire.",
+  "date": "2025-05",
+  "evidence": "official",
+  "name": "electrical system: wiring (US 25V255000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C43 4MATIC, AMG EQE 53 4MATIC, AMG EQS 53 4MATIC, AMG SL43, AMG SL55 4MATIC+, AMG SL63 4MATIC+, C 300, EQE 350 4MATIC, EQE 500 4MATIC, EQE SUV 350 4MATIC, EQE SUV 500 4MATIC, EQS 450 4MATIC, EQS 450+, EQS 580 4MATIC, EQS SUV 580 4MATIC, GLC 300, S 500 4MATIC, S 580 4MATIC, S 580 E 4MATIC, S 680 4MATIC, model years 2023, 2024. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and replace the main fuse boxes, free of charge.  Owner notification letters were mailed June 6, 2025.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2025050003/4.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25V255000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2021-2023 S580, and Maybach S580 vehicles.  In the event of a mechanical failure in the engine Camtronic system, the engine control unit (ECU) software may cause the engine to overheat or stall."
+  ],
+  "code": "24V704000",
+  "consequence": "An engine stall can increase the risk of a crash.  In addition, an engine that overheats can increase the risk of a fire.",
+  "date": "2024-09",
+  "evidence": "official",
+  "name": "engine and engine cooling: engine (US 24V704000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S 580, S 580 4MATIC, model years 2021, 2022, 2023. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will update the ECU software, free of charge.  Owner notification letters were mailed on November 15, 2024.  Owner notification letters will be mailed in phases, on November 15, 2024, January 10, 2025, and February 21, 2025.  Owners can contact Mercedes-Benz Customer Service at 1-877-496-3691.  MBUSA's number for this recall is 2024100007.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24V704000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/s-class-223/model-year",
+      "to": 2023
+    }
+  ]
+}

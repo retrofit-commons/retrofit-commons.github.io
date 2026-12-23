@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2024 GLE 450e Plug-in Hybrid (PHEV) vehicles.  Due to a software error in the electronic stability program (ESP), the force required to stop the vehicle may increase, possibly requiring an extended distance to stop."
+  ],
+  "code": "23V807000",
+  "consequence": "Extended stopping distance can increase the risk of a crash.",
+  "date": "2023-12",
+  "evidence": "official",
+  "name": "service brakes, hydraulic (US 23V807000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLE 450E 4MATIC, model years 2024. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will update the ESP control unit software, free of charge.  Owner notification letters were mailed on February 29, 2024.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=23V807000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2024,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2024
+    }
+  ]
+}
