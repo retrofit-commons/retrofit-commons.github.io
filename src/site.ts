@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from "node:fs"
 import { join } from "node:path"
 import { type Entry, listing, navigation, type NavigationItem, type Page, pageHeading, pageModel } from "./derive.ts"
+import { headlines } from "./headline.ts"
 import { jsonSchemas } from "./json-schema.ts"
 import { siteLink, withoutFrontMatter } from "./markdown.ts"
 import { loadModel, type Model, type Node } from "./model.ts"
@@ -19,7 +20,8 @@ export type Content =
   | { type: "written"; written: Written; records?: Node["type"]; section?: string }
   | { type: "licences"; texts: { name: string; text: string }[] }
 
-export type Route = SocialPage & { content: Content }
+/** A page, with the form of its title, short enough to show whole, that search results and link previews use. */
+export type Route = SocialPage & { content: Content; headline: string }
 
 export interface Site {
   model: Model
@@ -55,7 +57,7 @@ function routes(root: string, model: Model): Map<string, Route> {
   const found = new Map<string, Route>()
   const add = (path: string, content: Content, title: string, description: string): void => {
     if (found.has(path)) throw new Error(`two pages have the address ${path}`)
-    found.set(path, { path, content, title, description })
+    found.set(path, { path, content, title, description, headline: title })
   }
   const page = (path: string, file: string, extra: Readonly<{ records?: Node["type"]; section?: string }> = {}): void => {
     const written = read(root, file)
@@ -83,6 +85,10 @@ function routes(root: string, model: Model): Map<string, Route> {
     const description = parts.length === 0 ? `${type} in ${siteName}` : [...parts].reverse().map(({ label, value }) => `${label}: ${value}`).join(". ")
     add(`/${id}`, content, title, description)
   }
+
+  // Which way a long title is shortened depends on every other title, so it is settled once all the pages are known.
+  const short = headlines([...found.values()].map(({ title }) => title))
+  for (const route of found.values()) route.headline = short.get(route.title) ?? route.title
 
   return found
 }

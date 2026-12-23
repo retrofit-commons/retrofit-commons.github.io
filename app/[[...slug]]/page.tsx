@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import type { ReactNode } from "react"
+import { documentTitle } from "../../src/headline.ts"
 import { type Route, site } from "../../src/site.ts"
 import { siteName, socialMetadata } from "../../src/social.ts"
 import { PageContent } from "../_components/content.tsx"
@@ -25,7 +26,9 @@ async function route({ params }: Props): Promise<Route> {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const found = await route(props)
 
-  return { title: found.title === siteName ? { absolute: siteName } : found.title, description: found.description, ...socialMetadata(found) }
+  const { path, headline, description } = found
+
+  return { title: documentTitle(headline, siteName), description, ...socialMetadata({ path, title: headline, description }) }
 }
 
 export default async function Page(props: Props): Promise<ReactNode> {

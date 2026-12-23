@@ -28,6 +28,20 @@ export const iconSvg = [
   `</svg>`,
 ].join("")
 
+/** The tab icon. Its letters are paths, so that they do not depend on the reader's fonts, and fill the square to stay legible when small. */
+export const favicon = {
+  file: "icons/favicon.svg",
+  type: "image/svg+xml",
+  svg: [
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">`,
+    `<rect width="32" height="32" rx="6" fill="${background}"/>`,
+    `<g fill="none" stroke="${foreground}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">`,
+    `<path d="M5 24V8h4.5a4.5 4.5 0 0 1 0 9H5m5 0 4.5 7"/>`,
+    `<path d="M27 10.5a5.5 8 0 1 0 0 11"/>`,
+    `</g></svg>`,
+  ].join(""),
+} as const
+
 export const manifest = {
   $schema: "https://json.schemastore.org/web-manifest-combined.json",
   name: siteName,
