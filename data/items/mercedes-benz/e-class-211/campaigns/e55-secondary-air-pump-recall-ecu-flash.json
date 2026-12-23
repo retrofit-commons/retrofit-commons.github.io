@@ -3,16 +3,13 @@
   "category": "service-action",
   "evidence": "forum-reported",
   "name": "Secondary air pump recall with engine control reflash, E 55 AMG",
-  "notes": "Posters disagree on the reflash's purpose and its effect on tuning. One poster says the flash risks the air pump failing sooner.",
+  "notes": "Posters disagree on the reflash's purpose and its effect on tuning; one says it was mainly to do with heating the catalyst. The same poster says going back to the older software risks wearing out the air pump early.",
   "remedy": "recall for the secondary air injection pump, combined with an ECU reflash that also changed unrelated software including a load-limitation map, according to posters",
   "sources": [
     {
       "retrieved": "2026-12-22",
       "url": "https://mbworld.org/forums/w211-amg/156659-attn-2003-2006-e55-owners-check-recalls.html"
     }
-  ],
-  "symptoms": [
-    "catalyst heating and emissions faults, according to posters"
   ],
   "type": "issue",
   "when": [
