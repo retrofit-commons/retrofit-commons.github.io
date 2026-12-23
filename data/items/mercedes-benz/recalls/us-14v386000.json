@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (Mercedes-Benz) is recalling certain model year 2014 SLK 250, SLK 350, SLK 55 AMG, SL 550, SL 63 AMG, and SL 65 AMG vehicles manufactured March 19, 2014, through May 5, 2014.  Due to an air bag assembly error, the front passenger air bag may not deploy properly."
+  ],
+  "code": "14V386000",
+  "consequence": "In the event of a crash necessitating front passenger air bag deployment, the front passenger seat airbag may not properly deploy, increasing the risk of injury to the front passenger seat occupant.",
+  "date": "2014-07",
+  "evidence": "official",
+  "name": "air bags (US 14V386000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SL550, SL63, SL65, SLK250, SLK350, SLK55, model years 2014. NHTSA names models and model years, not body codes.",
+  "remedy": "Mercedes-Benz will notify owners, and dealers will replace the front passenger air bag, free of charge.  Mercedes-Benz distributed an interim letter to owners on July 17, 2014. A second owner letter was mailed after parts became available in mid August 2014.  Owners may contact Mercedes-Benz at 1-800-367-6372.  Note: Until the vehicle has been remedied, owners are advised that passengers or other items should not be placed in the passenger seat.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=14V386000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/slk-r172"
+  ]
+}

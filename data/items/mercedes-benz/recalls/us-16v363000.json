@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2008-2011 C300 Sedan, C300 4matic Sedan, C350 Sedan, C63 AMG Sedan vehicles, 2010-2011 GLK350, GLK350 4-Matic and E350 Coupe vehicles, 2011 SLS AMG, E350 Convertible, E550 Coupe and E550 Convertible vehicles originally sold, or ever registered, in Alabama, California, Florida, Georgia, Hawaii, Louisiana, Mississippi, South Carolina, Texas, Puerto Rico, American Samoa, Guam, the Northern Mariana Islands (Saipan), and the U.S. Virgin Islands, or \"Zone A.\"     Additionally, unless included in \"Zone A\" above, MBUSA is recalling certain model year 2008 C300 Sedan, C350 Sedan, C63 AMG Sedan and C300 4-Matic Sedan vehicles originally sold, or ever registered, in Arizona, Arkansas, Delaware, District of Columbia, Illinois, Indiana, Kansas, Kentucky, Maryland, Missouri, Nebraska, Nevada, New Jersey, New Mexico, North Carolina, Ohio, Oklahoma, Pennsylvania, Tennessee, Virginia, and West Virginia, or \"Zone B.\"    Vehicles not originally sold or ever registered in either Zones A or B are not subject to this safety recall.     These vehicles are equipped with certain air bag inflators assembled as part of the passenger frontal air bag modules, and used as original equipment or replacement equipment.  In the event of a crash necessitating deployment of the front air bags, these inflators may rupture due to propellant degradation occurring after long-term exposure to absolute humidity and temperature cycling."
+  ],
+  "code": "16V363000",
+  "consequence": "An inflator rupture may result in metal fragments striking the vehicle occupants resulting in serious injury or death.",
+  "date": "2016-05",
+  "evidence": "official",
+  "name": "air bags: frontal (US 16V363000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C300, C350, C63, E350, E550, GLK350, SLS, model years 2008, 2009, 2010, 2011. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the passenger frontal air bag modules, free of charge.  Owners were sent an interim notification October 2016.  A second notice will be mailed when remedy parts are available.  Owners may contact MBUSA customer service at 1-877-496-3691.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=16V363000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/sls-c197"
+  ]
+}

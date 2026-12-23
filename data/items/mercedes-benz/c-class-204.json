@@ -1,0 +1,55 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W204",
+    "S204",
+    "C204"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C204",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W204) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S204",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W204) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W204",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W204) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C-Class (W204)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz C-Class (W204) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
+    }
+  ],
+  "type": "item"
+}

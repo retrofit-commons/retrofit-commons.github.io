@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2016 GLE350 4Matic and GLS 450 4Matic vehicles.  The windshield bonding may be insufficient and, as a result, the windshield may separate from the vehicle in a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 208, \"Occupant Crash Protection\" and number 212, \"Windshield Mounting.\""
+  ],
+  "code": "17V079000",
+  "consequence": "If the windshield detaches in the event of a crash, the passenger frontal air bag may not be supported properly after it deploys, increasing the risk of injury.",
+  "date": "2017-02",
+  "evidence": "official",
+  "name": "air bags: frontal (US 17V079000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLS450, model years 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the windshield, free of charge.  The recall began March 2017.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=17V079000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/gl-class-x166/model-year",
+      "to": 2016
+    }
+  ]
+}

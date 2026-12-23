@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R231"
+  ],
+  "body": {
+    "roadster": {
+      "code": "R231",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SL-Class (R231) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R231)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SL-Class (R231)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz SL-Class (R231) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R231)"
+    }
+  ],
+  "type": "item"
+}

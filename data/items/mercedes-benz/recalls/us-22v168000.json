@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2010 E350, 2014 G550, 2008-2009 C300, 2008 C350, 2009 CLK550, 2007 SL550, SLK280, and 2008 SLK350 vehicles.  Various control units may have been updated with incorrect software configuration during a service repair.  This can result in various system failures, such as loss of drive power, reduced exterior lighting, or loss of dynamic control functions, including stability and traction control."
+  ],
+  "code": "22V168000",
+  "consequence": "Various system failures, such as loss of drive power, reduced exterior lighting, or loss of dynamic control functions including stability and traction control, can increase the risk of a crash.",
+  "date": "2022-03",
+  "evidence": "official",
+  "name": "engine and engine cooling: engine (US 22V168000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C300, C350, E350, model years 2008, 2009, 2010. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will update the software configuration on the affected control units, free of charge.  Owner notification letters were mailed May 3, 2022.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2022040003.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=22V168000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

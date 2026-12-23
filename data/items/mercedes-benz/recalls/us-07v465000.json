@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "CERTAIN VEHICLES FAIL TO COMPLY WITH SOME OF THE  REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 208, \"OCCUPANT CRASH PROTECTION.\"  THE REAR OUTBOARD SEAT BELTS DO NOT COMPLY WITH THE LAP-BELT LOCKABILITY REQUIREMENT WHICH ENABLES THE LAP BELT PORTION OF THE BELT TO BE LOCKED BY THE USER TO FACILITATE THE USE OF OLDER NON-LATCH DESIGN CHILD RESTRAINT DEVICES."
+  ],
+  "code": "07V465000",
+  "consequence": "UNDER CERTAIN CIRCUMSTANCES, THIS SITUATION MAY CAUSE THE LOCKING MECHANISM NOT TO PERFORM AS REQUIRED BY THE STANDARD FOR USE WITH OLDER NON-LATCH CHILD RESTRAINTS.",
+  "date": "2007-10",
+  "evidence": "official",
+  "name": "seat belts: rear/other (US 07V465000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C-CLASS, model years 2008. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL REPLACE ALL POTENTIALLY AFFECTED SEAT BELTS.  THE RECALL BEGAN ON NOVEMBER 19, 2007.  OWNERS MAY CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=07V465000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2008,
+      "of": "items/mercedes-benz/c-class-204/model-year",
+      "to": 2008
+    }
+  ]
+}

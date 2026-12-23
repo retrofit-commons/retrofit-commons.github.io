@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X166"
+  ],
+  "body": {
+    "suv": {
+      "code": "X166",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GL-Class (X166) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GL-Class_(X166)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GL-Class and GLS (X166)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GL-Class (X166) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GL-Class_(X166)"
+    }
+  ],
+  "type": "item"
+}

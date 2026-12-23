@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C218",
+    "X218"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C218",
+      "name": "4-door coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLS-Class (W218) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_(W218)"
+        }
+      ]
+    },
+    "shooting-brake": {
+      "code": "X218",
+      "name": "Shooting brake",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLS-Class (W218) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_(W218)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CLS (C218, X218)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CLS-Class (W218) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_(W218)"
+    }
+  ],
+  "type": "item"
+}

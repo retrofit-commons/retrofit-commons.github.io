@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz is recalling certain model year 2011-2012 S400, S550, S550 4Matic, S63 AMG, C300, C300 4Matic, E350, GLK350, GLK350 4Matic, CL550 4Matic, and CL63 AMG vehicles manufactured from April 18, 2011, through July 12, 2011.  Due to an irregularity stemming from the molding process of the fuel filter flange, the fuel filter flange may crack when operated in high temperatures."
+  ],
+  "code": "12V557000",
+  "consequence": "If the fuel filter flange cracks, it will leak fuel which may lead to a fire if an external ignition source is present.",
+  "date": "2012-12",
+  "evidence": "official",
+  "name": "fuel system, gasoline (US 12V557000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C300, E350, GLK350, model years 2011, 2012. NHTSA names models and model years, not body codes.",
+  "remedy": "Mercedes-Benz will notify owners, and dealers will replace the fuel filter, free of charge.  The recall campaign is expected to begin in February 2013.  Owners may contact Mercedes-Benz at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=12V557000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/glk-x204"
+  ]
+}

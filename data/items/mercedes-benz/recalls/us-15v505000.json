@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2016 Mercedes Benz E350, E400, E400 4Matic, E63 4M S AMG, E350 4Matic, E63-4M S AMG, 2015 CLS400, CLS400 4Matic, CLS550, CLS63-4M \"P\" AMG, and CLS550 4Matic vehicles manufactured April 16, 2015, to April 22, 2015. The integral steel cable that secures the rubber seal to the bulkhead might have been damaged due to the supplier rework of the rubber seal. In the event the rubber seal is not properly secured around the engine compartment, it is possible for the rubber seal to temporarily stick to the hood when it is opened and then may fall into the engine bay when the hood is closed."
+  ],
+  "code": "15V505000",
+  "consequence": "If the rubber seal falls into the engine compartment, it may contact parts of the engine or exhaust system, increasing the risk of a fire.",
+  "date": "2015-08",
+  "evidence": "official",
+  "name": "engine and engine cooling: engine (US 15V505000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLS400, CLS550, CLS63, E350, E400, E63, model years 2015, 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the rubber seal, in the engine compartment, free of charge. The recall began on September 2, 2015. MBUSA's number is 2015080001.  Owners may contact MBUSA customer service at 1-201-573-5339.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=15V505000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/e-class-212"
+  ]
+}
