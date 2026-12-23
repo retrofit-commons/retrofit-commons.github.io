@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2018 CLA250 and CLA250 4MATIC vehicles.  The tail lights and the side marker lights may flicker or fail, affecting the vehicle's visibility."
+  ],
+  "code": "19V131000",
+  "consequence": "Reduced visibility increases the risk of crash.",
+  "date": "2019-02",
+  "evidence": "official",
+  "name": "exterior lighting (US 19V131000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLA 250, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the affected light bulb sockets, free of charge.  The recall began April 5, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019030009.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V131000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/cla-c117/model-year",
+      "to": 2018
+    }
+  ]
+}

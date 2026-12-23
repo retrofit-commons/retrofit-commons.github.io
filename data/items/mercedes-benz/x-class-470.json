@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W470"
+  ],
+  "body": {
+    "pickup": {
+      "code": "W470",
+      "name": "Pickup",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz X-Class (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "X-Class (W470)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz X-Class (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class"
+    }
+  ],
+  "type": "item"
+}

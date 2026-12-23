@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (Mercedes-Benz) is recalling certain model year 2014 S550 vehicles manufactured April 11, 2013, through October 14, 2013.  In the affected vehicles, the front seat belt anchor might not be installed correctly allowing it to come loose in a crash."
+  ],
+  "code": "13V576000",
+  "consequence": "If the seat belt anchor comes loose, in the event of a crash, the occupant may not be properly secured, increasing the risk of injury.",
+  "date": "2013-11",
+  "evidence": "official",
+  "name": "seat belts: front (US 13V576000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S550, model years 2014. NHTSA names models and model years, not body codes.",
+  "remedy": "Mercedes-Benz will notify owners, and dealers will inspect and correct the front seat belt anchor fitting, as necessary, free of charge.  The recall began on December 20, 2013.  Owners may contact Mercedes-Benz at 1-800-367-6372. Mercedes-Benz's recall number is 2013110008.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=13V576000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2014,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2014
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2020 C300, E350, and GLC300 vehicles equipped with turbocharged 4-cylinder gasoline engines.  The screws that retain the turbocharger oil feed and return lines may not have been properly tightened, possibly resulting in an oil leak."
+  ],
+  "code": "20V364000",
+  "consequence": "An oil leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+  "date": "2020-06",
+  "evidence": "official",
+  "name": "engine and engine cooling: engine (US 20V364000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C 300, E 350, GLC 300, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the turbocharger oil lines and tighten them as necessary, free of charge.  The recall began August 17, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020070017.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V364000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

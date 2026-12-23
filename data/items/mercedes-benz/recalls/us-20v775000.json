@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2020 AMG GT vehicles.  The headlights may have been incorrectly aimed too high.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamp, Reflective Devices and Associated Equipment.\""
+  ],
+  "code": "20V775000",
+  "consequence": "Incorrectly aimed headlights can reduce the visibility of oncoming traffic, increasing the risk of a crash.",
+  "date": "2020-12",
+  "evidence": "official",
+  "name": "exterior lighting: headlights (US 20V775000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GT, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will check the headlight aim, and correct it, if necessary, free of charge.  The recall began January 20, 2021.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020120016.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V775000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/amg-gt-c190/model-year",
+      "to": 2020
+    }
+  ]
+}

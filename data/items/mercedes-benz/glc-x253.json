@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X253",
+    "C253"
+  ],
+  "body": {
+    "suv": {
+      "code": "X253",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
+    "suv-coupe": {
+      "code": "C253",
+      "name": "Coupé SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLC (X253, C253)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLC (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2018 Mercedes-Benz E400 Cabrio and E400 4Matic Cabrio vehicles.  The child seat anchoring system (ISOFIX) in these vehicles may not have been properly installed.  As a result, in the event of a crash, the ISOFIX console may partially detach from the car body."
+  ],
+  "code": "18V513000",
+  "consequence": "If the ISOFIX console partially detaches in a crash, it can increase the risk of injury for a child in a child seat.",
+  "date": "2018-08",
+  "evidence": "official",
+  "name": "child seat: latch strap (US 18V513000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for E 400, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the ISOFIX console, and replace it if necessary, free of charge.  The recall began September 28, 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2018080015.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V513000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/e-class-213/model-year",
+      "to": 2018
+    }
+  ]
+}

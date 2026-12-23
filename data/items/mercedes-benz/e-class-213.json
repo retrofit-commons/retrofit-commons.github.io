@@ -1,0 +1,67 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W213",
+    "S213",
+    "C238",
+    "A238"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A238",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W213) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C238",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W213) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S213",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W213) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W213",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W213) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "E-Class (W213)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz E-Class (W213) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)"
+    }
+  ],
+  "type": "item"
+}

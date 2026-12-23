@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2014 CLA 250C vehicles manufactured September 10, 2014, to September 11, 2014, 2014 CLA 250C 4Matic vehicles manufactured September 13, 2014, to September 25, 2014, and 2014 CLA 45 AMG 4Matic vehicles manufactured September 10, 2014, to September 25, 2014. The affected vehicles have fuses that may have been incorrectly installed in the passenger side interior fuse boxes."
+  ],
+  "code": "15V426000",
+  "consequence": "If the fuses were not properly installed, they may lose electrical contact.  In the event of a loss of electrical contact, certain systems may be impacted, including the function of the front passenger seat occupancy recognition system, the passenger side air bag indicator lamp, the instrument cluster and the windshield wipers.  Should the function of the front passenger seat occupancy recognition system or the passenger side airbag indicator lamp be affected, the risk of injury for passengers in the event of a crash would be increased.  Should the function of the instrument cluster and the windshield wipers be affected, the risk of a crash would be increased.",
+  "date": "2015-07",
+  "evidence": "official",
+  "name": "air bags: sensor (US 15V426000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLA45, CLA250, model years 2014. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the position and orientation of the fuses, and if necessary, replace the fuse box, free of charge.  The recall began on August 18, 2015.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2015060007.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=15V426000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2014,
+      "of": "items/mercedes-benz/cla-c117/model-year",
+      "to": 2014
+    }
+  ]
+}

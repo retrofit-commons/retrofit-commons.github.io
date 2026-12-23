@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2018 Mercedes-Maybach S560 and S560 4Matic and Mercedes S450 4Matic, S450, S560, S560 4Matic, and S560 Coupe 4Matic vehicles.  The electrical power bars inside the pre-fuse box in the trunk may not have been secured properly."
+  ],
+  "code": "18V407000",
+  "consequence": "If the power bars are not properly secured, it can cause higher electrical resistance increasing the risk of a fire.  Additionally, an intermittent contact between the power bars could lead to a loss of vehicle functions. The engine operation, the seat belt functions and the instrument cluster could be impaired, increasing the risk of a crash and injuries.",
+  "date": "2018-06",
+  "evidence": "official",
+  "name": "electrical system (US 18V407000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S 450, S 560 4MATIC, S560, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the pre-fuse box, replacing it as necessary, free of charge.  The recall began August 30, 2018.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2018080001.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V407000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2018
+    }
+  ]
+}

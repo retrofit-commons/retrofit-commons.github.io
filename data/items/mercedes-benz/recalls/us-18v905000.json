@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2018-2019 Mercedes-Benz GLC63 AMG Coupe, GLC63S AMG Coupe, and GLC63 vehicles.  In the event of a crash, the frontal air bag may have a delayed deployment for certain unbelted front seat passengers.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 208, \"Occupant Crash Protection.\""
+  ],
+  "code": "18V905000",
+  "consequence": "A delay in the air bag deployment can increase the risk of injury.",
+  "date": "2018-12",
+  "evidence": "official",
+  "name": "air bags: frontal (US 18V905000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLC63, AMG GLC63S, model years 2018, 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA has notified owners, and dealers will update the air bag control unit software parameters, free of charge.  The recall began March 1, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019020004.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V905000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/glc-x253/model-year",
+      "to": 2019
+    }
+  ]
+}

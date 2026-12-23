@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C117",
+    "X117"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C117",
+      "name": "4-door coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    },
+    "shooting-brake": {
+      "code": "X117",
+      "name": "Shooting brake",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CLA (C117, X117)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CLA (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+    }
+  ],
+  "type": "item"
+}

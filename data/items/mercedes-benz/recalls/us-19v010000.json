@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2014 C250, C300 4Matic, C350, C63 AMG, E350 4Matic Coupe, E350 Cabrio, E350 Coupe, SLS AMG Cabrio, SLS AMG Coupe, 2014-2015 C250 Coupe, C350 4Matic Coupe, C350 Coupe, C63 AMG Coupe, GLK 350, GLK250 BlueTec 4Matic, GLK350 RWD, 2015-2017 E400 4Matic Coupe, E400 Cabrio, E400 Coupe, 2014-2017 E550 Cabrio, and 2014-2016 E550 Coupe vehicles sold, or ever registered, in the states of AL, CA, FL, GA, HI, LA, MS, SC, TX, PR, AS, GU, the MP, and VI or \"Zone A.\"    Additionally, MBUSA is recalling certain 2012-2014 C250, E350 4Matic Coupe, SLS AMG Cabrio, 2012-2015 C250 Coupe, C350 4Matic Coupe, C350 Coupe, C63 AMG Coupe, 2011 C300, 2011-2014 C300 4Matic, C350, C63 AMG, E350 Cabrio, E350 Coupe, SLS AMG Coupe, 2015-2016 E400 4Matic Coupe, E400 Cabrio, E400 Coupe, 2011-2016 E550 Cabrio, E550 Coupe, 2011-2015 GLK350 4Matic, GLK350 RWD, and 2013-2015 GLK250 BlueTec 4Matic vehicles ever registered in the states of AZ, AR, DE, DC, IL, IN, KS, KY, MD, MO, NE, NV, NJ, NM, NC, OH, OK, PA, TN, VA, and WV or \"Zone B.\"    MBUSA is also recalling certain 2012-2014 C250, E350 4Matic Coupe, SLS AMG Cabrio 2012-2015 C250 Coupe, C350 4Matic Coupe, C350 Coupe, C63 AMG Coupe, 2010-2011 C300, 2010-2014 C300 4Matic, C350, C63 AMG, E350 Coupe, 2011-2014 E350 Cabrio, SLS AMG Coupe, 2015-2016 E400 4Matic Coupe, E400 Cabrio, E400 Coupe, 2016-2017 E550 Cabrio, 2010-2016 E550 Coupe, 2010-2015 GLK350 4Matic, GLK350 RWD, and 2013-2015 GLK250 BlueTec 4Matic vehicles ever registered in the states of AK, CO, CT, ID, IA, ME, MA, MI, MN, MO, NH, NY, ND, OR, RI, SD, UT, VT, WA, WI and WY or \"Zone C.\"    These vehicles are equipped with air bag inflators assembled as part of the passenger frontal air bag modules that may explode due to propellant degradation occurring after long-term exposure to high absolute humidity, temperature and temperature cycling."
+  ],
+  "code": "19V010000",
+  "consequence": "An inflator explosion may result in sharp metal fragments striking the passenger or other occupants resulting in serious injury or death.",
+  "date": "2019-01",
+  "evidence": "official",
+  "name": "air bags: frontal (US 19V010000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C63, C350, E400, model years 2015, 2017. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the passenger frontal air bag module, free of charge. The recall began March 29, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V010000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-213"
+  ]
+}
