@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W245"
+  ],
+  "body": {
+    "mpv": {
+      "code": "W245",
+      "name": "Compact MPV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz B-Class (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "B-Class (W245)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz B-Class (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class"
+    }
+  ],
+  "type": "item"
+}

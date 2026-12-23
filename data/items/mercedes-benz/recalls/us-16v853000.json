@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Midwest Automotive Designs, LLC (Midwest) is recalling certain model year 2016 Mercedes Benz Sprinter 2500 and 3500 vehicles manufactured July 1, 2016, to September 30, 2016, equipped with certain left side seat adjusters, model number 486077 manufactured by Atwood.  The affected seat adjusters may allow the seats to move in the event of a crash.  As such, these adjusters fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages\", and 207 \"Seating Systems.\""
+  ],
+  "code": "16V853000",
+  "consequence": "If the seat moves in the event of a crash, the seat occupant would be at an increased risk of injury.",
+  "date": "2016-11",
+  "evidence": "official",
+  "name": "seat belts: front (US 16V853000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 2500, SPRINTER 3500, model years 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "Midwest will notify owners, and dealers will replace the left slide track, free of charge.  The recall began on December 22, 2016.  Owners may contact Midwest customer service at 1-574-522-4878.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=16V853000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2016
+    }
+  ]
+}

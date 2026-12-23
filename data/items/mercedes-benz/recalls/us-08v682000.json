@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "MERCEDES-BENZ IS RECALLING 577 MY 2008 GL-CLASS, M-CLASS, AND R-CLASS VEHICLES.  A DEFECT MAY EXIST IN THE DRIVING PIN USED TO CONTROL THE OIL PRESSURE OF THE POWER STEERING."
+  ],
+  "code": "08V682000",
+  "consequence": "IF A DEFECTIVE DRIVING PIN EXISTS IN A VEHICLE AND THE PIN BREAKS DURING NORMAL VEHICLE TURNING, THE NORMALLY AVAILABLE HYDRAULIC SUPPORT FUNCTION WILL NO LONGER FUNCTION AND STEERING WHEEL OPERATION WILL BE LIMITED.",
+  "date": "2008-12",
+  "evidence": "official",
+  "name": "steering: hydraulic power assist system (US 08V682000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for M CLASS, model years 2008. NHTSA names models and model years, not body codes.",
+  "remedy": "MERCEDES-BENZ WILL REPLACE THE STEERING GEARS.  THE RECALL BEGAN ON JANUARY 28, 2009.  OWNER MAY CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=08V682000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2008,
+      "of": "items/mercedes-benz/m-class-164/model-year",
+      "to": 2008
+    }
+  ]
+}

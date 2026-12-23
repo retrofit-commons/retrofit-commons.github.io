@@ -49,5 +49,13 @@ export const carModels: readonly CarModels[] = [
   { car: "items/mercedes-benz/e-class-212", model: /^(?:AMG )?E[- ]?(?:CLASS|250|300|350|400|550|63)(?!\d)/u, from: 2010, to: 2016 },
   { car: "items/mercedes-benz/glk-x204", model: /^GLK/u, from: 2010, to: 2015 },
   { car: "items/mercedes-benz/c-class-204", model: /^(?:AMG )?C[- ]?(?:CLASS|250|300|350|63)(?!\d)/u, from: 2008, to: 2014 },
+  { car: "items/mercedes-benz/sprinter-906", model: /SPRINTER/u, from: 2007, to: 2018 },
+  { car: "items/mercedes-benz/s-class-221", model: /^(?:AMG )?S[- ]?(?:CLASS|350|400|450|550|600|63|65)(?!\d)/u, from: 2007, to: 2013 },
+  { car: "items/mercedes-benz/cl-class-c216", model: /^(?:AMG )?CL[- ]?(?:CLASS|550|600|63|65)(?!\d)/u, from: 2007, to: 2014 },
+  { car: "items/mercedes-benz/gl-class-x164", model: /^(?:AMG )?GL[- ]?(?:CLASS|320|350|450|550)(?!\d)/u, from: 2007, to: 2012 },
+  { car: "items/mercedes-benz/m-class-164", model: /^(?:AMG )?ML?[- ]?(?:CLASS|320|350|450|500|550|63)(?!\d)/u, from: 2006, to: 2011 },
+  { car: "items/mercedes-benz/r-class-251", model: /^(?:AMG )?R[- ]?(?:CLASS|320|350|500|63)(?!\d)/u, from: 2006, to: 2013 },
+  { car: "items/mercedes-benz/cls-c219", model: /^(?:AMG )?CLS[- ]?(?:CLASS|500|550|55|63)(?!\d)/u, from: 2006, to: 2011 },
+  { car: "items/mercedes-benz/slk-r171", model: /^(?:AMG )?SLK/u, from: 2005, to: 2011 },
   { car: "items/mercedes-benz/e-class-211", model: /^(?:E[- ]?CLASS|E ?(?:280|300|320|350|500|550|55|63)(?!\d))/u, from: 2003, to: 2009 },
 ]

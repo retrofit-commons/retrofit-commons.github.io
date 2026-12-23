@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "SPRINTER IS RECALLING CERTAIN MODEL YEAR 2010-2011 FREIGHTLINER 2500 SPRINTER AND MERCEDES-BENZ SPRINTER VEHICLES EQUIPPED WITH AN EMERGENCY EXIT WINDOW.  THE ADHESIVE BOND BETWEEN THE GLASS AND THE HINGE ON THE TOP OF THE WINDOW MAY LOOSEN."
+  ],
+  "code": "10V642000",
+  "consequence": "THE EMERGENCY EXIT WINDOW MAY SEPARATE FROM THE BODY AND COULD FALL INCREASING THE RISK OF INJURIES TO THE PASSENGER OR DRIVER.",
+  "date": "2010-12",
+  "evidence": "official",
+  "name": "equipment (US 10V642000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 2500, model years 2010, 2011. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL REPLACE THE EMERGENCY EXIT WINDOW IF NECESSARY FREE OF CHARGE.  THE SAFETY RECALL BEGAN ON FEBRUARY 11, 2011.  OWNERS MAY CONTACT SPRINTER AT 1-201-573-0600.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=10V642000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2010,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2011
+    }
+  ]
+}

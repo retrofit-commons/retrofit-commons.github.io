@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W221",
+    "V221"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W221",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W221) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W221)"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V221",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W221) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W221)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W221)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz S-Class (W221) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W221)"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Cummings Mobility Conversion & Supply (Cummings) is recalling certain model year 2006-2014 Ford E-150, E-250, E-350, Chevrolet Express, 2006-2008 Dodge Sprinter, and 2009-2014 Mercedes-Benz Sprinter, and 2013 Ford Transit Connect vehicles manufactured January 1, 2006, to October 8, 2014, equipped with certain model S2005, S2010, S5005, S5010, S5505, and S5510 wheelchair lifts manufactured by Ricon Corporation after January 1, 2006.  The platform side plate of the affected wheelchair lifts may crack."
+  ],
+  "code": "14V706000",
+  "consequence": "If the platform side plates crack, the lift platform can separate from the lift and come to rest against the vehicle's lift door.  When the doors are opened, the platform may fall out, increasing the risk of injury to the lift operator.",
+  "date": "2014-11",
+  "evidence": "official",
+  "name": "equipment adaptive/mobility (US 14V706000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 3500, model years 2009, 2010, 2011, 2012, 2013, 2014. NHTSA names models and model years, not body codes.",
+  "remedy": "Cummings will notify owners to take buses to a Ricon dealer or service center who will install supplemental platform support bumpers.  Any platform that has already started cracking will be replaced, free of charge.  The recall began January 13, 2015.  Owners may contact Cumming's customer service at 1-800-639-5438 or Ricon customer service at 1-800-322-2884.  Cumming's number for this recall is 14E-041.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=14V706000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2009,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2014
+    }
+  ]
+}

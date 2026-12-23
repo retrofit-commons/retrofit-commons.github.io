@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "ON CERTAIN PASSENGER VEHICLES, DURING THE PRODUCTION PROCESS, THE THREADS IN THE NUT USED TO SECURE THE SEAT BELT BUCKLE IN A LIMITED NUMBER OF SECOND ROW SEATS MAY BE MISSING.  THE ABSENCE OF THE SCREW THREADS RESULTS IN AN INCOMPLETE CONNECTION OF THE BUCKLE TO THE SEAT."
+  ],
+  "code": "06V101000",
+  "consequence": "IN THE EVENT OF A CRASH, A SEAT OCCUPANT MAY NOT BE PROPERLY RESTRAINED INCREASING THE RISK OF PERSONAL INJURY.",
+  "date": "2006-04",
+  "evidence": "official",
+  "name": "seat belts: rear/other (US 06V101000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for R CLASS, model years 2006. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL INSPECT TO SEE IF THE NUT IS MISSING AND REPLACE THE SEAT IF NECESSARY FREE OF CHARGE.  THE RECALL BEGAN ON MAY 3, 2006.  OWNERS MAY CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=06V101000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2006,
+      "of": "items/mercedes-benz/r-class-251/model-year",
+      "to": 2006
+    }
+  ]
+}
