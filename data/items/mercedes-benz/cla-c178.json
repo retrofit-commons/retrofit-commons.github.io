@@ -1,0 +1,253 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C178",
+    "C174",
+    "X178",
+    "X174"
+  ],
+  "body": {
+    "saloon": {
+      "code": "C178",
+      "name": "Saloon, combustion",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    },
+    "saloon-electric": {
+      "code": "C174",
+      "name": "Saloon, electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    },
+    "saloon-long": {
+      "name": "Long-wheelbase saloon (China)",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    },
+    "shooting-brake": {
+      "code": "X178",
+      "name": "Shooting brake, combustion",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    },
+    "shooting-brake-electric": {
+      "code": "X174",
+      "name": "Shooting brake, electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CLA (C178, C174, X178, X174)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CLA (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "cla-180": {
+      "acceleration": "8.8 s",
+      "combustionPrinciple": "turbocharged four-cylinder petrol mild hybrid (M252)",
+      "displacement": "1499 cc",
+      "drivetrain": "FWD",
+      "from": "2025-11",
+      "fuelConsumption": "4.9 l/100 km",
+      "gearing": "8-speed dual-clutch automatic",
+      "maximumSpeed": "218 km/h",
+      "name": "CLA 180",
+      "ratedOutput": "136+30 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 200
+    },
+    "cla-200": {
+      "acceleration": "8.0 s",
+      "combustionPrinciple": "turbocharged four-cylinder petrol mild hybrid (M252)",
+      "displacement": "1499 cc",
+      "drivetrain": "FWD",
+      "from": "2025-11",
+      "fuelConsumption": "4.9 l/100 km",
+      "gearing": "8-speed dual-clutch automatic",
+      "maximumSpeed": "232 km/h",
+      "name": "CLA 200",
+      "ratedOutput": "163+30 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 250
+    },
+    "cla-200-4matic": {
+      "acceleration": "7.9 s",
+      "combustionPrinciple": "turbocharged four-cylinder petrol mild hybrid (M252)",
+      "displacement": "1499 cc",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2025-11",
+      "fuelConsumption": "5.2 l/100 km",
+      "gearing": "8-speed dual-clutch automatic",
+      "maximumSpeed": "228 km/h",
+      "name": "CLA 200 4MATIC",
+      "ratedOutput": "163+30 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 250
+    },
+    "cla-200-electric": {
+      "acceleration": "7.5 s",
+      "drivetrain": "RWD",
+      "engineType": "electric, 58 kWh battery",
+      "from": "2025-10",
+      "gearing": "2-speed automatic",
+      "maximumSpeed": "210 km/h",
+      "name": "CLA 200 with EQ technology",
+      "powerHp": 224,
+      "powerKw": 165,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 335
+    },
+    "cla-220": {
+      "acceleration": "7.2 s",
+      "combustionPrinciple": "turbocharged four-cylinder petrol mild hybrid (M252)",
+      "displacement": "1499 cc",
+      "drivetrain": "FWD",
+      "from": "2025-11",
+      "fuelConsumption": "5.1 l/100 km",
+      "gearing": "8-speed dual-clutch automatic",
+      "maximumSpeed": "240 km/h",
+      "name": "CLA 220",
+      "ratedOutput": "190+30 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 300
+    },
+    "cla-220-4matic": {
+      "acceleration": "7.1 s",
+      "combustionPrinciple": "turbocharged four-cylinder petrol mild hybrid (M252)",
+      "displacement": "1499 cc",
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2025-11",
+      "fuelConsumption": "5.5 l/100 km",
+      "gearing": "8-speed dual-clutch automatic",
+      "maximumSpeed": "237 km/h",
+      "name": "CLA 220 4MATIC",
+      "ratedOutput": "190+30 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 300
+    },
+    "cla-250-plus": {
+      "acceleration": "6.7 s",
+      "drivetrain": "RWD",
+      "engineType": "electric, 85 kWh battery",
+      "from": "2025-06",
+      "gearing": "2-speed automatic",
+      "maximumSpeed": "210 km/h",
+      "name": "CLA 250+ with EQ technology",
+      "powerHp": 272,
+      "powerKw": 200,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 335
+    },
+    "cla-350-4matic": {
+      "acceleration": "4.9 s",
+      "drivetrain": "AWD (4MATIC)",
+      "engineType": "electric, 85 kWh battery",
+      "from": "2025-06",
+      "gearing": "2-speed automatic",
+      "maximumSpeed": "210 km/h",
+      "name": "CLA 350 4MATIC with EQ technology",
+      "powerHp": 354,
+      "powerKw": 260,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 515
+    },
+    "cla-45-4matic-plus": {
+      "acceleration": "2.7 s",
+      "drivetrain": "AWD, three motors",
+      "engineType": "electric, 94 kWh battery",
+      "gearing": "2-speed automatic",
+      "name": "Mercedes-AMG CLA 45 4MATIC+",
+      "powerHp": 671,
+      "powerKw": 500,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ],
+      "torqueNm": 1759
+    }
+  }
+}
