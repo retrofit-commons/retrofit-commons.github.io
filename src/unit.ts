@@ -115,6 +115,27 @@ export function fixedBy(model: Model, id: string): string[] {
   return node.type === "configuration" ? listed(node) : [id]
 }
 
+/**
+ * What there is left to ask on the page of `id`. The page's own things are not asked again, and on a dimension value's page a choice is limited to
+ * what the configurations with that value have, where every one of them says. A choice with one answer is no question.
+ */
+export function askedOn(model: Model, id: string, groups: readonly Group[]): Group[] {
+  const node = model.nodes.get(id)
+  const fixed = new Set(fixedBy(model, id))
+  const made = node?.type === "dimension" ? [...model.nodes.values()].filter((each) => each.type === "configuration" && each.owner === node.owner && listed(each).includes(id)) : []
+
+  return groups.flatMap((group) => {
+    if (group.many) return [group]
+    if (group.choices.some(({ path }) => fixed.has(path))) return []
+    const had = made.map((each) => listed(each).filter((path) => group.choices.some((choice) => choice.path === path)))
+    if (made.length === 0 || had.some((paths) => paths.length === 0)) return [group]
+    const possible = new Set(had.flat())
+    const choices = group.choices.filter(({ path }) => possible.has(path))
+
+    return choices.length < 2 ? [] : [{ ...group, choices }]
+  })
+}
+
 /** Narrows the page of `id`, a host or one of its dimension values or configurations, by what has been chosen. */
 export function narrow(model: Model, id: string, chosen: readonly string[]): Unit {
   const node = model.nodes.get(id)

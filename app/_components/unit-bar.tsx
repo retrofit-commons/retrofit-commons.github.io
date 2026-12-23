@@ -6,7 +6,7 @@ import { type ReactNode, useState } from "react"
 import { labelOf } from "../../src/label.ts"
 import type { Model } from "../../src/model.ts"
 import { type SavedUnit, savedUnits } from "../../src/unit-address.ts"
-import { type Group as Choices, pastedOptions, savedAddress, type Unit } from "../../src/unit.ts"
+import { askedOn, type Group as Choices, pastedOptions, savedAddress, type Unit } from "../../src/unit.ts"
 import { listed } from "../../src/exclusion.ts"
 import { Phrase } from "./phrase.tsx"
 
@@ -118,8 +118,7 @@ function Paste({ groups, chosen, onChoose }: Readonly<Pick<Props, "groups" | "ch
 export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Readonly<Props>): ReactNode {
   const page = model.nodes.get(id)
   const fixedPaths = new Set(page?.owner === undefined ? [] : page.type === "configuration" ? listed(page) : [id])
-  // What the page is of is not asked again.
-  const asked = groups.filter((group) => group.many || !group.choices.some(({ path }) => fixedPaths.has(path)))
+  const asked = askedOn(model, id, groups)
   const set = (group: Choices, paths: readonly string[]): void => {
     const own = new Set(group.choices.map(({ path }) => path))
     onChoose([...chosen.filter((path) => !own.has(path)), ...paths])

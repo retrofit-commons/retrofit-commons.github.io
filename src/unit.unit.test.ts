@@ -4,7 +4,7 @@ import { tables } from "./derive.ts"
 import type { Phrase } from "./fits.ts"
 import { loadModel, type Model } from "./model.ts"
 import { boats, claim, item, relation, repository } from "./test-support.ts"
-import { groupsOf, narrow, pastedOptions, pick, query, savedAddress } from "./unit.ts"
+import { askedOn, groupsOf, narrow, pastedOptions, pick, query, savedAddress } from "./unit.ts"
 
 const skiff = "items/acme/skiff"
 const radio = "items/acme/radio"
@@ -102,4 +102,11 @@ void test("a saved unit keeps the page it was saved from and the choices made th
   assert.equal(address, `/${skiff}/configurations/short-old?options=500`)
   assert.deepEqual(pick(groups, new URL(address, "https://example.com").searchParams), [aerial])
   assert.equal(savedAddress(skiff, groups, []), `/${skiff}`)
+})
+
+void test("a value's page asks only what the configurations with that value leave open", (context) => {
+  const model = load(context)
+  const groups = groupsOf(model, skiff)
+  assert.deepEqual(askedOn(model, `${skiff}/hull/short`, groups).map(({ key }) => key), ["options"])
+  assert.deepEqual(askedOn(model, skiff, groups).map(({ key }) => key), ["hull", "era", "motor", "options"])
 })
