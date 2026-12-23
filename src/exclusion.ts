@@ -79,7 +79,7 @@ export function rulesOf(model: Model): Rules {
         add(rules.placed, subject, edge)
         for (const replaced of values(edge, effect.replaces)) add(rules.placed, replaced, edge)
       }
-      if (effect.type === "only" || effect.type === "places") for (const host of objects) recorded(subject, host)
+      if (effect.type === "only" || effect.type === "places" || effect.type === "records") for (const host of objects) recorded(subject, host)
     }
   }
   for (const node of model.nodes.values()) {

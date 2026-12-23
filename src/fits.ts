@@ -192,6 +192,12 @@ export function fitting(model: Model, { at, scope, when, things, applies, condit
   // A page about one host says nothing of the others a record covers.
   const elsewhere = (path: string): boolean => onHost && isHost(model, path) && ownerOf(model, path) !== host
   const open = (paths: readonly string[]): string[] => paths.filter((path) => !settled(path) && !elsewhere(path))
+  // Paths in one group are a choice of one, so meeting any of them meets the whole choice.
+  const unmet = (paths: readonly string[]): string[] => {
+    const met = new Set(paths.filter((path) => settled(path)).map((path) => group(model, path)))
+
+    return open(paths).filter((path) => !met.has(group(model, path)))
+  }
   const strings = (condition: When): string[] => (Array.isArray(condition) ? condition.filter((entry) => typeof entry === "string") : [])
   const rest = (condition: When): Phrase[] => (Array.isArray(condition) ? condition.filter((entry) => typeof entry !== "string").map((entry) => phrase(model, entry)) : [phrase(model, condition)])
   const all = (stated: ReturnType<typeof described>, others: readonly Phrase[]): Phrase[] => [...stated.made, ...others, ...stated.needs]
@@ -202,11 +208,11 @@ export function fitting(model: Model, { at, scope, when, things, applies, condit
   const single = limits.flatMap((each) => (each.length === 1 ? each : []))
   const conditions = [when, ...single].filter((each) => each !== undefined)
   const scoped = scope.includes(host) ? [] : scope
-  const listedPaths = open([...scoped, ...conditions.flatMap((each) => strings(each)), ...required])
+  const listedPaths = [...unmet(scoped), ...conditions.flatMap((each) => unmet(strings(each))), ...open(required)]
   const own = described(model, host, listedPaths)
   const choices = limits
     .filter((each) => each.length > 1)
-    .map((each) => each.map((limit) => joined([...all(described(model, host, open(strings(limit))), rest(limit))], ", ")))
+    .map((each) => each.map((limit) => joined([...all(described(model, host, unmet(strings(limit))), rest(limit))], ", ")))
     // A limit that asks nothing more is met, and so is the choice it is one of.
     .filter((each) => each.every((words) => words.length > 0))
     .map((each) => joined(each, " or "))

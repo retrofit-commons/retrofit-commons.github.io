@@ -126,11 +126,13 @@ export type Kind = z.infer<typeof kindDefinition>
  * What a relationship means for what can be had together. "requires": the subject cannot be had without the object. "excludes": neither can be had with the other.
  * "places": the subject goes on the object, a host, where its attributes are among those in "where"; the role "replaces" names what comes out for it.
  * "only": the subject can be had on the object only where the claim's "when" holds.
+ * "records": the subject is something a unit of the object can have, which rules nothing out by itself but is asked about there.
  */
 const effect = z.discriminatedUnion("type", [
   z.strictObject({ type: z.literal("requires") }),
   z.strictObject({ type: z.literal("excludes") }),
   z.strictObject({ type: z.literal("only") }),
+  z.strictObject({ type: z.literal("records") }),
   z.strictObject({ type: z.literal("places"), replaces: text.optional(), where: z.record(text, z.array(text).min(1)).optional() }),
 ])
 

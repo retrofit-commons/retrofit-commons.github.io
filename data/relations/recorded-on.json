@@ -1,6 +1,9 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/relation.schema.json",
   "conditional": true,
+  "effect": {
+    "type": "records"
+  },
   "field": "recordedFor",
   "inverse": "has option",
   "label": "recorded on",
