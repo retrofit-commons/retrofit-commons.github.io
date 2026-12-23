@@ -13,5 +13,8 @@
       "url": "https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf"
     }
   ],
-  "type": "claim"
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
 }

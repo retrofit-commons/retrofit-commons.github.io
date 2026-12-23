@@ -28,5 +28,8 @@
     "Uneven idle",
     "Black tar-like deposit around the injectors"
   ],
-  "type": "issue"
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
 }

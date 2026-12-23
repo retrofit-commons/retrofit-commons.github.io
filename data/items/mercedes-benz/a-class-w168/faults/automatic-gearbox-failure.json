@@ -19,5 +19,8 @@
   "symptoms": [
     "Faulty transmission, often needing a rebuild or replacement"
   ],
-  "type": "issue"
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
 }
