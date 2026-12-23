@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W906"
+  ],
+  "body": {
+    "van": {
+      "code": "W906",
+      "name": "Van",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Sprinter (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Sprinter (W906)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Sprinter (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+    }
+  ],
+  "type": "item"
+}

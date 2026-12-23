@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2017 Mercedes-Benz and Freightliner Sprinter 2500 and 3500 vans.  The spare tire holder under the vehicle may not be properly secured."
+  ],
+  "code": "17V742000",
+  "consequence": "If the spare tire holder is not properly secured, the spare tire may separate from the vehicle and become a road hazard, increasing the risk of a crash.",
+  "date": "2017-11",
+  "evidence": "official",
+  "name": "tires: temporary/emergency spare tire (US 17V742000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 2500, SPRINTER 3500, model years 2017. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners and dealers will lift the spare tire holder completely and tighten the securing screws as necessary, free of charge.  The manufacturer has not yet provided a notification schedule.  Owners may contact DVUSA custom service at 1-854-888-3214.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=17V742000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2017
+    }
+  ]
+}

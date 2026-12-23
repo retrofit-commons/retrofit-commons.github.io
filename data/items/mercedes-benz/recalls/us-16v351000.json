@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain model year 2015-2016 Mercedes-Benz Sprinter 2500 and 3500 vehicles manufactured May 31, 2015, to April 30, 2016, and 2015-2016 Freightliner Sprinter 2500 and 3500 vehicles manufactured May 1, 2015, to April 30, 2016.  The affected vehicles are configured to have super-high roofs, but may not be equipped with the required crash pads."
+  ],
+  "code": "16V351000",
+  "consequence": "If the required crash pads are missing, it can increase the risk of injury to a front passenger seat occupant if they are unbelted.",
+  "date": "2016-05",
+  "evidence": "official",
+  "name": "structure: body (US 16V351000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 2500, SPRINTER 3500, model years 2015, 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and dealers will install the required crash-pads, free of charge.  The recall began on August 11, 2016.  Owners may contact DVUSA customer service at 1-877-762-8267.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=16V351000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2016
+    }
+  ]
+}

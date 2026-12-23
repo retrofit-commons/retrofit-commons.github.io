@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2018 Freightliner Sprinter 2500 and 3500 and Mercedes-Benz Sprinter 2500 and 3500 vehicles.  The right side door latches may have been built with incorrect components.  As a result, when the doors are electronically unlocked, the right-side doors may not be able to be opened from inside or outside of the vehicle."
+  ],
+  "code": "18V743000",
+  "consequence": "In the event of a crash, if the right side doors cannot be opened, it could increase the risk of injury.",
+  "date": "2018-10",
+  "evidence": "official",
+  "name": "latches/locks/linkages: doors (US 18V743000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 2500, SPRINTER 3500, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and dealers will inspect and replace the locks if necessary, free of charge.  The recall began January 31, 2019. Owners may contact DVUSA at 1-877-762-8267.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=18V743000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2018
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2017 Mercedes-Benz Sprinter 3500 and Freightliner Sprinter 3500 vehicles equipped with the Crosswind Assist function.  In the event of strong crosswind, automatic brake interventions by the vehicle dynamics control system (ADAPTIVE ESP) might not be activated."
+  ],
+  "code": "17V804000",
+  "consequence": "If Crosswind Assist system does not activate the automatic braking system as expected in the event of a strong crosswind, there would be an increased risk of a crash.",
+  "date": "2017-12",
+  "evidence": "official",
+  "name": "lane departure: assist (US 17V804000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 3500, model years 2017. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and dealers will update the ESP control unit with corrected software, free of charge.  The recall is expected to begin in January 2018.  Owners may contact DVUSA customer service at 1-854-888-3214.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=17V804000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2017
+    }
+  ]
+}

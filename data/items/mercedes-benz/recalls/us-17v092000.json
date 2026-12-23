@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2015 Mercedes-Benz Sprinter 2500 and 3500 vehicles.  These vehicles were  manufactured without a protective plate on the front of the gas tank and a foam ring at the filler neck.  As such, these vehicles may not comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 301, \"Fuel System Integrity.\""
+  ],
+  "code": "17V092000",
+  "consequence": "Without the protective plate and the foam ring installed, impacts may damage the tank resulting in a fuel leak that can increase the risk of a fire.",
+  "date": "2017-02",
+  "evidence": "official",
+  "name": "fuel system, diesel (US 17V092000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 2500, SPRINTER 3500, model years 2015. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and dealers will replace the fuel tank, free of charge.  The recall began on June 6, 2017.  Owners may contact DVUSA customer service at 1-877-762-8267.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=17V092000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2015
+    }
+  ]
+}

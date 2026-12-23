@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2018-2019 Mercedes-Benz and Freightliner Sprinter 1500, 2500, 3500 and 4500 vehicles.  The rear side windows may be single-pane safety glass instead of laminated safety glass."
+  ],
+  "code": "19V507000",
+  "consequence": "In the event of a side impact crash or vehicle rollover, the fitted side windows may not adequately protect the rear occupants from being ejected, increasing their risk of injury.",
+  "date": "2019-07",
+  "evidence": "official",
+  "name": "visibility: glass, side/rear (US 19V507000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER 1500, SPRINTER 2500, SPRINTER 3500, SPRINTER 4500, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and Mercedes-Benz or Freightliner dealers will replace the single-pane safety glass with laminated safety glass., free of charge. DVUSA issued owners an interim notification on August 16, 2019.  The recall began January 21, 2020.  Owners may contact DVUSA customer service at 1-877-762-8267. DVUSA's number for this recall is VS3VERGLAS.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V507000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2018
+    }
+  ]
+}

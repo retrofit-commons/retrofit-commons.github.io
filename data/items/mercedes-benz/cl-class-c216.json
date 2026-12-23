@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C216"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C216",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CL-Class (C216) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CL-Class_(C216)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CL-Class (C216)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CL-Class (C216) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CL-Class_(C216)"
+    }
+  ],
+  "type": "item"
+}
