@@ -2,6 +2,8 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import { pageHeading } from "./derive.ts"
 import { loadModel } from "./model.ts"
+import { site } from "./site.ts"
+import { cardSvg } from "./social.ts"
 
 const model = loadModel(new URL("..", import.meta.url).pathname)
 const titleOf = (id: string): string => pageHeading(model, id).title
@@ -16,4 +18,14 @@ void test("no two values of a host's dimensions have the same title", () => {
 void test("values of one name that differ in another dimension are told apart by it", () => {
   assert.match(titleOf("items/mercedes-benz/e-class-211/variant/e-55-amg-211-076"), /\(Saloon/)
   assert.match(titleOf("items/mercedes-benz/e-class-211/variant/e-55-amg-211-276"), /\(Estate/)
+})
+
+void test("every page's preview image shows its whole title", () => {
+  const cut = [...site().routes.values()].filter((route) => {
+    const drawn = [...cardSvg(route).matchAll(/font-weight="bold"[^>]*>([^<]*)</g)].map(([, line]) => line).join(" ")
+
+    return drawn !== route.title.trim().replace(/\s+/g, " ").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
+  })
+
+  assert.deepEqual(cut.map(({ title }) => title), [])
 })

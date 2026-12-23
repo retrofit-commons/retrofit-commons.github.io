@@ -61,19 +61,33 @@ function escapeXml(text: string): string {
   return text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
 }
 
-/** What a preview card asks its reader to do. */
-export const callToAction = "Explore the details →"
-
 const margin = 80
 const banner = { size: 34, top: 100 }
-const title = { size: 76, leading: 88, width: 24, lines: 2, top: 210 }
+/** The title is drawn at the first of these sizes at which all of it fits. */
+const titleSize = { largest: 76, smallest: 40, step: 6 }
+const title = { top: 210, leading: 1.16 }
 const body = { size: 36, leading: 50, width: 56, lines: 3, gap: 20 }
-const button = { size: 32, top: 532, width: 400, height: 68, baseline: 577 }
+/** The lowest baseline that leaves room for descenders. */
+const descenderRoom = 40
+const lastBaseline = cardSize.height - descenderRoom
+/** The mean advance of a bold character as a fraction of the font size, erring wide. */
+const characterAdvance = 0.57
+
+/** The title whole, at the largest size that leaves a line for the description below it. */
+function fitTitle(text: string): { size: number; leading: number; lines: string[] } {
+  for (let size = titleSize.largest; size >= titleSize.smallest; size -= titleSize.step) {
+    const leading = Math.round(size * title.leading)
+    const lines = wrap(text, Math.floor((cardSize.width - 2 * margin) / (size * characterAdvance)), Number.POSITIVE_INFINITY)
+    if (title.top + lines.length * leading + body.gap <= lastBaseline) return { size, leading, lines }
+  }
+  throw new Error(`"${text}" is too long for a preview image`)
+}
 
 /** The SVG drawing of one page's preview image. */
 export function cardSvg(page: Readonly<Pick<SocialPage, "title" | "description">>): string {
-  const titleLines = wrap(page.title, title.width, title.lines)
-  const bodyTop = title.top + titleLines.length * title.leading + body.gap
+  const heading = fitTitle(page.title)
+  const bodyTop = title.top + heading.lines.length * heading.leading + body.gap
+  const bodyLines = Math.min(body.lines, Math.floor((lastBaseline - bodyTop) / body.leading) + 1)
   const text = (lines: readonly string[], top: number, leading: number, attributes: string): string =>
     lines.map((line, index) => `<text x="${String(margin)}" y="${String(top + index * leading)}" ${attributes}>${escapeXml(line)}</text>`).join("")
 
@@ -83,10 +97,8 @@ export function cardSvg(page: Readonly<Pick<SocialPage, "title" | "description">
     `<g font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif">`,
     // The home page is titled with the site's name, so a banner would only repeat it.
     text(page.title === siteName ? [] : [siteName], banner.top, 0, `font-size="${String(banner.size)}" fill="#a8b1ff"`),
-    text(titleLines, title.top, title.leading, `font-size="${String(title.size)}" font-weight="bold" fill="#ffffff"`),
-    text(wrap(page.description, body.width, body.lines), bodyTop, body.leading, `font-size="${String(body.size)}" fill="#c9c9d1"`),
-    `<rect x="${String(margin)}" y="${String(button.top)}" width="${String(button.width)}" height="${String(button.height)}" rx="12" fill="#a8b1ff"/>`,
-    `<text x="${String(margin + button.width / 2)}" y="${String(button.baseline)}" text-anchor="middle" font-size="${String(button.size)}" font-weight="bold" fill="#1b1b1f">${callToAction}</text>`,
+    text(heading.lines, title.top, heading.leading, `font-size="${String(heading.size)}" font-weight="bold" fill="#ffffff"`),
+    text(wrap(page.description, body.width, bodyLines), bodyTop, body.leading, `font-size="${String(body.size)}" fill="#c9c9d1"`),
     `</g></svg>`,
   ].join("")
 }
