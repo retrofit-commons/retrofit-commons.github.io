@@ -1,3 +1,5 @@
+import { onlyOfItsTime } from "./periods.ts"
+import { listed } from "./exclusion.ts"
 import { join } from "node:path"
 import { z } from "zod"
 import { checkStatements } from "./constraints.ts"
@@ -205,6 +207,15 @@ export function recordSchema(type: Exclude<RecordType, "item" | "claim">, relati
 const typed = z.object({ type: z.enum(recordTypes), name: text.optional(), kind: reference.optional(), relation: reference.optional() })
 const entries = z.record(z.string(), z.record(z.string(), z.unknown()))
 
+/** A configuration with each phase that its dates leave it only one of, where it names none. */
+function dated(configuration: Node, values: readonly Node[]): Node {
+  const of = listed(configuration)
+  const made = values.filter(({ id }) => of.includes(id))
+  const found = [...Map.groupBy(values, (value) => value.dimension).values()].flatMap((same) => (same.some(({ id }) => of.includes(id)) ? [] : (onlyOfItsTime(same, made)?.id ?? [])))
+
+  return found.length === 0 ? configuration : { ...configuration, data: { ...configuration.data, of: [...of, ...found] } }
+}
+
 /** The record and, for an item, its dimension values and configurations. */
 function readRecord({ id, raw, where }: Readonly<{ id: string; raw: Record<string, unknown>; where: string }>, { kinds, relations }: Vocabulary): Node[] {
   const { type, kind, relation, name } = parse(typed, raw, where)
@@ -227,7 +238,7 @@ function readRecord({ id, raw, where }: Readonly<{ id: string; raw: Record<strin
     ([key, value]): Node => ({ id: `${id}/configurations/${key}`, name: typeof value.name === "string" ? value.name : key, type: "configuration", owner: id, data: value }),
   )
 
-  return [item, ...values, ...configurations]
+  return [item, ...values, ...configurations.map((configuration) => dated(configuration, values))]
 }
 
 /** A measure's path stands for its item. */
