@@ -20,7 +20,8 @@ export async function GET(_request: Request, { params }: Readonly<{ params: Prom
   drawings ??= images()
   const card = drawings.get(file)
   if (card === undefined) throw new Error(`no page for ${file}`)
-  const image = await sharp(Buffer.from(cardSvg(card))).png().toBuffer()
+  // A card is flat colour and text, so a palette draws it the same at a fraction of the size.
+  const image = await sharp(Buffer.from(cardSvg(card))).png({ palette: true }).toBuffer()
 
   return new Response(new Uint8Array(image), { headers: { "Content-Type": "image/png" } })
 }
