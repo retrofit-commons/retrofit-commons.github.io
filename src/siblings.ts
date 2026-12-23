@@ -2,6 +2,7 @@ import { listed, positionsTaken } from "./exclusion.ts"
 import { configuredPositions, type Link, type Phrase } from "./fits.ts"
 import { labelOf } from "./label.ts"
 import type { Model, Node } from "./model.ts"
+import { onlyOfItsTime } from "./periods.ts"
 import { reasonAgainst } from "./unit.ts"
 import { reasoned, ruledOut, tables } from "./derive.ts"
 
@@ -54,6 +55,15 @@ export interface Row {
   options: Option[]
 }
 
+/** Whether the dates of what a configuration is made of leave only one value of a dimension, so that there is nothing to ask. */
+function settledByDates(model: Model, configuration: Node, { key }: Readonly<Key>): boolean {
+  const values = [...model.nodes.values()].filter((node) => node.owner === configuration.owner && node.type === "dimension")
+  const same = values.filter((node) => node.dimension === key)
+  const made = values.filter((node) => node.dimension !== key && listed(configuration).includes(node.id))
+
+  return onlyOfItsTime(same, made) !== undefined
+}
+
 /** One row for each thing that varies between the configurations of the page's host, with where each of its values leads. */
 export function switcher(model: Model, id: string): Row[] {
   const here = model.nodes.get(id)
@@ -71,7 +81,7 @@ export function switcher(model: Model, id: string): Row[] {
     const seen = [...new Set(all.map((node) => values.get(node.id)?.[at] ?? notEstablished))]
       .filter((value) => value !== notEstablished || value === mine[at])
       .sort((first, second) => first.localeCompare(second, "en-GB", { numeric: true }))
-    if (seen.length < 2) return []
+    if (seen.length < 2 || settledByDates(model, here, key)) return []
     const options = seen.map((label): Option => {
       if (label === mine[at]) return { label, current: true, to: id, also: [], why: undefined }
       const same = (node: Node): number => (values.get(node.id) ?? []).filter((value, index) => index !== at && value === mine[index]).length
