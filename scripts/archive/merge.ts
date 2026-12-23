@@ -19,6 +19,14 @@ const normalisedName = (name: string): string => name.toLowerCase()
   .replaceAll("compressor", "kompressor")
   .replace(/[^a-z0-9]/gu, "")
 
+/** The key for a variant that is not recorded yet: its name and type code as lower-case words joined by hyphens. */
+export const newKey = (name: string, code: string | number | undefined): string => `${name} ${String(code ?? "")}`
+  .toLowerCase()
+  .normalize("NFKD")
+  .replace(/\p{M}/gu, "")
+  .replace(/[^a-z0-9]+/gu, "-")
+  .replace(/^-|-$/gu, "")
+
 /**
  * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so the name has to agree too.
  */

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { matchVariant, mergeVariant, states } from "./merge.ts"
+import { matchVariant, mergeVariant, newKey, states } from "./merge.ts"
 
 const page = { url: "https://example.com/archive", retrieved: "2030-01-01" }
 const other = "https://example.com/other"
@@ -27,4 +27,9 @@ void test("a fact only the archive states is replaced, and a dispute it leaves i
   assert.equal(mergeVariant({ name: "R", sources: [page], powerKw: recorded }, { powerKw: archived }, [page]).powerKw, archived)
   const merged = mergeVariant({ name: "R", sources: [other], powerKw: recorded }, { powerKw: archived }, [page])
   assert.equal(mergeVariant(merged, { powerKw: recorded }, [page]).powerKw, recorded)
+})
+
+void test("a new variant's key is its name and code as words", () => {
+  assert.equal(newKey("R 20 Coupé (B4) »x«", "123.456"), "r-20-coupe-b4-x-123-456")
+  assert.equal(newKey("R 20", undefined), "r-20")
 })
