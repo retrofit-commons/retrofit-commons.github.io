@@ -4,7 +4,7 @@
   "kind": "kinds/module",
   "maker": "organisations/bmw",
   "name": "Central gateway module (ZGM)",
-  "notes": "Links the main buses; the only module that passes data between MOST and the others, as BMW training material of the E65 period says.",
+  "notes": "Links the main buses. BMW training material says that on newer cars such as the E65 all diagnostic data is routed through it.",
   "sources": [
     {
       "retrieved": "2026-12-22",
