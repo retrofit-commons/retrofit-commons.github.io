@@ -11,9 +11,13 @@ Open an issue with the "Report a fitment" or "Add a part" form, or send a pull r
 You need Node.js 26.13 or later and pnpm, at the version that `packageManager` in `package.json` names. No environment variables are necessary.
 
 ```sh
+git clone https://github.com/retrofit-commons/retrofit-commons.github.io.git
+cd retrofit-commons.github.io
 pnpm install
 pnpm dev
 ```
+
+`pnpm dev` prints the address it serves, `http://localhost:3000` unless that port is in use. The first page takes a while to compile. If `pnpm install` reports agent skills that await approval, the site does not need them.
 
 ## Build, test and lint
 
