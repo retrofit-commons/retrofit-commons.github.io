@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "trade_or_press",
+  "name": "Rear self-levelling air suspension bag failure",
+  "notes": "Rated common and of moderate severity, with onset typically at 80,000 to 130,000 miles (bimmer.ai).",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://bimmer.ai/bmw-chassis/f11/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/bmw/5-series-f10/body/touring"
+  ]
+}
