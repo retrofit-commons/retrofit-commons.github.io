@@ -19,5 +19,8 @@
     "Engine stops while driving",
     "No start"
   ],
-  "type": "issue"
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
 }

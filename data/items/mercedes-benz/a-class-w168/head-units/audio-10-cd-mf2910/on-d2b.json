@@ -13,5 +13,8 @@
       "url": "https://www.original-autoradio.de/to-vehicle-model/fzg-mercedes/mb-fzg-a-class/mb-a-w168/mb-a-w168-radio/mb-a-w168-cd-radio/?language=en"
     }
   ],
-  "type": "claim"
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
 }

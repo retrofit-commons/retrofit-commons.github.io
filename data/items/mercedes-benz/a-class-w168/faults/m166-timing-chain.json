@@ -21,5 +21,8 @@
     "Rattle on cold start",
     "Uneven running"
   ],
-  "type": "issue"
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
 }
