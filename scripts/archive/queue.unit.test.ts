@@ -20,3 +20,10 @@ void test("within a section, the way to the models alternates with everything el
   const entries: [string, string][] = [["1", "section"], ["a", "1"], ["b", "1"], ["9-1002-2155", "1"], ["90", "9-1002-2155"], ["7-1003-257", "1"]]
   assert.deepEqual(order(entries), ["a", "9-1002-2155", "b", "90", "7-1003-257", undefined])
 })
+
+void test("a page asked for, its tabs and what they link to come before anything else", () => {
+  const manifest = new Map([["1", { from: "section" }], ["a", { from: "1" }], ["9", { from: "1" }], ["9-1002-2155", { from: "9" }], ["90", { from: "9-1002-2155" }]])
+  const queue = createQueue(manifest, new Set(["9"]))
+  for (const key of ["a", "9", "9-1002-2155", "90"]) queue.add(key)
+  assert.deepEqual(Array.from({ length: queue.size() }, queue.next), ["9", "9-1002-2155", "90", "a"])
+})

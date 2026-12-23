@@ -23,12 +23,20 @@ export interface Queue {
   size: () => number
 }
 
-export const createQueue = (manifest: ReadonlyMap<string, Found>): Queue => {
+/** `first` names pages by oid that are wanted before their turn: each one, its tabs and what they link to. */
+export const createQueue = (manifest: ReadonlyMap<string, Found>, first: ReadonlySet<string> = new Set()): Queue => {
+  const urgent: string[] = []
+  const wanted = (key: string): boolean => first.has(key.split("-")[0] ?? "")
   const sections = new Map<string, Lanes>()
   let turn = 0
 
   return {
     add: (key: string): void => {
+      if (wanted(key) || wanted(manifest.get(key)?.from ?? "")) {
+        urgent.push(key)
+
+        return
+      }
       const section = sectionOf(manifest, key)
       const lanes = sections.get(section) ?? { near: [], rest: [], nearNext: false }
       sections.set(section, lanes)
@@ -36,15 +44,17 @@ export const createQueue = (manifest: ReadonlyMap<string, Found>): Queue => {
       lanes[near ? "near" : "rest"].push(key)
     },
     next: (): string | undefined => {
+      const asked = urgent.shift()
+      if (asked !== undefined) return asked
       const waiting = [...sections.values()].filter(({ near, rest }) => near.length + rest.length > 0)
       const lanes = waiting[turn % waiting.length]
       if (lanes === undefined) return undefined
       turn += 1
-      const [first, second] = lanes.nearNext ? [lanes.near, lanes.rest] : [lanes.rest, lanes.near]
+      const [now, then] = lanes.nearNext ? [lanes.near, lanes.rest] : [lanes.rest, lanes.near]
       lanes.nearNext = !lanes.nearNext
 
-      return first.shift() ?? second.shift()
+      return now.shift() ?? then.shift()
     },
-    size: (): number => [...sections.values()].reduce((total, { near, rest }) => total + near.length + rest.length, 0),
+    size: (): number => [...sections.values()].reduce((total, { near, rest }) => total + near.length + rest.length, urgent.length),
   }
 }
