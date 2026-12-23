@@ -274,12 +274,26 @@ function evaluate(model: Model, condition: PredicateNode, world: World, { facts 
   return found.value ? { truth: "yes", because: undefined } : { truth: "no", because }
 }
 
-/** How the exclusion rules ask whether a condition of theirs holds. */
+type Decision = ReturnType<typeof evaluate>
+
+const decisions = new WeakMap<World, Map<Exclude<When, string>, Map<string, Decision>>>()
+
+/**
+ * How the exclusion rules ask whether a condition of theirs holds. An answer depends only on the model, the condition, the world and what is already being decided,
+ * and the rules ask the same question of one world many times over, so each is worked out once. A world must not change after it is first asked about.
+ */
 export function decider(model: Model): Decide {
   return (when, world, checking) => {
     if (Array.isArray(when) && when.length === 0) return { truth: "yes", because: undefined }
+    const asked = decisions.get(world) ?? new Map<Exclude<When, string>, Map<string, Decision>>()
+    decisions.set(world, asked)
+    const answered = asked.get(when) ?? new Map<string, Decision>()
+    asked.set(when, answered)
+    const key = JSON.stringify([...checking].sort())
+    const found = answered.get(key) ?? evaluate(model, predicate(model, when), world, { checking })
+    answered.set(key, found)
 
-    return evaluate(model, predicate(model, when), world, { checking })
+    return found
   }
 }
 
