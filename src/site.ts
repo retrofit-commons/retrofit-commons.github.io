@@ -80,10 +80,12 @@ function routes(root: string, model: Model): Map<string, Route> {
     const { title, type } = pageHeading(model, id)
     const file = model.documents.get(id)
     const content: Content = file === undefined ? { type: "record", id } : { type: "guide", id, written: read(root, file) }
-    // A configuration's card is described by what tells it from its siblings, which its long title may cut off.
+    // A configuration is described by what tells it from its siblings, which its long title may lose in search results.
     const parts = model.nodes.get(id)?.type === "configuration" ? pageModel(model, id).facts.filter(({ label }) => ["Gearbox", "Engine", "Variant"].includes(label)) : []
     const description = parts.length === 0 ? type : [...parts].reverse().map(({ label, value }) => `${label}: ${value}`).join(". ")
     add(`/${id}`, content, title, description)
+    const added = found.get(`/${id}`)
+    if (added !== undefined && parts.length > 0) added.titleSaysAll = true
   }
 
   // Which way a long title is shortened depends on every other title, so it is settled once all the pages are known.

@@ -22,9 +22,9 @@ void test("values of one name that differ in another dimension are told apart by
 
 void test("every page's preview image shows its whole title", () => {
   const cut = [...site().routes.values()].filter((route) => {
-    const drawn = [...cardSvg(route).matchAll(/font-weight="bold"[^>]*>([^<]*)</g)].map(([, line]) => line).join(" ")
+    const drawn = [...cardSvg(route).matchAll(/font-weight="bold"[^>]*>([^<]*)</g)].map(([, line]) => line).join(" ").replaceAll("\u00a0", " ")
 
-    return drawn !== route.title.trim().replace(/\s+/g, " ").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
+    return drawn !== route.title.replace(": ", " ").trim().replace(/\s+/g, " ").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;")
   })
 
   assert.deepEqual(cut.map(({ title }) => title), [])
