@@ -1,0 +1,441 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W168",
+    "V168"
+  ],
+  "body": {
+    "hatchback": {
+      "code": "W168",
+      "name": "Hatchback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "long-wheelbase": {
+      "code": "V168",
+      "name": "Long-wheelbase hatchback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ]
+    }
+  },
+  "configurations": {
+    "a-140-168-031-166-940": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-140-168-031",
+        "items/mercedes-benz/engines/166-940"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-140-168-131-166-940-716-501": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/long-wheelbase",
+        "items/mercedes-benz/a-class-w168/variant/a-140-168-131",
+        "items/mercedes-benz/engines/166-940",
+        "items/mercedes-benz/transmissions/716-501"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ]
+    },
+    "a-160-168-033-166-960": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-160-168-033",
+        "items/mercedes-benz/engines/166-960"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-160-168-133-166-960-716-501": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/long-wheelbase",
+        "items/mercedes-benz/a-class-w168/variant/a-160-168-133",
+        "items/mercedes-benz/engines/166-960",
+        "items/mercedes-benz/transmissions/716-501"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ]
+    },
+    "a-160-cdi-168-006-668-940": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-160-cdi-168-006",
+        "items/mercedes-benz/engines/668-940"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-160-cdi-168-007-668-941": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-160-cdi-168-007",
+        "items/mercedes-benz/engines/668-941"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-170-cdi-168-008-668-940": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-170-cdi-168-008",
+        "items/mercedes-benz/engines/668-940"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-170-cdi-168-009-668-942": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-170-cdi-168-009",
+        "items/mercedes-benz/engines/668-942"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-170-cdi-168-109-668-942-716-500": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/long-wheelbase",
+        "items/mercedes-benz/a-class-w168/variant/a-170-cdi-168-109",
+        "items/mercedes-benz/engines/668-942",
+        "items/mercedes-benz/transmissions/716-500"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ]
+    },
+    "a-190-168-032-166-990": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-190-168-032",
+        "items/mercedes-benz/engines/166-990"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-190-168-132-166-990-716-506": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/long-wheelbase",
+        "items/mercedes-benz/a-class-w168/variant/a-190-168-132",
+        "items/mercedes-benz/engines/166-990",
+        "items/mercedes-benz/transmissions/716-506"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ]
+    },
+    "a-210-evolution-168-035-166-995": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/hatchback",
+        "items/mercedes-benz/a-class-w168/variant/a-210-evolution-168-035",
+        "items/mercedes-benz/engines/166-995"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ]
+    },
+    "a-210-evolution-168-135-166-995-716-506": {
+      "of": [
+        "items/mercedes-benz/a-class-w168/body/long-wheelbase",
+        "items/mercedes-benz/a-class-w168/variant/a-210-evolution-168-135",
+        "items/mercedes-benz/engines/166-995",
+        "items/mercedes-benz/transmissions/716-506"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "A-Class (W168)",
+  "phase": {
+    "facelift": {
+      "from": "2001",
+      "name": "Facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2005"
+    },
+    "pre-facelift": {
+      "from": "1997",
+      "name": "Pre-facelift",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2001"
+    }
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/w168"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/v168"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "a-140-168-031": {
+      "code": "168.031",
+      "from": "1997-09",
+      "name": "A 140",
+      "powerKw": 60,
+      "powerPs": 82,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2004-05",
+      "torqueNm": 130
+    },
+    "a-140-168-131": {
+      "code": "168.131",
+      "from": "2001-03",
+      "name": "A 140",
+      "powerKw": 60,
+      "powerPs": 82,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 130
+    },
+    "a-160-168-033": {
+      "code": "168.033",
+      "from": "1997-09",
+      "name": "A 160",
+      "powerKw": 75,
+      "powerPs": 102,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2005-09",
+      "torqueNm": 150
+    },
+    "a-160-168-133": {
+      "code": "168.133",
+      "from": "2001-03",
+      "name": "A 160",
+      "powerKw": 75,
+      "powerPs": 102,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 150
+    },
+    "a-160-cdi-168-006": {
+      "code": "168.006",
+      "from": "2001-02",
+      "name": "A 160 CDI",
+      "powerKw": 55,
+      "powerPs": 75,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2004-05",
+      "torqueNm": 160
+    },
+    "a-160-cdi-168-007": {
+      "code": "168.007",
+      "from": "1998-10",
+      "name": "A 160 CDI",
+      "powerKw": 44,
+      "powerPs": 60,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2001-02",
+      "torqueNm": 160
+    },
+    "a-170-cdi-168-008": {
+      "code": "168.008",
+      "from": "1998-07",
+      "name": "A 170 CDI",
+      "powerKw": 66,
+      "powerPs": 90,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2001-03",
+      "torqueNm": 180
+    },
+    "a-170-cdi-168-009": {
+      "code": "168.009",
+      "from": "2001-02",
+      "name": "A 170 CDI",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2004-05",
+      "torqueNm": 180
+    },
+    "a-170-cdi-168-109": {
+      "code": "168.109",
+      "from": "2001-03",
+      "name": "A 170 CDI",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 180
+    },
+    "a-190-168-032": {
+      "code": "168.032",
+      "from": "1999-04",
+      "name": "A 190",
+      "powerKw": 92,
+      "powerPs": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2005-09",
+      "torqueNm": 180
+    },
+    "a-190-168-132": {
+      "code": "168.132",
+      "from": "2001-03",
+      "name": "A 190",
+      "powerKw": 92,
+      "powerPs": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 180
+    },
+    "a-210-evolution-168-035": {
+      "code": "168.035",
+      "from": "2002-01",
+      "name": "A 210 Evolution",
+      "powerKw": 103,
+      "powerPs": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w168"
+        }
+      ],
+      "to": "2004-05",
+      "torqueNm": 205
+    },
+    "a-210-evolution-168-135": {
+      "code": "168.135",
+      "from": "2002-01",
+      "name": "A 210 Evolution",
+      "powerKw": 103,
+      "powerPs": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 205
+    }
+  }
+}
