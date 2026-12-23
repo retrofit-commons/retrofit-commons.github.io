@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C197",
+    "R197"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C197",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SLS AMG (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+        }
+      ]
+    },
+    "roadster": {
+      "code": "R197",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SLS AMG (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SLS AMG (C197, R197)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz SLS AMG (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+    }
+  ],
+  "type": "item"
+}

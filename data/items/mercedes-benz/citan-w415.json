@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W415"
+  ],
+  "body": {
+    "van": {
+      "code": "W415",
+      "name": "Van",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Citan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citan"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Citan (W415)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Citan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citan"
+    }
+  ],
+  "type": "item"
+}

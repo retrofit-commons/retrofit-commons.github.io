@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R172"
+  ],
+  "body": {
+    "roadster": {
+      "code": "R172",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SLK-Class (R172) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R172)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SLK-Class (R172)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz SLK-Class (R172) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R172)"
+    }
+  ],
+  "type": "item"
+}

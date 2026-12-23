@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2016 SLK300 vehicles manufactured January 19, 2016 to April 19, 2016.  In the affected vehicles, improperly manufactured lock nuts may have been used on the rear wheel tie rod connection, and as a result, the rear wheel alignment may change and the rear axle may steer independently."
+  ],
+  "code": "16V306000",
+  "consequence": "A change of the rear wheel alignment and independent steering of the rear axle may increase the risk of a crash.",
+  "date": "2016-05",
+  "evidence": "official",
+  "name": "suspension: rear (US 16V306000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SLK300, model years 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will replace the lock nuts on the rear tie rods, free of charge.  The recall began on June 24, 2016. Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2016050008.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=16V306000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/slk-r172/model-year",
+      "to": 2016
+    }
+  ]
+}

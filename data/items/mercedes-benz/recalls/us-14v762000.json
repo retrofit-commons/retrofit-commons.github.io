@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (Mercedes) is recalling certain model year 2014-2015 E250 BlueTec, E250 BlueTec 4Matic, GLK250 4Matic BlueTec, and 2015 ML250 4Matic BlueTec vehicles manufactured February 28, 2014, to November 10, 2014.  In the affected vehicles, oil may leak from around the chain tensioner gasket area."
+  ],
+  "code": "14V762000",
+  "consequence": "Leaking oil may drip onto a hot engine surface, increasing the risk of a fire.  Additionally, the leaking oil may be a road hazard for other vehicles, increasing the risk of a crash.",
+  "date": "2014-12",
+  "evidence": "official",
+  "name": "engine and engine cooling: engine (US 14V762000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for E250, GLK250, model years 2014, 2015. NHTSA names models and model years, not body codes.",
+  "remedy": "Mercedes will notify owners, and dealers will replace the chain tensioner gasket, free of charge.  The recall began on December 19, 2014.  Owners may contact Mercedes customer service at 1-800-367-6372.  Mercedes' number for this recall is 2014120002.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=14V762000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/glk-x204"
+  ]
+}

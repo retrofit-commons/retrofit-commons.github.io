@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz is recalling certain model year 2012 CLS550 and CLS550 4Matic vehicles, manufactured December 01, 2011, through December 13, 2011.  The bolts that hold the hood's secondary latch striker may have been insufficiently tightened."
+  ],
+  "code": "12V533000",
+  "consequence": "The reduced torque of the striker bolts might lead to a loosening of the bolts. If two of the four bolts securing the striker became loose, the secondary hood latch function would become ineffective.  If this problem combines with a failure of the primary hood lock or if the hood is not properly closed, the hood could open while driving, increasing the risk of a vehicle crash.",
+  "date": "2012-11",
+  "evidence": "official",
+  "name": "latches/locks/linkages: hood (US 12V533000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLS550, model years 2012. NHTSA names models and model years, not body codes.",
+  "remedy": "Mercedes-Benz will notify owners, and dealers will check and retighten the bolts as necessary.  Mercedes-Benz notified the owners by phone for this campaign starting on 11/21/2012.  Owners may contact Mercedes-Benz at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=12V533000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2012,
+      "of": "items/mercedes-benz/cls-c218/model-year",
+      "to": 2012
+    }
+  ]
+}

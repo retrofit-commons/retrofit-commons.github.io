@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain model year 2016 SLK300 vehicles manufactured June 2, 2015 to July 14, 2015 and equipped with a nine-speed automatic transmission.  The backup power supply for the ignition switch in the affected vehicles may not have been properly connected.  As a result, if the vehicle is being driven and there is a loss of power from the main vehicle battery, the transmission cannot be shifted to \"Park\" nor can the electric parking brake be applied."
+  ],
+  "code": "16V211000",
+  "consequence": "In this situation, without the backup power supply, the only way to keep the vehicle from moving is to press the brake pedal.  As soon as the driver attempts to exit the vehicle, the vehicle may roll, increasing the risk of injury.",
+  "date": "2016-04",
+  "evidence": "official",
+  "name": "electrical system: wiring (US 16V211000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SLK300, model years 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will correct the ignition switch wiring and perform a software update, free of charge.  The recall began on May 9, 2016.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=16V211000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/slk-r172/model-year",
+      "to": 2016
+    }
+  ]
+}

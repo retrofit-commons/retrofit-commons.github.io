@@ -1,0 +1,67 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W212",
+    "S212",
+    "C207",
+    "A207"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A207",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W212) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C207",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W212) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S212",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W212) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W212",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W212) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "E-Class (W212)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz E-Class (W212) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)"
+    }
+  ],
+  "type": "item"
+}
