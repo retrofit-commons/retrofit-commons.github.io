@@ -1,0 +1,92 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W520"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W520",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+        }
+      ]
+    },
+    "saloon-long": {
+      "name": "Long-wheelbase saloon (China)",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C-Class Electric (W520)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "amg-c-53": {
+      "drivetrain": "AWD",
+      "name": "AMG C 53 Electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+        }
+      ]
+    },
+    "c-300": {
+      "drivetrain": "RWD",
+      "name": "C 300 Electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+        }
+      ]
+    },
+    "c-300-4matic": {
+      "drivetrain": "AWD (4MATIC)",
+      "name": "C 300 4MATIC Electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+        }
+      ]
+    },
+    "c-400-4matic": {
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2026",
+      "height": "1503 mm",
+      "length": "4883 mm",
+      "name": "C 400 4MATIC Electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric"
+        }
+      ],
+      "wheelbase": "2962 mm",
+      "width": "1892 mm"
+    }
+  }
+}
