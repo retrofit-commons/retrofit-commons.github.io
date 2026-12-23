@@ -1,6 +1,6 @@
 # Mercedes-Benz chassis series
 
-The chassis series of Mercedes-Benz cars and vans, newest first by the year each was introduced. It is the order in which this site's Mercedes-Benz records are filled in. Trucks and buses are not listed yet.
+The chassis series of Mercedes-Benz cars and vans, newest first by the year each was introduced. It is the order in which this site's Mercedes-Benz records are filled in. Trucks and buses follow the cars and vans, as far as their sources give years.
 
 Source: [List of Mercedes-Benz vehicles](https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles), Wikipedia, CC BY-SA 4.0, read 2026-12-23. Codes and years are as that list gives them.
 
@@ -198,3 +198,46 @@ Source: [List of Mercedes-Benz vehicles](https://en.wikipedia.org/wiki/List_of_M
 | W03 | 12/55 PS | 1926 to 1927 |
 | W01 | M 23 D | 1926 |
 | W01 | 5/25 PS | 1926 |
+
+## Trucks
+
+Source: [List of Mercedes-Benz trucks](https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks), Wikipedia, CC BY-SA 4.0, read 2026-12-23. These are the model families that page heads a section with.
+
+| Model family | Years |
+| --- | --- |
+| New Generation | 1974 to 1988 |
+| Light range trucks | 1965 to 1984 |
+| Medium range trucks | 1965 to 1976 |
+| Heavy range trucks | 1963 to 1977 |
+| Kurzhauber | 1959 to 1988 |
+| Kurzhauber with longer hood | 1959 to 1988 |
+| L6600 | 1950 to 1962 |
+| L3500/L4500 | 1949 to 1961 |
+| L4500 | 1945 to 1961 |
+| L1500, L3000, and L4500 | 1939 to 1944 |
+| L1100, L1500, and L2000 | 1936 to 1941 |
+| 2nd generation | 1935 to 1937 |
+| LG and LR | 1934 to 1944 |
+| Heavy-duty trucks | 1934 to 1939 |
+| Light trucks | 1932 to 1941 |
+| Semitrailer tractors | 1932 to 1938 |
+| L5000 | 1932 to 1936 |
+| 1st generation | 1932 to 1935 |
+| 3rd generation | 1930 to 1932 |
+| L3/4 and L1000 Express | 1927 to 1936 |
+| 2nd generation, 6-cylinder engines | 1927 to 1931 |
+| L1, L2, and L5 | 1926 to 1932 |
+| 1st generation, 4-cylinder engines | 1926 to 1929 |
+
+## Buses
+
+Source: [List of Mercedes-Benz vehicles](https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles), Wikipedia, CC BY-SA 4.0, read 2026-12-23. It gives no chassis codes for buses.
+
+| Model | Introduced |
+| --- | --- |
+| Tourrider | 2021 |
+| Travego | 1999 |
+| Cito | 1999 |
+| Citaro | 1997 |
+| Sprinter minibus | 1995 |
+| Tourismo | 1994 |
