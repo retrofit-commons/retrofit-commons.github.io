@@ -41,7 +41,7 @@ export const incompleteHosts = (cache: string): Set<string> => {
 
   return new Set(Object.entries(series).flatMap(([oid, { host }]) => {
     const listing = `${oid}-1002-2155`
-    const waiting = [...manifest].some(([key, entry]) => entry.status === "pending" && (key === oid || entry.from === listing))
+    const waiting = [...manifest].some(([key, entry]) => entry.status === "pending" && (key === oid || entry.from === oid || entry.from === listing))
 
     return manifest.get(listing)?.status === "fetched" && !waiting ? [] : [host]
   }))
