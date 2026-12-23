@@ -1,6 +1,6 @@
 "use client"
 
-import { Alert, Anchor, Button, Chip, Group, Menu, MultiSelect, Popover, Select, Stack, Text, Textarea, TextInput } from "@mantine/core"
+import { Alert, Anchor, Button, Chip, Group, Input, Menu, MultiSelect, Popover, Select, Stack, Text, Textarea, TextInput } from "@mantine/core"
 import { Bookmark, ClipboardPaste, TriangleAlert, Trash2 } from "lucide-react"
 import { type ReactNode, useState } from "react"
 import { labelOf } from "../../src/label.ts"
@@ -139,7 +139,7 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
 
   return (
     <Stack gap="xs" my="md" data-pagefind-ignore>
-      <Group gap="md" align="flex-end">
+      <Group gap="md" align="flex-start">
         {asked.map((group) => {
           const picked = group.choices.filter(({ path }) => chosen.includes(path)).map(({ path }) => path)
           if (group.many) {
@@ -150,18 +150,15 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
           }
 
           return (
-            <Stack key={group.key} gap={4}>
-              <Text size="xs" fw={500}>
-                {group.name}
-              </Text>
-              <Group gap={4} role="group" aria-label={group.name}>
+            <Input.Wrapper key={group.key} size="xs" label={group.name} labelElement="div">
+              <Group gap="xs" role="group" aria-label={group.name}>
                 {group.choices.map((choice) => (
-                  <Chip key={choice.path} size="xs" checked={picked.includes(choice.path)} onChange={(checked) => { set(group, checked ? [choice.path] : []) }}>
+                  <Chip key={choice.path} size="sm" checked={picked.includes(choice.path)} onChange={(checked) => { set(group, checked ? [choice.path] : []) }}>
                     {choice.label}
                   </Chip>
                 ))}
               </Group>
-            </Stack>
+            </Input.Wrapper>
           )
         })}
       </Group>
