@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "CarPlay reported working. Android Auto mixed: one owner lost sound output on build 2026.12.09.17. From the project's table of owner reports.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/bmw/3-series-f30",
+    "part": "items/aftermarket/valinet/nbt-aacp"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/blob/29b9e5f540209c8830d083c00d0ec5fe22be82fc/README.md"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/discussions/14"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/3-series-f30/body/saloon"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/software.schema.json",
+  "kind": "kinds/software",
+  "licence": "GPL-3.0-only, with a PolyForm Noncommercial reader in releases",
+  "maker": "organisations/kammelleon",
+  "name": "myNBT Apps Manager",
+  "notes": "A Windows program that installs, updates and removes apps on the head unit over ENET. Releases are for noncommercial use only. Needs SSH root access, which the stock unit does not allow, REMOTE_HMI coded on in HU_NBT (the project also lists TERMINAL_UI, which some owners report not needing), and an ENET cable to the OBD port. It is experimental and writes to the head unit, which can be left unusable.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/README.md"
+    }
+  ],
+  "type": "item"
+}

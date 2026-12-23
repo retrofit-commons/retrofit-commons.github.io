@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "NBT software versions reported with CarPlay and Android Auto",
+  "noteType": "owner-report",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/blob/29b9e5f540209c8830d083c00d0ec5fe22be82fc/README.md"
+    }
+  ],
+  "text": "Owners reported CarPlay and Android Auto working on NBT_L15184A (with one failure to connect), G14024I, O16255A, K15072A, N16094A, I14472A, L14472A, M15392A and, unconfirmed, L14275A. M16044A was mixed. L15325B did not connect on released builds. On D12505I, a retrofit, the projection did not start. Some units had no music on the default audio source, seen on NBT_B13322A. Australian units showed the picture only in Park.",
+  "type": "note",
+  "when": [
+    "items/bmw/head-units/nbt"
+  ]
+}

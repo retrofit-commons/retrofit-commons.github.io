@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/requires.schema.json",
+  "evidence": "documented",
+  "relation": "relations/requires",
+  "roles": {
+    "dependent": "items/aftermarket/valinet/nbt-aacp",
+    "needed": "items/bmw/head-units/nbt"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/blob/29b9e5f540209c8830d083c00d0ec5fe22be82fc/README.md"
+    }
+  ],
+  "type": "claim"
+}

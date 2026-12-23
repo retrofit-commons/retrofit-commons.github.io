@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "Android Auto reported working. CarPlay mixed: one 116i owner could not finish pairing. From the project's table of owner reports.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/jayjay3071/nbt-android-auto"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/blob/084faf411e867854510af1c3a069171594f2019a/README.md"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/1-series-f20/body/five-door"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/software.schema.json",
+  "kind": "kinds/software",
+  "licence": "GPL-3.0-only, with a PolyForm Noncommercial reader",
+  "maker": "organisations/kammelleon",
+  "name": "Acceleration Timer for NBT",
+  "notes": "Times 0 to 100, 100 to 200 and 80 to 120 km/h from road speed. Its accuracy has not been measured against a reference. Needs SSH root access, which the stock unit does not allow, REMOTE_HMI coded on in HU_NBT (the project also lists TERMINAL_UI, which some owners report not needing), and an ENET cable to the OBD port. It is experimental and writes to the head unit, which can be left unusable.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/apps/acceleration-timer/README.md"
+    }
+  ],
+  "type": "item"
+}

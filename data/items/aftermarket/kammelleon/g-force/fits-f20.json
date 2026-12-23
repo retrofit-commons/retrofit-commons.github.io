@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "An owner of a 2015 125i reports the steering angle shown reversed.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/kammelleon/g-force"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/4"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/1-series-f20/body/five-door"
+  ]
+}

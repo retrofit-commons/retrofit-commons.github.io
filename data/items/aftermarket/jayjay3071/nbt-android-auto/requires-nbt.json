@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/requires.schema.json",
+  "evidence": "documented",
+  "relation": "relations/requires",
+  "roles": {
+    "dependent": "items/aftermarket/jayjay3071/nbt-android-auto",
+    "needed": "items/bmw/head-units/nbt"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/blob/084faf411e867854510af1c3a069171594f2019a/README.md"
+    }
+  ],
+  "type": "claim"
+}

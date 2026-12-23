@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "CarPlay and Android Auto reports for cars not recorded here",
+  "noteType": "owner-report",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/blob/084faf411e867854510af1c3a069171594f2019a/README.md"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/26"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/8"
+    }
+  ],
+  "text": "Owner reports for cars not recorded here. CarPlay working: F02 (no media sound on rear-seat entertainment), F16, F32 and F36. Android Auto: F15 working, with CarPlay mixed. F85: only a report about sound with the hardware decoder. For the myNBT apps, owners report CarPlay and Trip and Fuel working on an F15, and the apps working on an F22.",
+  "type": "note",
+  "when": [
+    "items/bmw/head-units/nbt"
+  ]
+}
