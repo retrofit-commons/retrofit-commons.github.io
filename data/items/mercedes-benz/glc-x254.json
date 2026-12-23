@@ -1,0 +1,53 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X254",
+    "C254"
+  ],
+  "body": {
+    "suv": {
+      "code": "X254",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
+    "suv-coupe": {
+      "code": "C254",
+      "name": "Coupé SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
+    "suv-long": {
+      "name": "Long-wheelbase SUV (China)",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLC (X254, C254)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLC (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+    }
+  ],
+  "type": "item"
+}

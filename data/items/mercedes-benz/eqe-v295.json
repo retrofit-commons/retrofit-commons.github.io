@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "V295"
+  ],
+  "body": {
+    "saloon": {
+      "code": "V295",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQE (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQE (V295)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQE (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE"
+    }
+  ],
+  "type": "item"
+}
