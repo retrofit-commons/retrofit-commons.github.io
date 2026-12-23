@@ -201,10 +201,22 @@ Source: [List of Mercedes-Benz vehicles](https://en.wikipedia.org/wiki/List_of_M
 
 ## Trucks
 
-Source: [List of Mercedes-Benz trucks](https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks), Wikipedia, CC BY-SA 4.0, read 2026-12-23. These are the model families that page heads a section with.
+Source: [List of Mercedes-Benz trucks](https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks), Wikipedia, CC BY-SA 4.0, read 2026-12-23. It gives years for the older families and none for those from the 1990s on.
 
 | Model family | Years |
 | --- | --- |
+| Actros | not given |
+| Antos | not given |
+| Arocs | not given |
+| Atego | not given |
+| Atron | not given |
+| Axor | not given |
+| Econic | not given |
+| Unimog | not given |
+| Zetros | not given |
+| SK | not given |
+| MB700 | not given |
+| MB800 | not given |
 | New Generation | 1974 to 1988 |
 | Light range trucks | 1965 to 1984 |
 | Medium range trucks | 1965 to 1976 |
@@ -216,18 +228,13 @@ Source: [List of Mercedes-Benz trucks](https://en.wikipedia.org/wiki/List_of_Mer
 | L4500 | 1945 to 1961 |
 | L1500, L3000, and L4500 | 1939 to 1944 |
 | L1100, L1500, and L2000 | 1936 to 1941 |
-| 2nd generation | 1935 to 1937 |
 | LG and LR | 1934 to 1944 |
 | Heavy-duty trucks | 1934 to 1939 |
 | Light trucks | 1932 to 1941 |
 | Semitrailer tractors | 1932 to 1938 |
 | L5000 | 1932 to 1936 |
-| 1st generation | 1932 to 1935 |
-| 3rd generation | 1930 to 1932 |
 | L3/4 and L1000 Express | 1927 to 1936 |
-| 2nd generation, 6-cylinder engines | 1927 to 1931 |
 | L1, L2, and L5 | 1926 to 1932 |
-| 1st generation, 4-cylinder engines | 1926 to 1929 |
 
 ## Buses
 
