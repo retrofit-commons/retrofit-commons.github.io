@@ -1,0 +1,87 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C590"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C590",
+      "name": "4-door coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "AMG GT 4-Door Coupé (C590)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "gt-53": {
+      "drivetrain": "AWD, two motors",
+      "from": "2026",
+      "height": "1411 mm",
+      "kerbWeight": "2460 kg",
+      "length": "5094 mm",
+      "name": "AMG GT 53 4MATIC",
+      "powerKw": 400,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+        }
+      ],
+      "wheelbase": "3040 mm",
+      "width": "1959 mm"
+    },
+    "gt-55": {
+      "drivetrain": "AWD, three motors",
+      "from": "2026",
+      "height": "1411 mm",
+      "kerbWeight": "2460 kg",
+      "length": "5094 mm",
+      "name": "AMG GT 55 4MATIC",
+      "powerKw": 600,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+        }
+      ],
+      "wheelbase": "3040 mm",
+      "width": "1959 mm"
+    },
+    "gt-63": {
+      "drivetrain": "AWD, three motors",
+      "from": "2026",
+      "height": "1411 mm",
+      "kerbWeight": "2460 kg",
+      "length": "5094 mm",
+      "name": "AMG GT 63 4MATIC",
+      "powerKw": 860,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-AMG GT 4-Door Coupé (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+        }
+      ],
+      "wheelbase": "3040 mm",
+      "width": "1959 mm"
+    }
+  }
+}

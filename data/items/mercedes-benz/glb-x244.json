@@ -1,0 +1,77 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X244",
+    "X248"
+  ],
+  "body": {
+    "suv-electric": {
+      "code": "X244",
+      "name": "SUV, electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLB (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ]
+    },
+    "suv-hybrid": {
+      "code": "X248",
+      "name": "SUV, mild hybrid",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLB (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLB (X244, X248)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLB (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "glb-250-plus": {
+      "drivetrain": "RWD",
+      "from": "2026",
+      "height": "1690 mm",
+      "length": "4730 mm",
+      "name": "GLB 250+ with EQ technology",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLB (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ],
+      "wheelbase": "2890 mm",
+      "width": "1860 mm"
+    },
+    "glb-350-4matic": {
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2026",
+      "height": "1690 mm",
+      "length": "4730 mm",
+      "name": "GLB 350 4MATIC with EQ technology",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLB (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ],
+      "wheelbase": "2890 mm",
+      "width": "1860 mm"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X540"
+  ],
+  "body": {
+    "suv": {
+      "code": "X540",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ]
+    },
+    "suv-long": {
+      "name": "Long-wheelbase SUV (China)",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLC Electric (X540)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "amg-glc-53": {
+      "drivetrain": "AWD",
+      "name": "AMG GLC 53 Electric",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ]
+    },
+    "glc-250": {
+      "drivetrain": "RWD",
+      "name": "GLC 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ]
+    },
+    "glc-300-4matic": {
+      "drivetrain": "AWD (4MATIC)",
+      "name": "GLC 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ]
+    },
+    "glc-300-plus": {
+      "drivetrain": "RWD",
+      "name": "GLC 300+",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ]
+    },
+    "glc-350l-4matic": {
+      "drivetrain": "AWD (4MATIC)",
+      "height": "1710 mm",
+      "length": "4949 mm",
+      "name": "GLC 350L 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ],
+      "wheelbase": "3027 mm",
+      "width": "1970 mm"
+    },
+    "glc-400-4matic": {
+      "drivetrain": "AWD (4MATIC)",
+      "from": "2026",
+      "gearing": "2-speed automatic on the rear axle",
+      "height": "1644 mm",
+      "length": "4845 mm",
+      "name": "GLC 400 4MATIC",
+      "powerHp": 483,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLC Electric (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric"
+        }
+      ],
+      "wheelbase": "2972 mm",
+      "width": "1913 mm"
+    }
+  }
+}
