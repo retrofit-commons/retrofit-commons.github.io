@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "VEHICLE DESCRIPTION:  PASSENGER VEHICLES.  THESE VEHICLES FAIL TO CONFORM WITH THE REQUIREMENTS OF FMVSS NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  WHEN THE LOW BEAM HEADLAMPS ARE ACTIVATED, THE XENON LAMPS ARE AIMED TO ILLUMINATE THE ROAD SURFACE.  IN THE HIGH BEAM MODE THE LIGHT FROM THE XENON BULBS ARE REDIRECTED AND ADDITIONAL HALOGEN BULBS ALSO ILLUMINATE WHEN THE HIGH BEAMS ARE ACTIVATED.  WHEN THIS OCCURS, THE COMBINATION OF XENON BULB AND HALOGEN BULB EXCEED THE PERMITTED LIGHT OUTPUT."
+  ],
+  "code": "01V247000",
+  "consequence": "DRIVERS IN INCOMING VEHICLES MAY EXPERIENCE INCREASED GLARE FROM THE HIGH BEAM LIGHTING WHICH COULD RESULT IN THE POTENTIAL FOR A CRASH.",
+  "date": "2001-08",
+  "evidence": "official",
+  "name": "exterior lighting: headlights (US 01V247000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CL500, model years 2000. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL MODIFY THE AIM OF THE HALOGEN HEADLAMP BULBS IN THE HIGH BEAM MODE.  OWNER NOTIFICATION BEGAN OCTOBER 15, 2001.  OWNERS WHO TAKE THEIR VEHICLES TO AN AUTHORIZED DEALER ON AN AGREED UPON SERVICE DATE AND DO NOT RECEIVE THE FREE REMEDY WITHIN A REASONABLE TIME SHOULD CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=01V247000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2000,
+      "of": "items/mercedes-benz/cl-class-c215/model-year",
+      "to": 2000
+    }
+  ]
+}

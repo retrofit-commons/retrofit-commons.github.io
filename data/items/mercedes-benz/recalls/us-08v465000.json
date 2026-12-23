@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "MERCEDES-BENZ IS RECALLING 125,228 MY 1998-2004 M-CLASS VEHICLES.  THE HOSE CLAMP USED TO SECURE THE POWER STEERING FLUID COOLING HOSE TO THE POWER STEERING FLUID COOLER MAY NOT PROVIDE SUFFICIENT CLAMPING FORCE FOR THIS CONNECTION."
+  ],
+  "code": "08V465000",
+  "consequence": "THE LOSS OF POWER STEERING FLUID MAY RESULT IN DIMINISHED POWER STEERING OVER TIME AND ULTIMATELY CAN DAMAGE THE POWER STEERING PUMP.  THIS COULD RESULT IN A LOSS OF CONTROL AND A CRASH WITHOUT WARNING.",
+  "date": "2008-09",
+  "evidence": "official",
+  "name": "steering: hydraulic power assist (US 08V465000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for M CLASS, model years 1998, 1999, 2000, 2001, 2002, 2003, 2004. NHTSA names models and model years, not body codes.",
+  "remedy": "AN EARLIER RECALL REPAIR PERFORMED ON THESE VEHICLES MAY NOT BE SUFFICIENT TO PREVENT A FUTURE LEAKAGE OR FAILURE OF THE POWER STEERING HOSE CONNECTION (PLEASE SEE 03V121).  SINCE IT IS NOT POSSIBLE THROUGH INSPECTION TO IDENTIFY SPECIFIC VEHICLES THAT MAY NOT HAVE BEEN PROPERLY REPAIRED, ALL VEHICLES REPAIRED PRIOR TO NOVEMBER 15, 2003, WILL BE REPAIRED AGAIN.  THE RECALL IS EXPECTED TO BEGIN DURING NOVEMBER 2008.  OWNERS MAY CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=08V465000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1998,
+      "of": "items/mercedes-benz/m-class-163/model-year",
+      "to": 2004
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W210",
+    "S210"
+  ],
+  "body": {
+    "estate": {
+      "code": "S210",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W210) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W210",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W210) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "E-Class (W210)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz E-Class (W210) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
+    }
+  ],
+  "type": "item"
+}

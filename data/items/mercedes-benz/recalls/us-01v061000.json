@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "VEHICLE DESCRIPTION:  PASSENGER VEHICLES.  CERTAIN ALL ACTIVITY MODULE II (AAM II) COULD HAVE A SUB-COMPONENT THAT COULD CAUSE THE MODULE TO INTERMITTENTLY NOT FUNCTION PROPERLY.  THE AAM II CONTROLS A NUMBER OF SYSTEMS INCLUDING THE HIGH BEAM LIGHTS, INSTRUMENT CLUSTER, DOOR LOCKS, AND WIPER SYSTEMS."
+  ],
+  "code": "01V061000",
+  "consequence": "THIS CONDITION COULD CAUSE AN INTERMITTENT NON-FUNCTIONING OF THESE SYSTEMS.",
+  "date": "2001-02",
+  "evidence": "official",
+  "name": "electrical system: wiring (US 01V061000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for M CLASS, model years 2001. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL REPLACE THE AAM II.  OWNER NOTIFICATION BEGAN FEBRUARY 16, 2001. OWNERS WHO TAKE THEIR VEHICLES TO AN AUTHORIZED DEALER ON AN AGREED UPON SERVICE DATE AND DO NOT RECEIVE THE FREE REMEDY WITHIN A REASONABLE TIME SHOULD CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=01V061000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2001,
+      "of": "items/mercedes-benz/m-class-163/model-year",
+      "to": 2001
+    }
+  ]
+}

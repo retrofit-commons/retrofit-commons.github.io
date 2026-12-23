@@ -1,0 +1,55 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W140",
+    "V140",
+    "C140"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C140",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W140 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W140",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W140 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V140",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W140 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W140)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W140 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+    }
+  ],
+  "type": "item"
+}

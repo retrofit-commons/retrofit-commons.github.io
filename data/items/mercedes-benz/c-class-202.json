@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W202",
+    "S202"
+  ],
+  "body": {
+    "estate": {
+      "code": "S202",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W202) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W202",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W202) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C-Class (W202)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz C-Class (W202) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202)"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "MERCEDES-BENZ IS RECALLING CERTAIN MODEL YEAR 1999-2002 M-CLASS AND MODEL YEAR 2000-2003 M-CLASS AMG VEHICLES.  THE CRUISE CONTROL SYSTEM IN THE AFFECTED VEHICLES ALLOWS THE DRIVER TO DISENGAGE THE SYSTEM IN A NUMBER OF WAYS, INCLUDING TAPPING THE BRAKE PEDAL, USING THE CRUISE CONTROL STALK, OR BRAKING THE VEHICLE ENOUGH TO REACH A CERTAIN RATE OF DECELERATION.   MERCEDES-BENZ HAS DETERMINED THAT UNDER CERTAIN CIRCUMSTANCES USE OF THE BRAKE PEDAL MAY NOT AUTOMATICALLY DISENGAGE CRUISE CONTROL AS EXPECTED BY THE DRIVER, ALTHOUGH THE OTHER MEANS OF DEACTIVATING CRUISE CONTROL REMAIN FULLY OPERATIVE.  SPECIFICALLY, WHERE THE DRIVER PUMPS THE BRAKES RATHER THAN APPLYING CONSISTENT PEDAL FORCE, THE LEVEL OF FORCE REQUIRED MAY BE UNUSUALLY HIGH."
+  ],
+  "code": "11V208000",
+  "consequence": "DIFFICULTY OR DELAY IN DISENGAGING CRUISE CONTROL CAN INCREASE THE RISK OF A CRASH.",
+  "date": "2011-03",
+  "evidence": "official",
+  "name": "vehicle speed control: cruise control (US 11V208000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for M CLASS, model years 1999, 2000, 2001, 2002, 2003. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL REPAIR THE VEHICLES FREE OF CHARGE.  THE SAFETY RECALL BEGAN DURING OCTOBER 2011.  OWNERS MAY CONTACT MERCEDES-BENZ AT 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=11V208000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1999,
+      "of": "items/mercedes-benz/m-class-163/model-year",
+      "to": 2003
+    }
+  ]
+}

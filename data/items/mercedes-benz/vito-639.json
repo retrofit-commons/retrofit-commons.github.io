@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W639"
+  ],
+  "body": {
+    "van": {
+      "code": "W639",
+      "name": "Van",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz Vito (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Vito and V-Class (W639)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Vito (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+    }
+  ],
+  "type": "item"
+}
