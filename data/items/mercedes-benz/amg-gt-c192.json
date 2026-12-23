@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C192"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C192",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-AMG GT (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "AMG GT (C192)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-AMG GT (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+    }
+  ],
+  "type": "item"
+}

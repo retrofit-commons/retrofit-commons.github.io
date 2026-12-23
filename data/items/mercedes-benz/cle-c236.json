@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C236",
+    "A236"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A236",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLE-Class (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLE-Class"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C236",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz CLE-Class (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLE-Class"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "CLE (C236, A236)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz CLE-Class (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLE-Class"
+    }
+  ],
+  "type": "item"
+}
