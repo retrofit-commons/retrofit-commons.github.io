@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/a-class-w176/head-units/audio-20",
+    "items/mercedes-benz/a-class-w176/head-units/comand-online"
+  ],
+  "category": "fault",
+  "evidence": "vendor-claim",
+  "name": "Audio 20 and COMAND software faults",
+  "remedy": "Update the head unit software and check its coding",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "KFZ Dietrich, A-Klasse W176 typical problems",
+      "url": "https://kfz-dietrich.com/blog/mercedes-a-klasse-w176-typische-probleme-diagnose/"
+    }
+  ],
+  "symptoms": [
+    "Display dropouts, Bluetooth disconnects, failed map updates or slow response"
+  ],
+  "type": "issue",
+  "warning": "Writing software or coding to a control unit can disable it; use a stable supply and the correct software.",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

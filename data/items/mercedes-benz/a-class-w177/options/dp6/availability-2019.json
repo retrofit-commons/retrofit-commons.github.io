@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "UK price list effective from October 2019 production",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w177",
+    "thing": "items/mercedes-benz/a-class-w177/options/dp6"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-051",
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-151"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Preisliste für die A-Klasse, gültig ab 31. Januar 2000",
+  "evidence": "documented",
+  "market": "Germany",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w168",
+    "thing": "items/mercedes-benz/a-class-w168/options/669"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Preisliste für die A-Klasse, gültig ab 31. Januar 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    }
+  ],
+  "status": "not-offered",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w168/phase/pre-facelift",
+    "items/mercedes-benz/a-class-w168/variant/a-190-168-032"
+  ]
+}

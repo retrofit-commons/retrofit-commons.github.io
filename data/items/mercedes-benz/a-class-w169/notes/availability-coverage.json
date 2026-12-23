@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Availability is recorded for Germany only",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    }
+  ],
+  "text": "No dated UK price list was found or opened. Availability is taken from two German editions and says nothing about other years. The 2010 codes and their standard or optional marks were read from the page images. No UK price list with option codes was found in a web search, and the Internet Archive was offline when queried.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

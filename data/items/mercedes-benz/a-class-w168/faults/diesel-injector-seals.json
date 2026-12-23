@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/668-940",
+    "items/mercedes-benz/engines/668-941",
+    "items/mercedes-benz/engines/668-942"
+  ],
+  "category": "fault",
+  "causes": [
+    "The copper sealing washer hardens and leaks"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Diesel injector seals leak and injectors seize",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "guteautoschlechteauto.de, A-Class W168 weak points",
+      "url": "https://guteautoschlechteauto.de/mercedes-benz/a-klasse-w168"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    }
+  ],
+  "symptoms": [
+    "Diesel smell in the cabin",
+    "Uneven idle",
+    "Black tar-like deposit around the injectors"
+  ],
+  "type": "issue"
+}

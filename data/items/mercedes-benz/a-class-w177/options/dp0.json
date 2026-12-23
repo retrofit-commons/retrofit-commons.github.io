@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "code": "DP0",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Sport Executive and AMG Line Executive equipment line",
+  "recordedFor": "items/mercedes-benz/a-class-w177",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, December 2020 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2020/11/new-a-class-w177.pdf"
+    }
+  ],
+  "type": "item"
+}

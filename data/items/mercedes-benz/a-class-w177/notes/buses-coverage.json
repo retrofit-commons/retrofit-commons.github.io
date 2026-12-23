@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Bus layout is incomplete",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Tencent Keen Lab, Mercedes-Benz MBUX security research report",
+      "url": "https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf"
+    }
+  ],
+  "text": "Only the connections the report states are recorded. It studied a Chinese-market A 200 L, so other markets and bodies are not confirmed.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

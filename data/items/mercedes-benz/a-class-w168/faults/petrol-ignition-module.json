@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/166-940",
+    "items/mercedes-benz/engines/166-960",
+    "items/mercedes-benz/engines/166-990"
+  ],
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Petrol ignition module failure",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    }
+  ],
+  "symptoms": [
+    "Ignition faults on petrol cars built up to March 2001"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168/phase/pre-facelift"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 16202,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A notch formed in the wiper arm during manufacture can crack it"
+  ],
+  "code": "R/2005/140",
+  "consequence": "The wiper arm can come off",
+  "date": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-23",
+            "title": "ADAC car catalogue, A-Class 168, recalls",
+            "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/168-facelift/994372/"
+          }
+        ],
+        "value": "2005-10"
+      },
+      {
+        "sources": [
+          {
+            "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+            "retrieved": "2026-12-23",
+            "title": "DVSA vehicle recalls data (CSV)",
+            "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+          }
+        ],
+        "value": "2005-12-19"
+      }
+    ]
+  },
+  "name": "Front wiper arm may fracture",
+  "notes": "Manufacturer reference P043. The build window and the 50,000 cars in Germany are from ADAC; DVSA states no window and does not name the generation.",
+  "remedy": "Inspect the wiper arms and replace any that have the fault",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "ADAC car catalogue, A-Class 168, recalls",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/168-facelift/994372/"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2002-04",
+      "of": "items/mercedes-benz/a-class-w168/built",
+      "to": "2003-04"
+    }
+  ]
+}

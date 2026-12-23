@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "Audio 10 (cassette) (A-Class W168)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 31 January 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 10 February 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    }
+  ],
+  "type": "item"
+}

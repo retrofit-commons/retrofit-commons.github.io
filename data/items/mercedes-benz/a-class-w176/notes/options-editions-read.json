@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Options and availability come from two UK price lists",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2014 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2014-UK.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2015 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2015-UK.pdf"
+    }
+  ],
+  "text": "Option codes and availability are read from the UK price lists of September 2014 (pre-facelift) and September 2015 (facelift). Other markets, other editions including the 2016 to 2018 lists, paint and upholstery codes and the 2015 wheel codes are not recorded. Model lines are not a dimension of this record, so differences between lines are in each claim's notes. Variants those two lists do not price are not covered. The September 2013 list prices the 1,796 cc A 180 CDI automatic and A 200 CDI; its options have not been recorded.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

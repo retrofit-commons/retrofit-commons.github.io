@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "Restraint system (SRS) control unit (W176)",
+  "notes": "Footwell fuses 38 and 94. Work on restraint systems risks deploying an airbag or pretensioner.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Fuse assignment, Mercedes A-Klasse W176 2013-2018",
+      "url": "https://kfz-sicherungen.com/mercedes-benz/a-klasse-w176.html"
+    }
+  ],
+  "type": "item"
+}

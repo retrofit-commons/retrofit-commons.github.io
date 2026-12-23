@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 78608,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The steering column clock spring may break. This will cause warning messages to illuminate in the instrument cluster but in extreme instances it may cause the driver's airbag to deploy."
+  ],
+  "code": "R/2018/130",
+  "date": "2018-06-11",
+  "name": "Electrical wiring in steering assembly may be insufficiently grounded",
+  "notes": "DVSA names the model as \"A CLASS\" and does not state the generation, so check the reference against the car with Mercedes-Benz. Manufacturer reference: SRPC1815. The build window also overlaps the later A-Class (W176), or starts near the end of W169 production, so the recall may not concern the W169.",
+  "remedy": "Affected vehicles will be recalled to establish sufficient grounding of the steering components",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2011-11-01",
+      "of": "items/mercedes-benz/a-class-w169/built",
+      "to": "2017-07-31"
+    }
+  ]
+}

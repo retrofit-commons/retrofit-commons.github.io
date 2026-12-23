@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "code": "4108",
+  "consequence": "The passenger airbag may not unfold",
+  "name": "Passenger airbag cover perforation may be faulty (KBA)",
+  "notes": "KBA reference as quoted on an owners' forum; appears to match DVSA R/2013/053.",
+  "remedy": "Test the dashboard and replace if necessary",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Elchfans: Rueckruf W176 06/12-12/12",
+      "url": "https://www.elchfans.de/threads/rueckruf-w176-06-12-12-12.45501/"
+    }
+  ],
+  "type": "issue",
+  "warning": "Airbags and pretensioners can injure or kill. Do not work on restraint systems without training and the manufacturer's procedure.",
+  "when": [
+    {
+      "from": "2012-06",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2012-12"
+    }
+  ]
+}

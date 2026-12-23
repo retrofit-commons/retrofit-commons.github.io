@@ -1,0 +1,56 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "UK price list effective from October 2019 production",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "notes": "Optional on AMG Line only among the non-AMG trims; standard on the AMG cars.",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w177",
+    "thing": "items/mercedes-benz/a-class-w177/options/h44"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, October 2019 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2019/10/09-A-Class-Hatchback-and-Saloon-Price-List-from-October-2019-Production.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/a-160-177-082",
+    "items/mercedes-benz/a-class-w177/variant/a-180-177-084",
+    "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+    "items/mercedes-benz/a-class-w177/variant/a-200-177-087",
+    "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-177-012",
+    "items/mercedes-benz/a-class-w177/variant/a-220-177-044",
+    "items/mercedes-benz/a-class-w177/variant/a-220-177-144",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-045",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-145",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-177-014",
+    "items/mercedes-benz/a-class-w177/variant/a-250-177-046",
+    "items/mercedes-benz/a-class-w177/variant/a-250-177-146",
+    "items/mercedes-benz/a-class-w177/variant/a-250-4matic-177-047",
+    "items/mercedes-benz/a-class-w177/variant/a-250-4matic-177-147",
+    "items/mercedes-benz/a-class-w177/variant/a-160-d",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+    "items/mercedes-benz/a-class-w177/variant/a-200-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-250-e",
+    "items/mercedes-benz/a-class-w177/variant/a-180-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-250-4matic-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-250-e-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-saloon",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-saloon"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Engine of the automatic A 140",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 31 January 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 10 February 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Sportlich-Leicht, A-Class W168",
+      "url": "https://sportlichleicht.com/models/w168"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Wikipedia, Mercedes-Benz A-Class (W168)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W168)"
+    }
+  ],
+  "text": "The price lists say the A 140 with automatic gearbox (code 423) has 1598 cc at 60 kW. It is recorded with engine 166.960, whose other rating is 75 kW; Wikipedia gives the automatic 140 Nm against 130 Nm for the manual.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

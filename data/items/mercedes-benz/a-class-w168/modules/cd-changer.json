@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "CD changer in the boot (A-Class W168)",
+  "occupies": [
+    "cd-changer"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 31 January 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 10 February 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    }
+  ],
+  "type": "item"
+}

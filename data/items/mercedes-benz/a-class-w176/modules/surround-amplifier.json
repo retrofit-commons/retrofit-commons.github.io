@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "Harman Kardon Logic7 surround amplifier (W176)",
+  "notes": "The 2015 list gives a 9-channel DSP amplifier and 12 speakers. The fuse chart lists an audio amplifier at footwell fuse 61.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2015 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2015-UK.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Fuse assignment, Mercedes A-Klasse W176 2013-2018",
+      "url": "https://kfz-sicherungen.com/mercedes-benz/a-klasse-w176.html"
+    }
+  ],
+  "type": "item"
+}

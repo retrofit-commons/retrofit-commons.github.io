@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 294,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "; The software of the radar control unit might not meet the specification"
+  ],
+  "code": "R/2019/269",
+  "date": "2019-09-18",
+  "name": "The software of the radar control unit may not meet specification (R/2019/269)",
+  "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC1926. It does not state the series, so confirm the car is covered.",
+  "remedy": "Update the software of the radar sensor control unit on the affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-02-01",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2019-07-31"
+    }
+  ]
+}

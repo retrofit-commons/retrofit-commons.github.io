@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Head unit model and part numbers",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 10 February 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "original-autoradio.de, W168 CD radios",
+      "url": "https://www.original-autoradio.de/to-vehicle-model/fzg-mercedes/mb-fzg-a-class/mb-a-w168/mb-a-w168-radio/mb-a-w168-cd-radio/?language=en"
+    }
+  ],
+  "text": "The price lists name Audio 5, Audio 10, Audio 30 and Audio 30 APS without model or part numbers. Model numbers MF2199 and MF2910 come from a radio seller only. Telephone options 273 and 852 are wiring preparation, not units.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

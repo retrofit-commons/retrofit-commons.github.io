@@ -1,0 +1,47 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "When production ended",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Wikipedia, Mercedes-Benz A-Class (W168)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W168)"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Sportlich-Leicht, A-Class W168",
+      "url": "https://sportlichleicht.com/models/w168"
+    }
+  ],
+  "text": "Wikipedia gives May 2004 for production, and September 2005 for Brazil. The variant table gives September 2005 as the end for the A 160 and A 190 petrol hatchbacks.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-23",
+            "title": "Wikipedia, Mercedes-Benz A-Class (W168)",
+            "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W168)"
+          }
+        ],
+        "value": "2004-05"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-23",
+            "title": "Sportlich-Leicht, A-Class W168",
+            "url": "https://sportlichleicht.com/models/w168"
+          }
+        ],
+        "value": "2005-09"
+      }
+    ]
+  },
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

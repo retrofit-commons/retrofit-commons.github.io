@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Control units not established",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "elchfans.de forum, W168 CAN bus problem",
+      "url": "https://www.elchfans.de/threads/can-bus-problem.19287/"
+    }
+  ],
+  "text": "Only the units named in one forum answer about a CAN fault are recorded, plus the CD changer and telephone equipment. No factory wiring diagram or parts catalogue was read for addresses or part numbers.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

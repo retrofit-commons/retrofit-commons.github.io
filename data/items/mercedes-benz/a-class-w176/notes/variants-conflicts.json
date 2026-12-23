@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Variant dates and codes on which sources differ",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Meyer Motoren, A-Klasse W176 type and engine list",
+      "url": "https://www.meyermotoren.de/fahrzeuge/2000010342/mercedes-benz/a-klasse_w176_"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W 176 (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_W_176"
+    }
+  ],
+  "text": "Meyer Motoren ends 176.000 and 176.001 in October 2014, where this record has December 2013 and June 2014; German Wikipedia ends them in October 2013 and February 2014. Meyer Motoren starts the A 45 in June 2013 (record: March 2013) and the A 220 4MATIC in May 2014 (German Wikipedia: September 2014; record: October 2014). It also lists a 120 kW A 220 CDI under 176.003 from January 2014. It does not list 176.007, for which no power figure was found. Meyer Motoren and German Wikipedia build the 155 kW A 250 (176.044) and A 250 4MATIC (176.046) until May 2018, where this record ends them in September 2015, before the facelift.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

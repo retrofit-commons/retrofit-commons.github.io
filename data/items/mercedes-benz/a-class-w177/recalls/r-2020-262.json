@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1074,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The oil supply line of the turbocharger might leak"
+  ],
+  "code": "R/2020/262",
+  "date": "2020-10-12",
+  "name": "The oil supply line of the turbocharger may leak (R/2020/262)",
+  "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC2031. It does not state the series, so confirm the car is covered.",
+  "remedy": "Check the oil supply line of the turbocharger on the affected vehicles and replace it if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-10-21",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2020-06-26"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 20536,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Condensation water from the air conditioning might enter the passenger compartment"
+  ],
+  "code": "R/2020/221",
+  "date": "2020-09-30",
+  "name": "The air conditioning drain hose may be incorrectly installed (R/2020/221)",
+  "notes": "DVSA lists the model as 'A CLASS'; manufacturer reference SRPC2026. It does not state the series, so confirm the car is covered.",
+  "remedy": "Check the installation of the air conditioning drain hose and correct it if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-01-25",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2019-02-10"
+    }
+  ]
+}

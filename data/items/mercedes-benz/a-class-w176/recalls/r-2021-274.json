@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 61,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "code": "R/2021/274",
+  "date": "2021-08",
+  "name": "Panel between windscreen and panoramic sunroof may be badly bonded after a service repair",
+  "notes": "The affected figure counts every model in the recall.",
+  "remedy": "Remove and fit a new polycarbonate panel if required",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (Open Government Licence)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2013-07-30",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2019-10-29"
+    },
+    "items/mercedes-benz/a-class-w176/options/413"
+  ]
+}

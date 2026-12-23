@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "abbreviation": "SAM",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "Signal acquisition and actuation module (A-Class W169)",
+  "notes": "The DVSA recall R/2008/147 replaces it.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "type": "item"
+}

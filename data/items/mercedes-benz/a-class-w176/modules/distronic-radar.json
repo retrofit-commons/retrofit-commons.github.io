@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "DISTRONIC radar sensor control unit (W176)",
+  "notes": "Recall R/2019/269 covers radar control unit software. The fuse chart lists it at engine-bay fuse 224.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (Open Government Licence)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Fuse assignment, Mercedes A-Klasse W176 2013-2018",
+      "url": "https://kfz-sicherungen.com/mercedes-benz/a-klasse-w176.html"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Data buses not established",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "elchfans.de forum, W168 CAN bus problem",
+      "url": "https://www.elchfans.de/threads/can-bus-problem.19287/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "original-autoradio.de, W168 CD radios",
+      "url": "https://www.original-autoradio.de/to-vehicle-model/fzg-mercedes/mb-fzg-a-class/mb-a-w168/mb-a-w168-radio/mb-a-w168-cd-radio/?language=en"
+    }
+  ],
+  "text": "A forum answer places the engine, ESP, instrument cluster and automatic gearbox units on CAN C, and a radio seller refers to a D2B changer connection. No source described an interior CAN or the diagnostic lines of this car.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

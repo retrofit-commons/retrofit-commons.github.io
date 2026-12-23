@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/module.schema.json",
+  "kind": "kinds/module",
+  "maker": "organisations/mercedes-benz",
+  "name": "harman/kardon LOGIC7 amplifier (A-Class W169)",
+  "notes": "Supplied with the surround sound system, which has an additional amplifier and, from 2010, 12 speakers in the five-door and 10 in the three-door. A retailer lists the factory harman/kardon amplifier of the W169 as a MOST25 device.",
+  "occupies": [
+    "amplifier"
+  ],
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Preise fuer die A-Klasse, valid from 13 February 2006",
+      "url": "https://www.elchfans.de/downloads/auss_w169_02.06.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.soundlabsgroup.com.au/p/dynavin-most-fibre-optic-amplifier-interface.html"
+    }
+  ],
+  "type": "item"
+}

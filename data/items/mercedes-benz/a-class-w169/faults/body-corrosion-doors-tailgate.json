@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Faulty production processes, according to AUTO BILD"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Corrosion at the door and tailgate edges",
+  "notes": "A German buyer's guide limits this to cars up to 2006.",
+  "remedy": "AUTO BILD reports goodwill repairs by Mercedes-Benz",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.autobild.de/artikel/mercedes-a-klasse-gebraucht-schwachstellen-maengel-staerken-28110171.html"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "symptoms": [
+    "Rust on the lower edges of the doors and tailgate"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

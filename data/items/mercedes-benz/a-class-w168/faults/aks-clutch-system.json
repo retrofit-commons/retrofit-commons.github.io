@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Defective control units and hydraulics"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "AKS automatic clutch control unit and hydraulics fail",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    }
+  ],
+  "symptoms": [
+    "Faults in the automatic clutch"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168/options/421"
+  ]
+}

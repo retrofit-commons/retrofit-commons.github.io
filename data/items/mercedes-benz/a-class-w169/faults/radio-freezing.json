@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Radio freezes or receives poorly",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "symptoms": [
+    "The radio freezes",
+    "Poor reception"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/transmissions/7g-dct-w177",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "7G-DCT jerks and hesitates at low speed",
+  "remedy": "Software update, clutch adaptation and oil service first; severe cases may need a clutch or mechatronic unit",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "c4r: Mercedes-Benz A-Class guide",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    }
+  ],
+  "symptoms": [
+    "Lurching when pulling away",
+    "Slow selection of Drive or Reverse",
+    "Limp mode in severe cases"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/a-180-177-084",
+    "items/mercedes-benz/a-class-w177/variant/a-180-177-184",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+    "items/mercedes-benz/a-class-w177/variant/a-200-177-087",
+    "items/mercedes-benz/a-class-w177/variant/a-200-177-187",
+    "items/mercedes-benz/a-class-w177/variant/a-220-177-044",
+    "items/mercedes-benz/a-class-w177/variant/a-220-177-144",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-045",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-145",
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-051",
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-4matic-177-151",
+    "items/mercedes-benz/a-class-w177/variant/a-200-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-facelift",
+    "items/mercedes-benz/a-class-w177/variant/amg-a-35-facelift"
+  ]
+}

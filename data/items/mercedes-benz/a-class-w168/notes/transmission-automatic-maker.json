@@ -1,0 +1,47 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Who made the automatic gearbox",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Sportlich-Leicht, transmission 722.7",
+      "url": "https://sportlichleicht.com/transmissions/722-7"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    }
+  ],
+  "text": "One source identifies the five-speed automatic as the Mercedes-Benz 722.7 (W5A180); AUTO BILD calls it a bought-in Aisin automatic.",
+  "type": "note",
+  "values": {
+    "disputed": [
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-23",
+            "title": "Sportlich-Leicht, transmission 722.7",
+            "url": "https://sportlichleicht.com/transmissions/722-7"
+          }
+        ],
+        "value": "Mercedes-Benz 722.7"
+      },
+      {
+        "sources": [
+          {
+            "retrieved": "2026-12-23",
+            "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+            "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+          }
+        ],
+        "value": "Bought-in Aisin unit"
+      }
+    ]
+  },
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

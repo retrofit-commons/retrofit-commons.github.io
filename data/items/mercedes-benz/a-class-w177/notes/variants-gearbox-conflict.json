@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Gearbox of the petrol variants",
+  "noteType": "conflict",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Baureihe 177 (Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_177"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz UK A-Class price list, November 2018 production",
+      "url": "https://www.mercedesonlease.co.uk/wp-content/uploads/2018/11/a-class-saloon.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://sportlichleicht.com/models/w177"
+    }
+  ],
+  "text": "No opened source says whether 700.420, 700.421 and 700.423 are manual or dual-clutch, so they may duplicate the 7G-DCT and manual entries. Sportlichleicht gives 724.033 and 724.044, 7-speed, for the A 220 and A 250; German Wikipedia gives an 8-speed 8G-DCT for them; UK price lists give 7G-DCT. Sportlichleicht also pairs 700.423 with the A 160, which German Wikipedia lists with a manual only.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

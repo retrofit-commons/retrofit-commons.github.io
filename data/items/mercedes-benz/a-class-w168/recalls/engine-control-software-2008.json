@@ -1,0 +1,38 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/a-class-w168/modules/engine-control-unit",
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Service software carried a wrong calibration number for the engine control unit"
+  ],
+  "code": "R/2008/147",
+  "consequence": "Engine shut-off in a crash, on-board diagnosis and the fuel and speed signals may be affected",
+  "date": "2008-11",
+  "name": "Wrong engine control unit coding from a service update",
+  "notes": "ADAC lists A-Class 168 (March 2001 to June 2004) and gives build dates from 2003 to 2008 across all the models listed, 435 cars in Germany. DVSA gives 2004 to October 2008 without naming the generation, and describes replacing a SAM unit (reference P123).",
+  "remedy": "Software update (DVSA says replace the SAM control unit)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "ADAC car catalogue, A-Class 168, recalls",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/168-facelift/994372/"
+    },
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "warning": "Control unit software and coding need the correct diagnostic equipment; have a Mercedes dealer do this.",
+  "when": [
+    "items/mercedes-benz/a-class-w168/phase/facelift",
+    {
+      "from": "2003",
+      "of": "items/mercedes-benz/a-class-w168/built",
+      "to": "2008"
+    }
+  ]
+}

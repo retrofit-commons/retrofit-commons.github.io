@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/available-only-with.schema.json",
+  "evidence": "documented",
+  "relation": "relations/available-only-with",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w176",
+    "thing": "items/mercedes-benz/a-class-w176/options/dp2"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2015 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2015-UK.pdf"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/transmissions/724-0"
+  ]
+}

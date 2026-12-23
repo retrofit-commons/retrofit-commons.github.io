@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "AKS automatic clutch gearbox code not established",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 31 January 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 10 February 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Wikipedia (German), Mercedes-Benz Baureihe 168",
+      "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_168"
+    }
+  ],
+  "text": "Option 421 is a five-speed manual with an automatic clutch and no clutch pedal. No source gave a separate gearbox type code for it, so it is recorded as an option and not as a gearbox configuration.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

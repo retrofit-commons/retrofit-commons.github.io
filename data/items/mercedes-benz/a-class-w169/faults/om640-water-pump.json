@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ],
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Water pump problems on CDI engines",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.autobild.de/artikel/mercedes-a-klasse-gebraucht-schwachstellen-maengel-staerken-28110171.html"
+    }
+  ],
+  "symptoms": [
+    "Problems with the coolant pump"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/transmission.schema.json",
+  "code": "722.800",
+  "kind": "kinds/transmission",
+  "maker": "organisations/mercedes-benz",
+  "name": "AUTOTRONIC 722.800",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://beefytools.com/mercedes-cvt-automatic-transmission-722-8/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/722-8/"
+    }
+  ],
+  "transmissionType": "continuously variable automatic",
+  "type": "item"
+}

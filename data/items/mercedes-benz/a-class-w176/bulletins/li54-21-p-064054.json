@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "bulletin",
+  "code": "LI54.21-P-064054",
+  "evidence": "vendor-claim",
+  "name": "Transmission stuck in Park after a voltage fluctuation",
+  "notes": "As summarised by a third party, not read from the Mercedes original. The summary does not say which model series it covers. Concerns controllers 005 446 36 10 and 005 446 37 10.",
+  "remedy": "Replace the transmission controller",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes 724.0 7G-DCT guide (Transmission Audit)",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/724-0/"
+    }
+  ],
+  "symptoms": [
+    "Stays in Park after a flat battery or supply fluctuation; code 051300"
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2014-01",
+      "of": "items/mercedes-benz/a-class-w176/built"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Carbon build-up"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "Diesel EGR valve sticks",
+  "remedy": "Clean or replace the valve",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Carhealth: Mercedes A-Class W177 buyer's guide",
+      "url": "https://carhealth.co.uk/blog/mercedes-a-class-w177-buyers-guide-uk-2026"
+    }
+  ],
+  "symptoms": [
+    "Rough idle",
+    "Occasional engine light"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-003",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-177-103",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-177-012",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-177-014",
+    "items/mercedes-benz/a-class-w177/variant/a-160-d",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-om654",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-4matic",
+    "items/mercedes-benz/a-class-w177/variant/a-180-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-facelift",
+    "items/mercedes-benz/a-class-w177/variant/a-200-d-saloon",
+    "items/mercedes-benz/a-class-w177/variant/a-220-d-saloon"
+  ]
+}

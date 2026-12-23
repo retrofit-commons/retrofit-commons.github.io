@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ],
+  "category": "fault",
+  "causes": [
+    "Stretched chain or worn tensioner"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "OM640 timing chain rattle",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://what-breaks.com/mercedes-benz/a-klasse-w169"
+    }
+  ],
+  "symptoms": [
+    "Metallic rattle on a cold start"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/engines/640-940",
+    "items/mercedes-benz/engines/640-941",
+    "items/mercedes-benz/engines/640-942"
+  ]
+}

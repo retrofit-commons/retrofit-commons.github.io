@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "recall",
+  "causes": [
+    "The car showed rollover behaviour in a Swedish evasive-manoeuvre test"
+  ],
+  "date": "1997",
+  "evidence": "secondary-unsourced",
+  "name": "Stability changes and ESP after the elk test",
+  "notes": "Deliveries paused after the test of October 1997. German Wikipedia gives a production stop from 11 November 1997 to 26 February 1998. No recall reference or build window was found; it concerns early cars only.",
+  "remedy": "Existing cars were recalled for revised suspension, lower-profile tyres and ESP with Brake Assist",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Sportlich-Leicht, A-Class W168",
+      "url": "https://sportlichleicht.com/models/w168"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Wikipedia, Mercedes-Benz A-Class (W168)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W168)"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168/phase/pre-facelift"
+  ]
+}

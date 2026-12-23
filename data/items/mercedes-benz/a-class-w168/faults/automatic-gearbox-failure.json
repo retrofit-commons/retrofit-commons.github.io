@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/transmissions/722-7",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Automatic gearbox failure",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Hagerty UK, The Mercedes A-Class tried to run before it could walk",
+      "url": "https://www.hagerty.co.uk/articles/the-mercedes-a-class-tried-to-run-before-it-could-walk/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "AUTO BILD Klassik, A-Class W168 buying advice",
+      "url": "https://www.autobild.de/artikel/kaufberatung-mercedes-a-klasse-youngtimer-microvan-elchtest-22196585.html"
+    }
+  ],
+  "symptoms": [
+    "Faulty transmission, often needing a rebuild or replacement"
+  ],
+  "type": "issue"
+}

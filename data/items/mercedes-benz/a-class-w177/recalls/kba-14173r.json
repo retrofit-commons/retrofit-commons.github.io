@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "The pyrofuse housing may be out of specification"
+  ],
+  "code": "14173R",
+  "consequence": "The fuse may not work in a crash or may eject its piston; plug-in hybrids may lose drive",
+  "date": "2024-09",
+  "name": "Pyrotechnic fuse housing may be out of specification (KBA 14173R)",
+  "notes": "Manufacturer reference 5498828. Certain left-hand-drive cars only; no build dates published. 5750 vehicles worldwide across several models.",
+  "remedy": "Inspect the pyrofuse and replace it if necessary",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.auto-motor-und-sport.de/verkehr/rueckruf-mercedes-motoren/"
+    }
+  ],
+  "type": "issue",
+  "warning": "Pyrotechnic safety device: dealer work only.",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

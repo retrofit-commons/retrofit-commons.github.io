@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "checkedWith": "items/mercedes-benz/resources/data-card",
+  "code": "286",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Luggage nets on the front seat backs",
+  "recordedFor": "items/mercedes-benz/a-class-w168",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Preisliste für die A-Klasse, gültig ab 31. Januar 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Preise für die A-Klasse, gültig ab 10. Februar 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    }
+  ],
+  "type": "item"
+}

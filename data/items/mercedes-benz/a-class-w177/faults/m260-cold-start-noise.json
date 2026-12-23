@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": "items/mercedes-benz/engines/260-920",
+  "category": "fault",
+  "evidence": "owner-report",
+  "name": "2.0 petrol cold-start chain noise (single report)",
+  "remedy": "Modified chain tensioner",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "c4r: Mercedes-Benz A-Class guide",
+      "url": "https://c4r.co.uk/guides/mercedes-benz-a-class"
+    }
+  ],
+  "symptoms": [
+    "Noise on cold start"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177/variant/a-220-177-044",
+    "items/mercedes-benz/a-class-w177/variant/a-220-177-144",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-045",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-177-145",
+    "items/mercedes-benz/a-class-w177/variant/a-220-4matic-facelift"
+  ]
+}

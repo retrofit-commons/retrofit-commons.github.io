@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Which options are recorded",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 31 January 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 10 February 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    }
+  ],
+  "text": "Codes and availability come from the German price lists of 31 January 2000 and 10 February 2003, and cover the coded rows of their option tables that could be read unambiguously; paint and upholstery choices and uncoded entries are not recorded. Editions of 2001 and 2002 and UK price lists were not transcribed. Footnoted conditions are mostly not transcribed, and some options marked optional came included with the design lines 954 or 955. Where the 2003 layout leaves it unclear whether a dash means not offered, mostly for the A 210, nothing is stated.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w168"
+  ]
+}

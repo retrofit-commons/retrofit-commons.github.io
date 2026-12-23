@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz LLC (MBUSA) is recalling certain 2018-2020 C300, 2019-2020 A220, AMG C43, AMG C63, 2020 GLE580, GLB250, 2020-2021 GLE450, GLE350, 2021 AMG GLE63, and AMG GLE53 vehicles. The LED headlights may have been incorrectly adjusted during a vehicle repair. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\""
+  ],
+  "code": "21V509000",
+  "consequence": "Incorrectly adjusted headlights may reduce visibility, increasing the risk of a crash",
+  "date": "2021-07-02",
+  "name": "US recall: exterior lighting / headlights (21V509000)",
+  "notes": "United States. NHTSA returned it for: A 220.",
+  "remedy": "Dealers will replace the LED headlights, free of charge. Interim letters notifying owners of the safety risk were mailed August 13, 2021. A second notice will be sent once the remedy is available. Owner notification letters were mailed January 2022. Owners may contact MBUSA customer service at 1-800-367-6372",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "NHTSA recalls API",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mercedes-benz&model=A%20220&modelYear=2020"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2020
+    }
+  ]
+}

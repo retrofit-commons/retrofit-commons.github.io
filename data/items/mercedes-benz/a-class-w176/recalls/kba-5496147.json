@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "code": "5496147",
+  "date": "2021-11",
+  "name": "Diesel particulate filter regeneration software (KBA)",
+  "notes": "Code as reported by a law firm page, which gives build years 2012 to 2015 for A-Class, B-Class and CLA; it does not name the model series.",
+  "remedy": "Software update",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Bruellmann: KBA recall of A-Class, B-Class and CLA",
+      "url": "https://bruellmann.de/rueckruf-fuer-mercedes-klasse-b-klasse-und-cla-auf-anordnung-des-kba"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2015"
+    },
+    "items/mercedes-benz/engines/607-951",
+    "items/mercedes-benz/engines/651-901",
+    "items/mercedes-benz/engines/651-930"
+  ]
+}

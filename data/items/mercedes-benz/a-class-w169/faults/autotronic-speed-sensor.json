@@ -1,0 +1,40 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/722-800",
+    "items/mercedes-benz/transmissions/722-801",
+    "items/mercedes-benz/transmissions/722-802"
+  ],
+  "category": "fault",
+  "causes": [
+    "Speed sensor circuits inside the control unit fail"
+  ],
+  "evidence": "secondary-unsourced",
+  "name": "AUTOTRONIC control unit speed sensor failure",
+  "remedy": "Have the control unit tested and rebuilt or replaced by a specialist",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.runningroo.com.au/mercedes-w169-722-8-cvt-transmission-common-problems-symptoms/"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://what-breaks.com/mercedes-benz/a-klasse-w169"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "symptoms": [
+    "Workshop warning for the transmission",
+    "Limp mode with the ratio held fixed",
+    "Fault codes P0722 or P0793"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/transmissions/722-800",
+    "items/mercedes-benz/transmissions/722-801",
+    "items/mercedes-benz/transmissions/722-802"
+  ]
+}

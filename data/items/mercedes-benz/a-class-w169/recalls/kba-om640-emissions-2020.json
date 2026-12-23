@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "date": "2020-08",
+  "name": "Diesel engine control software (OM640, Euro 5)",
+  "notes": "Certain older A 160 CDI and A 180 CDI of model series 169 built until July 2010, about 2300 of them for the German market.",
+  "remedy": "Engine control software update, with NOx sensors replaced if necessary",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://group.mercedes-benz.com/technology/diesel/recalls-overview.html"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-006",
+    "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-306",
+    "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-007",
+    "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-307",
+    {
+      "of": "items/mercedes-benz/a-class-w169/built",
+      "to": "2010-07"
+    }
+  ]
+}

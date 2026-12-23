@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Price list effective 1 September 2015",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w176",
+    "thing": "items/mercedes-benz/a-class-w176/options/357"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Class price list effective from 1 September 2015 (UK)",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/03/Mercedes-Clase-A-2015-UK.pdf"
+    }
+  ],
+  "status": "standard",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w176/phase/facelift",
+    "items/mercedes-benz/a-class-w176/variant/a-250-176-050",
+    "items/mercedes-benz/a-class-w176/variant/a-250-4matic-176-051",
+    "items/mercedes-benz/a-class-w176/variant/amg-a-45-4matic-176-052-facelift"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "secondary-unsourced",
+  "name": "Parking sensors report obstacles that are not there",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://gebrauchtwagenberater.de/mercedes-a-klasse-w169-probleme/"
+    }
+  ],
+  "symptoms": [
+    "False parking warnings"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169/options/220"
+  ]
+}

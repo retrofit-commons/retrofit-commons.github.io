@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2016 - 2021 CLA-Class, GLA-Class, GLE-Class, GLS-Class, SLC-Class, A-Class, GT-Class, C-Class, E-Class, S-Class, CLS-Class, SL-Class, B-Class, GLB-Class, GLC-Class, and G-Class vehicles. Please refer to the Part 573 report for specific vehicle model details. The software design of the communication module may fail to communicate the correct vehicle location for the emergency call system (eCall) in the event of a crash"
+  ],
+  "code": "21V058000",
+  "consequence": "Failure of the eCall system may result in emergency responders being dispatched to the wrong location, increasing the risk of injury following a crash",
+  "date": "2021-02-05",
+  "name": "US recall: electrical system / software (21V058000)",
+  "notes": "United States. NHTSA returned it for: A 220, AMG A35.",
+  "remedy": "MBUSA will notify owners, and the communication module software will be updated by a dealer, or through an over-the-air (OTA) update, free of charge. The recall began March 12, 2021. Owners may contact MBUSA customer service at 1-877-762-8267. MBUSA's number for this recall is 2021020025",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "NHTSA recalls API",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mercedes-benz&model=A%20220&modelYear=2020"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2020
+    }
+  ]
+}

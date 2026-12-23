@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "vendor-claim",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/mercedes-benz/a-class-w169/buses/most",
+    "device": "items/mercedes-benz/a-class-w169/modules/harman-kardon-amplifier"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.soundlabsgroup.com.au/p/dynavin-most-fibre-optic-amplifier-interface.html"
+    }
+  ],
+  "type": "claim"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/transmissions/724-0",
+    "items/mercedes-benz/transmissions/724-002",
+    "items/mercedes-benz/transmissions/724-003"
+  ],
+  "category": "bulletin",
+  "code": "LI27.51-P-057719",
+  "evidence": "vendor-claim",
+  "name": "No 5th to 6th upshift at very high speed",
+  "notes": "As summarised by a third party, not read from the Mercedes original. Applies to series 176 among others. Stated transmission sequence numbers 220400 to 330000.",
+  "remedy": "Open a Mercedes technical support case with fault memory and logs",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes 724.0 7G-DCT guide (Transmission Audit)",
+      "url": "https://transmissionaudit.com/units/mercedes-transmissions/724-0/"
+    }
+  ],
+  "symptoms": [
+    "No upshift above 5,500 rpm at very high speed; later even-gear faults or a reverse warning"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/engines/270-910",
+    "items/mercedes-benz/engines/270-920",
+    "items/mercedes-benz/engines/133-980"
+  ]
+}

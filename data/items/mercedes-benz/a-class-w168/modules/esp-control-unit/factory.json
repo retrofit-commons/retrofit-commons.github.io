@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "forum-claim",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w168/modules/esp-control-unit",
+    "host": "items/mercedes-benz/a-class-w168"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "elchfans.de forum, W168 CAN bus problem",
+      "url": "https://www.elchfans.de/threads/can-bus-problem.19287/"
+    }
+  ],
+  "type": "claim"
+}

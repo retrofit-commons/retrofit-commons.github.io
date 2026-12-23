@@ -1,0 +1,37 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Price list of 1 February 2010",
+  "evidence": "documented",
+  "market": "Germany",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w169",
+    "thing": "items/mercedes-benz/a-class-w169/options/525"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "A-Klasse Preisliste, 1 February 2010",
+      "url": "https://www.yumpu.com/de/document/view/21380554/preisliste-mercedes-benz-a-klasse-limousine-w169-vom-01022010"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w169/phase/facelift",
+    "items/mercedes-benz/a-class-w169/variant/a-160-169-031",
+    "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-006",
+    "items/mercedes-benz/a-class-w169/variant/a-160-cdi-169-306",
+    "items/mercedes-benz/a-class-w169/variant/a-180-169-032",
+    "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-007",
+    "items/mercedes-benz/a-class-w169/variant/a-180-cdi-169-307",
+    "items/mercedes-benz/a-class-w169/variant/a-160-three-door",
+    "items/mercedes-benz/a-class-w169/variant/a-180-three-door",
+    "items/mercedes-benz/a-class-w169/variant/a-200-169-033",
+    "items/mercedes-benz/a-class-w169/variant/a-200-169-333",
+    "items/mercedes-benz/a-class-w169/variant/a-200-cdi-169-008",
+    "items/mercedes-benz/a-class-w169/variant/a-200-cdi-169-308",
+    "items/mercedes-benz/a-class-w169/variant/a-200-turbo-169-034",
+    "items/mercedes-benz/a-class-w169/variant/a-200-turbo-169-334"
+  ]
+}

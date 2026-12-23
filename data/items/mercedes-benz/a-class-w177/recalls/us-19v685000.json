@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2019-2020 A 220 and A 220 4MATIC, 2020 CLA 250, CLA 250 4 MATIC, GLC 300 Coupe 4MATIC, GLC 300 and GLC 300 4MATIC vehicles. The driver's side front airbag modules may not have been properly bolted down"
+  ],
+  "code": "19V685000",
+  "consequence": "In the event of a crash necessitating deployment of the driver's front airbag, the airbag may not deploy properly, increasing the risk of injury",
+  "date": "2019-09-27",
+  "name": "US recall: air bags / frontal (19V685000)",
+  "notes": "United States. NHTSA returned it for: A 220.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the driver airbag module and replace it, as necessary, free of charge. The recall began October 29, 2019. Owners may contact MBUSA customer service at 1-800-367-6372. MBUSA's number for this recall is 2019100001",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "NHTSA recalls API",
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=mercedes-benz&model=A%20220&modelYear=2020"
+    }
+  ],
+  "type": "issue",
+  "warning": "Airbag or restraint system work: pyrotechnic parts, dealer only.",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2020
+    }
+  ]
+}

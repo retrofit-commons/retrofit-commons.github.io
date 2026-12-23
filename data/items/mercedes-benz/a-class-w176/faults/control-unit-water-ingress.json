@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "evidence": "vendor-claim",
+  "name": "Water reaching control units and connectors",
+  "remedy": "Trace the leak and clean or replace corroded connectors",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "KFZ Dietrich, A-Klasse W176 typical problems",
+      "url": "https://kfz-dietrich.com/blog/mercedes-a-klasse-w176-typische-probleme-diagnose/"
+    }
+  ],
+  "symptoms": [
+    "Intermittent faults across several systems"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

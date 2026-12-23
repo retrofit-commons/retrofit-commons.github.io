@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "vendor-claim",
+  "notes": "The vendor lists this unit for the W168. The price lists give code 756 for Audio 10 with CD drive but no model number.",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w168/head-units/audio-10-cd-mf2910",
+    "host": "items/mercedes-benz/a-class-w168"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "original-autoradio.de, W168 CD radios",
+      "url": "https://www.original-autoradio.de/to-vehicle-model/fzg-mercedes/mb-fzg-a-class/mb-a-w168/mb-a-w168-radio/mb-a-w168-cd-radio/?language=en"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz price list for the A-Class, 31 January 2000 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_01.00.pdf"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w168/options/756"
+  ]
+}

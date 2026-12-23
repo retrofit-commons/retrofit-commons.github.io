@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 35,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The durability of the crankshaft might be impaired"
+  ],
+  "code": "R/2019/253",
+  "date": "2019-09-06",
+  "name": "The crankshaft may exhibit surface damages (R/2019/253)",
+  "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC1920.",
+  "remedy": "Replace the engine on affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-02-01",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2019-03-31"
+    }
+  ]
+}

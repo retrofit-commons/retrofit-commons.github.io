@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "One or more of the four locknuts securing the drivers airbag might be insufficiently tightened"
+  ],
+  "code": "R/2019/097",
+  "date": "2019-04-01",
+  "name": "The locknuts securing the airbag might be insufficiently tightened (R/2019/097)",
+  "notes": "DVSA lists the model as 'A CLASS (177)'; manufacturer reference SRPC1905.",
+  "remedy": "Replace the driver airbag of affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-23",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "warning": "Airbag or restraint system work: pyrotechnic parts, dealer only.",
+  "when": [
+    {
+      "from": "2018-08-01",
+      "of": "items/mercedes-benz/a-class-w177/built",
+      "to": "2018-12-31"
+    }
+  ]
+}

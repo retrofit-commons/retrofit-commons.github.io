@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/factory-fitted.schema.json",
+  "evidence": "documented",
+  "relation": "relations/factory-fitted",
+  "roles": {
+    "equipment": "items/mercedes-benz/a-class-w177/modules/eis",
+    "host": "items/mercedes-benz/a-class-w177"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Tencent Keen Lab, Mercedes-Benz MBUX security research report",
+      "url": "https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf"
+    }
+  ],
+  "type": "claim"
+}

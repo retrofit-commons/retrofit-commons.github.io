@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/connected-to.schema.json",
+  "evidence": "documented",
+  "relation": "relations/connected-to",
+  "roles": {
+    "bus": "items/mercedes-benz/buses/can-d",
+    "device": "items/mercedes-benz/a-class-w177/modules/t-box"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Tencent Keen Lab, Mercedes-Benz MBUX security research report",
+      "url": "https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf"
+    }
+  ],
+  "type": "claim"
+}

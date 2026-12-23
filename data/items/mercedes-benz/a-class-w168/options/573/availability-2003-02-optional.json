@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "Preise für die A-Klasse, gültig ab 10. Februar 2003",
+  "evidence": "documented",
+  "market": "Germany",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/a-class-w168",
+    "thing": "items/mercedes-benz/a-class-w168/options/573"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz Preise für die A-Klasse, gültig ab 10. Februar 2003 (copy hosted by elchfans.de)",
+      "url": "https://www.elchfans.de/downloads/w168_02.03.pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/a-class-w168/phase/facelift"
+  ]
+}

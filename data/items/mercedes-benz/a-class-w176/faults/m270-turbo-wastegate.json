@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affects": [
+    "items/mercedes-benz/engines/270-910",
+    "items/mercedes-benz/engines/270-920"
+  ],
+  "category": "fault",
+  "evidence": "vendor-claim",
+  "name": "M270 turbocharger wastegate actuator wear",
+  "remedy": "Test the wastegate actuator and repair or replace",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "KFZ Dietrich, A-Klasse W176 typical problems",
+      "url": "https://kfz-dietrich.com/blog/mercedes-a-klasse-w176-typische-probleme-diagnose/"
+    }
+  ],
+  "symptoms": [
+    "Whistling or rattling under load",
+    "Boost deviation or limp mode"
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176"
+  ]
+}

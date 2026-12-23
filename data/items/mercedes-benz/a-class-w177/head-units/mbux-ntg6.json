@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/head-unit.schema.json",
+  "kind": "kinds/head-unit",
+  "maker": "organisations/mercedes-benz",
+  "name": "MBUX head unit NTG6 (A-Class W177)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Tencent Keen Lab, Mercedes-Benz MBUX security research report",
+      "url": "https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf"
+    }
+  ],
+  "type": "item"
+}
