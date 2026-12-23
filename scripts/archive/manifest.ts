@@ -10,4 +10,5 @@ const entry = z.discriminatedUnion("status", [
 ])
 export type Entry = z.infer<typeof entry>
 
-export const readManifest = (json: string): Map<string, Entry> => new Map(Object.entries(z.record(z.string(), entry).parse(JSON.parse(json))))
+/** Pairs rather than an object, which would list its numeric keys by value and lose the order of discovery. */
+export const readManifest = (json: string): Map<string, Entry> => new Map(z.array(z.tuple([z.string(), entry])).parse(JSON.parse(json)))
