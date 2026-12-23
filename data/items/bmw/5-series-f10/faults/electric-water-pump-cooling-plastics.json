@@ -1,19 +1,14 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
-  "affects": [
-    "items/bmw/engines/n20",
-    "items/bmw/engines/n55"
-  ],
   "category": "fault",
   "causes": [
-    "Electric pump fails with age, often without warning (c4r.co.uk)",
-    "Ageing plastics and hose connectors (motorhub.club)",
+    "FixMyCar, as quoted by c4r.co.uk, puts most overheating down to the thermostat, a leak or a failed water pump",
+    "Ageing plastic cooling parts and hose connectors (motorhub.club)",
     "Clogged cooling system, worn water pump, coolant leaks or the wrong coolant (thedriveradviser.com)"
   ],
   "evidence": "trade_or_press",
   "name": "Cooling: electric water pump, thermostat and plastic hose connectors",
-  "notes": "Models as stated: 535i (N55). c4r.co.uk links the N55 to the F10 535i and gives no year range.",
-  "remedy": "Replace pump and thermostat together (c4r.co.uk). motorhub.club advises a pressure test and replacing the plastics preventively after about 100,000 km. thedriveradviser.com advises the correct coolant.",
+  "remedy": "motorhub.club advises a pressure test and replacing the plastics preventively after about 100,000 km. thedriveradviser.com advises using the correct coolant.",
   "sources": [
     {
       "retrieved": "2026-12-22",
@@ -29,12 +24,11 @@
     }
   ],
   "symptoms": [
-    "Overheat warning, reduced-power message, fan running hard (c4r.co.uk)",
+    "Temperature warning or a puddle of coolant (c4r.co.uk)",
     "Coolant loss, overheating warnings, sweet smell in the engine bay, P0128 (motorhub.club)"
   ],
   "type": "issue",
   "when": [
-    "items/bmw/5-series-f10/variant/535i-225kw",
-    "items/bmw/5-series-f10/variant/535i-306bhp"
+    "items/bmw/5-series-f10"
   ]
 }

@@ -2,11 +2,11 @@
   "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
   "category": "fault",
   "causes": [
-    "Internal glycol leak that mixes with soot, rarely smouldering (c4r.co.uk)"
+    "Coolant leaks inside the cooler and mixes with soot, which can catch fire (c4r.co.uk)"
   ],
   "evidence": "trade_or_press",
   "name": "Engine cooling and exhaust: EGR cooler",
-  "notes": "Years as stated: 5 Series diesels built 2011-2017 (as reported). Same defect as NHTSA 18V755000 and 21V907000. c4r.co.uk also mentions R/2021/037 without a scope, so it is not recorded.",
+  "notes": "c4r.co.uk: diesels built from March 2011 to June 2018. NHTSA campaigns 18V755000 and 21V907000 describe the same leak mechanism.",
   "remedy": "Free replacement cooler at a BMW dealer, under the recall (c4r.co.uk).",
   "sources": [
     {
@@ -15,10 +15,39 @@
     }
   ],
   "symptoms": [
-    "Falling coolant with no visible leak, burning smell or warning light, though many cars show nothing (c4r.co.uk)"
+    "Often nothing; some cars lose coolant with no drip underneath, or smell of burning (c4r.co.uk)"
   ],
   "type": "issue",
   "when": [
-    "items/bmw/5-series-f10"
+    "items/bmw/5-series-f10/variant/518d-105kw",
+    "items/bmw/5-series-f10/variant/518d-110kw",
+    "items/bmw/5-series-f10/variant/518d-143bhp",
+    "items/bmw/5-series-f10/variant/518d-150bhp",
+    "items/bmw/5-series-f10/variant/520d-135kw",
+    "items/bmw/5-series-f10/variant/520d-140kw",
+    "items/bmw/5-series-f10/variant/520d-184bhp",
+    "items/bmw/5-series-f10/variant/520d-190bhp",
+    "items/bmw/5-series-f10/variant/520d-efficientdynamics-190bhp",
+    "items/bmw/5-series-f10/variant/520d-nbsp-efficientdynamics-nbsp-edition-135kw",
+    "items/bmw/5-series-f10/variant/520d-nbsp-xdrive-135kw",
+    "items/bmw/5-series-f10/variant/520d-nbsp-xdrive-140kw",
+    "items/bmw/5-series-f10/variant/525d-150kw",
+    "items/bmw/5-series-f10/variant/525d-160kw",
+    "items/bmw/5-series-f10/variant/525d-218bhp",
+    "items/bmw/5-series-f10/variant/525d-nbsp-xdrive-160kw",
+    "items/bmw/5-series-f10/variant/530d-180kw",
+    "items/bmw/5-series-f10/variant/530d-190kw",
+    "items/bmw/5-series-f10/variant/530d-245bhp",
+    "items/bmw/5-series-f10/variant/530d-258bhp",
+    "items/bmw/5-series-f10/variant/530d-nbsp-xdrive-190kw",
+    "items/bmw/5-series-f10/variant/535d-190kw",
+    "items/bmw/5-series-f10/variant/535d-220kw",
+    "items/bmw/5-series-f10/variant/535d-230kw",
+    "items/bmw/5-series-f10/variant/535d-313bhp",
+    "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-190kw",
+    "items/bmw/5-series-f10/variant/535d-nbsp-xdrive-230kw",
+    "items/bmw/5-series-f10/variant/alpina-d5-bi-turbo-257kw",
+    "items/bmw/5-series-f10/variant/m550d-381bhp",
+    "items/bmw/5-series-f10/variant/m550d-nbsp-xdrive-280kw"
   ]
 }

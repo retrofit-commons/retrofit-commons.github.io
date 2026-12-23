@@ -1,15 +1,19 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
   "date": "2026-12-22",
-  "name": "NBT Evo is not listed for the F10 or F11",
+  "name": "Sources differ on NBT Evo in the F10",
   "noteType": "gap",
   "sources": [
     {
       "retrieved": "2026-12-22",
       "url": "https://www.bimmer-tech.net/blog/item/54-bmw-cic-nbt-nbtevo"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://www.prolazo.com/chassis/f10"
     }
   ],
-  "text": "The iDrive tables read list no NBT Evo for these cars; a retrofit seller claims an adapter for NBT and EVO units in pre-LCI cars, on a page that could not be read.",
+  "text": "The iDrive tables read list no NBT Evo for the F10 or F11. A retrofit seller says some late 2016 cars have NBT Evo ID4 and very late cars have ID5 or ID6.",
   "type": "note",
   "when": [
     "items/bmw/5-series-f10"
