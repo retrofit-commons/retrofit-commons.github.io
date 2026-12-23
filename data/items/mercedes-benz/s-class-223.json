@@ -1,0 +1,55 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W223",
+    "V223",
+    "Z223"
+  ],
+  "body": {
+    "maybach": {
+      "code": "Z223",
+      "name": "Mercedes-Maybach saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W223) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W223)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W223",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W223) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W223)"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V223",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz S-Class (W223) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W223)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W223)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz S-Class (W223) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W223)"
+    }
+  ],
+  "type": "item"
+}
