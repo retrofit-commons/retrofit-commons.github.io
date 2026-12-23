@@ -79,8 +79,9 @@ const visit = async (key: string, entry: Entry) => {
 }
 
 /** Takes the queue one page at a time, waiting between requests; `failures` counts those since the last page that worked. */
-const crawl = async (failures: number): Promise<void> => {
-  const key = queue.shift()
+const crawl = async (failures: number, deeper: boolean): Promise<void> => {
+  // Every other page is the newest found, so whole branches reach their leaves early while the breadth is still being covered.
+  const key = deeper ? queue.pop() : queue.shift()
   if (key === undefined) return
   const entry = manifest.get(key)
   if (entry === undefined) throw new Error(`${key} is queued but not in the manifest`)
@@ -98,8 +99,8 @@ const crawl = async (failures: number): Promise<void> => {
 
   console.log(`${new Date().toISOString()} ${key} known=${String(manifest.size)} pending=${String(queue.length)}`)
   await sleep(delayMilliseconds)
-  await crawl(failed)
+  await crawl(failed, !deeper)
 }
 
-await crawl(0)
+await crawl(0, false)
 save()
