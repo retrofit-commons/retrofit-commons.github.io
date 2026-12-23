@@ -4,7 +4,7 @@ import { Box, TableOfContents, Text } from "@mantine/core"
 import type { ReactNode } from "react"
 import type { OutlineHeading } from "./heading.tsx"
 
-const options = { selector: "article h2[id]:not([role=tabpanel] h2)" }
+const options = { selector: "article h2[id]:not([data-tabled] h2)" }
 
 /** The sections of the text being read. `headings` puts them in the page as built; the page is then read to mark where the reader is. */
 export function Outline({ headings }: Readonly<{ headings: readonly OutlineHeading[] }>): ReactNode {
