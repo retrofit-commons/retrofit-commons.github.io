@@ -3,7 +3,7 @@ import { TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
 import type { Source } from "../../src/definitions.ts"
 import type { Page } from "../../src/derive.ts"
-import { Heading } from "./heading.tsx"
+import { Section } from "./sections.tsx"
 import { HostTables } from "./host-tables.tsx"
 import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
@@ -95,27 +95,25 @@ export function Address({ page }: Readonly<{ page: Page }>): ReactNode {
 
 export function Checks({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.checks.length === 0 ? null : (
-    <>
-      <Heading text="Check" />
+    <Section heading="Check">
       <List withPadding>
         {page.checks.map((check) => (
           <ListItem key={check}>{check}</ListItem>
         ))}
       </List>
-    </>
+    </Section>
   )
 }
 
 /** What is recorded about it. A host's pages work theirs out in the browser, so that they are not all carried twice over in every page. */
-export function Statements({ page }: Readonly<{ page: Page }>): ReactNode {
-  return page.host === undefined ? <Tables tables={page.tables} /> : <HostTables host={page.host} id={page.id} headings={page.tables.map(({ heading }) => heading)} />
+export function Statements({ page, list = false }: Readonly<{ page: Page; list?: boolean }>): ReactNode {
+  return page.host === undefined ? <Tables tables={page.tables} /> : <HostTables host={page.host} id={page.id} headings={page.tables.map(({ heading }) => heading)} list={list} />
 }
 
 /** What cannot be had with it, and why. */
 export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.ruledOut.length === 0 ? null : (
-    <section>
-      <Heading text="Ruled out" />
+    <Section heading="Ruled out">
       <List size="sm" withPadding>
         {page.ruledOut.map(({ why, things }) => (
           <ListItem key={things.map(({ link }) => link).join(" ")}>
@@ -132,23 +130,21 @@ export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
           </ListItem>
         ))}
       </List>
-    </section>
+    </Section>
   )
 }
 
 export function Related({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.links.map(({ heading, items }) => (
-    <section key={heading}>
-      <Heading text={heading} />
+    <Section key={heading} heading={heading}>
       <LinkList links={items} />
-    </section>
+    </Section>
   ))
 }
 
 export function Sources({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.sources.length === 0 ? null : (
-    <>
-      <Heading text="Sources" />
+    <Section heading="Sources">
       <List withPadding>
         {page.sources.map((source) => (
           <ListItem key={source.url}>
@@ -156,6 +152,6 @@ export function Sources({ page }: Readonly<{ page: Page }>): ReactNode {
           </ListItem>
         ))}
       </List>
-    </>
+    </Section>
   )
 }

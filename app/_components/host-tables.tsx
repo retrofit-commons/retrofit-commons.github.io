@@ -8,7 +8,7 @@ import type { Model } from "../../src/model.ts"
 import { hostFile } from "../../src/unit-address.ts"
 import { fixedBy, groupsOf, narrow, pick, query } from "../../src/unit.ts"
 import { hostAttribute, ownAttribute } from "./carry-unit.tsx"
-import { Heading, headingsChanged } from "./heading.tsx"
+import { Section, SectionList } from "./sections.tsx"
 import { Switcher } from "./switcher.tsx"
 import { Tables } from "./tables.tsx"
 import { UnitBar } from "./unit-bar.tsx"
@@ -22,7 +22,7 @@ function addressOf(url: URL, groups: ReturnType<typeof groupsOf>, chosen: readon
 }
 
 /** The choices a host offers, and the tables of one of its pages narrowed by what is chosen. */
-export function HostTables({ host, id, headings }: Readonly<{ host: string; id: string; headings: readonly string[] }>): ReactNode {
+export function HostTables({ host, id, headings, list }: Readonly<{ host: string; id: string; headings: readonly string[]; list: boolean }>): ReactNode {
   const [model, setModel] = useState<Model>()
   const [failed, setFailed] = useState(false)
   const [chosen, setChosen] = useState<readonly string[]>([])
@@ -62,10 +62,6 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
 
   const found = useMemo(() => (unit === undefined ? [] : tables(unit.model, unit.at)), [unit])
 
-  useEffect(() => {
-    window.dispatchEvent(new Event(headingsChanged))
-  }, [found])
-
   // The tables push the sections down as they arrive, so a link to a section is followed again once they are in.
   useEffect(() => {
     if (model !== undefined) document.getElementById(window.location.hash.slice(1))?.scrollIntoView()
@@ -79,17 +75,19 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
     [groups],
   )
 
-  // The headings are drawn from the start, so that the outline and links to a section hold while the tables load.
-  const waiting = headings.map((heading) => <Heading key={heading} text={heading} />)
+  // The sections are drawn from the start, so that the tabs and links to a section hold while the tables load.
+  const waiting = headings.map((heading) => <Section key={heading} heading={heading}>{null}</Section>)
   if (failed) return (
     <>
       <Text my="md">The tables could not be loaded. Read the page again with a connection.</Text>
+      {list ? <SectionList /> : null}
       {waiting}
     </>
   )
   if (model === undefined || unit === undefined) return (
     <>
       <Loader my="md" aria-label="Loading the tables" />
+      {list ? <SectionList /> : null}
       {waiting}
     </>
   )
@@ -98,7 +96,13 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
     <>
       {model.nodes.get(id)?.type === "configuration" ? <Switcher model={model} id={id} /> : null}
       <UnitBar model={model} id={id} host={host} groups={groups} chosen={chosen} unit={unit} onChoose={choose} />
+      {list ? <SectionList /> : null}
       <Tables tables={found} />
+      {headings.filter((heading) => !found.some((table) => table.heading === heading)).map((heading) => (
+        <Section key={heading} heading={heading}>
+          <Text size="sm">Nothing recorded with your choices.</Text>
+        </Section>
+      ))}
     </>
   )
 }

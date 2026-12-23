@@ -11,6 +11,7 @@ import { LinkList } from "./link-list.tsx"
 import type { OutlineHeading } from "./heading.tsx"
 import { markdown } from "./markdown.tsx"
 import { Outline } from "./outline.tsx"
+import { Sections } from "./sections.tsx"
 import { guideParts, partHeadings, Parts, recordParts } from "./records.tsx"
 import { repository } from "./repository.ts"
 
@@ -25,14 +26,14 @@ function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
   )
 }
 
-/** A page's content beside its outline. Text is held to a readable width; tables take what there is. */
-function Frame({ children, outline = [], wide = false, searched = true }: Readonly<{ children: ReactNode; outline?: readonly OutlineHeading[]; wide?: boolean; searched?: boolean }>): ReactNode {
+/** A page's content beside the outline of the text that is not in tabs. Text is held to a readable width; tables take what there is. */
+function Frame({ children, outline = [], wide = false, searched = true, tabbed = false }: Readonly<{ children: ReactNode; outline?: readonly OutlineHeading[]; wide?: boolean; searched?: boolean; tabbed?: boolean }>): ReactNode {
   return (
     <Flex gap="xl" align="flex-start">
       <Box component="article" flex={1} miw={0} maw={wide ? undefined : "60rem"} data-pagefind-body={searched ? true : undefined}>
         {children}
       </Box>
-      {outline.length < 2 ? null : <Outline headings={outline} />}
+      {outline.length < (tabbed ? 1 : 2) ? null : <Outline headings={outline} />}
     </Flex>
   )
 }
@@ -42,12 +43,15 @@ function Guide({ id, written, path }: Readonly<{ id: string; written: Written; p
   const page = recordPage(id)
 
   const { body, headings } = markdown({ source: written.markdown, path })
+  const sections = partHeadings(guideParts, page)
 
   return (
-    <Frame outline={[...headings, ...partHeadings(guideParts, page)]} wide={page.tables.length > 0}>
+    <Frame outline={headings} tabbed={sections.length > 1} wide={page.tables.length > 0}>
       <Context page={page} />
       {body}
-      <Parts parts={guideParts} page={page} />
+      <Sections sections={sections}>
+        <Parts parts={guideParts} page={page} />
+      </Sections>
       <EditLink written={written} />
     </Frame>
   )
@@ -66,11 +70,13 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
     const parts = recordParts(page)
 
     return (
-      <Frame outline={partHeadings(parts, page)} wide={page.tables.length > 0}>
+      <Frame wide={page.tables.length > 0}>
         <Title order={1} mb="md">
           {title}
         </Title>
-        <Parts parts={parts} page={page} />
+        <Sections sections={partHeadings(parts, page)}>
+          <Parts parts={parts} page={page} />
+        </Sections>
       </Frame>
     )
   }
