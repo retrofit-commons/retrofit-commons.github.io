@@ -8,7 +8,7 @@ import { setTimeout as sleep } from "node:timers/promises"
 import { gzipSync } from "node:zlib"
 import { base, linksOf, totalRows, type Link } from "./links.ts"
 import { type Entry, readManifest } from "./manifest.ts"
-import { createQueue } from "./queue.ts"
+import { createQueue, foundUnder } from "./queue.ts"
 
 /** What the site's robots.txt asks of every client. */
 const delayMilliseconds = 60_000
@@ -27,6 +27,9 @@ const sections = {
 }
 /** The home page, guide, quick start, search and contact pages, which say nothing about any vehicle or person. */
 const siteHelp = new Set(["34685039", "195111825", "195187052", "4916401", "4912972"])
+
+/** The People section and the drivers' biographies under Motorsports: pages about individuals, which are not collected. */
+const individuals = new Set(["326", "2600530"])
 
 const [cache, ...first] = process.argv.slice(2)
 if (cache === undefined) throw new Error("usage: node scripts/archive/crawl.ts <cache directory> [oid to fetch first]...")
@@ -58,9 +61,18 @@ const add = (link: Link, from: string): boolean => {
 
 for (const [slug, oid] of Object.entries(sections)) add({ kind: "page", key: oid, url: `${base}en/instance/ko/${slug}.xhtml?oid=${oid}` }, "section")
 
+/** Leaves out a waiting page about an individual, and says whether it did. */
+const exclude = (key: string): boolean => {
+  const entry = manifest.get(key)
+  if (entry?.status !== "pending" || !foundUnder(manifest, key, individuals)) return false
+  manifest.set(key, { url: entry.url, from: entry.from, status: "excluded", reason: "personal-data" })
+
+  return true
+}
+
 const queue = createQueue(manifest, new Set(first))
 for (const [key, { status }] of manifest) {
-  if (status === "pending") queue.add(key)
+  if (status === "pending" && !exclude(key)) queue.add(key)
 }
 
 /** Fetches one page, records what became of it, and queues what it links to. */
@@ -78,7 +90,7 @@ const visit = async (key: string, entry: Entry) => {
   const rows = totalRows(html)
   manifest.set(key, { url: entry.url, from: entry.from, status: "fetched", ...rows === undefined ? {} : { rows } })
   for (const link of linksOf(html)) {
-    if (add(link, key)) queue.add(link.key)
+    if (add(link, key) && !exclude(link.key)) queue.add(link.key)
   }
 }
 
