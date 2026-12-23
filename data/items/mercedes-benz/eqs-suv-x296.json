@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X296"
+  ],
+  "body": {
+    "suv": {
+      "code": "X296",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQS SUV (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS_SUV"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQS SUV (X296)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQS SUV (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS_SUV"
+    }
+  ],
+  "type": "item"
+}

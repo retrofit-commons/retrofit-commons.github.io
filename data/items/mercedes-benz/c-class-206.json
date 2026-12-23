@@ -1,0 +1,55 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W206",
+    "S206",
+    "V206"
+  ],
+  "body": {
+    "estate": {
+      "code": "S206",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W206) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W206",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W206) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V206",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz C-Class (W206) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C-Class (W206)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz C-Class (W206) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)"
+    }
+  ],
+  "type": "item"
+}

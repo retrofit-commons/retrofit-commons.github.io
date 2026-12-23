@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R232"
+  ],
+  "body": {
+    "roadster": {
+      "code": "R232",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "AMG SL (R232)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item"
+}
