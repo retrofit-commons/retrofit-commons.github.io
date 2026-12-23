@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X294"
+  ],
+  "body": {
+    "suv": {
+      "code": "X294",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQE SUV (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE_SUV"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQE SUV (X294)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQE SUV (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE_SUV"
+    }
+  ],
+  "type": "item"
+}

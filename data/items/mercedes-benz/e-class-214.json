@@ -1,0 +1,67 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W214",
+    "V214",
+    "S214",
+    "X214"
+  ],
+  "body": {
+    "all-terrain": {
+      "code": "X214",
+      "name": "All-Terrain",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W214) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W214)"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S214",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W214) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W214)"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W214",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W214) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W214)"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V214",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz E-Class (W214) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W214)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "E-Class (W214)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz E-Class (W214) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W214)"
+    }
+  ],
+  "type": "item"
+}
