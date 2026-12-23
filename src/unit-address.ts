@@ -10,15 +10,17 @@ const hostParameter = "of"
 
 /**
  * The address to go to from `from` when a link leads to `to`, with the chosen unit carried along. `host` is the host of the page at `from`, where it is one of a host's.
+ * `own` is the query of what the page itself is of, which goes with a link that leaves the host, since the page it leads to would not know it.
  * Only the parameters named in `keys` are carried, so that nothing else typed into an address travels with a reader. Both are addresses within the site.
  */
-export function carried(from: URL, to: URL, { host, keys }: Readonly<{ host: string | undefined; keys: readonly string[] }>): URL {
+export function carried(from: URL, to: URL, { host, keys, own = "" }: Readonly<{ host: string | undefined; keys: readonly string[]; own?: string }>): URL {
   const meant = host ?? from.searchParams.get(hostParameter) ?? undefined
-  const entries = [...from.searchParams].filter(([key]) => keys.includes(key))
-  if (meant === undefined || entries.length === 0) return to
+  if (meant === undefined) return to
+  const within = to.pathname === `/${meant}` || to.pathname.startsWith(`/${meant}/`)
+  const entries = [...new Map([...(within ? [] : new URLSearchParams(own)), ...from.searchParams])].filter(([key]) => keys.includes(key))
+  if (entries.length === 0) return to
   const next = new URL(to)
   for (const [key, value] of entries) if (!next.searchParams.has(key)) next.searchParams.set(key, value)
-  const within = next.pathname === `/${meant}` || next.pathname.startsWith(`/${meant}/`)
   if (!within) next.searchParams.set(hostParameter, meant)
 
   return next

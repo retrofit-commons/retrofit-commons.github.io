@@ -6,7 +6,7 @@ import { type ReactNode, useState } from "react"
 import { labelOf } from "../../src/label.ts"
 import type { Model } from "../../src/model.ts"
 import { type SavedUnit, savedUnits } from "../../src/unit-address.ts"
-import { type Group as Choices, pastedOptions, query, type Unit } from "../../src/unit.ts"
+import { type Group as Choices, pastedOptions, savedAddress, type Unit } from "../../src/unit.ts"
 import { listed } from "../../src/exclusion.ts"
 import { Phrase } from "./phrase.tsx"
 
@@ -35,7 +35,7 @@ interface Props {
 }
 
 /** The named addresses kept in this browser. */
-function Saved({ host, groups, chosen }: Readonly<Pick<Props, "host" | "groups" | "chosen">>): ReactNode {
+function Saved({ id, host, groups, chosen }: Readonly<Pick<Props, "id" | "host" | "groups" | "chosen">>): ReactNode {
   const [units, setUnits] = useState<readonly SavedUnit[]>([])
   const [name, setName] = useState("")
   const keep = (next: readonly SavedUnit[]): void => {
@@ -47,8 +47,7 @@ function Saved({ host, groups, chosen }: Readonly<Pick<Props, "host" | "groups" 
     }
   }
   const save = (): void => {
-    const written = query(groups, chosen)
-    keep([...stored().filter((unit) => unit.name !== name), { name, address: `/${host}?${written}` }])
+    keep([...stored().filter((unit) => unit.name !== name), { name, address: savedAddress(id, groups, chosen) }])
     setName("")
   }
 
@@ -71,7 +70,7 @@ function Saved({ host, groups, chosen }: Readonly<Pick<Props, "host" | "groups" 
           </Group>
         ))}
         {units.length === 0 ? <Menu.Label>None saved in this browser</Menu.Label> : null}
-        {chosen.length === 0 ? null : (
+        {chosen.length === 0 && id === host ? null : (
           <Group gap={4} p="xs" wrap="nowrap">
             <TextInput size="xs" aria-label="Name of this unit" placeholder="Name this unit" value={name} onChange={(event) => { setName(event.currentTarget.value) }} />
             <Button size="compact-sm" disabled={name === ""} onClick={save}>
@@ -133,7 +132,7 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
 
     return now === labelOf(model, path) ? (choice?.label ?? now) : now
   }
-  const { clash, configuration, inferred } = unit
+  const { clash, configuration, inferred, unrecorded } = unit
   // What a choice makes of a part the page or the choices already have.
   const changed = [...fixedPaths, ...chosen, ...unit.inferred].filter((path) => labelOf(model, path, had) !== labelOf(model, path))
   if (asked.length === 0) return null
@@ -168,7 +167,7 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
       </Group>
       <Group gap="xs">
         <Paste groups={groups} chosen={chosen} onChoose={onChoose} />
-        <Saved host={host} groups={groups} chosen={chosen} />
+        <Saved id={id} host={host} groups={groups} chosen={chosen} />
         {chosen.length === 0 ? null : (
           <Button variant="subtle" size="xs" onClick={() => { onChoose([]) }}>
             Clear
@@ -176,6 +175,7 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose }: Rea
         )}
       </Group>
       {changed.length === 0 ? null : <Text size="sm">With your choices: {changed.map((path) => `${model.nodes.get(path)?.name ?? path} is ${labelOf(model, path, had)}`).join(", ")}</Text>}
+      {unrecorded ? <Text size="sm">No recorded configuration has all of these.</Text> : null}
       {inferred.length === 0 ? null : <Text size="sm">Follows from your choices: {inferred.map((path) => label(path)).join(", ")}</Text>}
       {configuration === undefined || configuration === id ? null : (
         <Text size="sm">

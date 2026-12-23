@@ -6,8 +6,8 @@ import { tables } from "../../src/derive.ts"
 import { revive } from "../../src/host-data.ts"
 import type { Model } from "../../src/model.ts"
 import { hostFile } from "../../src/unit-address.ts"
-import { groupsOf, narrow, pick, query } from "../../src/unit.ts"
-import { hostAttribute } from "./carry-unit.tsx"
+import { fixedBy, groupsOf, narrow, pick, query } from "../../src/unit.ts"
+import { hostAttribute, ownAttribute } from "./carry-unit.tsx"
 import { Heading, headingsChanged } from "./heading.tsx"
 import { Switcher } from "./switcher.tsx"
 import { Tables } from "./tables.tsx"
@@ -53,6 +53,13 @@ export function HostTables({ host, id, headings }: Readonly<{ host: string; id: 
 
   const groups = useMemo(() => (model === undefined ? [] : groupsOf(model, host)), [model, host])
   const unit = useMemo(() => (model === undefined ? undefined : narrow(model, id, chosen)), [model, id, chosen])
+  useEffect(() => {
+    if (model === undefined) return undefined
+    document.documentElement.setAttribute(ownAttribute, query(groups, fixedBy(model, id)))
+
+    return () => { document.documentElement.removeAttribute(ownAttribute) }
+  }, [model, groups, id])
+
   const found = useMemo(() => (unit === undefined ? [] : tables(unit.model, unit.at)), [unit])
 
   useEffect(() => {

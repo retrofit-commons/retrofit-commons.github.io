@@ -22,3 +22,9 @@ void test("only saved units of this site are read", () => {
   assert.deepEqual(savedUnits('[{"name":"Mine","address":"/items/acme/skiff?hull=short"},{"name":"x","address":"https://example.com"},3]'), [{ name: "Mine", address: "/items/acme/skiff?hull=short" }])
   assert.deepEqual(savedUnits(null), [])
 })
+
+void test("leaving a host takes what the page is of; staying does not", () => {
+  const from = at(`/${host}/hull/short?options=500`)
+  assert.equal(carried(from, at("/items/acme/radio"), { host, keys, own: "hull=short" }).search, `?hull=short&options=500&of=${encodeURIComponent(host)}`)
+  assert.equal(carried(from, at(`/${host}/hull/long`), { host, keys, own: "hull=short" }).search, "?options=500")
+})

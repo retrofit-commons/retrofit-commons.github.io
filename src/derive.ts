@@ -311,7 +311,7 @@ export function tables(model: Model, id: string): Page["tables"] {
     )
 
     const things = record.type === "claim" ? placedBy(model, record.id) : []
-    const fits = fitting(model, { at: id, scope, when, things, applies, conditionOnly: relation?.conditionOnly === true })
+    const fits = aboutHost(model, values, condition) ? fitting(model, { at: id, scope, when, things, applies, conditionOnly: relation?.conditionOnly === true }) : []
 
     return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(model, record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
   })
@@ -413,7 +413,7 @@ export function reasoned(model: Model, { chain, reason }: Conflict, thing?: stri
 /**
  * What cannot be had with `id`. A page about a place asks of what is recorded on its host; a page about a thing asks of what is recorded on the same hosts.
  */
-function ruledOut(model: Model, id: string): Page["ruledOut"] {
+export function ruledOut(model: Model, id: string): Page["ruledOut"] {
   const node = model.nodes.get(id)
   if (node === undefined || (node.type !== "item" && node.owner === undefined)) return []
   const place = node.owner !== undefined || isHost(model, id)
@@ -693,12 +693,31 @@ export interface Entry {
   says: Record<string, string>
 }
 
-/** Where a listed record applies. A claim or issue that nothing limits applies to all variants; a thing is not limited by being listed. */
-function listedFits(model: Model, node: Node): Phrase {
-  const when = read.parse(node.data).when
-  if (when !== undefined) return phrase(model, when)
+/** Whether a statement says anything of a host, so that where it fits can be asked. */
+function aboutHost(model: Model, values: readonly string[], condition: When | undefined): boolean {
+  const named = [...values, ...(condition === undefined ? [] : paths(condition))]
 
-  return node.type === "claim" || node.type === "issue" ? ["All variants"] : []
+  return named.some((path) => isHost(model, ownerOf(model, anchorOf(model, path))))
+}
+
+/**
+ * Where a listed record applies. A claim is worded as its host's page words it, with what the things it places require and are limited to.
+ * An issue that nothing limits applies to all variants; a thing is not limited by being listed.
+ */
+function listedFits(model: Model, node: Node): Phrase {
+  const { scope, when, values } = limits(model, node.id)
+  if (node.type !== "claim") {
+    if (when !== undefined) return phrase(model, when)
+
+    return node.type === "issue" ? ["All variants"] : []
+  }
+  if (!aboutHost(model, values, effective(model, scope, when))) return []
+  const hosts = (scope.length > 0 ? scope : values).filter((path) => isHost(model, path))
+  const [host, ...others] = hosts
+  if (host === undefined || others.length > 0) return when === undefined ? ["All variants"] : phrase(model, when)
+  const conditionOnly = model.relations.get(claimEdge(model, node.id)?.relation ?? "")?.conditionOnly === true
+
+  return fitting(model, { at: host, scope, when, things: placedBy(model, node.id), applies: "depends", conditionOnly })
 }
 
 /** Every record of one type, with what a list of them shows. */
