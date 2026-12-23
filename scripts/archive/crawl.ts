@@ -1,6 +1,6 @@
 /**
  * Fetches each page of the Mercedes-Benz Public Archive once into a cache outside the repository, and keeps a manifest of what it found.
- * Run as `node scripts/archive/crawl.ts <cache directory> [oid to fetch first]...`; stopping and starting it again carries on where it was.
+ * Run as `node scripts/archive/crawl.ts <cache directory>`; stopping and starting it again carries on where it was.
  */
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
@@ -32,8 +32,8 @@ const siteHelp = new Set(["34685039", "195111825", "195187052", "4916401", "4912
 /** The People section and the drivers' biographies under Motorsports: pages about individuals, which are not collected. */
 const individuals = new Set(["326", "2600530"])
 
-const [cache, ...first] = process.argv.slice(2)
-if (cache === undefined) throw new Error("usage: node scripts/archive/crawl.ts <cache directory> [oid to fetch first]...")
+const [cache] = process.argv.slice(2)
+if (cache === undefined) throw new Error("usage: node scripts/archive/crawl.ts <cache directory>")
 const pages = join(cache, "pages")
 mkdirSync(pages, { recursive: true })
 const manifestFile = join(cache, "manifest.json")
@@ -79,7 +79,7 @@ const cachedCrumbs = (key: string): Crumb[] => {
   return existsSync(file) ? crumbsOf(gunzipSync(readFileSync(file)).toString()) : []
 }
 
-const queue = createQueue(manifest, new Set(first))
+const queue = createQueue(manifest)
 for (const [key, { status }] of manifest) {
   if (!exclude(key, cachedCrumbs(key)) && status === "pending") queue.add(key)
 }
