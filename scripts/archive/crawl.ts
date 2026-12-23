@@ -5,9 +5,10 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 import { setTimeout as sleep } from "node:timers/promises"
-import { gzipSync } from "node:zlib"
+import { gunzipSync, gzipSync } from "node:zlib"
 import { base, linksOf, totalRows, type Link } from "./links.ts"
 import { type Entry, readManifest } from "./manifest.ts"
+import { type Crumb, crumbsOf } from "./properties.ts"
 import { createQueue, foundUnder } from "./queue.ts"
 
 /** What the site's robots.txt asks of every client. */
@@ -61,19 +62,28 @@ const add = (link: Link, from: string): boolean => {
 
 for (const [slug, oid] of Object.entries(sections)) add({ kind: "page", key: oid, url: `${base}en/instance/ko/${slug}.xhtml?oid=${oid}` }, "section")
 
-/** Leaves out a waiting page about an individual, and says whether it did. */
-const exclude = (key: string): boolean => {
+/** Leaves out a page about an individual, waiting or already fetched, and says whether it did. */
+const exclude = (key: string, crumbs: readonly Crumb[] = []): boolean => {
   const entry = manifest.get(key)
-  if (entry?.status !== "pending" || !foundUnder(manifest, key, individuals)) return false
+  if (entry === undefined || entry.status === "excluded") return false
+  if (!foundUnder(manifest, key, individuals) && !crumbs.some(({ oid }) => individuals.has(oid))) return false
   manifest.set(key, { url: entry.url, from: entry.from, status: "excluded", reason: "personal-data" })
 
   return true
 }
 
+/** The trail of a page already in the cache, which says where it sits however it was first found. */
+const cachedCrumbs = (key: string): Crumb[] => {
+  const file = join(pages, `${key}.html.gz`)
+
+  return existsSync(file) ? crumbsOf(gunzipSync(readFileSync(file)).toString()) : []
+}
+
 const queue = createQueue(manifest, new Set(first))
 for (const [key, { status }] of manifest) {
-  if (status === "pending" && !exclude(key)) queue.add(key)
+  if (!exclude(key, cachedCrumbs(key)) && status === "pending") queue.add(key)
 }
+save()
 
 /** Fetches one page, records what became of it, and queues what it links to. */
 const visit = async (key: string, entry: Entry) => {
@@ -89,6 +99,8 @@ const visit = async (key: string, entry: Entry) => {
   writeFileSync(join(pages, `${key}.html.gz`), gzipSync(html))
   const rows = totalRows(html)
   manifest.set(key, { url: entry.url, from: entry.from, status: "fetched", ...rows === undefined ? {} : { rows } })
+  // A page found elsewhere may still sit under an individual, and then neither it nor what it links to is kept.
+  if (exclude(key, crumbsOf(html))) return
   for (const link of linksOf(html)) {
     if (add(link, key) && !exclude(link.key)) queue.add(link.key)
   }
