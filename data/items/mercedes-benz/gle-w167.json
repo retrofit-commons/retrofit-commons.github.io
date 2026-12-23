@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "V167",
+    "C167"
+  ],
+  "body": {
+    "suv": {
+      "code": "V167",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLE (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    },
+    "suv-coupe": {
+      "code": "C167",
+      "name": "Coupé SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLE (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLE (V167, C167)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLE (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+    }
+  ],
+  "type": "item"
+}

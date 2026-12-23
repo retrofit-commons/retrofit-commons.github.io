@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X167"
+  ],
+  "body": {
+    "suv": {
+      "code": "X167",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz GLS (X167) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLS_(X167)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "GLS (X167)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz GLS (X167) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLS_(X167)"
+    }
+  ],
+  "type": "item"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "H243"
+  ],
+  "body": {
+    "suv": {
+      "code": "H243",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQA"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQA (H243)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQA (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQA"
+    }
+  ],
+  "type": "item"
+}

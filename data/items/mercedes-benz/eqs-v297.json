@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "V297"
+  ],
+  "body": {
+    "liftback": {
+      "code": "V297",
+      "name": "Liftback",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQS (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQS (V297)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQS (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS"
+    }
+  ],
+  "type": "item"
+}

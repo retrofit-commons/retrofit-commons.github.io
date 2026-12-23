@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "X243"
+  ],
+  "body": {
+    "suv": {
+      "code": "X243",
+      "name": "SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz EQB (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQB"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "EQB (X243)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz EQB (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQB"
+    }
+  ],
+  "type": "item"
+}
