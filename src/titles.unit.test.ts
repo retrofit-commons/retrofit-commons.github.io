@@ -3,7 +3,7 @@ import { test } from "node:test"
 import { pageHeading } from "./derive.ts"
 import { loadModel } from "./model.ts"
 import { site } from "./site.ts"
-import { cardSvg } from "./social.ts"
+import { cardSvg, siteName } from "./social.ts"
 
 const model = loadModel(new URL("..", import.meta.url).pathname)
 const titleOf = (id: string): string => pageHeading(model, id).title
@@ -28,4 +28,11 @@ void test("every page's preview image shows its whole title", () => {
   })
 
   assert.deepEqual(cut.map(({ title }) => title), [])
+})
+
+// The preview image names the site above the title, so a description naming it says it twice.
+void test("no page's description repeats the site's name", () => {
+  const repeating = [...site().routes.values()].filter(({ description }) => description.includes(siteName))
+
+  assert.deepEqual(repeating.map(({ path }) => path), [])
 })
