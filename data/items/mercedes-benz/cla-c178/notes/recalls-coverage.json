@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "No United States recall found",
+  "noteType": "empty-search",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/products/vehicle/models?modelYear=2026&make=mercedes-benz&issueType=r"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/products/vehicle/models?modelYear=2027&make=mercedes-benz&issueType=r"
+    }
+  ],
+  "text": "The National Highway Traffic Safety Administration's list of Mercedes-Benz models with recalls for model years 2026 and 2027 names no model matching the third-generation CLA. Other countries' recall registers have not been searched.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/cla-c178"
+  ]
+}
