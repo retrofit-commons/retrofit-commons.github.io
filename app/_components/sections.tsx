@@ -4,7 +4,7 @@ import { Tabs, VisuallyHidden } from "@mantine/core"
 import { createContext, type ReactNode, use, useCallback, useEffect, useState } from "react"
 import { anchor, Heading, type OutlineHeading } from "./heading.tsx"
 
-/** The sections shown as tabs, or none where a page has too few to choose between. */
+/** The sections shown as tabs, or none where a page has too few to choose between. Any other section is on the page as it is. */
 const Tabbed = createContext<readonly OutlineHeading[]>([])
 
 /** Holds the sections of a page as tabs, the open one named by the address's fragment. */
@@ -59,7 +59,7 @@ export function SectionList(): ReactNode {
 
 /** One section under its heading. As a tab's panel, the tab shows the name and the heading is left for search and screen readers. */
 export function Section({ heading, searched = true, children }: Readonly<{ heading: string; searched?: boolean; children: ReactNode }>): ReactNode {
-  const tabbed = use(Tabbed).length > 0
+  const tabbed = use(Tabbed).some(({ id }) => id === anchor(heading))
   const ignore = searched ? undefined : true
   const title = <Heading text={heading} />
   if (!tabbed) return (

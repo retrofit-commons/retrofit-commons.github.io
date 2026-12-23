@@ -21,7 +21,7 @@ const drawn: ReadonlyMap<Part, (page: Page) => readonly string[]> = new Map<Part
 
 /* The parts for each type, holding what that type can carry, in the order shown. */
 
-const item: readonly Part[] = [Context, Notes, Statements, RuledOut, Related, Compared, Sources]
+const item: readonly Part[] = [Context, Notes, Statements, Compared, RuledOut, Related, Sources]
 const claim: readonly Part[] = [Context, Notes, Related, Compared, Sources]
 const resource: readonly Part[] = [Context, Notes, Address, Related, Compared, Sources]
 
@@ -44,14 +44,22 @@ export const guideParts: readonly Part[] = [Warning, Notes, Address, Checks, Sta
 
 export const recordParts = (page: Page): readonly Part[] => records[page.recordType]
 
-/** The headings that `parts` draw for `page`, so that an outline of them is in the page as built. */
-export function partHeadings(parts: readonly Part[], page: Page): OutlineHeading[] {
+/** The parts whose sections are tables, which are the ones shown as tabs. */
+const tabled: ReadonlySet<Part> = new Set<Part>([Statements, Compared])
+
+/** The headings that the tables among `parts` draw for `page`, so that their tabs are in the page as built. */
+export function tableHeadings(parts: readonly Part[], page: Page): OutlineHeading[] {
+  return partHeadings(parts.filter((part) => tabled.has(part)), page)
+}
+
+/** The headings that `parts` draw for `page`. */
+function partHeadings(parts: readonly Part[], page: Page): OutlineHeading[] {
   return parts.flatMap((part) => drawn.get(part)?.(page) ?? []).map((value) => ({ id: anchor(value), value }))
 }
 
 export function Parts({ parts, page }: Readonly<{ parts: readonly Part[]; page: Page }>): ReactNode {
   // The list for a page is fixed, so a place in it names a part.
-  const first = parts.find((part) => (drawn.get(part)?.(page).length ?? 0) > 0)
+  const first = parts.find((part) => tableHeadings([part], page).length > 0)
   // A host's tables come with its pickers, which stay above the tabs, so they place the list themselves.
   const theirs = first === Statements && page.host !== undefined
 
