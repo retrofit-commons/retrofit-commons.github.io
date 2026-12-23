@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "recall",
+  "causes": [
+    "A software update during control unit coding between 3 and 5 December 2016 may have been faulty"
+  ],
+  "consequence": "The wrong airbag may deploy, or the engine or assistance systems may be wrongly coded",
+  "date": "2017-04",
+  "name": "Control unit recoding could cause the wrong airbag to fire",
+  "notes": "Applies only to cars recoded by a workshop on 3 to 5 December 2016. ADAC lists A-Class 176 among many models, gives one build window for all of them and 117 cars in Germany in total.",
+  "remedy": "Update the software of the affected control units",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "ADAC car catalogue, A-Class 176, recalls",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/176/233081/"
+    }
+  ],
+  "type": "issue",
+  "warning": "Airbag system work and control unit coding can cause injury or disable safety systems; have a Mercedes dealer do this.",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    {
+      "from": "2003-12",
+      "of": "items/mercedes-benz/a-class-w176/built",
+      "to": "2016-12"
+    }
+  ]
+}
