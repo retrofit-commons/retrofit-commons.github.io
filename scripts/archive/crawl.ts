@@ -13,6 +13,8 @@ import { type Entry, readManifest } from "./manifest.ts"
 const delayMilliseconds = 60_000
 const patience = 30
 const notFound = 404
+/** The relation and information type in the key of a series' list of models. */
+const modelsListing = "-1002-2155"
 
 /** The seven top-level sections. */
 const sections = {
@@ -57,7 +59,15 @@ const add = (link: Link, from: string): boolean => {
 
 for (const [slug, oid] of Object.entries(sections)) add({ kind: "page", key: oid, url: `${base}en/instance/ko/${slug}.xhtml?oid=${oid}` }, "section")
 
-const queue = [...manifest].filter(([, entry]) => entry.status === "pending").map(([key]) => key)
+/** A tab's listing, and whatever a listing of models names: the way down to the specifications. */
+const towardsModels = (key: string, from: string): boolean => key.includes("-") || from.includes(modelsListing)
+const queues: { near: string[], rest: string[] } = { near: [], rest: [] }
+const enqueue = (key: string, from: string) => {
+  (towardsModels(key, from) ? queues.near : queues.rest).push(key)
+}
+for (const [key, { status, from }] of manifest) {
+  if (status === "pending") enqueue(key, from)
+}
 
 /** Fetches one page, records what became of it, and queues what it links to. */
 const visit = async (key: string, entry: Entry) => {
@@ -74,14 +84,14 @@ const visit = async (key: string, entry: Entry) => {
   const rows = totalRows(html)
   manifest.set(key, { url: entry.url, from: entry.from, status: "fetched", ...rows === undefined ? {} : { rows } })
   for (const link of linksOf(html)) {
-    if (add(link, key)) queue.push(link.key)
+    if (add(link, key)) enqueue(link.key, key)
   }
 }
 
 /** Takes the queue one page at a time, waiting between requests; `failures` counts those since the last page that worked. */
 const crawl = async (failures: number, deeper: boolean): Promise<void> => {
-  // Every other page is the newest found, so whole branches reach their leaves early while the breadth is still being covered.
-  const key = deeper ? queue.pop() : queue.shift()
+  // Every other page is one on the way to the specifications, so whole series arrive early while the breadth is still being covered.
+  const key = (deeper ? queues.near.shift() : queues.rest.shift()) ?? queues.near.shift() ?? queues.rest.shift()
   if (key === undefined) return
   const entry = manifest.get(key)
   if (entry === undefined) throw new Error(`${key} is queued but not in the manifest`)
@@ -94,10 +104,10 @@ const crawl = async (failures: number, deeper: boolean): Promise<void> => {
     failed = failures + 1
     console.error(`${entry.url}: ${String(error)}`)
     if (failed >= patience) throw new Error(`${String(patience)} failures in a row`, { cause: error })
-    queue.push(key)
+    enqueue(key, entry.from)
   }
 
-  console.log(`${new Date().toISOString()} ${key} known=${String(manifest.size)} pending=${String(queue.length)}`)
+  console.log(`${new Date().toISOString()} ${key} known=${String(manifest.size)} pending=${String(queues.near.length + queues.rest.length)}`)
   await sleep(delayMilliseconds)
   await crawl(failed, !deeper)
 }
