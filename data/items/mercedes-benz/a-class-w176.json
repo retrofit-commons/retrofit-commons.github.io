@@ -477,6 +477,20 @@
           "url": "https://sportlichleicht.com/models/w176"
         }
       ]
+    },
+    "amg-a-45-4matic-176-052-facelift-133-980-724-0": {
+      "of": [
+        "items/mercedes-benz/a-class-w176/body/hatchback",
+        "items/mercedes-benz/a-class-w176/variant/amg-a-45-4matic-176-052-facelift",
+        "items/mercedes-benz/engines/133-980",
+        "items/mercedes-benz/transmissions/724-0"
+      ],
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ]
     }
   },
   "configurationsPartial": true,
@@ -485,7 +499,7 @@
   "name": "A-Class (W176)",
   "phase": {
     "facelift": {
-      "from": "2015",
+      "from": "2015-09",
       "name": "Facelift",
       "sources": [
         {
@@ -504,7 +518,7 @@
           "url": "https://sportlichleicht.com/models/w176"
         }
       ],
-      "to": "2015"
+      "to": "2015-08"
     }
   },
   "sources": [
@@ -841,8 +855,24 @@
           "url": "https://sportlichleicht.com/models/w176"
         }
       ],
-      "to": "2018-05",
+      "to": "2015-09",
       "torqueNm": 450
+    },
+    "amg-a-45-4matic-176-052-facelift": {
+      "code": "176.052",
+      "drivetrain": "all-wheel drive",
+      "from": "2015-09",
+      "name": "AMG A 45 4MATIC",
+      "powerKw": 280,
+      "powerPs": 381,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/w176"
+        }
+      ],
+      "to": "2018-05",
+      "torqueNm": 475
     }
   }
 }
