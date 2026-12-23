@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/interface.schema.json",
+  "kind": "kinds/interface",
+  "maker": "organisations/valinet",
+  "name": "Wireless CarPlay bridge on a Radxa ZERO 3W",
+  "notes": "A Linux board on the head unit's USB port that provides the Bluetooth and 5 GHz Wi-Fi for wireless CarPlay. Both the valinet and JayJay3071 projects name it. Its author reports it working in a car.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/blob/29b9e5f540209c8830d083c00d0ec5fe22be82fc/docs/WIRELESS-BRIDGE.md"
+    }
+  ],
+  "type": "item"
+}

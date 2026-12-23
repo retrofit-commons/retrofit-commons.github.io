@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "Android Auto reported working. CarPlay mixed: one owner on NBT_L15325B could not connect on build 2026.12.12.36, then connected on a test build with the iPhone charging at 500 mA through a USB hub. From the project's table of owner reports.",
+  "relation": "relations/fits",
+  "result": "partial",
+  "roles": {
+    "host": "items/bmw/5-series-f10",
+    "part": "items/aftermarket/valinet/nbt-aacp"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/blob/29b9e5f540209c8830d083c00d0ec5fe22be82fc/README.md"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/issues/86"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/5-series-f10/body/saloon"
+  ]
+}

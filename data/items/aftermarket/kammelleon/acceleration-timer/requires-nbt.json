@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/requires.schema.json",
+  "evidence": "documented",
+  "relation": "relations/requires",
+  "roles": {
+    "dependent": "items/aftermarket/kammelleon/acceleration-timer",
+    "needed": "items/bmw/head-units/nbt"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/apps/acceleration-timer/README.md"
+    }
+  ],
+  "type": "claim"
+}

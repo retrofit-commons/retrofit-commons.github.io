@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "An owner of a 2012 120d with a retrofitted NBT reports it working, with oil and coolant temperatures matching the cluster's hidden menu and engine speed sometimes differing. An owner of a 2015 125i also reports the gauges working.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/kammelleon/performance-dashboard"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/24"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/4"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/1-series-f20/body/five-door"
+  ]
+}

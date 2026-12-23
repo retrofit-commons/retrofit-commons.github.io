@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-23",
+  "name": "Black screen when coding TERMINAL_UI for the apps",
+  "noteType": "owner-report",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/22"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/24"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/26"
+    }
+  ],
+  "text": "Owners report a black screen after coding TERMINAL_UI to active, and that the app pages appear with only REMOTE_HMI active.",
+  "type": "note",
+  "when": [
+    "items/bmw/head-units/nbt"
+  ]
+}

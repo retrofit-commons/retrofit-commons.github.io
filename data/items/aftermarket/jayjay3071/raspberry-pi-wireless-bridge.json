@@ -1,0 +1,14 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/interface.schema.json",
+  "kind": "kinds/interface",
+  "maker": "organisations/jayjay3071",
+  "name": "Wireless CarPlay bridge on a Raspberry Pi 3 A+",
+  "notes": "A Raspberry Pi 3 A+ set up as the bridge board for wireless CarPlay, powered by the head unit's USB port. Both the valinet and JayJay3071 projects name it.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/apps/android-auto-and-carplay/tools/wireless-bridge/raspberry-pi-3a-plus/README.md"
+    }
+  ],
+  "type": "item"
+}

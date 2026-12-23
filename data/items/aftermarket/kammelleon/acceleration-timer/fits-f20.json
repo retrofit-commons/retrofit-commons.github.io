@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "An owner of a 2012 120d with a retrofitted NBT reports it working.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/1-series-f20",
+    "part": "items/aftermarket/kammelleon/acceleration-timer"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/discussions/24"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/1-series-f20/body/five-door"
+  ]
+}

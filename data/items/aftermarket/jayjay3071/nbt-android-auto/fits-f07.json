@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json",
+  "evidence": "owner-report",
+  "notes": "The developer reports installing and driving releases, with CarPlay and Android Auto, in a 2014 F07.",
+  "relation": "relations/fits",
+  "result": "works",
+  "roles": {
+    "host": "items/bmw/5-series-f10",
+    "part": "items/aftermarket/jayjay3071/nbt-android-auto"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/blob/084faf411e867854510af1c3a069171594f2019a/README.md"
+    }
+  ],
+  "type": "claim",
+  "when": [
+    "items/bmw/5-series-f10/body/gran-turismo"
+  ]
+}
