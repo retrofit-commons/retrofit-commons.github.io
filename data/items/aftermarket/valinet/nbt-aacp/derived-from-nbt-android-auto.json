@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/derived-from.schema.json",
+  "evidence": "documented",
+  "notes": "Started as a fork of JayJay3071's project.",
+  "relation": "relations/derived-from",
+  "roles": {
+    "derivative": "items/aftermarket/valinet/nbt-aacp",
+    "original": "items/aftermarket/jayjay3071/nbt-android-auto"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/valinet/nbt-aacp/blob/29b9e5f540209c8830d083c00d0ec5fe22be82fc/README.md"
+    }
+  ],
+  "type": "claim"
+}

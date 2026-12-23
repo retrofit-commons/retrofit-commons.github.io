@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/derived-from.schema.json",
+  "evidence": "documented",
+  "notes": "Since release 2026.12.08 it is built on valinet's fork of the earlier versions of this project.",
+  "relation": "relations/derived-from",
+  "roles": {
+    "derivative": "items/aftermarket/jayjay3071/nbt-android-auto",
+    "original": "items/aftermarket/valinet/nbt-aacp"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/blob/084faf411e867854510af1c3a069171594f2019a/README.md"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/JayJay3071/nbt-android-auto/blob/084faf411e867854510af1c3a069171594f2019a/NOTICE.md"
+    }
+  ],
+  "type": "claim"
+}

@@ -208,7 +208,7 @@ A host kind in `data/kinds/` declares its positions and how many things each tak
 { "$schema": "https://retrofit-commons.github.io/schema/relations/fits.schema.json", "type": "claim", "relation": "relations/fits", "roles": { "part": "items/acme/media-box", "host": "items/acme/roadster", "replaces": "items/acme/disc-changer" }, "occupies": ["cd-changer"], "result": "works", "evidence": "vendor-claim", "sources": ["https://example.com/media-box"] }
 ```
 
-Where something can be had only with something else, say so with `relations/available-only-with` and a `when`, such as a lever for the manual gearbox only. Several such claims are alternatives. A `fits` claim's `when` says only where fitting was recorded and rules nothing out, so use this when the source says "only". Use `relations/requires` or `relations/contains` when one thing needs another, and `relations/incompatible-with` when two cannot be had together.
+Where something can be had only with something else, say so with `relations/available-only-with` and a `when`, such as a lever for the manual gearbox only. Several such claims are alternatives. A `fits` claim's `when` says only where fitting was recorded and rules nothing out, so use this when the source says "only". Use `relations/requires` or `relations/contains` when one thing needs another, and `relations/incompatible-with` when two cannot be had together. Where one project's code comes from another's, use `relations/derived-from`; where a program installs another, use `relations/installs`.
 
 `data/items/acme/shift-light.json`
 

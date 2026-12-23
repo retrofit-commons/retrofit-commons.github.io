@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/installs.schema.json",
+  "evidence": "documented",
+  "notes": "Android Auto and CarPlay are downloaded from valinet's releases.",
+  "relation": "relations/installs",
+  "roles": {
+    "installed": [
+      "items/aftermarket/valinet/nbt-aacp",
+      "items/aftermarket/kammelleon/performance-dashboard",
+      "items/aftermarket/kammelleon/acceleration-timer",
+      "items/aftermarket/kammelleon/trip-and-fuel",
+      "items/aftermarket/kammelleon/g-force",
+      "items/aftermarket/kammelleon/boost-and-torque"
+    ],
+    "installer": "items/aftermarket/kammelleon/apps-manager"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/README.md"
+    },
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/blob/e62388be8a23b656377f87b989f2d95da6d55b5b/NOTICE.md"
+    }
+  ],
+  "type": "claim"
+}
