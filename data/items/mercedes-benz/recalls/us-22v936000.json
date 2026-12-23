@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2021-2022 GLE350, GLE450, 2022 AMG GLE53, AMG GLE63, and GLS450 vehicles.  The steering coupling locking screw may loosen and possibly detach from the steering gear, resulting in a loss of steering control."
+  ],
+  "code": "22V936000",
+  "consequence": "A loss of steering control can increase the risk of a crash.",
+  "date": "2022-12",
+  "evidence": "official",
+  "name": "steering: critical fasteners (US 22V936000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLE53, AMG GLE63, GLE 350, GLE 450, GLS 450 4MATIC, model years 2021, 2022. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will replace the steering coupling locking screw, free of charge.  Owner notification letters were mailed January 27, 2023.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2022120016.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=22V936000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167"
+  ]
+}

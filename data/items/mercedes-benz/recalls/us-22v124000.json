@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2021 S580 4Matic vehicles.  The air bag control unit may be improperly secured and may result in an unintentional air bag or seat belt deployment, or an improper deployment in the event of a crash."
+  ],
+  "code": "22V124000",
+  "consequence": "Unintentional or improper deployment of air bags and/or seat belts can increase the risk of a crash or injury.",
+  "date": "2022-03",
+  "evidence": "official",
+  "name": "air bags: critical fasteners (US 22V124000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for S 580, model years 2021. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and tighten the air bag control unit fastening nuts, as necessary, free of charge.  Owner notification letters were mailed April 15, 2022.  Owners may contact MBUSA customer service at 1-800-637-6372.  MBUSA's number for this recall is 2022030024.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=22V124000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/s-class-223/model-year",
+      "to": 2021
+    }
+  ]
+}

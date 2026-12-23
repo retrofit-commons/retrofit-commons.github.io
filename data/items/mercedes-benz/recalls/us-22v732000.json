@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2021 AMG GLS63, 2020-2022 GLS450 and GLS580 vehicles.  Due to a manufacturing error, the locks on the third-row seatbacks may fail in the event of a crash."
+  ],
+  "code": "22V732000",
+  "consequence": "A seat with a seatback lock failure may not properly restrain occupants, increasing the risk of injury during a crash.",
+  "date": "2022-09",
+  "evidence": "official",
+  "name": "seats: mid/rear assembly (US 22V732000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLS63, GLS 450, GLS 450 4MATIC, GLS 580 4MATIC, GLS450, GLS580 4MATIC, model years 2020, 2021, 2022. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will inspect and replace the third-row seatback, as necessary, free of charge.  Owner notification letters were mailed November 18, 2022.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2022100011.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=22V732000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/gls-x167/model-year",
+      "to": 2022
+    }
+  ]
+}

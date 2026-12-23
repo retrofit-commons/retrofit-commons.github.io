@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain 2019 A220 and A220 4MATIC vehicles.  Due to improper welding, the pedal plate may bend, impairing the operation of the brake pedal."
+  ],
+  "code": "19V314000",
+  "consequence": "Impaired operation of the brake pedal may increase the risk of crash.",
+  "date": "2019-04",
+  "evidence": "official",
+  "name": "service brakes, hydraulic: pedals and linkages (US 19V314000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for A 220, model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the welding of the brake pedal, replacing it as necessary, free of charge.  The recall began May 31, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019050002.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V314000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2019
+    }
+  ]
+}

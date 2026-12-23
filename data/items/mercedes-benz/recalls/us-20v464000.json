@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling one 2020 GLE 450 vehicle.  The windshield may not have been bonded correctly to the vehicle, possibly allowing it to separate from the vehicle and affect the full protective function of the passenger's frontal air bag in the event of a crash."
+  ],
+  "code": "20V464000",
+  "consequence": "A separated windshield may reduce the effectiveness of the passenger air bag restraint system and increase the risk of injury in a crash.",
+  "date": "2020-08",
+  "evidence": "official",
+  "name": "air bags: passenger side frontal (US 20V464000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GLE 450, model years 2020. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify the owner, and a dealer will inspect the windshield bonding and repair it as necessary, free of charge.  The recall began August 31, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020080014.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V464000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2020
+    }
+  ]
+}

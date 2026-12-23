@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2022 EQS 450, EQS 580, 2023 Maybach S 580, Maybach S 680, and S 580e vehicles.  The electronic stability program (ESP) software may malfunction, which can result in disabled vehicle dynamics control systems, including the anti-lock brake system, acceleration slip regulation, electronic stability program, and electronic brake force distribution (ABS, ASR, ESP, and EBD), as well as a vehicle speed display failure."
+  ],
+  "code": "23V360000",
+  "consequence": "Disabled vehicle dynamics control systems, including ABS, ASR, ESP, and EBD, and a vehicle speed display failure can increase the risk of a crash.",
+  "date": "2023-05",
+  "evidence": "official",
+  "name": "electronic stability control (esc): control module (US 23V360000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for EQS 450, EQS 580, S 580 4MATIC, S 580 E, S 680, model years 2022, 2023. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will update the ESP control unit software, free of charge.  Owner notification letters were mailed June 23, 2023.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2023060004.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=23V360000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

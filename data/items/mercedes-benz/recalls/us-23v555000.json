@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2023 AMG EQE, EQE 500, and EQE 350 vehicles.  The absorbers in the roof frame may not be secured properly and can detach during window air bag deployment."
+  ],
+  "code": "23V555000",
+  "consequence": "In the event of a crash with window air bag deployment, detached absorbers can strike vehicle occupants and increase their risk of injury.",
+  "date": "2023-08",
+  "evidence": "official",
+  "name": "structure: frame and members (US 23V555000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG EQE, EQE 500, model years 2023. NHTSA names models and model years, not body codes.",
+  "remedy": "Dealers will replace the absorbers, free of charge.  Owner notification letters were mailed September 1, 2023.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2023080004.",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=23V555000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2023,
+      "of": "items/mercedes-benz/eqe-v295/model-year",
+      "to": 2023
+    }
+  ]
+}
