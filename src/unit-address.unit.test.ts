@@ -28,3 +28,9 @@ void test("leaving a host takes what the page is of; staying does not", () => {
   assert.equal(carried(from, at("/items/acme/radio"), { host, keys, own: "hull=short" }).search, `?hull=short&options=500&of=${encodeURIComponent(host)}`)
   assert.equal(carried(from, at(`/${host}/hull/long`), { host, keys, own: "hull=short" }).search, "?options=500")
 })
+
+void test("how the tables are viewed goes with a link within the host, and no further", () => {
+  const from = at(`/${host}/hull/short?view.as=stacked&view.hide=issues&view.tab=limits`)
+  assert.equal(carried(from, at(`/${host}/hull/long`), { host, keys }).search, "?view.as=stacked&view.hide=issues&view.tab=limits")
+  assert.equal(carried(from, at("/items/acme/radio"), { host, keys }).search, "")
+})
