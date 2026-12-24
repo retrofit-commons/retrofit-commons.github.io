@@ -1,0 +1,249 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W180",
+    "W105",
+    "W128"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W180",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W180 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W180"
+        }
+      ]
+    },
+    "saloon-w105": {
+      "code": "W105",
+      "name": "Saloon, W105",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W180 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W180"
+        }
+      ]
+    },
+    "saloon-w128": {
+      "code": "W128",
+      "name": "Saloon, W128",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W180 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W180"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Ponton six-cylinder (W105, W180, W128)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W180 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W180"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "219-105-010": {
+      "code": "105.010",
+      "engineType": "180.921",
+      "from": "1956-03",
+      "name": "219",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w105"
+        }
+      ],
+      "to": "1959-07",
+      "unitsProduced": "27,842"
+    },
+    "219-chassis-105-010": {
+      "code": "105.010",
+      "engineType": "180.921",
+      "from": "1956-03",
+      "name": "219 Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w105"
+        }
+      ],
+      "to": "1959-07",
+      "unitsProduced": "3"
+    },
+    "219-sliding-roof-105-011": {
+      "code": "105.011",
+      "engineType": "180.921",
+      "from": "1956-03",
+      "name": "219 (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w105"
+        }
+      ],
+      "to": "1959-07"
+    },
+    "220-a-sedan-180-010": {
+      "code": "180.010",
+      "engineType": "180.921",
+      "from": "1954-06",
+      "name": "220 a Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1956-04",
+      "unitsProduced": "25,937"
+    },
+    "220-a-sedan-180-011": {
+      "code": "180.011",
+      "engineType": "180.921",
+      "from": "1954-06",
+      "name": "220 a Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1956-04"
+    },
+    "220-s-cabriolet-180-030": {
+      "code": "180.030",
+      "engineType": "180.924",
+      "from": "1956-07",
+      "name": "220 S Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1959-10",
+      "unitsProduced": "2,178"
+    },
+    "220-s-chassis-180-010": {
+      "code": "180.010",
+      "engineType": "180.924",
+      "from": "1956-03",
+      "name": "220 S Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1959-08",
+      "unitsProduced": "11"
+    },
+    "220-s-coupe-180-037": {
+      "code": "180.037",
+      "engineType": "180.924",
+      "from": "1956-10",
+      "name": "220 S Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1959-10",
+      "unitsProduced": "1,251"
+    },
+    "220-s-sedan-180-010": {
+      "code": "180.010",
+      "engineType": "180.924",
+      "from": "1956-03",
+      "name": "220 S Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1959-08",
+      "unitsProduced": "55,268"
+    },
+    "220-s-sedan-180-011": {
+      "code": "180.011",
+      "engineType": "180.924",
+      "from": "1956-03",
+      "name": "220 S Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w180"
+        }
+      ],
+      "to": "1959-08"
+    },
+    "220-se-cabriolet-128-030": {
+      "code": "128.030",
+      "engineType": "127.980 | 127.983",
+      "from": "1958-10",
+      "name": "220 SE Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w128"
+        }
+      ],
+      "to": "1960-11",
+      "unitsProduced": "1,112 | combined *"
+    },
+    "220-se-coupe-128-037": {
+      "code": "128.037",
+      "engineType": "127.980 | 127.983",
+      "from": "1958-10",
+      "name": "220 SE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w128"
+        }
+      ],
+      "to": "1960-11",
+      "unitsProduced": "830 | combined *"
+    },
+    "220-se-sedan-128-010": {
+      "code": "128.010",
+      "engineType": "127.980",
+      "from": "1958-10",
+      "name": "220 SE Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w128"
+        }
+      ],
+      "to": "1959-08",
+      "unitsProduced": "1,974"
+    },
+    "220-se-sedan-128-011": {
+      "code": "128.011",
+      "engineType": "127.980",
+      "from": "1958-10",
+      "name": "220 SE Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w128"
+        }
+      ],
+      "to": "1959-08"
+    }
+  }
+}

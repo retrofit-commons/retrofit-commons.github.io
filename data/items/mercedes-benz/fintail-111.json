@@ -1,0 +1,310 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W111",
+    "W112"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W111",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W111 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W111"
+        }
+      ]
+    },
+    "saloon-w112": {
+      "code": "W112",
+      "name": "Saloon, W112",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W111 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W111"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Fintail and coupé (W111, W112)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W111 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W111"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "220-b-chassis-111-010": {
+      "code": "111.010",
+      "engineType": "180.940",
+      "from": "1959-08",
+      "name": "220 b Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "3"
+    },
+    "220-b-sedan-111-010": {
+      "code": "111.010",
+      "engineType": "180.940",
+      "from": "1959-08",
+      "name": "220 b Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "69,688"
+    },
+    "220-sb-sedan-111-012": {
+      "code": "111.012",
+      "engineType": "180.941",
+      "from": "1959-08",
+      "name": "220 Sb Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1965-07",
+      "unitsProduced": "161,119"
+    },
+    "220-seb-cabriolet-111-023": {
+      "code": "111.023",
+      "engineType": "127.984",
+      "from": "1961-09",
+      "name": "220 SEb Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1965-10",
+      "unitsProduced": "2,729"
+    },
+    "220-seb-coupe-111-021": {
+      "code": "111.021",
+      "engineType": "127.984",
+      "from": "1961-02",
+      "name": "220 SEb Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1965-10",
+      "unitsProduced": "14,173"
+    },
+    "220-seb-sedan-111-014": {
+      "code": "111.014",
+      "engineType": "127.982",
+      "from": "1959-08",
+      "name": "220 SEb Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "66,086"
+    },
+    "230-s-ambulance-chassis-111-000": {
+      "code": "111.000",
+      "engineType": "180.947",
+      "from": "1965-07",
+      "name": "230 S Ambulance Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1968-01",
+      "unitsProduced": "341"
+    },
+    "230-s-estate-chassis-111-001": {
+      "code": "111.001",
+      "engineType": "180.947",
+      "from": "1966",
+      "name": "230 S Estate Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1968"
+    },
+    "230-s-sedan-111-010": {
+      "code": "111.010",
+      "engineType": "180.947",
+      "from": "1965-07",
+      "name": "230 S Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1968-01",
+      "unitsProduced": "40,766"
+    },
+    "250-se-cabriolet-111-023": {
+      "code": "111.023",
+      "engineType": "129.980",
+      "from": "1965-09",
+      "name": "250 SE Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1967-12",
+      "unitsProduced": "954"
+    },
+    "250-se-coupe-111-021": {
+      "code": "111.021",
+      "engineType": "129.980",
+      "from": "1965-09",
+      "name": "250 SE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1967-12",
+      "unitsProduced": "5,259"
+    },
+    "280-se-3-5-cabriolet-111-027": {
+      "code": "111.027",
+      "engineType": "116.980",
+      "from": "1969-11",
+      "name": "280 SE 3.5 Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1971-07",
+      "unitsProduced": "1,232"
+    },
+    "280-se-3-5-coupe-111-026": {
+      "code": "111.026",
+      "engineType": "116.980",
+      "from": "1969-11",
+      "name": "280 SE 3.5 Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1971-07",
+      "unitsProduced": "3,270"
+    },
+    "280-se-cabriolet-111-025": {
+      "code": "111.025",
+      "engineType": "130.980",
+      "from": "1968-02",
+      "name": "280 SE Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1971-05",
+      "unitsProduced": "1,390"
+    },
+    "280-se-coupe-111-024": {
+      "code": "111.024",
+      "engineType": "130.980",
+      "from": "1968-02",
+      "name": "280 SE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w111"
+        }
+      ],
+      "to": "1971-05",
+      "unitsProduced": "3,797"
+    },
+    "300-se-cabriolet-112-023": {
+      "code": "112.023",
+      "engineType": "189.985 | 189.987",
+      "from": "1962-02",
+      "name": "300 SE Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w112"
+        }
+      ],
+      "to": "1967-12",
+      "unitsProduced": "708 | combined *"
+    },
+    "300-se-coupe-112-021": {
+      "code": "112.021",
+      "engineType": "189.985 | 189.987",
+      "from": "1962-02",
+      "name": "300 SE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w112"
+        }
+      ],
+      "to": "1967-12",
+      "unitsProduced": "2,419 | combined *"
+    },
+    "300-se-lwb-112-015": {
+      "code": "112.015",
+      "engineType": "189.984 | 189.986",
+      "from": "1963-03",
+      "name": "300 SE LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w112"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "1,546 | combined *"
+    },
+    "300-se-sedan-112-014": {
+      "code": "112.014",
+      "engineType": "189.984 | 189.986",
+      "from": "1961-04",
+      "name": "300 SE Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w112"
+        }
+      ],
+      "to": "1965-07",
+      "unitsProduced": "5,202 | combined *"
+    }
+  }
+}

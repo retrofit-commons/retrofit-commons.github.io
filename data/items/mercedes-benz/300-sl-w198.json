@@ -1,0 +1,75 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W198"
+  ],
+  "body": {
+    "coupe": {
+      "code": "W198",
+      "name": "Coupé and roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz 300 SL (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "300 SL (W198)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz 300 SL (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "300-sl-coupe-198-040": {
+      "code": "198.040",
+      "engineType": "198.980",
+      "from": "1954-09",
+      "name": "300 SL Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w198"
+        }
+      ],
+      "to": "1957-05",
+      "unitsProduced": "1,371"
+    },
+    "300-sl-coupe-198-043": {
+      "code": "198.043",
+      "engineType": "198.980",
+      "from": "1954-09",
+      "name": "300 SL Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w198"
+        }
+      ],
+      "to": "1957-05",
+      "unitsProduced": "29"
+    },
+    "300-sl-roadster-198-042": {
+      "code": "198.042",
+      "engineType": "198.980 | 198.982",
+      "from": "1957-05",
+      "name": "300 SL Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w198"
+        }
+      ],
+      "to": "1963-02",
+      "unitsProduced": "1,858 | combined *"
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W108",
+    "W109"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W108",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W108/W109 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W108/W109"
+        }
+      ]
+    },
+    "saloon-air": {
+      "code": "W109",
+      "name": "Saloon with air suspension",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W108/W109 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W108/W109"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "W108 and W109",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W108/W109 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W108/W109"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "250-s-108-012": {
+      "code": "108.012",
+      "engineType": "108.920",
+      "from": "1965-09",
+      "name": "250 S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1969-03",
+      "unitsProduced": "74,677"
+    },
+    "250-se-108-014": {
+      "code": "108.014",
+      "engineType": "129.980",
+      "from": "1965-09",
+      "name": "250 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1968-01",
+      "unitsProduced": "55,181"
+    },
+    "280-s-108-016": {
+      "code": "108.016",
+      "engineType": "130.920",
+      "from": "1968-01",
+      "name": "280 S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1972-09",
+      "unitsProduced": "93,666"
+    },
+    "280-se-108-018": {
+      "code": "108.018",
+      "engineType": "130.980",
+      "from": "1968-01",
+      "name": "280 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1972-09",
+      "unitsProduced": "91,051"
+    },
+    "280-se-3-5-108-057": {
+      "code": "108.057",
+      "engineType": "116.980",
+      "from": "1971-03",
+      "name": "280 SE 3.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1972-09",
+      "unitsProduced": "11,309"
+    },
+    "280-se-4-5-108-067": {
+      "code": "108.067",
+      "engineType": "117.984",
+      "from": "1971-05",
+      "name": "280 SE 4.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1972-11",
+      "unitsProduced": "13,527"
+    },
+    "280-sel-108-019": {
+      "code": "108.019",
+      "engineType": "130.980",
+      "from": "1968-01",
+      "name": "280 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1971-04",
+      "unitsProduced": "8,250"
+    },
+    "280-sel-3-5-108-058": {
+      "code": "108.058",
+      "engineType": "116.980",
+      "from": "1971-03",
+      "name": "280 SEL 3.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1972-08",
+      "unitsProduced": "951"
+    },
+    "280-sel-4-5-108-068": {
+      "code": "108.068",
+      "engineType": "117.984",
+      "from": "1971-05",
+      "name": "280 SEL 4.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1972-11",
+      "unitsProduced": "8,173"
+    },
+    "300-seb-108-015": {
+      "code": "108.015",
+      "engineType": "189.989",
+      "from": "1965-08",
+      "name": "300 SEb",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w108"
+        }
+      ],
+      "to": "1967-12",
+      "unitsProduced": "2,737"
+    },
+    "300-sel-109-015": {
+      "code": "109.015",
+      "engineType": "189.988",
+      "from": "1966-03",
+      "name": "300 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w109"
+        }
+      ],
+      "to": "1967-12",
+      "unitsProduced": "2,369"
+    },
+    "300-sel-2-8-109-016": {
+      "code": "109.016",
+      "engineType": "130.981",
+      "from": "1968-02",
+      "name": "300 SEL 2.8",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w109"
+        }
+      ],
+      "to": "1970-10",
+      "unitsProduced": "2,519"
+    },
+    "300-sel-3-5-109-056": {
+      "code": "109.056",
+      "engineType": "116.981",
+      "from": "1969-11",
+      "name": "300 SEL 3.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w109"
+        }
+      ],
+      "to": "1972-09",
+      "unitsProduced": "9,583"
+    },
+    "300-sel-4-5-109-057": {
+      "code": "109.057",
+      "engineType": "117.981",
+      "from": "1971-05",
+      "name": "300 SEL 4.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w109"
+        }
+      ],
+      "to": "1972-10",
+      "unitsProduced": "2,553"
+    },
+    "300-sel-6-3-109-018": {
+      "code": "109.018",
+      "engineType": "100.981",
+      "from": "1967-12",
+      "name": "300 SEL 6.3",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w109"
+        }
+      ],
+      "to": "1972-09",
+      "unitsProduced": "6,526"
+    }
+  }
+}

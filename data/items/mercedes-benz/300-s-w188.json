@@ -1,0 +1,117 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W188"
+  ],
+  "body": {
+    "coupe": {
+      "code": "W188",
+      "name": "Coupé and roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W188 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W188"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "300 S (W188)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W188 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W188"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "300-s-cabriolet-188-010": {
+      "code": "188.010",
+      "engineType": "188.920",
+      "from": "1952-06",
+      "name": "300 S Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w188"
+        }
+      ],
+      "to": "1955-07",
+      "unitsProduced": "203"
+    },
+    "300-s-coupe-188-011": {
+      "code": "188.011",
+      "engineType": "188.920",
+      "from": "1952-08",
+      "name": "300 S Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w188"
+        }
+      ],
+      "to": "1955-08",
+      "unitsProduced": "216"
+    },
+    "300-s-roadster-188-012": {
+      "code": "188.012",
+      "engineType": "188.920",
+      "from": "1952-09",
+      "name": "300 S Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w188"
+        }
+      ],
+      "to": "1955-06",
+      "unitsProduced": "141"
+    },
+    "300-sc-cabriolet-188-013": {
+      "code": "188.013",
+      "engineType": "199.980",
+      "from": "1956-01",
+      "name": "300 Sc Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w188"
+        }
+      ],
+      "to": "1957-07",
+      "unitsProduced": "49"
+    },
+    "300-sc-coupe-188-014": {
+      "code": "188.014",
+      "engineType": "199.980",
+      "from": "1955-12",
+      "name": "300 Sc Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w188"
+        }
+      ],
+      "to": "1958-04",
+      "unitsProduced": "98"
+    },
+    "300-sc-roadster-188-015": {
+      "code": "188.015",
+      "engineType": "199.980",
+      "from": "1956-01",
+      "name": "300 Sc Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w188"
+        }
+      ],
+      "to": "1958-02",
+      "unitsProduced": "53"
+    }
+  }
+}

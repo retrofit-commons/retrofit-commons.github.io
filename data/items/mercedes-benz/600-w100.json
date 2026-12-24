@@ -1,0 +1,117 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W100"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W100",
+      "name": "Saloon and Pullman",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz 600 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_600"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "600 (W100)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz 600 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_600"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "600-coupe-100-012": {
+      "code": "100.012",
+      "engineType": "100.980",
+      "from": "1965-08",
+      "name": "600 Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w100"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "1"
+    },
+    "600-limousine-100-012": {
+      "code": "100.012",
+      "engineType": "100.980",
+      "from": "1964",
+      "name": "600 Limousine",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w100"
+        }
+      ],
+      "to": "1981",
+      "unitsProduced": "2,190"
+    },
+    "600-pullman-4-door-100-014": {
+      "code": "100.014",
+      "engineType": "100.980",
+      "from": "1964",
+      "name": "600 Pullman-4 door",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w100"
+        }
+      ],
+      "to": "1981",
+      "unitsProduced": "304"
+    },
+    "600-pullman-6-door-100-016": {
+      "code": "100.016",
+      "engineType": "100.980",
+      "from": "1964",
+      "name": "600 Pullman-6 door",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w100"
+        }
+      ],
+      "to": "1981",
+      "unitsProduced": "124"
+    },
+    "600-pullman-landaulet-4-door-100-615": {
+      "code": "100.615",
+      "engineType": "100.980",
+      "from": "1965",
+      "name": "600 Pullman Landaulet-4 door",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w100"
+        }
+      ],
+      "to": "1981",
+      "unitsProduced": "32"
+    },
+    "600-pullman-landaulet-6-door-100-617": {
+      "code": "100.617",
+      "engineType": "100.980",
+      "from": "1967",
+      "name": "600 Pullman Landaulet-6 door",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w100"
+        }
+      ],
+      "to": "1981",
+      "unitsProduced": "26"
+    }
+  }
+}
