@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "136.925",
+  "cylinders": 4,
+  "displacementCc": 1767,
+  "family": "M136",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M136 136.925",
+  "powerHp": 51,
+  "powerKw": 38,
+  "powerPs": 52,
+  "powerRpm": "4000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m136"
+    }
+  ],
+  "torqueNm": 112,
+  "torqueRpm": "1800",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "103.980",
+  "cylinders": 6,
+  "displacementCc": 2962,
+  "family": "M103",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M103 103.980",
+  "powerHp": 187,
+  "powerKw": 140,
+  "powerPs": 190,
+  "powerRpm": "5600",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m103"
+    }
+  ],
+  "torqueNm": 260,
+  "torqueRpm": "4250",
+  "type": "item"
+}

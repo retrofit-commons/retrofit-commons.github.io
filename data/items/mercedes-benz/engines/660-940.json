@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "660.940",
+  "cylinders": 3,
+  "displacementCc": 799,
+  "family": "OM660",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM660 660.940",
+  "powerHp": 40,
+  "powerKw": 30,
+  "powerPs": 41,
+  "powerRpm": "4200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om660"
+    }
+  ],
+  "torqueNm": 100,
+  "torqueRpm": "1800",
+  "type": "item"
+}

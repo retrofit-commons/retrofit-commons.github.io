@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "156.983",
+  "cylinders": 8,
+  "displacementCc": 6208,
+  "family": "M156",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M156 156.983",
+  "powerHp": 507,
+  "powerKw": 378,
+  "powerPs": 514,
+  "powerRpm": "6800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m156"
+    }
+  ],
+  "torqueNm": 630,
+  "torqueRpm": "5000",
+  "type": "item"
+}

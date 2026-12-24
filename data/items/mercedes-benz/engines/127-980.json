@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "127.980",
+  "cylinders": 6,
+  "displacementCc": 2195,
+  "family": "M127",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M127 127.980",
+  "powerHp": 113,
+  "powerKw": 85,
+  "powerPs": 115,
+  "powerRpm": "4800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m127"
+    }
+  ],
+  "torqueNm": 186,
+  "torqueRpm": "3800",
+  "type": "item"
+}

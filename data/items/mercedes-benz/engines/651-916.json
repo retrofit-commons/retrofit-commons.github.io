@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "651.916",
+  "cylinders": 4,
+  "displacementCc": 2143,
+  "family": "OM651",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM651 651.916",
+  "powerHp": 141,
+  "powerKw": 105,
+  "powerPs": 143,
+  "powerRpm": "3200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om651"
+    }
+  ],
+  "torqueNm": 350,
+  "torqueRpm": "1200",
+  "type": "item"
+}

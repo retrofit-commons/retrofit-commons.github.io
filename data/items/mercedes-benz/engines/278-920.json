@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "278.920",
+  "cylinders": 8,
+  "displacementCc": 4663,
+  "family": "M278",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M278 278.920",
+  "powerHp": 429,
+  "powerKw": 320,
+  "powerPs": 435,
+  "powerRpm": "5250",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m278"
+    }
+  ],
+  "torqueNm": 700,
+  "torqueRpm": "1800",
+  "type": "item"
+}

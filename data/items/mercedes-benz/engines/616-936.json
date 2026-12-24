@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "616.936",
+  "cylinders": 4,
+  "displacementCc": 2399,
+  "family": "OM616",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM616 616.936",
+  "powerHp": 71,
+  "powerKw": 53,
+  "powerPs": 72,
+  "powerRpm": "4400",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om616"
+    }
+  ],
+  "torqueNm": 137,
+  "torqueRpm": "2400",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "166.991",
+  "cylinders": 4,
+  "displacementCc": 1898,
+  "family": "M166",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M166 166.991",
+  "powerHp": 123,
+  "powerKw": 92,
+  "powerPs": 125,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m166"
+    }
+  ],
+  "torqueNm": 180,
+  "torqueRpm": "4000",
+  "type": "item"
+}

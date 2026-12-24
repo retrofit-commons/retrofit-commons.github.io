@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "613.961",
+  "cylinders": 6,
+  "displacementCc": 3222,
+  "family": "OM613",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM613 613.961",
+  "powerHp": 194,
+  "powerKw": 145,
+  "powerPs": 197,
+  "powerRpm": "4200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om613"
+    }
+  ],
+  "torqueNm": 470,
+  "torqueRpm": "1800",
+  "type": "item"
+}

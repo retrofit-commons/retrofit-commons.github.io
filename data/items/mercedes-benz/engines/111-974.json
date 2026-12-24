@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "111.974",
+  "cylinders": 4,
+  "displacementCc": 2295,
+  "family": "M111",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M111 111.974",
+  "powerHp": 148,
+  "powerKw": 110,
+  "powerPs": 150,
+  "powerRpm": "5400",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m111"
+    }
+  ],
+  "torqueNm": 210,
+  "torqueRpm": "3700",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "137.980",
+  "cylinders": 12,
+  "displacementCc": 6258,
+  "family": "M137",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M137 137.980",
+  "powerHp": 438,
+  "powerKw": 327,
+  "powerPs": 444,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m137"
+    }
+  ],
+  "torqueNm": 620,
+  "torqueRpm": "4400",
+  "type": "item"
+}

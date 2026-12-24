@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "273.967",
+  "cylinders": 8,
+  "displacementCc": 5461,
+  "family": "M273",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M273 273.967",
+  "powerHp": 382,
+  "powerKw": 285,
+  "powerPs": 388,
+  "powerRpm": "6000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m273"
+    }
+  ],
+  "torqueNm": 530,
+  "torqueRpm": "2800",
+  "type": "item"
+}

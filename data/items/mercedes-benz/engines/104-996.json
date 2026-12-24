@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "104.996",
+  "cylinders": 6,
+  "displacementCc": 3199,
+  "family": "M104",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M104 104.996",
+  "powerHp": 208,
+  "powerKw": 155,
+  "powerPs": 210,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m104"
+    }
+  ],
+  "torqueNm": 300,
+  "torqueRpm": "3750",
+  "type": "item"
+}

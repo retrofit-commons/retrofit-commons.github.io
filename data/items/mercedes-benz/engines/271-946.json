@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "271.946",
+  "cylinders": 4,
+  "displacementCc": 1796,
+  "family": "M271",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M271 271.946",
+  "powerHp": 141,
+  "powerKw": 105,
+  "powerPs": 143,
+  "powerRpm": "5200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m271"
+    }
+  ],
+  "torqueNm": 220,
+  "torqueRpm": "2500",
+  "type": "item"
+}

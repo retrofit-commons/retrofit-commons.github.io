@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "621.914",
+  "cylinders": 4,
+  "displacementCc": 1988,
+  "family": "OM621",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM621 621.914",
+  "powerHp": 47,
+  "powerKw": 35,
+  "powerPs": 48,
+  "powerRpm": "3800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om621"
+    }
+  ],
+  "type": "item"
+}

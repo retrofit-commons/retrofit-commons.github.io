@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "116.965",
+  "cylinders": 8,
+  "displacementCc": 4196,
+  "family": "M116",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M116 116.965",
+  "powerHp": 215,
+  "powerKw": 160,
+  "powerPs": 218,
+  "powerRpm": "5200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m116"
+    }
+  ],
+  "torqueNm": 330,
+  "torqueRpm": "4000",
+  "type": "item"
+}

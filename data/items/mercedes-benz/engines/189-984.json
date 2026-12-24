@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "189.984",
+  "cylinders": 6,
+  "displacementCc": 2996,
+  "family": "M189",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M189 189.984",
+  "powerHp": 158,
+  "powerKw": 118,
+  "powerPs": 160,
+  "powerRpm": "5000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m189"
+    }
+  ],
+  "torqueNm": 251,
+  "torqueRpm": "3800",
+  "type": "item"
+}

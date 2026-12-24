@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "699.300",
+  "cylinders": 4,
+  "displacementCc": 2298,
+  "family": "OM699",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM699 699.300",
+  "powerHp": 161,
+  "powerKw": 120,
+  "powerPs": 163,
+  "powerRpm": "3750",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om699"
+    }
+  ],
+  "torqueNm": 403,
+  "torqueRpm": "1500",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "604.917",
+  "cylinders": 4,
+  "displacementCc": 1997,
+  "family": "OM604",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM604 604.917",
+  "powerHp": 87,
+  "powerKw": 65,
+  "powerPs": 88,
+  "powerRpm": "5000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om604"
+    }
+  ],
+  "torqueNm": 135,
+  "torqueRpm": "2000",
+  "type": "item"
+}

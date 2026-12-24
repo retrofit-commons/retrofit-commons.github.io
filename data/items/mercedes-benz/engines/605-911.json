@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "605.911",
+  "cylinders": 5,
+  "displacementCc": 2497,
+  "family": "OM605",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM605 605.911",
+  "powerHp": 111,
+  "powerKw": 83,
+  "powerPs": 113,
+  "powerRpm": "5000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om605"
+    }
+  ],
+  "torqueNm": 173,
+  "torqueRpm": "2000",
+  "type": "item"
+}

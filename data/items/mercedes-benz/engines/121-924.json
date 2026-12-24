@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "121.924",
+  "cylinders": 4,
+  "displacementCc": 1897,
+  "family": "M121",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M121 121.924",
+  "powerHp": 79,
+  "powerKw": 59,
+  "powerPs": 80,
+  "powerRpm": "5000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m121"
+    }
+  ],
+  "torqueNm": 142,
+  "torqueRpm": "2500",
+  "type": "item"
+}

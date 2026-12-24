@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "646.963",
+  "cylinders": 4,
+  "displacementCc": 2148,
+  "family": "OM646",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM646 646.963",
+  "powerHp": 148,
+  "powerKw": 110,
+  "powerPs": 150,
+  "powerRpm": "4200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om646"
+    }
+  ],
+  "torqueNm": 340,
+  "torqueRpm": "2000",
+  "type": "item"
+}

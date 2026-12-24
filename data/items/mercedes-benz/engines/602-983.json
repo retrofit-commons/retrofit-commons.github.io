@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "602.983",
+  "cylinders": 5,
+  "displacementCc": 2874,
+  "family": "OM602",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM602 602.983",
+  "powerHp": 118,
+  "powerKw": 88,
+  "powerPs": 120,
+  "powerRpm": "3800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om602"
+    }
+  ],
+  "torqueNm": 280,
+  "torqueRpm": "1900",
+  "type": "item"
+}

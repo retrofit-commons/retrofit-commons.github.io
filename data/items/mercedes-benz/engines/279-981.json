@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "279.981",
+  "cylinders": 12,
+  "displacementCc": 5980,
+  "family": "M279",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M279 279.981",
+  "powerHp": 621,
+  "powerKw": 463,
+  "powerPs": 630,
+  "powerRpm": "4800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m279"
+    }
+  ],
+  "torqueNm": 1000,
+  "torqueRpm": "2300",
+  "type": "item"
+}
