@@ -1,0 +1,228 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R129"
+  ],
+  "body": {
+    "roadster": {
+      "code": "R129",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz SL-Class (R129) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R129)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SL-Class (R129)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz SL-Class (R129) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R129)"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "300-sl-129-060": {
+      "code": "129.060",
+      "engineType": "103.984",
+      "from": "1989-03",
+      "gearing": "717.434 / 722.363",
+      "name": "300 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1993-06",
+      "unitsProduced": "12,020"
+    },
+    "300-sl-24-129-061": {
+      "code": "129.061",
+      "engineType": "104.981",
+      "from": "1989-03",
+      "gearing": "717.451 / 722.352 / 722.500",
+      "name": "300 SL-24",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1993-06",
+      "unitsProduced": "26,984"
+    },
+    "500-sl-129-066": {
+      "code": "129.066",
+      "engineType": "119.960",
+      "from": "1989-03",
+      "gearing": "722.353",
+      "name": "500 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1992-08",
+      "unitsProduced": "79,827"
+    },
+    "600-sl-129-076": {
+      "code": "129.076",
+      "engineType": "120.981",
+      "from": "1992-07",
+      "gearing": "722.362",
+      "name": "600 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "10,854"
+    },
+    "sl-280-129-058": {
+      "code": "129.058",
+      "engineType": "104.943",
+      "from": "1993-07",
+      "gearing": "717.444 / 722.437 / 722.506",
+      "name": "SL 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "10,319"
+    },
+    "sl-280-129-059": {
+      "code": "129.059",
+      "engineType": "112.923",
+      "from": "1998-06",
+      "gearing": "717.465 / 722.606",
+      "name": "SL 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "2001-06",
+      "unitsProduced": "1,704"
+    },
+    "sl-320-129-063": {
+      "code": "129.063",
+      "engineType": "104.991",
+      "from": "1993-06",
+      "gearing": "722.507",
+      "name": "SL 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "32,223"
+    },
+    "sl-320-129-064": {
+      "code": "129.064",
+      "engineType": "112.943",
+      "from": "1998-06",
+      "gearing": "722.607",
+      "name": "SL 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "2001-07",
+      "unitsProduced": "7,070"
+    },
+    "sl-500-129-068": {
+      "code": "129.068",
+      "engineType": "113.961",
+      "from": "1998-06",
+      "gearing": "722.624",
+      "name": "SL 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "2001-07",
+      "unitsProduced": "23,639"
+    },
+    "sl-55-amg-129-068": {
+      "code": "129.068",
+      "engineType": "113.985",
+      "from": "1999",
+      "gearing": "722.624",
+      "name": "SL 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "2001",
+      "unitsProduced": "65"
+    },
+    "sl-60-amg-129-067": {
+      "code": "129.067",
+      "engineType": "119.E60",
+      "from": "1993-09",
+      "gearing": "722.364 | 722.620",
+      "name": "SL 60 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1998-05",
+      "unitsProduced": "164 | 469"
+    },
+    "sl-70-amg-129-076": {
+      "code": "129.076",
+      "engineType": "120.E70",
+      "from": "1997",
+      "gearing": "722.621",
+      "name": "SL 70 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "1998",
+      "unitsProduced": "150"
+    },
+    "sl-73-amg-129-076": {
+      "code": "129.076",
+      "engineType": "120.E73 | 120.990",
+      "from": "1996",
+      "gearing": "722.621",
+      "name": "SL 73 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r129"
+        }
+      ],
+      "to": "2001",
+      "unitsProduced": "43 | 42"
+    }
+  }
+}

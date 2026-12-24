@@ -1,0 +1,168 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W116"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W116",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W116 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W116"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W116)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W116 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W116"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "280-s-116-020": {
+      "code": "116.020",
+      "engineType": "110.922",
+      "from": "1972-09",
+      "gearing": "722.100 / 722.102 / 722.111",
+      "name": "280 S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-07",
+      "unitsProduced": "122,848"
+    },
+    "280-se-116-024": {
+      "code": "116.024",
+      "engineType": "110.983 | 110.985",
+      "from": "1972-09",
+      "gearing": "722.101",
+      "name": "280 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-07",
+      "unitsProduced": "150,593 | combined *"
+    },
+    "280-sel-116-025": {
+      "code": "116.025",
+      "engineType": "110.983 | 110.985",
+      "from": "1974-04",
+      "gearing": "722.101 / 722.103 / 722.112",
+      "name": "280 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-05",
+      "unitsProduced": "7,032 | combined *"
+    },
+    "300-sd-116-120": {
+      "code": "116.120",
+      "engineType": "617.950",
+      "from": "1978-05",
+      "gearing": "722.120",
+      "name": "300 SD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-09",
+      "unitsProduced": "28,634"
+    },
+    "350-se-116-028": {
+      "code": "116.028",
+      "engineType": "116.983 | 116.985",
+      "from": "1972-08",
+      "gearing": "722.002",
+      "name": "350 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-09",
+      "unitsProduced": "51,100 | combined *"
+    },
+    "350-sel-116-029": {
+      "code": "116.029",
+      "engineType": "116.983 | 116.985",
+      "from": "1972-08",
+      "gearing": "722.002",
+      "name": "350 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-06",
+      "unitsProduced": "4,266 | combined *"
+    },
+    "450-se-116-032": {
+      "code": "116.032",
+      "engineType": "117.983 | 117.986",
+      "from": "1972-12",
+      "gearing": "722.001",
+      "name": "450 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-04",
+      "unitsProduced": "41,604 | combined *"
+    },
+    "450-sel-116-033": {
+      "code": "116.033",
+      "engineType": "117.983 | 117.986",
+      "from": "1973-02",
+      "gearing": "722.001 / 722.004",
+      "name": "450 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-06",
+      "unitsProduced": "59,578 | combined *"
+    },
+    "450-sel-6-9-116-036": {
+      "code": "116.036",
+      "engineType": "100.985",
+      "from": "1975-09",
+      "gearing": "722.003",
+      "name": "450 SEL 6.9",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w116"
+        }
+      ],
+      "to": "1980-05",
+      "unitsProduced": "7,380"
+    }
+  }
+}

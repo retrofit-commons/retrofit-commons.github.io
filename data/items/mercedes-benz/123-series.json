@@ -1,0 +1,489 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W123",
+    "S123",
+    "C123"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C123",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W123 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S123",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W123 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W123",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W123 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "123 series",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W123 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "200-123-020": {
+      "code": "123.020",
+      "engineType": "115.938",
+      "from": "1976-02",
+      "gearing": "722.115",
+      "name": "200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1980-08",
+      "unitsProduced": "158,772"
+    },
+    "200-123-220": {
+      "code": "123.220",
+      "engineType": "102.920",
+      "from": "1980-08",
+      "gearing": "722.121",
+      "name": "200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "217,315"
+    },
+    "200-d-123-120": {
+      "code": "123.120",
+      "engineType": "615.940",
+      "from": "1976-02",
+      "gearing": "722.116",
+      "name": "200 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-04",
+      "unitsProduced": "378,138"
+    },
+    "200-t-123-280": {
+      "code": "123.280",
+      "engineType": "102.920",
+      "from": "1980-11",
+      "gearing": "722.121",
+      "name": "200 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1986-01",
+      "unitsProduced": "18,860"
+    },
+    "220-d-123-126": {
+      "code": "123.126",
+      "engineType": "615.941",
+      "from": "1976-02",
+      "gearing": "722.116",
+      "name": "220 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1979-03",
+      "unitsProduced": "56,736"
+    },
+    "230-123-023": {
+      "code": "123.023",
+      "engineType": "115.954",
+      "from": "1976-02",
+      "gearing": "722.119",
+      "name": "230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1980-08",
+      "unitsProduced": "195,920"
+    },
+    "230-c-123-043": {
+      "code": "123.043",
+      "engineType": "115.954",
+      "from": "1977-06",
+      "gearing": "722.119",
+      "name": "230 C",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c123"
+        }
+      ],
+      "to": "1980-06",
+      "unitsProduced": "18,675"
+    },
+    "230-ce-123-243": {
+      "code": "123.243",
+      "engineType": "102.980",
+      "from": "1980-04",
+      "gearing": "722.122",
+      "name": "230 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c123"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "29,858"
+    },
+    "230-e-123-223": {
+      "code": "123.223",
+      "engineType": "102.980",
+      "from": "1980-07",
+      "gearing": "722.122",
+      "name": "230 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "245,588"
+    },
+    "230-t-123-083": {
+      "code": "123.083",
+      "engineType": "115.954",
+      "from": "1978-05",
+      "gearing": "722.119",
+      "name": "230 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1980-04",
+      "unitsProduced": "6,884"
+    },
+    "230-te-123-283": {
+      "code": "123.283",
+      "engineType": "102.980",
+      "from": "1980-04",
+      "gearing": "722.122",
+      "name": "230 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1986-01",
+      "unitsProduced": "42,284"
+    },
+    "240-d-123-123": {
+      "code": "123.123",
+      "engineType": "616.912",
+      "from": "1976-02",
+      "gearing": "722.117",
+      "name": "240 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "448,986"
+    },
+    "240-d-lwb-123-125": {
+      "code": "123.125",
+      "engineType": "616.912",
+      "from": "1977-09",
+      "gearing": "722.117",
+      "name": "240 D LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "3,841"
+    },
+    "240-td-123-183": {
+      "code": "123.183",
+      "engineType": "616.912",
+      "from": "1978-05",
+      "gearing": "722.117",
+      "name": "240 TD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1986-01",
+      "unitsProduced": "38,903"
+    },
+    "250-123-026": {
+      "code": "123.026",
+      "engineType": "123.920",
+      "from": "1976-04",
+      "gearing": "722.113",
+      "name": "250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-12",
+      "unitsProduced": "114,796"
+    },
+    "250-lwb-123-028": {
+      "code": "123.028",
+      "engineType": "123.920",
+      "from": "1977-09",
+      "gearing": "722.113",
+      "name": "250 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-12",
+      "unitsProduced": "5,180"
+    },
+    "250-t-123-086": {
+      "code": "123.086",
+      "engineType": "123.920",
+      "from": "1978-05",
+      "gearing": "722.113",
+      "name": "250 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1982-08",
+      "unitsProduced": "7,704"
+    },
+    "280-123-030": {
+      "code": "123.030",
+      "engineType": "110.923",
+      "from": "1975",
+      "gearing": "722.111",
+      "name": "280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1981",
+      "unitsProduced": "33,206"
+    },
+    "280-c-123-050": {
+      "code": "123.050",
+      "engineType": "110.923",
+      "from": "1977-04",
+      "gearing": "722.111",
+      "name": "280 C",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c123"
+        }
+      ],
+      "to": "1980-03",
+      "unitsProduced": "3,704"
+    },
+    "280-ce-123-053": {
+      "code": "123.053",
+      "engineType": "110.984 / 110.988",
+      "from": "1977-04",
+      "gearing": "722.112",
+      "name": "280 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c123"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "32,138"
+    },
+    "280-e-123-033": {
+      "code": "123.033",
+      "engineType": "110.984 / 110.988",
+      "from": "1975",
+      "gearing": "722.112",
+      "name": "280 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985",
+      "unitsProduced": "126,004"
+    },
+    "280-te-123-093": {
+      "code": "123.093",
+      "engineType": "110.984 / 110.988",
+      "from": "1978-05",
+      "gearing": "722.112",
+      "name": "280 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1986-01",
+      "unitsProduced": "19,789"
+    },
+    "300-cd-123-150": {
+      "code": "123.150",
+      "engineType": "617.912",
+      "from": "1977-09",
+      "gearing": "722.118",
+      "name": "300 CD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c123"
+        }
+      ],
+      "to": "1981-08",
+      "unitsProduced": "7,502"
+    },
+    "300-cd-turbodiesel-123-153": {
+      "code": "123.153",
+      "engineType": "617.952",
+      "from": "1981-07",
+      "name": "300 CD Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c123"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "8,007"
+    },
+    "300-d-123-130": {
+      "code": "123.130",
+      "engineType": "617.912",
+      "from": "1976-02",
+      "gearing": "716.005 / 722.118",
+      "name": "300 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "324,718"
+    },
+    "300-d-lwb-123-132": {
+      "code": "123.132",
+      "engineType": "617.912",
+      "from": "1977-09",
+      "gearing": "722.118",
+      "name": "300 D LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "4,679"
+    },
+    "300-d-turbodiesel-123-133": {
+      "code": "123.133",
+      "engineType": "617.952",
+      "from": "1981-08",
+      "name": "300 D Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w123"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "75,261"
+    },
+    "300-td-123-190": {
+      "code": "123.190",
+      "engineType": "617.912",
+      "from": "1978-05",
+      "gearing": "722.118",
+      "name": "300 TD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1986-01",
+      "unitsProduced": "36,874"
+    },
+    "300-td-turbodiesel-123-193": {
+      "code": "123.193",
+      "engineType": "617.952",
+      "from": "1980-10",
+      "name": "300 TD Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s123"
+        }
+      ],
+      "to": "1986-01",
+      "unitsProduced": "28,219"
+    }
+  }
+}

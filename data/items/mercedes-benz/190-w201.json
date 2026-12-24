@@ -1,0 +1,270 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W201"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W201",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz 190 (W201) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_190_(W201)"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "190 series (W201)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz 190 (W201) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_190_(W201)"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "190-201-022": {
+      "code": "201.022",
+      "engineType": "102.921",
+      "from": "1982-10",
+      "gearing": "716.212",
+      "name": "190",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1984-09",
+      "unitsProduced": "35,021"
+    },
+    "190-201-023": {
+      "code": "201.023",
+      "engineType": "102.924",
+      "from": "1984-10",
+      "gearing": "716.216",
+      "name": "190",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1991-01",
+      "unitsProduced": "83,540 | combined *"
+    },
+    "190-d-2-2-201-122": {
+      "code": "201.122",
+      "engineType": "601.921",
+      "from": "1983-11",
+      "gearing": "716.213",
+      "name": "190 D 2.2",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "10,560"
+    },
+    "190-d-2-5-201-126": {
+      "code": "201.126",
+      "engineType": "602.911",
+      "from": "1985-06",
+      "gearing": "717.411",
+      "name": "190 D 2.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08",
+      "unitsProduced": "147,502 | combined *"
+    },
+    "190-d-2-5-turbo-201-128": {
+      "code": "201.128",
+      "engineType": "602.961",
+      "from": "1986-02",
+      "gearing": "722.413 | 717.437",
+      "name": "190 D 2.5 Turbo",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08",
+      "unitsProduced": "20,915 | combined *"
+    },
+    "190-d-201-122": {
+      "code": "201.122",
+      "engineType": "601.911",
+      "from": "1983-11",
+      "gearing": "716.213",
+      "name": "190 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08",
+      "unitsProduced": "452,806 | combined *"
+    },
+    "190-e-1-8-201-018": {
+      "code": "201.018",
+      "engineType": "102.910",
+      "from": "1990-03",
+      "gearing": "716.217",
+      "name": "190 E 1.8",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08",
+      "unitsProduced": "173,354"
+    },
+    "190-e-2-0-201-024": {
+      "code": "201.024",
+      "engineType": "102.962",
+      "from": "1991-01",
+      "gearing": "716.216",
+      "name": "190 E 2.0",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08",
+      "unitsProduced": "combined *"
+    },
+    "190-e-2-3-16-201-034": {
+      "code": "201.034",
+      "engineType": "102.983",
+      "from": "1984-09",
+      "gearing": "717.404",
+      "name": "190 E 2.3-16",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1988-06",
+      "unitsProduced": "19,487"
+    },
+    "190-e-2-3-201-024": {
+      "code": "201.024",
+      "engineType": "102.961",
+      "from": "1983-09",
+      "gearing": "716.212",
+      "name": "190 E 2.3",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1984-09",
+      "unitsProduced": "186,610"
+    },
+    "190-e-2-3-201-028": {
+      "code": "201.028",
+      "engineType": "102.961 | 102.985",
+      "from": "1984-09",
+      "gearing": "717.412",
+      "name": "190 E 2.3",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08"
+    },
+    "190-e-2-5-16-201-035": {
+      "code": "201.035",
+      "engineType": "102.990",
+      "from": "1988-07",
+      "gearing": "717.404",
+      "name": "190 E 2.5-16",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-06",
+      "unitsProduced": "5,743"
+    },
+    "190-e-2-5-16-evolution-201-036": {
+      "code": "201.036",
+      "engineType": "102.991",
+      "from": "1989-03",
+      "name": "190 E 2.5-16 Evolution",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1989-05",
+      "unitsProduced": "502"
+    },
+    "190-e-2-5-16-evolution-ii-201-036": {
+      "code": "201.036",
+      "engineType": "102.992",
+      "from": "1990-05",
+      "name": "190 E 2.5-16 Evolution II",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1990-07",
+      "unitsProduced": "502"
+    },
+    "190-e-2-6-201-029": {
+      "code": "201.029",
+      "engineType": "103.942",
+      "from": "1986-04",
+      "gearing": "717.435 / 722.409 | 717.432",
+      "name": "190 E 2.6",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1993-08",
+      "unitsProduced": "104,907 | combined *"
+    },
+    "190-e-201-024": {
+      "code": "201.024",
+      "engineType": "102.962",
+      "from": "1982-10",
+      "gearing": "716.212 | 716.216",
+      "name": "190 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w201"
+        }
+      ],
+      "to": "1991-01",
+      "unitsProduced": "638,180 | combined *"
+    }
+  }
+}
