@@ -53,3 +53,9 @@ void test("a body word the type code already says is left out, but never to matc
   assert.equal(matchVariant(variants, "R 30 Coupé", "2"), undefined)
   assert.equal(titleName("R 20 (only as export model for North America)"), "R 20")
 })
+
+void test("a record of one name is chosen over one that stands for two", () => {
+  const variants = { a: { name: "R 20 / R 30", code: "1" }, b: { name: "R 30", code: "1" } }
+  assert.equal(matchVariant(variants, "R 30, 2009 - 2012", "1"), "b")
+  assert.equal(matchVariant(variants, "R 20", "1"), "a")
+})

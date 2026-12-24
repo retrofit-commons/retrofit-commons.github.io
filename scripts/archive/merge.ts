@@ -59,6 +59,7 @@ export const matchVariant = (variants: Readonly<Record<string, Variant>>, title:
 
   // Without its body word a name is matched only against a record of one name, so that two cars are never folded into it.
   const attempts = [
+    ...names.map((name) => () => found(name, (variant) => [variant.name])),
     ...names.map((name) => () => found(name, (variant) => [variant.name, ...variant.name.split(" / ")])),
     ...names.map((name) => () => found(name.replace(bodyWord, ""), (variant) => [variant.name])),
   ]
