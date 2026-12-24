@@ -25,6 +25,10 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz SLK-Class (R172) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R172)"
+    },
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/172-series-SLK-Roadsters-2011---2015.xhtml?oid=6016942"
     }
   ],
   "type": "item",
@@ -96,77 +100,690 @@
       ]
     },
     "slk-200-172-448": {
+      "acceleration": "7.3 s | 7.0 s",
+      "bore": "82.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "dry single-disc clutch | hydraulic torque converter with lock-up clutch (governed)",
       "code": "172.448",
-      "engineType": "271.861",
+      "combustionPrinciple": "four-stroke petrol engine with turbocharger and intercooler",
+      "compressionRatio": "9.3",
+      "coolantCapacity": "9.6 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "R 172 E 18 LR",
+      "displacement": "1796 cc",
+      "doors": "2",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "271.861"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-200.xhtml?oid=192007450"
+              }
+            ],
+            "value": "M 271 E 18 DE LA / 271.861"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2.87 | 3.07",
+      "forwardGears": "6 | 7",
       "from": "2010-12",
-      "gearing": "711.655 / 722.997",
+      "frontAxle": "multi-link suspension",
+      "frontAxleLoad": "875 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "295 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.0 J x 16",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1559 mm",
+      "frontTyres": "205/55 R 16",
+      "fuelConsumption": "8.9-9.3 / 5.0-5.3 / 6.4-6.8 l per 100 km (premium petrol) | 8.3-8.6 / 4.9-5.3 / 6.1-6.5 l per 100 km (premium petrol)",
+      "fuelSystem": "gasoline direct injection",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "60 / 8.0 l",
+      "gearRatios": "I. 4.99; II. 2.82; III. 1.78; IV. 1.25; V. 1.0; VI. 0.82; R. 4.54 | I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.41",
+      "gearShift": "manual with linkage | electrohydraulic",
+      "gearboxAvailability": "as standard | optional",
+      "gearboxDesign": "change-speed gear | planetary gear group",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "711.655 / 722.997"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-200.xhtml?oid=192007450"
+              }
+            ],
+            "value": "manual | automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "grossWeight": "1750 kg",
+      "height": "1301 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1435 kg",
+      "length": "4134 mm",
+      "maximumSpeed": "240 km/h | 237 km/h",
       "name": "SLK 200",
+      "oilChangeQuantity": "5.5 l",
+      "parkingBrake": "electrical (manually operated)",
+      "payload": "315 kg",
+      "powerKw": 135,
+      "powerPs": 184,
+      "powerRpm": "5250",
+      "prices": "09.2011: EUR 38,675.00 10.2012: EUR 38,675.00 10.2013: EUR 39,180.75 10.2014: EUR 39,359.25",
+      "productionPeriod": "03.2010 / 12.2010 - 07.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "135 kW / 184 DIN/hp at 5250 rpm",
+      "ratedTorque": "270 Nm at 1800 - 4600 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "945 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, solid",
+      "rearRims": "7.0 J x 16",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1565 mm",
+      "rearTyres": "205/55 R 16",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r172"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-200.xhtml?oid=192007450"
         }
       ],
+      "springs": "coil springs with twin-tube gas pressure shock absorbers, torsion bar / coil springs, single-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "85.0 mm",
+      "structure": "Roadster",
       "to": "2015-07",
-      "unitsProduced": "54,671"
+      "torqueNm": 270,
+      "torqueRpm": "1800 - 4600",
+      "turningCircle": "10.52 m",
+      "unitsProduced": "54,671",
+      "valveOperation": "2 overhead camshafts (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2430 mm",
+      "width": "1810 mm"
     },
     "slk-250-172-447": {
+      "acceleration": "6,5 - 6.6 s | 6,5 s",
+      "bore": "82.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed) | dry single-disc clutch",
       "code": "172.447",
-      "engineType": "271.861",
+      "combustionPrinciple": "four-stroke petrol engine with turbocharger and intercooler",
+      "compressionRatio": "9.3",
+      "coolantCapacity": "9.6 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "R 172 E 18 L",
+      "displacement": "1796 cc",
+      "doors": "2",
+      "dragCoefficient": "0.32",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "271.861"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-250-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-250.xhtml?oid=192007453"
+              }
+            ],
+            "value": "M 271 E 18 DE LA / 271.861"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.07 | 3.27",
+      "forwardGears": "7 | 6",
       "from": "2010-12",
-      "gearing": "711.653 / 722.997",
+      "frontAxle": "multi-link suspension",
+      "frontAxleLoad": "900 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "322 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1551 mm",
+      "frontTyres": "225/45 R 17",
+      "fuelConsumption": "8.4-9.8 / 5.0-5.8 / 6.2-7.3 l per 100 km (premium petrol) | 9.5-9.8 / 5.3-5.8 / 6.9-7.3 l per 100 km (premium petrol)",
+      "fuelSystem": "gasoline direct injection",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "60 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42 | I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "electrohydraulic | manual with linkage",
+      "gearboxAvailability": "as standard (until approx. 09.2011, afterwards on request) | as standard (from approx. 09.2011)",
+      "gearboxDesign": "planetary gear group | change-speed gear",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "711.653 / 722.997"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-250-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-250.xhtml?oid=192007453"
+              }
+            ],
+            "value": "automatic | manual"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "grossWeight": "1790 kg",
+      "height": "1303 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1475 kg",
+      "length": "4134 mm",
+      "maximumSpeed": "243 - 244 km/h | 244 km/h",
       "name": "SLK 250",
+      "oilChangeQuantity": "5.5 l",
+      "parkingBrake": "electrical (manually operated)",
+      "payload": "315 kg",
+      "powerKw": 150,
+      "powerPs": 204,
+      "powerRpm": "5500",
+      "prices": "01.2011: EUR 44,256.10 09.2011: EUR 41,828.50 10.2012: EUR 41,828.50 10.2013: EUR 42,334.25 10.2014: EUR 42,512.75",
+      "productionPeriod": "03.2010 / 12.2010 - 06.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 kW / 204 DIN/hp at 5500 rpm",
+      "ratedTorque": "310 Nm at 2000 - 4300 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "960 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, solid",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1568 mm",
+      "rearTyres": "245/40 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r172"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-250-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-250.xhtml?oid=192007453"
         }
       ],
+      "springs": "coil springs with twin-tube gas pressure shock absorbers, torsion bar / coil springs, single-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "85.0 mm",
+      "structure": "Roadster",
       "to": "2015-06",
-      "unitsProduced": "23,316"
+      "torqueNm": 310,
+      "torqueRpm": "2000 - 4300",
+      "turningCircle": "10.52 m",
+      "unitsProduced": "23,316",
+      "valveOperation": "2 overhead camshafts (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2430 mm",
+      "width": "1810 mm"
     },
     "slk-250-cdi-172-403": {
+      "acceleration": "6.7 s | 6.5 s",
+      "bore": "83.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed) | dry single-disc clutch",
       "code": "172.403",
-      "engineType": "651.980",
+      "combustionPrinciple": "four-stroke diesel engine with two-stage turbocharger and intercooler",
+      "compressionRatio": "16.2",
+      "coolantCapacity": "9.8 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "R 172 D 22 G",
+      "displacement": "2143 cc",
+      "doors": "2",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "651.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-250-CDI-BlueEFFICIENCY-2011---2015-from-approx-042013-SLK-250-CDI.xhtml?oid=192007449"
+              }
+            ],
+            "value": "OM 651 DE 22 LA / 651.980"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "2.47 | 2.47",
+      "forwardGears": "7 | 6",
       "from": "2011-09",
-      "gearing": "711.670 / 722.908",
+      "frontAxle": "multi-link suspension",
+      "frontAxleLoad": "940 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "322 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.0 J x 16",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1558 mm",
+      "frontTyres": "205/55 R 16",
+      "fuelConsumption": "6.1-6.2 / 4.1-4.2 / 4.9-5.0 l per 100 km (Diesel fuel) | 6.2-6.4 / 4.0-4.1 / 4.8-5.0 l per 100 km (Diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "60 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.41 | I. 5.10; II. 2.78; III. 1.75; IV. 1.25; V. 1.0; VI. 0.81; R. 4.63",
+      "gearShift": "electrohydraulic | manual with linkage",
+      "gearboxAvailability": "as standard (until approx. 04.2012, afterwords on request) | as standard (from approx. 04.2012)",
+      "gearboxDesign": "planetary gear group | change-speed gear",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "711.670 / 722.908"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-250-CDI-BlueEFFICIENCY-2011---2015-from-approx-042013-SLK-250-CDI.xhtml?oid=192007449"
+              }
+            ],
+            "value": "automatic | manual"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "grossWeight": "1885 - 1905 kg",
+      "height": "1301 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "2-plunger pump",
+      "kerbWeight": "1570 - 1605 kg",
+      "length": "4134 mm",
+      "maximumSpeed": "243 km/h | 244 km/h",
       "name": "SLK 250 CDI",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "electrical (manually operated)",
+      "payload": "300 - 315 kg",
+      "prices": "09.2011: EUR 41,828.50 10.2012: EUR 39,400.90 10.2013: EUR 39,894.75 10.2014: EUR 40,073.25",
+      "productionPeriod": "05.2010 / 09.2011 - 06.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 kW / 204 DIN/hp at 4200 rpm (from approx. 04.2013: 150 kW / 204 PS at 3800 rpm)",
+      "ratedTorque": "500 Nm at 1600 - 1800 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "970 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, solid",
+      "rearRims": "7.5 J x 16",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1548 mm",
+      "rearTyres": "225/50 R 16",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r172"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-250-CDI-BlueEFFICIENCY-2011---2015-from-approx-042013-SLK-250-CDI.xhtml?oid=192007449"
         }
       ],
+      "springs": "coil springs with twin-tube gas pressure shock absorbers, torsion bar / coil springs, single-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "99.0 mm",
+      "structure": "Roadster",
       "to": "2015-06",
-      "unitsProduced": "17,990"
+      "torqueNm": 500,
+      "torqueRpm": "1600 - 1800",
+      "turningCircle": "10.52 m",
+      "unitsProduced": "17,990",
+      "valveOperation": "2 overhead camshafts",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2430 mm",
+      "width": "1810 mm"
     },
     "slk-350-172-457": {
+      "acceleration": "5.6 s",
+      "bore": "92.9 mm",
+      "camshaftDrive": "toothed chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "172.457",
-      "engineType": "276.956",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "12.0",
+      "coolantCapacity": "10.4 l",
+      "cylinderArrangement": "6 / 60° V",
+      "designName": "R 172 E 35",
+      "displacement": "3498 cc",
+      "doors": "2",
+      "dragCoefficient": "0.32",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "276.956"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-350-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-350.xhtml?oid=192007454"
+              }
+            ],
+            "value": "M 276 DES 35 / 276.956"
+          }
+        ]
+      },
+      "exhaustTreatment": "3-way catalytic converter + additional DeNOx catalytic converter (2 each)",
+      "finalDriveRatio": "3.07",
+      "forwardGears": "7",
       "from": "2010-12",
-      "gearing": "722.906",
+      "frontAxle": "multi-link suspension",
+      "frontAxleLoad": "940 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "344 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1551 mm",
+      "frontTyres": "225/45 R 17",
+      "fuelConsumption": "9.7-9.9 / 5.5-5.7 / 7.1-7.2 l l per 100 km (premium petrol)",
+      "fuelSystem": "spray-guided gasoline direct injection with piezo-controlled injectors",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "60 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "722.906"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-350-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-350.xhtml?oid=192007454"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "grossWeight": "1855 kg",
+      "height": "1303 mm",
+      "ignitionSystem": "direct coil ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1540 kg",
+      "length": "4134 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "SLK 350",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "electrical (manually operated)",
+      "payload": "315 kg",
+      "powerKw": 225,
+      "powerPs": 306,
+      "powerRpm": "6500",
+      "prices": "09.2011: EUR 52,300.50 10.2012: EUR 52,300.50 10.2013: EUR 52,925.25 10.2014: EUR 53,103.75",
+      "productionPeriod": "03.2010 / 12.2010 - 05.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 kW / 306 DIN/hp at 6500 rpm",
+      "ratedTorque": "370 Nm at 3500 - 5250 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "970 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, solid",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1568 mm",
+      "rearTyres": "245/40 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r172"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-350-BlueEFFICIENCY-2010---2015-from-approx-042013-SLK-350.xhtml?oid=192007454"
         }
       ],
-      "to": "2015-05"
+      "springs": "coil springs with twin-tube gas pressure shock absorbers, torsion bar / coil springs, single-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "86.0 mm",
+      "structure": "Roadster",
+      "to": "2015-05",
+      "torqueNm": 370,
+      "torqueRpm": "3500 - 5250",
+      "turningCircle": "10.52 m",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2430 mm",
+      "width": "1810 mm"
     },
     "slk-55-amg-172-475": {
+      "acceleration": "4.6 s",
+      "bore": "98.0 mm",
+      "camshaftDrive": "toothed chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "172.475",
-      "engineType": "152.980",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "12.6",
+      "coolantCapacity": "9.5 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "R 172 E 55 A",
+      "displacement": "5461 cc",
+      "doors": "2",
+      "dragCoefficient": "0.34",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "152.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-55-AMG-2011---2015.xhtml?oid=192007455"
+              }
+            ],
+            "value": "M 152 E 55 / 152.980"
+          }
+        ]
+      },
+      "exhaustTreatment": "4 catalytic converters (2 tandem cat. boxes)",
+      "finalDriveRatio": "2.82",
+      "forwardGears": "7",
       "from": "2011-09",
-      "gearing": "722.909",
+      "frontAxle": "three-link suspension",
+      "frontAxleLoad": "940 kg",
+      "frontBrakeCaliper": "fist frame caliper",
+      "frontBrakeDiameter": "360 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.0 J x 18",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1549 mm",
+      "frontTyres": "235/40 ZR 18",
+      "fuelConsumption": "12.0 / 6.2 / 8.4 l per 100 km (super plus petrol)",
+      "fuelSystem": "gasoline direct injection",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "70 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "AMG SPEEDSHIFT PLUS 7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r172"
+              }
+            ],
+            "value": "722.909"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-55-AMG-2011---2015.xhtml?oid=192007455"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "grossWeight": "1910 kg",
+      "height": "1300 mm",
+      "ignitionSystem": "direct coil ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1610 kg",
+      "length": "4146 mm",
+      "maximumSpeed": "250 km/h (electronically limited); with optional \"AMG Driver's Package\": 280 km/h (electronically limited)",
       "name": "SLK 55 AMG",
+      "oilChangeQuantity": "9.5 l",
+      "parkingBrake": "electrical (manually operated)",
+      "payload": "300 kg",
+      "powerKw": 310,
+      "powerPs": 421,
+      "powerRpm": "6800",
+      "prices": "09.2011: EUR 72,590.00 10.2012: EUR 72,590.00 10.2013: EUR 73,214.75 10.2014: EUR 73,542.00",
+      "productionPeriod": "05.2010 / 09.2011 - 05.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "310 kW / 421 DIN/hp at 6800 rpm",
+      "ratedTorque": "540 Nm at 4500 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "970 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "330 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "9.0 J x 18",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1567 mm",
+      "rearTyres": "255/35 ZR 18",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r172"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-55-AMG-2011---2015.xhtml?oid=192007455"
         }
       ],
-      "to": "2015-05"
+      "springs": "coil springs with twin-tube gas pressure shock absorbers, torsion bar / coil springs, single-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "90.5 mm",
+      "structure": "Roadster",
+      "to": "2015-05",
+      "torqueNm": 540,
+      "torqueRpm": "4500",
+      "turningCircle": "10.53 m",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2430 mm",
+      "width": "1817 mm"
     }
   }
 }

@@ -27,14 +27,30 @@ export const newKey = (name: string, code: string | number | undefined): string 
   .replace(/[^a-z0-9]+/gu, "-")
   .replace(/^-|-$/gu, "")
 
-/**
- * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so the name has to agree too.
- */
-export const matchVariant = (variants: Readonly<Record<string, Variant>>, name: string, code: string | number | undefined): string | undefined => {
-  const matches = Object.entries(variants).filter(([, variant]) => variant.code === code && normalisedName(variant.name) === normalisedName(name))
-  if (matches.length > 1) throw new Error(`${name} (${String(code)}) matches ${matches.map(([key]) => key).join(" and ")}`)
+/** A later name a title gives the same car, such as "(from approx. 04.2013: R 20)". */
+const renamed = /\s*\(from [^():]*: ([^()]*)\)/u
+/** The years a title ends with, which say when and not what. */
+const years = /,\s*(?:approx\. )?\d{4}(?:\s*-\s*\d{4})?/u
 
-  return matches[0]?.[0]
+/** The name a page's title gives the car, without its years or later name. */
+export const titleName = (title: string): string => title.replace(renamed, "").replace(years, "").trim()
+
+/** The names a title gives, the one it was first sold under before any later one. */
+const titleNames = (title: string): string[] => [titleName(title), ...[renamed.exec(title)?.[1]].flatMap((later) => (later === undefined ? [] : [titleName(later)]))]
+
+/**
+ * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so a name has to agree too. A recorded name may give two, separated by a slash.
+ */
+export const matchVariant = (variants: Readonly<Record<string, Variant>>, title: string, code: string | number | undefined): string | undefined => {
+  for (const name of titleNames(title)) {
+    const wanted = normalisedName(name)
+    const matches = Object.entries(variants).filter(([, variant]) => variant.code === code && [variant.name, ...variant.name.split(" / ")].some((each) => normalisedName(each) === wanted))
+    if (matches.length > 1) throw new Error(`${title} (${String(code)}) matches ${matches.map(([key]) => key).join(" and ")}`)
+    const [only] = matches
+    if (only !== undefined) return only[0]
+  }
+
+  return undefined
 }
 
 export type PageSource = Exclude<Source, string>
