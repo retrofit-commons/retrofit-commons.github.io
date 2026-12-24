@@ -28,12 +28,14 @@ export const newKey = (name: string, code: string | number | undefined): string 
   .replace(/^-|-$/gu, "")
 
 /** A later name a title gives the same car, such as "(from approx. 04.2013: R 20)". */
-const renamed = /\s*\(from [^():]*: ([^()]*)\)/u
+const renamed = /\s*\((?:from|ab) [^():]*: ([^()]*)\)/u
+/** A note on where a car was sold. */
+const sold = /\s*\(only for export[^()]*\)/u
 /** The years a title ends with, which say when and not what. */
 const years = /,\s*(?:approx\. )?\d{4}(?:\s*-\s*\d{4})?/u
 
 /** The name a page's title gives the car, without its years or later name. */
-export const titleName = (title: string): string => title.replace(renamed, "").replace(years, "").trim()
+export const titleName = (title: string): string => title.replace(renamed, "").replace(sold, "").replace(years, "").trim()
 
 /** The names a title gives, the one it was first sold under before any later one. */
 const titleNames = (title: string): string[] => [titleName(title), ...[renamed.exec(title)?.[1]].flatMap((later) => (later === undefined ? [] : [titleName(later)]))]
