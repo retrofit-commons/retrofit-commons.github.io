@@ -31,3 +31,9 @@ void test("the title and the trail of pages are read", () => {
   assert.equal(textOf("a&amp;b 15&deg;"), "a&b 15°")
   assert.throws(() => textOf("&unknown;"), /unknown character reference/u)
 })
+
+void test("a fact in a list, which has no label, is read by its code", () => {
+  const item = (code: string, value: string) => `<li class="property "> <div class="value property-value ${code} "> <div style="x">${value}\n </div> </div> </li>`
+  const found = propertiesOf(item("EVT_DATUM", "12 - 21 January 2030") + item("EVT_BESCHREIBUNG", "Something <b>happens</b>"))
+  assert.deepEqual(found.map(({ code, label, value }) => [code, label, value]), [["EVT_DATUM", "", "12 - 21 January 2030"], ["EVT_BESCHREIBUNG", "", "Something happens"]])
+})
