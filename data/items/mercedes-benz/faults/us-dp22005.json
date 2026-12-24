@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "NHTSA received a petition on or about July 18, 2022, requesting that Federal Motor Vehicle Safety Standard (FMVSS) 141 be applied to all electric and hybrid vehicles operating in the United States. The petition can be reviewed at NHTSA.gov under ODI Number 11486072. FMVSS 141 establishes performance requirements for pedestrian alert sounds for motor vehicles. The standard applies to hybrid and electric vehicles that have a gross vehicle weight rating of 4,536 KG or less or are defined as low-speed vehicles. The standard became fully applicable to all such vehicles manufactured on or after March 1, 2021.On January 27, 2023, NHTSA opened Defect Petition (DP) 22-005 to evaluate the subject matter described in the petition. On June 24, 2023 and as supplemented on June 25, 2023, the petitioner notified NHTSA he was withdrawing his petition. The petitioner indicated that, based on his review of data, there is no justification for asserting potential benefits that could be derived from actions sought by my petition. Based on the petitioner's withdrawal, DP22-005 is closed. Closure of this DP does not represent a determination by NHTSA regarding the subject matter of the petition."
+  ],
+  "date": "2023-01",
+  "evidence": "official",
+  "name": "Investigation: pedestrian alert sounds (US DP22005)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2023-08. It names recall 22V063000. NHTSA lists it for B-CLASS ELECTRIC, C350E, EQB, EQS450, EQS580, GLC350E, S550, S550E, S560E, model years 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/eqb-x243",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

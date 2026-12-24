@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "In a letter dated July 2, 2023, Aldelberto A. Cordova (the petitioner) submitted a petition requesting that NHTSA initiate an investigation of an alleged defect within the âISG 48-volt on-board electrical system,â which resulted in warning light illumination as well as an inability to start the vehicle in a 2023 Mercedes-Benz GLC300. ODI reviewed the petition, complaint data in NHTSA's databases and information gathered from an Information Request (IR) letter sent to Mercedes-Benz. Examination of this information indicates that the subject component listed in the petition is not capable of causing the a loss of motive power. The alleged defect cited in the petition was caused by a software deviation in the Central Powertrain Controller (CPC), which is a separate system and independent of the 48-volt system. After thoroughly assessing the material submitted by the petitioner, information in NHTSA's possession, information submitted by Mercedes-Benz, NHTSA does not find that a formal investigation is warranted. Â Accordingly, the Agency is denying the petition. As with all potential motor vehicle safety risks, NHTSA will continue to review any new information or incidents as they are submitted to the Agency. A Federal Register Notice (FRN) further detailing NHTSA's reasons for denial of the petition will be published in the future. The petition and its attachments can be reviewed at NHTSA.gov under reference ODI number 11533472."
+  ],
+  "date": "2023-07",
+  "evidence": "official",
+  "name": "Investigation: malfunction indicator light / no-start (US DP23003)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2024-05. NHTSA lists it for GLC 300, model years 2023.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2023,
+      "of": "items/mercedes-benz/glc-x254/model-year",
+      "to": 2023
+    }
+  ]
+}

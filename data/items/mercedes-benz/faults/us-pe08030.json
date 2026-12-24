@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "THIS PRELIMINARY EVALUATION INVESTIGATION CONCERNS THE SEAT BACK WARMER INSTALLED IN THE SUBJECT VEHICLES BUILT THROUGH MAY 2007, EQUIPPED WITH THE CTX' CARBOTEX SEAT WARMER DESIGN.THE DATA DISCLOSE FEW COMPLAINTS AND WARRANTY REPORTS CONCERNING THIS ISSUE.NONE OF THE FIRE REPORTS INVOLVED OPEN FLAME, BUT WERE THERMAL INCIDENTS IN WHICH THE SEAT CUSHION SUSTAINED DISCOLORATION OR A HOLE BURNED IN THE SEAT COVER.THE REPORTED INJURY APPEARED TO BE MINOR.THE SUBJECT SEAT WARMER DESIGN WAS ALSO INSTALLED IN MY 2006 M-CLASS VEHICLES AND THOSE DATA ALSO SHOW FEW INCIDENTS.A SAFETY DEFECT TREND HAS NOT BEEN IDENTIFIED.THIS INVESTIGATION HAS BEEN CLOSED."
+  ],
+  "date": "2008-04",
+  "evidence": "official",
+  "name": "Investigation: seat back warmer overheats/burns (US PE08030)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2008-09. NHTSA lists it for ML350, ML500, model years 2007.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2007,
+      "of": "items/mercedes-benz/m-class-164/model-year",
+      "to": 2007
+    }
+  ]
+}

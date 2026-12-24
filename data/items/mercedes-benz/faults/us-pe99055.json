@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Two owners of the subject vehicles have had trouble refueling the vehicle due to excessive click-offs and spit-backs.Both owners have reported being completel soaked when gasoline sprayed from the tank."
+  ],
+  "date": "1999-08",
+  "evidence": "official",
+  "name": "Investigation: refueling spit back (US PE99055)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1999-11. NHTSA lists it for SLK230, model years 1999.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r129",
+    "items/mercedes-benz/slk-r170"
+  ]
+}

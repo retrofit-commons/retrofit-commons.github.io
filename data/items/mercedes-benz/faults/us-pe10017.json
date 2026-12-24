@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "Mercedes-Benz USA (MBUSA) has reported a high number of warranty claims for air bag warning lamp illumination due to a diagnostic fault code 9103 or 9123 indicating a high resistance in the driver's frontal air bag firing circuit.MBUSA's testing and evaluation have shown that this condition is the result of a faulty connector (specifically, improper wire crimp) but that it will not prevent proper deployment of the driver's frontal air bag.The faulty connector can cause the air bag circuit resistance levels to exceed the threshold that illuminates the air bag warning lamp, but they do not exceed a higher limit at which proper deployment of the air bag may no longer occur.The agency believes that further expenditure of agency resources does not appear to be warranted at this time.The closing of this investigation does not constitute a finding by NHTSA that no safety-related defect exists.The agency will monitor the issue and reserves the right to take future action if warranted by the circumstances.During the investigation, ODI learned that MBUSA will initiate a warranty extension program to address the faulty connectors in subject model year 2005 and 2006 E-Class and other MBUSA model/model year vehicles.This action will extend the warranty coverage for this issue to 10 years or 100,000 miles, whichever occurs first.MBUSA will notify all affected vehicle owners of this action.A bulletin describing this program is available in the investigative file."
+  ],
+  "date": "2010-05",
+  "evidence": "official",
+  "name": "Investigation: driver air bag circuit high resistance (US PE10017)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2010-11. NHTSA lists it for E CLASS, E320, E350, E500, E550, E63, model years 2005, 2006.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2005,
+      "of": "items/mercedes-benz/e-class-211/model-year",
+      "to": 2006
+    }
+  ]
+}

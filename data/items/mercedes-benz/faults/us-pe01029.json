@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "date": "2001-07",
+  "evidence": "official",
+  "name": "Investigation: battery explosion (US PE01029)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2001-12. It names recall 01V366000. NHTSA lists it for C CLASS, model years 1998, 1999.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1998,
+      "of": "items/mercedes-benz/c-class-202/model-year",
+      "to": 1999
+    }
+  ]
+}

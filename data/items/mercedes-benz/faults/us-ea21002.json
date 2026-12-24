@@ -1,0 +1,40 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "From 2000 through 2017, Takata produced millions of air bag inflators using two types of phase-stabilized ammonium nitrate (\"PSAN\") propellant -- propellant 2004 and propellant 2004L. After prolonged exposure to high temperature cycles and humidity, inflators using propellant 2004 can degrade, causing the propellant to burn too quickly when ignited. The rapid burning can cause the inflator to rupture during deployment, potentially causing serious or even fatal injury to vehicle occupants. See 2016 Blomquist Report at www.nhtsa.gov/sites/nhtsa.gov/files/documents/expert_report-hrblomquist.pdf.Consequently, all frontal inflators using propellant 2004 that do not contain a \"desiccant\" (a substance that traps and holds moisture) in US vehicles are under recall. These \"non-desiccated\" inflators either have been or are required to be replaced.In some cases, the remedy part for these recalled inflators was, or will be, an inflator using either propellant 2004 or 2004L that does contain a desiccant. None of these \"desiccated\" remedy parts (which were installed in older model year vehicles) are currently under recall for a degradation concern. Certain subsets of desiccated PSAN inflators using propellant 2004 for use as original equipment, however, have been recalled for a degradation concern. All Takata inflators produced with propellant 2004L contain desiccant, and none of these desiccated inflators using propellant 2004L are under recall for a degradation concern. There have been no reported field ruptures in any non-recalled desiccated PSAN inflators.It is understood that desiccants fully saturate at some threshold, at which point any additional moisture will not be captured. This means the degradation process observed in non-desiccated inflators using propellant 2004 may also occur in non-recalled desiccated inflators using propellant 2004, assuming additional moisture enters the inflator and high temperature cycling occurs. Based on available information, desiccant saturation can occur within the first five years in the worst environments, and the time required for full saturation is affected by multiple factors. While no present safety risk has been identified, further work is needed to evaluate the future risk of non-recalled desiccated inflators using propellant 2004.Three entities -- Takata (now known as TK Global), the Independent Testing Coalition, and Exponent -- have been studying the long-term behavior of Takata desiccated PSAN inflators using propellant 2004L (as well as 2004) in the presence of moisture and temperature cycling. The research efforts, which include development of predictive modeling techniques and field sample analysis, are ongoing. To date, none of the researchers have identified field evidence showing that propellant 2004L is undergoing a degradation process that leads to aggressive deployment and potential rupture. However, the time in service of such inflators remains short compared to that of the inflators using propellant 2004. Further study is needed to assess the long-term safety of desiccated inflators using propellant 2004L.The Office of Defects Investigation is opening this investigation to examine whether a safety defect related to propellant degradation exists in non-recalled desiccated PSAN frontal inflators manufactured by Takata. This investigation will require extensive information on Takata production processes and surveys of inflators in the field. Lists of recall actions that may have used desiccated PSAN inflators as remedy parts, as well as the makes and models originally manufactured with them, is available with the downloadable version of this document (see nhtsa.gov/recalls?nhtsaId=EA21002 -- note this information is subject to change/revision as the investigation proceeds). This investigation does not supersede EA15-001, which remains open."
+  ],
+  "date": "2021-09",
+  "evidence": "official",
+  "name": "Investigation: desiccated air bag inflator rupture (US EA21002)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was open when the file was read. NHTSA lists it for AMG C43, AMG C63, AMG C63S, AMG CLA45, AMG CLS63, AMG E63S, AMG GLC43, AMG GLC63, AMG GLC63S, AMG GT, AMG GT C, AMG GT R, AMG SL63, AMG SLC43, AMG SLK55, B 250E, B-CLASS ELECTRIC, C 300, C 300 4MATIC, C 350 E, C230, C250, C300, C320, C350, C350E, C400, C450, C63, CLA 250, CLA250, CLS 400, CLS 550, CLS 63S, CLS400, CLS550, CLS63, CLS63S, E250, E300, E350, E400, E400 HYBRID, E550, E63, GL320, GL350, GL450, GL550, GLA 250, GLC 300, GLC 350, GLC 350 E, GLC300, GLK250, GLK350, ML320, ML350, ML450, ML550, ML63, R320, R350, SL 450, SL 550, SL400, SL450, SL550, SL63, SL65, SLC 300, SLC 43 AMG, SLC300, SLK, SLK 350, SLK250, SLK280, SLK300, SLK350, SLK55, SLK55 AMG, SLS, SPRINTER 1500, SPRINTER 2500, SPRINTER 3500, SPRINTER 4500, model years 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/r-class-251",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/slk-r171",
+    "items/mercedes-benz/slk-r172",
+    "items/mercedes-benz/sls-c197",
+    "items/mercedes-benz/sprinter-906"
+  ]
+}

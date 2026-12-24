@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "In a letter dated April 29, 2022, Mr. Sergio Betancourt (the petitioner) submitted a petition attributing engine failure of his 2015 Mercedes-Benz C300 to âwrong sized wrist-pinsâ and asserted that these were prevalent on all Mercedes-Benz models (including the Metris minivan, GLC300, and C300) equipped with a version of the M274 engine. The petition cited Mercedes Technical Service Bulletin (TSB) LI03.10-P-060916 (meant for the 2015 C300) and postulated that the âwrong-sized wrist pinâ would allow the piston to âwiggle in the cylinder as it would move up and downâ. In addition to the Mercedes-Benz TSB, the petitioner enclosed a service center repair estimate and images of other online submissions discussing the M274 engine. In the incident that prompted the petition, the petitioner reported that the vehicle lost power and shook in response to accelerator application during highway driving, followed by white smoke from the exhaust pipe. The petitioner stated that the subsequent service center visit led to a cracked piston diagnosis. The service record from this visit prescribed an engine teardown to localize the failure and characterize any resulting engine damage and listed a number of repair options that included replacement of one piston, four pistons, or the entire engine long block (depending on the level of damage suffered). TSB LI03.10-P-060916 (âTSBâ) was first released on February 27, 2015 and pertained to Engine Code 274.920. It cited the following complaint condition: âClattering/rattling or knocking noise from the crank assembly of the engine when cold at oil temperatures up to approximately 50Â°C mostly heard on engine decelerationâ and listed the cause as under analysis. The TSB gave further instructions on the collection of information and discouraged the replacement of any components. On September 21, 2015, TSB Version 4 introduced engine build clean points (March 27, 2015 or April 20, 2015 depending on the engine plant); cause: unfavorable tolerance of the piston wrist pin resulting in enlarge end float of the connecting rod in the piston; and remedy: compare the complaint vehicle sound to an enclosed sound file under various operating conditions and then if verified, replace the pistons, connecting rods, and bearings, using updated pistons that include updated wrist pins. A review of the petitionerâs vehicle service history indicates that this labor operation was performed in March of 2016. In its November 22, 2022 response to ODI's September 28, 2022 Information Request (IR) letter, Mercedes stated that the limited number of potentially affected wrist pins could contribute to an unintended noise, but pose no motor vehicle safety risk. ODI's analysis of the field data furnished with the Mercedes IR response and within its own Vehicle Owners Questionnaire (VOQ) database support this assertion, finding no relationship between wrist-pin conditions cited in the TSB and engine failure or loss of motive power. Broader searches of both data sources for engine stalling related to engine durability identified no trends meriting further investigation. After conducting a technical review of the petitionerâs submissions, the vehicle history of the petitioner's vehicle, Mercedes TSBâLI03.10-P-060916, information provided by Mercedes-Benz in response to the Agency's Information Request, and data within its own files; NHTSA has concluded that there is insufficient evidence to pursue a formal investigation. Accordingly, the Agency has denied the petition. NHTSA will continue to review any new information or incidents as they are submitted to the Agency. A Federal Register Notice (FRN) further detailing NHTSA's reasons for denial of the petition will be published in the future. The petition and its attachments can be reviewed at NHTSA.gov under reference ODI number 11450360."
+  ],
+  "date": "2022-09",
+  "evidence": "official",
+  "name": "Investigation: c300 wrist-pin allegation (US DP22002)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2024-02. NHTSA lists it for C300, model years 2015.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2015
+    }
+  ]
+}
