@@ -27,5 +27,40 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQA"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "eqa-250": {
+      "from": "2021",
+      "name": "EQA 250 | EQA 250+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h243"
+        }
+      ],
+      "to": "2026"
+    },
+    "eqa-300-4matic": {
+      "from": "2021",
+      "name": "EQA 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h243"
+        }
+      ],
+      "to": "2026"
+    },
+    "eqa-350-4matic": {
+      "from": "2021",
+      "name": "EQA 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h243"
+        }
+      ],
+      "to": "2026"
+    }
+  }
 }

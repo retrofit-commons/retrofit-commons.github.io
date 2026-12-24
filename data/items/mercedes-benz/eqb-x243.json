@@ -27,5 +27,40 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQB"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "eqb-250": {
+      "from": "2022",
+      "name": "EQB 250 | EQB 250+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x243"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqb-300-4matic": {
+      "from": "2021",
+      "name": "EQB 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x243"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqb-350-4matic": {
+      "from": "2021",
+      "name": "EQB 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x243"
+        }
+      ],
+      "to": "2024"
+    }
+  }
 }

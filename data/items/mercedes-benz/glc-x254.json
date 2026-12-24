@@ -49,5 +49,172 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "amg-glc-43-4matic": {
+      "engineType": "139",
+      "from": "2022",
+      "gearing": "725.1",
+      "name": "AMG GLC 43 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-glc-43-4matic-coupe": {
+      "engineType": "139",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "AMG GLC 43 4MATIC Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c254"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-glc-53-4matic": {
+      "engineType": "256",
+      "gearing": "725.1",
+      "name": "AMG GLC 53 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ]
+    },
+    "amg-glc-53-4matic-coupe": {
+      "engineType": "256",
+      "gearing": "725.1",
+      "name": "AMG GLC 53 4MATIC+ Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c254"
+        }
+      ]
+    },
+    "amg-glc-63-s-e-performance": {
+      "engineType": "139",
+      "from": "2022",
+      "gearing": "725.1",
+      "name": "AMG GLC 63 S E PERFORMANCE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-glc-63-s-e-performance-coupe": {
+      "engineType": "139",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "AMG GLC 63 S E PERFORMANCE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-200-glc-300-4matic": {
+      "engineType": "254",
+      "from": "2022",
+      "gearing": "725.1",
+      "name": "GLC 200 / GLC 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-200-glc-300-4matic-coupe": {
+      "engineType": "254",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "GLC 200 / GLC 300 4MATIC Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-220-d-glc-300-d-4matic": {
+      "engineType": "654",
+      "from": "2022",
+      "gearing": "725.1",
+      "name": "GLC 220 d / GLC 300 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-220-d-glc-300-d-4matic-coupe": {
+      "engineType": "654",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "GLC 220 d / GLC 300 d 4MATIC Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-300-de-4matic": {
+      "engineType": "654",
+      "from": "2022",
+      "gearing": "725.1",
+      "name": "GLC 300 de 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-300-e-4matic-coupe": {
+      "engineType": "254",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "GLC 300 e 4MATIC Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c254"
+        }
+      ],
+      "to": "2026"
+    },
+    "glc-300-e-glc-400-e-4matic": {
+      "engineType": "254",
+      "from": "2022",
+      "gearing": "725.1",
+      "name": "GLC 300 e / GLC 400 e 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x254"
+        }
+      ],
+      "to": "2026"
+    }
+  }
 }

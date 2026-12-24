@@ -39,5 +39,85 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLE-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "amg-cle-53-4matic": {
+      "engineType": "256",
+      "from": "2024",
+      "gearing": "725.1",
+      "name": "AMG CLE 53 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c236"
+        }
+      ],
+      "to": "2026"
+    },
+    "cle-200": {
+      "engineType": "254",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "CLE 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c236"
+        }
+      ],
+      "to": "2026"
+    },
+    "cle-220-d": {
+      "engineType": "654",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "CLE 220 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c236"
+        }
+      ],
+      "to": "2026"
+    },
+    "cle-300-4matic": {
+      "engineType": "254",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "CLE 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c236"
+        }
+      ],
+      "to": "2026"
+    },
+    "cle-300-e": {
+      "engineType": "254",
+      "from": "2024",
+      "gearing": "725.1",
+      "name": "CLE 300 e",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c236"
+        }
+      ],
+      "to": "2026"
+    },
+    "cle-450-4matic": {
+      "engineType": "256",
+      "from": "2023",
+      "gearing": "725.1",
+      "name": "CLE 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c236"
+        }
+      ],
+      "to": "2026"
+    }
+  }
 }
