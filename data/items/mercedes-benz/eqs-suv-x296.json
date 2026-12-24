@@ -27,5 +27,59 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS_SUV"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "eqs-450-4matic-suv": {
+      "from": "2022",
+      "name": "EQS 450 4MATIC SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x296"
+        }
+      ]
+    },
+    "eqs-450-suv": {
+      "from": "2022",
+      "name": "EQS 450+ SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x296"
+        }
+      ],
+      "to": "2024"
+    },
+    "eqs-500-4matic-suv": {
+      "from": "2023",
+      "name": "EQS 500 4MATIC SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x296"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqs-580-4matic-suv": {
+      "from": "2022",
+      "name": "EQS 580 4MATIC SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x296"
+        }
+      ]
+    },
+    "mercedes-maybach-eqs-680-suv": {
+      "from": "2023",
+      "name": "Mercedes-Maybach EQS 680 SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x296"
+        }
+      ]
+    }
+  }
 }

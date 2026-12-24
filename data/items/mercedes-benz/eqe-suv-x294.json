@@ -27,5 +27,69 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE_SUV"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "eqe-300-suv": {
+      "from": "2023",
+      "name": "EQE 300 SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x294"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqe-350-4matic-suv": {
+      "from": "2023",
+      "name": "EQE 350 4MATIC SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x294"
+        }
+      ]
+    },
+    "eqe-350-suv": {
+      "from": "2023",
+      "name": "EQE 350+ SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x294"
+        }
+      ]
+    },
+    "eqe-500-4matic-suv": {
+      "from": "2023",
+      "name": "EQE 500 4MATIC SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x294"
+        }
+      ]
+    },
+    "mercedes-amg-eqe-43-4matic-suv": {
+      "from": "2023",
+      "name": "Mercedes-AMG EQE 43 4MATIC SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x294"
+        }
+      ],
+      "to": "2024"
+    },
+    "mercedes-amg-eqe-53-4matic-suv": {
+      "from": "2023",
+      "name": "Mercedes-AMG EQE 53 4MATIC+ SUV",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x294"
+        }
+      ]
+    }
+  }
 }

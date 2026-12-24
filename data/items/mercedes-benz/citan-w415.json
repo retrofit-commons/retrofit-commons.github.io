@@ -27,5 +27,84 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citan"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "citan-108-cdi": {
+      "engineType": "607",
+      "from": "2012-09",
+      "name": "Citan 108 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    },
+    "citan-108-cdi-blueefficiency": {
+      "engineType": "607",
+      "from": "2012-09",
+      "name": "Citan 108 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    },
+    "citan-109-cdi": {
+      "engineType": "607",
+      "from": "2012-09",
+      "name": "Citan 109 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    },
+    "citan-109-cdi-blueefficiency": {
+      "engineType": "607",
+      "from": "2012-09",
+      "name": "Citan 109 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    },
+    "citan-111-cdi": {
+      "engineType": "607",
+      "from": "2013-06",
+      "name": "Citan 111 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    },
+    "citan-111-cdi-blueefficiency": {
+      "engineType": "607",
+      "from": "2013-06",
+      "name": "Citan 111 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    },
+    "citan-112-blueefficiency": {
+      "engineType": "200",
+      "from": "2013-06",
+      "name": "Citan 112 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w415"
+        }
+      ]
+    }
+  }
 }

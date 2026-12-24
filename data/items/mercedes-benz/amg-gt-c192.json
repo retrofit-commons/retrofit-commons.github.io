@@ -27,5 +27,72 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "amg-gt-43": {
+      "engineType": "139",
+      "from": "2025",
+      "gearing": "725.1",
+      "name": "AMG GT 43",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c192"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-gt-55-4matic": {
+      "engineType": "177",
+      "from": "2024",
+      "gearing": "725.1",
+      "name": "AMG GT 55 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c192"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-gt-63-4matic": {
+      "engineType": "177",
+      "from": "2024",
+      "gearing": "725.1",
+      "name": "AMG GT 63 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c192"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-gt-63-pro-4matic": {
+      "engineType": "177",
+      "from": "2025",
+      "gearing": "725.1",
+      "name": "AMG GT 63 PRO 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c192"
+        }
+      ],
+      "to": "2026"
+    },
+    "amg-gt-63-s-e-performance": {
+      "engineType": "177",
+      "from": "2025",
+      "gearing": "725.1",
+      "name": "AMG GT 63 S E PERFORMANCE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c192"
+        }
+      ],
+      "to": "2026"
+    }
+  }
 }

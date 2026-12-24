@@ -27,5 +27,83 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLS_(X167)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "amg-gls-63-4matic": {
+      "engineType": "177",
+      "from": "2019",
+      "gearing": "725.0 / 725.1",
+      "name": "AMG GLS 63 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x167"
+        }
+      ],
+      "to": "2027"
+    },
+    "gls-350-d-gls-400-d-4matic": {
+      "engineType": "656",
+      "from": "2019",
+      "gearing": "725.0 / 725.1",
+      "name": "GLS 350 d / GLS 400 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x167"
+        }
+      ],
+      "to": "2027"
+    },
+    "gls-450-4matic": {
+      "engineType": "256",
+      "from": "2019",
+      "gearing": "725.0 / 725.1",
+      "name": "GLS 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x167"
+        }
+      ],
+      "to": "2027"
+    },
+    "gls-500-gls-580-4matic": {
+      "engineType": "176",
+      "from": "2019",
+      "gearing": "725.0 / 725.1",
+      "name": "GLS 500 / GLS 580 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x167"
+        }
+      ],
+      "to": "2027"
+    },
+    "mercedes-maybach-gls-600-4matic": {
+      "engineType": "176",
+      "from": "2019",
+      "gearing": "725.0 / 725.1",
+      "name": "Mercedes-Maybach GLS 600 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x167"
+        }
+      ],
+      "to": "2026"
+    },
+    "mercedes-maybach-gls-680-4matic": {
+      "engineType": "177",
+      "gearing": "725.0 / 725.1",
+      "name": "Mercedes-Maybach GLS 680 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x167"
+        }
+      ]
+    }
+  }
 }

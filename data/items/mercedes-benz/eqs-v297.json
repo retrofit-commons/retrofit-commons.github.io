@@ -27,5 +27,81 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "eqs-350": {
+      "from": "2022",
+      "name": "EQS 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqs-400": {
+      "from": "2026",
+      "name": "EQS 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ]
+    },
+    "eqs-450": {
+      "from": "2021",
+      "name": "EQS 450+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ]
+    },
+    "eqs-450-4matic": {
+      "from": "2022",
+      "name": "EQS 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqs-500-4matic": {
+      "from": "2022",
+      "name": "EQS 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ],
+      "to": "2025"
+    },
+    "eqs-580-4matic": {
+      "from": "2021",
+      "name": "EQS 580 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ]
+    },
+    "mercedes-amg-eqs-53-4matic": {
+      "from": "2021",
+      "name": "Mercedes-AMG EQS 53 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/v297"
+        }
+      ],
+      "to": "2025"
+    }
+  }
 }

@@ -27,5 +27,73 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "glb-200": {
+      "engineType": "282",
+      "from": "2019",
+      "name": "GLB 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x247"
+        }
+      ]
+    },
+    "glb-200-d": {
+      "engineType": "654",
+      "from": "2019",
+      "name": "GLB 200 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x247"
+        }
+      ]
+    },
+    "glb-200-d-4matic": {
+      "engineType": "654",
+      "from": "2019",
+      "name": "GLB 200 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x247"
+        }
+      ]
+    },
+    "glb-220-d-4matic": {
+      "engineType": "654",
+      "from": "2019",
+      "name": "GLB 220 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x247"
+        }
+      ]
+    },
+    "glb-250-4matic": {
+      "engineType": "260",
+      "from": "2019",
+      "name": "GLB 250 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x247"
+        }
+      ]
+    },
+    "glb-35-amg-4matic": {
+      "engineType": "260",
+      "from": "2019",
+      "name": "GLB 35 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x247"
+        }
+      ]
+    }
+  }
 }

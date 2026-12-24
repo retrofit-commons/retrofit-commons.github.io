@@ -27,5 +27,84 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "gla-180-d": {
+      "engineType": "654",
+      "from": "2020",
+      "name": "GLA 180 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-200-d": {
+      "engineType": "654",
+      "from": "2020",
+      "name": "GLA 200 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-200-d-4matic": {
+      "engineType": "654",
+      "from": "2020",
+      "name": "GLA 200 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-220": {
+      "engineType": "282",
+      "from": "2020",
+      "name": "GLA 220",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-220-d-4matic": {
+      "engineType": "654",
+      "from": "2020",
+      "name": "GLA 220 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-250": {
+      "engineType": "260",
+      "from": "2020",
+      "name": "GLA 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-35-4matic": {
+      "engineType": "260",
+      "from": "2020",
+      "name": "GLA 35 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    }
+  }
 }
