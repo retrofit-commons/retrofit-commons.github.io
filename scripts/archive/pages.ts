@@ -40,7 +40,7 @@ export const modelPages = (cache: string): ModelPage[] => {
   return [...manifest].flatMap(([key, { status, url }]) => {
     const page = status === "fetched" ? html(key) : undefined
     if (page === undefined) return []
-    const properties = propertiesOf(page).filter(({ code }) => code.startsWith("PKW_"))
+    const properties = propertiesOf(page).filter(({ code }) => code.includes("PKW_"))
     const found = properties.length === 0 ? undefined : seriesOf(crumbsOf(page), manifest)
     if (found === undefined) return []
     const name = titleOf(page)

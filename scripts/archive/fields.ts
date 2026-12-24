@@ -63,11 +63,108 @@ const textFields: Readonly<Record<string, string>> = {
   [`${technical}GROUP5_PKW_PREISE`]: "prices",
 }
 
+/** The archive's newer pages name the same kinds of fact another way: each name after their common prefix, and its field. */
+const newerFields: Readonly<Record<string, string>> = {
+  PT_MOTOR_GPM_ARBEITSVERFAHREN: "combustionPrinciple",
+  PT_MOTOR_GPM_ABGASNACHBEHANDLUNG: "exhaustTreatment",
+  PT_MOTOR_GPM_ANORDNUNG: "engineLayout",
+  PT_MOTOR_GPM_EINBAURICHTUNG: "engineOrientation",
+  PT_MOTOR_GPM_BAUMUSTERNUMMER: "engineType",
+  PT_MOTOR_GPM_ZYLINDERZAHL_ANORDNUNG: "cylinderArrangement",
+  PT_MOTOR_GPM_BOHRUNG: "bore",
+  PT_MOTOR_GPM_HUB: "stroke",
+  PT_MOTOR_GPM_HUBRAUM: "displacement",
+  PT_MOTOR_GPM_VERDICHTUNGSVERHAELTNIS: "compressionRatio",
+  PT_MOTOR_GPM_NENNLEISTUNG: "ratedOutput",
+  PT_MOTOR_GPM_NENNDREHMOMENT: "ratedTorque",
+  PT_MOTOR_GPM_VENTILANZAHL_PRO_ZYLINDER: "valvesPerCylinder",
+  PT_MOTOR_GPM_VENTILSTEUERUNG: "valveOperation",
+  PT_MOTOR_GPM_NOCKENWELLENANTRIEB: "camshaftDrive",
+  PT_MOTOR_GPM_EINSPRITZANLAGE_ORT: "injectionLocation",
+  PT_MOTOR_GPM_EINSPRITZ_PUMPE_ANLAGE_TYP: "fuelSystem",
+  PT_MOTOR_GPM_EINSPRITZPUMPE_BAUART: "injectionPumpType",
+  PT_MOTOR_GPM_KUEHLMITTEL_FUELLMENGE_MIT_HEIZUNG: "coolantCapacity",
+  PT_MOTOR_GPM_OELWECHSELMENGE_MIT_FILTER: "oilChangeQuantity",
+  PT_MOTOR_GPM_BORDNETZ_SPANNUNG: "supplyVoltage",
+  PT_MOTOR_GPM_GENERATOR: "generator",
+  PT_MOTOR_GPM_ZUENDSYSTEM: "ignitionSystem",
+  PT_MOTOR_GPM_TANKINHALTDAVON_RESERVE: "fuelTankCapacity",
+  PT_MOTOR_GPM_KRAFTSTOFFBEHAELTER_LAGE: "fuelTank",
+  PT_FAHRWERK_KRAFT_GPFK_RADAUFHAENGUNG_VORNE_ART: "frontSuspension",
+  PT_FAHRWERK_KRAFT_GPFK_VORDERACHSE: "frontAxle",
+  PT_FAHRWERK_KRAFT_GPFK_RADAUFHAENGUNG_HINTEN_ART: "rearSuspension",
+  PT_FAHRWERK_KRAFT_GPFK_HINTERACHSE: "rearAxle",
+  PT_FAHRWERK_KRAFT_GPFK_FEDERUNG_VORNEHINTEN: "springs",
+  PT_FAHRWERK_KRAFT_GPFK_LENKGETRIEBE_ART: "steering",
+  PT_FAHRWERK_KRAFT_GPFK_LENKHILFE: "steeringAssistance",
+  PT_FAHRWERK_KRAFT_GPFK_BREMSEN_VORN: "frontBrakes",
+  PT_FAHRWERK_KRAFT_GPFK_BREMSEN_HINTEN: "rearBrakes",
+  PT_FAHRWERK_KRAFT_GPFK_BREMSSATTEL_VORN: "frontBrakeCaliper",
+  PT_FAHRWERK_KRAFT_GPFK_BREMSSATTEL_HINTEN: "rearBrakeCaliper",
+  PT_FAHRWERK_KRAFT_GPFK_SCHEIBEN_TROMMELDM_VORN: "frontBrakeDiameter",
+  PT_FAHRWERK_KRAFT_GPFK_SCHEIBEN_TROMMELDM_HINTEN: "rearBrakeDiameter",
+  PT_FAHRWERK_KRAFT_GPFK_FESTSTELLBREMSE_BETAETIGUNG: "parkingBrake",
+  PT_FAHRWERK_KRAFT_GPFK_FELGENBEZEICHNUNG_VORNE: "frontRims",
+  PT_FAHRWERK_KRAFT_GPFK_FELGENBEZEICHNUNG_HINTEN: "rearRims",
+  PT_FAHRWERK_KRAFT_GPFK_BEREIFUNGRAEDER_VORN: "frontTyres",
+  PT_FAHRWERK_KRAFT_GPFK_BEREIFUNGRAEDER_HINTEN: "rearTyres",
+  PT_FAHRWERK_KRAFT_GPFK_ANTRIEB: "drivenWheels",
+  PT_GETRIEBE_FL_GPGF_GETRIEBE: "gearing",
+  PT_GETRIEBE_FL_GPGF_GETRIEBETYPBEZEICHNUNG: "gearboxType",
+  PT_GETRIEBE_FL_GPGF_VERFUEGBARKEIT: "gearboxAvailability",
+  PT_GETRIEBE_FL_GPGF_KUPPLUNG: "clutch",
+  PT_GETRIEBE_FL_GPGF_GETRIEBEBAUART: "gearboxDesign",
+  PT_GETRIEBE_FL_GPGF_GETRIEBESTEUERUNG: "gearShift",
+  PT_GETRIEBE_FL_GPGF_VORWAERTSGAENGE_GESAMTZAHL: "forwardGears",
+  PT_GETRIEBE_FL_GPGF_GETRIEBEUEBERSETZUNG: "gearRatios",
+  PT_GETRIEBE_FL_GPGF_UEBERSETZUNG_ACHSANTRIEB: "finalDriveRatio",
+  PT_GETRIEBE_FL_GPGF_HOECHSTGESCHWINDIGKEIT: "maximumSpeed",
+  PT_GETRIEBE_FL_GPGF_BESCHLEUNIGUNG_0_100_KMH: "acceleration",
+  PT_GETRIEBE_FL_GPGF_KRAFTSTOFFVERB_GEM_RICHTLINIE: "fuelConsumption",
+  PT_ABMESS_GEWICHT_GPAG_RADSTAND: "wheelbase",
+  PT_ABMESS_GEWICHT_GPAG_SPURWEITE_VORNE: "frontTrack",
+  PT_ABMESS_GEWICHT_GPAG_SPURWEITE_HINTEN: "rearTrack",
+  PT_ABMESS_GEWICHT_GPAG_FAHRZEUGLAENGE: "length",
+  PT_ABMESS_GEWICHT_GPAG_FAHRZEUGBREITE: "width",
+  PT_ABMESS_GEWICHT_GPAG_FAHRZEUGHOEHE_FAHRFERTIG: "height",
+  PT_ABMESS_GEWICHT_GPAG_CW_WERT: "dragCoefficient",
+  PT_ABMESS_GEWICHT_GPAG_WENDEKREISDURCHMESSER: "turningCircle",
+  PT_ABMESS_GEWICHT_GPAG_LEERGEWICHT: "kerbWeight",
+  PT_ABMESS_GEWICHT_GPAG_ZUL_GESAMTGEWICHT: "grossWeight",
+  PT_ABMESS_GEWICHT_GPAG_ZUL_ACHSLAST_VORNE: "frontAxleLoad",
+  PT_ABMESS_GEWICHT_GPAG_ZUL_ACHSLAST_HINTEN: "rearAxleLoad",
+  PT_ABMESS_GEWICHT_GPAG_ZULADUNG: "payload",
+  PKW_TYPEN_ALLGEMEINE_DATEN_GTDA_STK: "unitsProduced",
+  PKW_TYPEN_ALLGEMEINE_DATEN_GTDA_PREISE: "prices",
+  PT_ABMESS_GEWICHT_GPAG_ZUL_ANHAENGELAST: "trailerLoad",
+  PT_FAHRWERK_KRAFT_GPFK_ALLRAD_MOMENTENVERT_VO_HI: "torqueDistribution",
+  PT_MOTOR_GPM_SYSTEMLEISTUNG: "systemOutput",
+  PT_MOTOR_GPM_SYSTEMDREHMOMENT: "systemTorque",
+  PT_ENERGIESPEICHER_GPE_BATTERIE_TYP: "batteryType",
+  PT_ENERGIESPEICHER_GPE_NOMINALKAPAZITAET: "batteryNominalCapacity",
+  PT_ENERGIESPEICHER_GPE_MAXIMALLEISTUNG: "batteryMaximumPower",
+  PT_ENERGIESPEICHER_GPE_NENNSPANNUNG: "batteryVoltage",
+  PT_MOTOR_GPM_MOTOR_TYP_BAUART: "motorType",
+  PT_MOTOR_GPM_NENNLEISTUNG_2: "motorOutput",
+  PT_MOTOR_GPM_NENNDREHMOMENT_2: "motorTorque",
+  PT_FAHRWERK_KRAFT_GPFK_KRAFTUEBERTRAGUNG: "driveshaft",
+  PT_FAHRWERK_KRAFT_GPFK_MAX_BOESCHUNGSWINKEL: "approachAngle",
+  PT_FAHRWERK_KRAFT_GPFK_MAX_WATTTIEFE: "fordingDepth",
+  PT_FAHRWERK_KRAFT_GPFK_STEIGFAEHIGKEIT: "climbingAbility",
+  PT_FAHRWERK_KRAFT_GPFK_RAMPENWINKEL_BEI_ZUL_GESGEW: "breakoverAngle",
+  PT_MOTOR_GPM_BATTERIEKAPAZITAET: "batteryCapacity",
+  PT_FAHRWERK_KRAFT_GPFK_RAHMENAUSFUEHRUNG: "frame",
+  PT_FAHRWERK_KRAFT_GPFK_MAX_SCHRAEGLAGE: "tiltAngle",
+  PT_GETRIEBE_FL_GPGF_UEBERSETZUNG_VERTEILERGETR_STR: "transferRatioRoad",
+  PT_GETRIEBE_FL_GPGF_UEBERSETZUNG_VERTEILERGETR_GELAENDE: "transferRatioOffRoad",
+}
+const newerPrefix = "GR_PKW_TYPEN_TECH_DATEN_GR_"
+
 export type Fields = Record<string, string | number>
 
 /** A value that is wholly one figure also becomes numbers; anything with more to it stays only as text. */
 const figures = (fields: Readonly<Fields>): Fields => {
-  const output = /^(\d+) kW \/ (\d+) hp at (\d+) rpm$/u.exec(String(fields.ratedOutput))
+  const output = /^(\d+) kW \/ (\d+) (?:DIN\/)?hp at (\d+) rpm$/u.exec(String(fields.ratedOutput))
   const torque = /^(\d+) Nm at (\d+(?: ?- ?\d+)?) rpm$/u.exec(String(fields.ratedTorque))
   // Pre-production, then series production, then its end; a car is dated from series production.
   const period = /^(?:\d\d\.\d{4} \/ )?(\d\d)\.(\d{4}) - (\d\d)\.(\d{4})$/u.exec(String(fields.productionPeriod))
@@ -84,7 +181,7 @@ const figures = (fields: Readonly<Fields>): Fields => {
 export const variantFields = (properties: readonly Property[]): Fields => {
   const said = new Map<string, string[]>()
   for (const { code, block, label, value } of properties) {
-    const field = textFields[code]
+    const field = code.startsWith(newerPrefix) ? newerFields[code.slice(newerPrefix.length)] : textFields[code]
     if (field === undefined) throw new Error(`no field for ${code} (${label})`)
     if (value === "") continue
     const entry = block === "" ? value : `${block}: ${value}`

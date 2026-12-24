@@ -25,13 +25,40 @@
         "acceleration": {
           "type": "text"
         },
+        "approachAngle": {
+          "type": "text"
+        },
+        "batteryCapacity": {
+          "type": "text"
+        },
+        "batteryMaximumPower": {
+          "type": "text"
+        },
+        "batteryNominalCapacity": {
+          "type": "text"
+        },
+        "batteryType": {
+          "type": "text"
+        },
+        "batteryVoltage": {
+          "type": "text"
+        },
+        "bore": {
+          "type": "text"
+        },
         "boreAndStroke": {
+          "type": "text"
+        },
+        "breakoverAngle": {
           "type": "text"
         },
         "camshaftDrive": {
           "type": "text"
         },
         "chassisWeight": {
+          "type": "text"
+        },
+        "climbingAbility": {
           "type": "text"
         },
         "clutch": {
@@ -46,6 +73,9 @@
         "compressionRatio": {
           "type": "text"
         },
+        "coolantCapacity": {
+          "type": "text"
+        },
         "cylinderArrangement": {
           "type": "text"
         },
@@ -56,6 +86,9 @@
           "type": "text"
         },
         "doors": {
+          "type": "text"
+        },
+        "dragCoefficient": {
           "type": "text"
         },
         "drivenWheels": {
@@ -70,7 +103,13 @@
         "engineLayout": {
           "type": "text"
         },
+        "engineOrientation": {
+          "type": "text"
+        },
         "engineType": {
+          "type": "text"
+        },
+        "exhaustTreatment": {
           "type": "text"
         },
         "finalDriveRatio": {
@@ -79,16 +118,46 @@
         "footBrake": {
           "type": "text"
         },
+        "fordingDepth": {
+          "type": "text"
+        },
+        "forwardGears": {
+          "type": "text"
+        },
         "frame": {
           "type": "text"
         },
         "from": {
           "type": "period"
         },
+        "frontAxle": {
+          "type": "text"
+        },
+        "frontAxleLoad": {
+          "type": "text"
+        },
+        "frontBrakeCaliper": {
+          "type": "text"
+        },
+        "frontBrakeDiameter": {
+          "type": "text"
+        },
+        "frontBrakes": {
+          "type": "text"
+        },
+        "frontRims": {
+          "type": "text"
+        },
         "frontSprings": {
           "type": "text"
         },
         "frontSuspension": {
+          "type": "text"
+        },
+        "frontTrack": {
+          "type": "text"
+        },
+        "frontTyres": {
           "type": "text"
         },
         "fuelConsumption": {
@@ -103,6 +172,9 @@
         "fuelTank": {
           "type": "text"
         },
+        "fuelTankCapacity": {
+          "type": "text"
+        },
         "gearRatios": {
           "type": "text"
         },
@@ -115,13 +187,28 @@
         "gearboxDesign": {
           "type": "text"
         },
+        "gearboxType": {
+          "type": "text"
+        },
         "gearing": {
+          "type": "text"
+        },
+        "generator": {
           "type": "text"
         },
         "grossWeight": {
           "type": "text"
         },
         "height": {
+          "type": "text"
+        },
+        "ignitionSystem": {
+          "type": "text"
+        },
+        "injectionLocation": {
+          "type": "text"
+        },
+        "injectionPumpType": {
           "type": "text"
         },
         "kerbWeight": {
@@ -133,7 +220,22 @@
         "maximumSpeed": {
           "type": "text"
         },
+        "motorOutput": {
+          "type": "text"
+        },
+        "motorTorque": {
+          "type": "text"
+        },
+        "motorType": {
+          "type": "text"
+        },
+        "oilChangeQuantity": {
+          "type": "text"
+        },
         "parkingBrake": {
+          "type": "text"
+        },
+        "payload": {
           "type": "text"
         },
         "powerHp": {
@@ -163,23 +265,71 @@
         "ratedTorque": {
           "type": "text"
         },
+        "rearAxle": {
+          "type": "text"
+        },
+        "rearAxleLoad": {
+          "type": "text"
+        },
+        "rearBrakeCaliper": {
+          "type": "text"
+        },
+        "rearBrakeDiameter": {
+          "type": "text"
+        },
+        "rearBrakes": {
+          "type": "text"
+        },
+        "rearRims": {
+          "type": "text"
+        },
         "rearSprings": {
           "type": "text"
         },
         "rearSuspension": {
           "type": "text"
         },
+        "rearTrack": {
+          "type": "text"
+        },
+        "rearTyres": {
+          "type": "text"
+        },
         "shockAbsorbers": {
+          "type": "text"
+        },
+        "springs": {
           "type": "text"
         },
         "steering": {
           "type": "text"
         },
+        "steeringAssistance": {
+          "type": "text"
+        },
+        "stroke": {
+          "type": "text"
+        },
         "structure": {
+          "type": "text"
+        },
+        "supplyVoltage": {
+          "type": "text"
+        },
+        "systemOutput": {
+          "type": "text"
+        },
+        "systemTorque": {
+          "type": "text"
+        },
+        "tiltAngle": {
           "type": "text"
         },
         "to": {
           "type": "period"
+        },
+        "torqueDistribution": {
+          "type": "text"
         },
         "torqueNm": {
           "type": "number"
@@ -188,6 +338,18 @@
           "type": "text"
         },
         "track": {
+          "type": "text"
+        },
+        "trailerLoad": {
+          "type": "text"
+        },
+        "transferRatioOffRoad": {
+          "type": "text"
+        },
+        "transferRatioRoad": {
+          "type": "text"
+        },
+        "turningCircle": {
           "type": "text"
         },
         "typeRemark": {
@@ -203,6 +365,9 @@
           "type": "text"
         },
         "valves": {
+          "type": "text"
+        },
+        "valvesPerCylinder": {
           "type": "text"
         },
         "weightBasis": {
