@@ -1,0 +1,155 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W110"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W110",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W110 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W110"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Fintail four-cylinder (W110)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W110 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W110"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "190-c-sedan-110-010": {
+      "code": "110.010",
+      "engineType": "121.924",
+      "from": "1961-04",
+      "name": "190 c Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "129,830"
+    },
+    "190-dc-sedan-110-110": {
+      "code": "110.110",
+      "engineType": "621.912",
+      "from": "1961-06",
+      "name": "190 Dc Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1965-08",
+      "unitsProduced": "223,820"
+    },
+    "190-dc-universal-wagon-110-101": {
+      "code": "110.101",
+      "engineType": "621.912",
+      "from": "1965",
+      "name": "190 Dc Universal Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1965"
+    },
+    "200-d-sedan-110-110": {
+      "code": "110.110",
+      "engineType": "621.918",
+      "from": "1965-07",
+      "name": "200 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1968-02",
+      "unitsProduced": "159,365"
+    },
+    "200-d-universal-wagon-110-101": {
+      "code": "110.101",
+      "engineType": "621.918",
+      "from": "1966",
+      "name": "200 D Universal Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1968"
+    },
+    "200-sedan-110-010": {
+      "code": "110.010",
+      "engineType": "121.940",
+      "from": "1965-07",
+      "name": "200 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1968-02",
+      "unitsProduced": "69,789"
+    },
+    "200-universal-wagon-110-001": {
+      "code": "110.001",
+      "engineType": "121.940",
+      "from": "1966",
+      "name": "200 Universal Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1968"
+    },
+    "230-sedan-110-011": {
+      "code": "110.011",
+      "engineType": "180.945 | 180.949",
+      "from": "1965-07",
+      "name": "230 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1968-02",
+      "unitsProduced": "39,619 | combined *"
+    },
+    "230-universal-wagon-110-003": {
+      "code": "110.003",
+      "engineType": "180.949",
+      "from": "1966",
+      "name": "230 Universal Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w110"
+        }
+      ],
+      "to": "1968"
+    }
+  }
+}

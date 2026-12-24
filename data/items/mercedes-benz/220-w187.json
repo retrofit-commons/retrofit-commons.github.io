@@ -1,0 +1,130 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W187"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W187",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W187 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W187"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "220 (W187)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W187 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W187"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "220-cabriolet-a-187-012": {
+      "code": "187.012",
+      "engineType": "180.920",
+      "from": "1951-08",
+      "name": "220 Cabriolet A",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1955-08",
+      "unitsProduced": "1,278"
+    },
+    "220-cabriolet-b-187-013": {
+      "code": "187.013",
+      "engineType": "180.920",
+      "from": "1951-07",
+      "name": "220 Cabriolet B",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1953-05",
+      "unitsProduced": "997"
+    },
+    "220-chassis-187-011": {
+      "code": "187.011",
+      "engineType": "180.920",
+      "from": "1951-07",
+      "name": "220 Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1954-05",
+      "unitsProduced": "47"
+    },
+    "220-coupe-187-023": {
+      "code": "187.023",
+      "engineType": "180.920",
+      "from": "1953-12",
+      "name": "220 Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1955-07",
+      "unitsProduced": "85"
+    },
+    "220-open-tourer-187-018": {
+      "code": "187.018",
+      "engineType": "180.920",
+      "from": "1952-05",
+      "name": "220 Open Tourer",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1953-04",
+      "unitsProduced": "41"
+    },
+    "220-sedan-187-011": {
+      "code": "187.011",
+      "engineType": "180.920",
+      "from": "1951-07",
+      "name": "220 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1954-05",
+      "unitsProduced": "16,066"
+    },
+    "220-sedan-sliding-roof-187-014": {
+      "code": "187.014",
+      "engineType": "180.920",
+      "from": "1951-07",
+      "name": "220 Sedan (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w187"
+        }
+      ],
+      "to": "1954-05"
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W186",
+    "W189"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W186",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W186 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W186"
+        }
+      ]
+    },
+    "saloon-w189": {
+      "code": "W189",
+      "name": "Saloon, W189",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W186 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W186"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "300 (W186, W189)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W186 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W186"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "300-b-cabriolet-186-014": {
+      "code": "186.014",
+      "engineType": "186.920",
+      "from": "1954-04",
+      "name": "300 b Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1955-08",
+      "unitsProduced": "136"
+    },
+    "300-b-chassis-186-011": {
+      "code": "186.011",
+      "engineType": "186.920",
+      "from": "1954-03",
+      "name": "300 b Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1955-08",
+      "unitsProduced": "10"
+    },
+    "300-b-sedan-186-011": {
+      "code": "186.011",
+      "engineType": "186.920",
+      "from": "1954-03",
+      "name": "300 b Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1955-08",
+      "unitsProduced": "1,639"
+    },
+    "300-b-sedan-186-015": {
+      "code": "186.015",
+      "engineType": "186.920",
+      "from": "1954-03",
+      "name": "300 b Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1955-08"
+    },
+    "300-c-cabriolet-186-033": {
+      "code": "186.033",
+      "engineType": "186.920",
+      "from": "1955-12",
+      "name": "300 c Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1956-06",
+      "unitsProduced": "51"
+    },
+    "300-c-cabriolet-automatic-186-033": {
+      "code": "186.033",
+      "engineType": "186.921",
+      "from": "1955-12",
+      "name": "300 c Cabriolet automatic",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1956-06",
+      "unitsProduced": "combined *"
+    },
+    "300-c-chassis-186-016": {
+      "code": "186.016",
+      "engineType": "186.920 / 186.921",
+      "from": "1955-09",
+      "name": "300 c Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07",
+      "unitsProduced": "3"
+    },
+    "300-c-lwb-186-016": {
+      "code": "186.016",
+      "engineType": "186.920",
+      "from": "1956-05",
+      "name": "300 c LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07",
+      "unitsProduced": "62"
+    },
+    "300-c-lwb-automatic-186-016": {
+      "code": "186.016",
+      "engineType": "186.921",
+      "from": "1956-05",
+      "name": "300 c LWB automatic",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07",
+      "unitsProduced": "combined *"
+    },
+    "300-c-lwb-automatic-sliding-roof-186-017": {
+      "code": "186.017",
+      "engineType": "186.921",
+      "from": "1956-05",
+      "name": "300 c LWB automatic (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07"
+    },
+    "300-c-lwb-sliding-roof-186-017": {
+      "code": "186.017",
+      "engineType": "186.920",
+      "from": "1956-05",
+      "name": "300 c LWB (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07"
+    },
+    "300-c-sedan-186-016": {
+      "code": "186.016",
+      "engineType": "186.920",
+      "from": "1955-09",
+      "name": "300 c Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07",
+      "unitsProduced": "1,367"
+    },
+    "300-c-sedan-automatic-186-016": {
+      "code": "186.016",
+      "engineType": "186.921",
+      "from": "1955-09",
+      "name": "300 c Sedan automatic",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07",
+      "unitsProduced": "combined *"
+    },
+    "300-c-sedan-automatic-sliding-roof-186-017": {
+      "code": "186.017",
+      "engineType": "186.921",
+      "from": "1955-09",
+      "name": "300 c Sedan automatic (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07"
+    },
+    "300-c-sedan-sliding-roof-186-017": {
+      "code": "186.017",
+      "engineType": "186.920",
+      "from": "1955-09",
+      "name": "300 c Sedan (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1957-07"
+    },
+    "300-cabriolet-186-014": {
+      "code": "186.014",
+      "engineType": "186.920",
+      "from": "1952-03",
+      "name": "300 Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1954-04",
+      "unitsProduced": "455"
+    },
+    "300-chassis-186-011": {
+      "code": "186.011",
+      "engineType": "186.920",
+      "from": "1951-11",
+      "name": "300 Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1954-04",
+      "unitsProduced": "2"
+    },
+    "300-d-cabriolet-189-033": {
+      "code": "189.033",
+      "engineType": "189.981",
+      "from": "1958-07",
+      "name": "300 d Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-02",
+      "unitsProduced": "65"
+    },
+    "300-d-cabriolet-automatic-189-033": {
+      "code": "189.033",
+      "engineType": "189.980",
+      "from": "1958-07",
+      "name": "300 d Cabriolet automatic",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-02",
+      "unitsProduced": "combined *"
+    },
+    "300-d-chassis-189-010": {
+      "code": "189.010",
+      "engineType": "189.981 / 189.980",
+      "from": "1957-11",
+      "name": "300 d Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-03",
+      "unitsProduced": "1"
+    },
+    "300-d-sedan-189-010": {
+      "code": "189.010",
+      "engineType": "189.981",
+      "from": "1957-11",
+      "name": "300 d Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-03",
+      "unitsProduced": "3,073"
+    },
+    "300-d-sedan-automatic-189-010": {
+      "code": "189.010",
+      "engineType": "189.980",
+      "from": "1957-11",
+      "name": "300 d Sedan automatic",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-03",
+      "unitsProduced": "combined *"
+    },
+    "300-d-sedan-automatic-sliding-roof-189-011": {
+      "code": "189.011",
+      "engineType": "189.980",
+      "from": "1957-11",
+      "name": "300 d Sedan automatic (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-03"
+    },
+    "300-d-sedan-sliding-roof-189-011": {
+      "code": "189.011",
+      "engineType": "189.981",
+      "from": "1957-11",
+      "name": "300 d Sedan (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1962-03"
+    },
+    "300-d-special-lwb-189-010": {
+      "code": "189.010",
+      "engineType": "189.980",
+      "from": "1960-12",
+      "name": "300 d Special LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        }
+      ],
+      "to": "1961-02",
+      "unitsProduced": "3"
+    },
+    "300-sedan-186-011": {
+      "code": "186.011",
+      "engineType": "186.920",
+      "from": "1951-11",
+      "name": "300 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1954-04",
+      "unitsProduced": "4,563"
+    },
+    "300-sedan-sliding-roof-186-015": {
+      "code": "186.015",
+      "engineType": "186.920",
+      "from": "1951-11",
+      "name": "300 Sedan (sliding roof)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1954-04"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W113"
+  ],
+  "body": {
+    "roadster": {
+      "code": "W113",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W113 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W113"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SL Pagoda (W113)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W113 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W113"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "230-sl-113-042": {
+      "code": "113.042",
+      "engineType": "127.981",
+      "from": "1963-07",
+      "gearing": "K4A025 / S5-20",
+      "name": "230 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w113"
+        }
+      ],
+      "to": "1967-01",
+      "unitsProduced": "19,831"
+    },
+    "250-sl-113-043": {
+      "code": "113.043",
+      "engineType": "129.982",
+      "from": "1966-12",
+      "gearing": "K4A025 / S5-20",
+      "name": "250 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w113"
+        }
+      ],
+      "to": "1968-01",
+      "unitsProduced": "5,196"
+    },
+    "280-sl-113-044": {
+      "code": "113.044",
+      "engineType": "130.983",
+      "from": "1968-01",
+      "gearing": "K4A025 / S5-20",
+      "name": "280 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w113"
+        }
+      ],
+      "to": "1971-03",
+      "unitsProduced": "23,885"
+    }
+  }
+}

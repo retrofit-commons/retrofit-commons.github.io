@@ -1,0 +1,519 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W114",
+    "W115",
+    "C114"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C114",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W114 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W114"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W114",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W114 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W114"
+        }
+      ]
+    },
+    "saloon-four-cylinder": {
+      "code": "W115",
+      "name": "Saloon, W115",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W114 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W114"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Stroke 8 (W114, W115)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W114 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W114"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "200-d-sedan-115-115": {
+      "code": "115.115",
+      "engineType": "615.913",
+      "from": "1968-01",
+      "gearing": "722.107",
+      "name": "200 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "187,873"
+    },
+    "200-d-sedan-115-715": {
+      "code": "115.715",
+      "engineType": "615.913",
+      "from": "1973-08",
+      "gearing": "722.107",
+      "name": "200 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-12",
+      "unitsProduced": "152,054"
+    },
+    "200-sedan-115-015": {
+      "code": "115.015",
+      "engineType": "115.923",
+      "from": "1968-01",
+      "gearing": "722.160",
+      "name": "200 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "175,242"
+    },
+    "200-sedan-115-615": {
+      "code": "115.615",
+      "engineType": "115.923",
+      "from": "1973-08",
+      "gearing": "722.106",
+      "name": "200 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-12",
+      "unitsProduced": "113,543"
+    },
+    "220-d-lwb-115-112": {
+      "code": "115.112",
+      "engineType": "615.912",
+      "from": "1968-03",
+      "gearing": "722.107",
+      "name": "220 D LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1973-07",
+      "unitsProduced": "4,027"
+    },
+    "220-d-sedan-115-110": {
+      "code": "115.110",
+      "engineType": "615.912",
+      "from": "1968-01",
+      "gearing": "722.107",
+      "name": "220 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "345,376"
+    },
+    "220-d-sedan-115-710": {
+      "code": "115.710",
+      "engineType": "615.912",
+      "from": "1973-08",
+      "gearing": "722.107",
+      "name": "220 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-12",
+      "unitsProduced": "67,453"
+    },
+    "220-sedan-115-010": {
+      "code": "115.010",
+      "engineType": "115.920",
+      "from": "1968-02",
+      "gearing": "722.205",
+      "name": "220 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "128,398"
+    },
+    "230-4-sedan-115-017": {
+      "code": "115.017",
+      "engineType": "115.951",
+      "from": "1973-08",
+      "gearing": "722.110",
+      "name": "230.4 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-12",
+      "unitsProduced": "87,609"
+    },
+    "230-6-lwb-114-617": {
+      "code": "114.617",
+      "engineType": "180.954",
+      "from": "1973-08",
+      "gearing": "722.105",
+      "name": "230.6 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-10",
+      "unitsProduced": "1,131"
+    },
+    "230-6-sedan-114-615": {
+      "code": "114.615",
+      "engineType": "180.954",
+      "from": "1973-09",
+      "gearing": "722.105",
+      "name": "230.6 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-11",
+      "unitsProduced": "63,497"
+    },
+    "230-lwb-114-017": {
+      "code": "114.017",
+      "engineType": "180.954",
+      "from": "1968-08",
+      "gearing": "722.105",
+      "name": "230 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-07",
+      "unitsProduced": "1,082"
+    },
+    "230-sedan-114-015": {
+      "code": "114.015",
+      "engineType": "180.954",
+      "from": "1968-01",
+      "gearing": "722.105",
+      "name": "230 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "152,822"
+    },
+    "240-d-lwb-115-119": {
+      "code": "115.119",
+      "engineType": "616.916",
+      "from": "1973-08",
+      "gearing": "722.108",
+      "name": "240 D LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-11",
+      "unitsProduced": "3,655"
+    },
+    "240-d-sedan-115-117": {
+      "code": "115.117",
+      "engineType": "616.916",
+      "from": "1973-08",
+      "gearing": "722.108",
+      "name": "240 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-12",
+      "unitsProduced": "126,148"
+    },
+    "250-2-8-sedan-114-011": {
+      "code": "114.011",
+      "engineType": "130.923",
+      "from": "1970-07",
+      "gearing": "722.104",
+      "name": "250 2.8 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "22,624"
+    },
+    "250-c-2-8-coupe-114-023": {
+      "code": "114.023",
+      "engineType": "130.923",
+      "from": "1969-07",
+      "gearing": "722.104",
+      "name": "250 C 2.8 Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "10,527"
+    },
+    "250-c-2-8-coupe-114-623": {
+      "code": "114.623",
+      "engineType": "130.923",
+      "from": "1973-08",
+      "gearing": "722.104",
+      "name": "250 C 2.8 Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-06",
+      "unitsProduced": "1,241"
+    },
+    "250-c-coupe-114-021": {
+      "code": "114.021",
+      "engineType": "114.920",
+      "from": "1968-10",
+      "name": "250 C Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1972-05",
+      "unitsProduced": "8,824"
+    },
+    "250-ce-coupe-114-022": {
+      "code": "114.022",
+      "engineType": "114.980",
+      "from": "1968-10",
+      "name": "250 CE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1972-05",
+      "unitsProduced": "21,787"
+    },
+    "250-sedan-114-010": {
+      "code": "114.010",
+      "engineType": "114.920",
+      "from": "1967-12",
+      "name": "250 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1972-05",
+      "unitsProduced": "78,303"
+    },
+    "250-sedan-114-611": {
+      "code": "114.611",
+      "engineType": "130.923",
+      "from": "1973-08",
+      "gearing": "722.104",
+      "name": "250 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-07",
+      "unitsProduced": "11,437"
+    },
+    "280-c-coupe-114-073": {
+      "code": "114.073",
+      "engineType": "110.921",
+      "from": "1972-06",
+      "gearing": "722.102",
+      "name": "280 C Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "4,924"
+    },
+    "280-c-coupe-114-673": {
+      "code": "114.673",
+      "engineType": "110.921",
+      "from": "1973-08",
+      "gearing": "722.102",
+      "name": "280 C Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-08",
+      "unitsProduced": "8,227"
+    },
+    "280-ce-coupe-114-072": {
+      "code": "114.072",
+      "engineType": "110.981",
+      "from": "1972-05",
+      "gearing": "722.103",
+      "name": "280 CE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "7,576"
+    },
+    "280-ce-coupe-114-672": {
+      "code": "114.672",
+      "engineType": "110.981",
+      "from": "1973-08",
+      "gearing": "722.103",
+      "name": "280 CE Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-07",
+      "unitsProduced": "3,942"
+    },
+    "280-e-sedan-114-062": {
+      "code": "114.062",
+      "engineType": "110.981",
+      "from": "1972-04",
+      "gearing": "722.103",
+      "name": "280 E Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "13,711"
+    },
+    "280-e-sedan-114-662": {
+      "code": "114.662",
+      "engineType": "110.981",
+      "from": "1973-08",
+      "gearing": "722.103",
+      "name": "280 E Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-09",
+      "unitsProduced": "9,125"
+    },
+    "280-sedan-114-060": {
+      "code": "114.060",
+      "engineType": "110.921",
+      "from": "1972-05",
+      "gearing": "722.102",
+      "name": "280 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1973-08",
+      "unitsProduced": "19,537"
+    },
+    "280-sedan-114-660": {
+      "code": "114.660",
+      "engineType": "110.921",
+      "from": "1973-08",
+      "gearing": "722.102",
+      "name": "280 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        }
+      ],
+      "to": "1976-09",
+      "unitsProduced": "25,000"
+    },
+    "300-d-sedan-115-114": {
+      "code": "115.114",
+      "engineType": "617.910",
+      "from": "1974-10",
+      "gearing": "722.109",
+      "name": "300 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w115"
+        }
+      ],
+      "to": "1976-11",
+      "unitsProduced": "53,690"
+    }
+  }
+}

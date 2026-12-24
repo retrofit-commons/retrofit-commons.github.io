@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R121"
+  ],
+  "body": {
+    "roadster": {
+      "code": "R121",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz 190 SL (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_190_SL"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "190 SL (R121)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz 190 SL (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_190_SL"
+    }
+  ],
+  "type": "item"
+}

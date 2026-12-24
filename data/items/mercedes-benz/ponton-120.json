@@ -1,0 +1,199 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W120",
+    "W121"
+  ],
+  "body": {
+    "saloon": {
+      "code": "W120",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W120/W121 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W120/W121"
+        }
+      ]
+    },
+    "saloon-w121": {
+      "code": "W121",
+      "name": "Saloon, W121",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W120/W121 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W120/W121"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Ponton four-cylinder (W120, W121)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W120/W121 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W120/W121"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "180-120-010": {
+      "code": "120.010",
+      "engineType": "136.925",
+      "from": "1953-07",
+      "name": "180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1957-06",
+      "unitsProduced": "51,907"
+    },
+    "180-a-120-010": {
+      "code": "120.010",
+      "engineType": "121.923",
+      "from": "1957-06",
+      "name": "180 a",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1959-07",
+      "unitsProduced": "27,155"
+    },
+    "180-b-120-010": {
+      "code": "120.010",
+      "engineType": "121.923",
+      "from": "1959-07",
+      "name": "180 b",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1961-08",
+      "unitsProduced": "29,033"
+    },
+    "180-c-120-010": {
+      "code": "120.010",
+      "engineType": "121.927",
+      "from": "1961-06",
+      "name": "180 c",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1962-10",
+      "unitsProduced": "9,097"
+    },
+    "180-d-120-110": {
+      "code": "120.110",
+      "engineType": "636.930",
+      "from": "1954-02",
+      "name": "180 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1959-07",
+      "unitsProduced": "114,046"
+    },
+    "180-db-120-110": {
+      "code": "120.110",
+      "engineType": "636.930",
+      "from": "1959-07",
+      "name": "180 Db",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1961-08",
+      "unitsProduced": "24,276"
+    },
+    "180-dc-120-110": {
+      "code": "120.110",
+      "engineType": "621.914",
+      "from": "1961-06",
+      "name": "180 Dc",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w120"
+        }
+      ],
+      "to": "1962-10",
+      "unitsProduced": "11,768"
+    },
+    "190-b-sedan-121-010": {
+      "code": "121.010",
+      "engineType": "121.920",
+      "from": "1959-06",
+      "name": "190 b Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w121"
+        }
+      ],
+      "to": "1961-08",
+      "unitsProduced": "28,463"
+    },
+    "190-d-sedan-121-110": {
+      "code": "121.110",
+      "engineType": "621.910",
+      "from": "1958-08",
+      "name": "190 D Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w121"
+        }
+      ],
+      "to": "1959-07",
+      "unitsProduced": "20,493"
+    },
+    "190-db-sedan-121-110": {
+      "code": "121.110",
+      "engineType": "621.910",
+      "from": "1959-06",
+      "name": "190 Db Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w121"
+        }
+      ],
+      "to": "1961-09",
+      "unitsProduced": "60,598"
+    },
+    "190-sedan-121-010": {
+      "code": "121.010",
+      "engineType": "121.920",
+      "from": "1956-03",
+      "name": "190 Sedan",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w121"
+        }
+      ],
+      "to": "1959-08",
+      "unitsProduced": "60,991"
+    }
+  }
+}
