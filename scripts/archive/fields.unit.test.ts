@@ -31,3 +31,10 @@ void test("phases share what agrees, keep what differs under its years and span 
   ])
   assert.deepEqual(combined, { code: "1", from: "2002-01", to: "2009-01", ratedOutput: "2002-2006: a | 2006-2009: b" })
 })
+
+void test("the newer pages' names go to the same fields, and an unknown one is an error", () => {
+  const newer = "GR_PKW_TYPEN_TECH_DATEN_GR_PT_MOTOR_GPM_"
+  const fields = variantFields([fact(`${newer}NENNLEISTUNG`, "100 kW / 136 DIN/hp at 4000 rpm")])
+  assert.equal(`${String(fields.ratedOutput)}, ${String(fields.powerPs)}`, "100 kW / 136 DIN/hp at 4000 rpm, 136")
+  assert.throws(() => variantFields([fact(`${newer}NEW`, "x")]), /no field for/u)
+})
