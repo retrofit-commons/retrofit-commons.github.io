@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "612.990",
+  "cylinders": 5,
+  "displacementCc": 2950,
+  "family": "OM612",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM612 612.990",
+  "powerHp": 228,
+  "powerKw": 170,
+  "powerPs": 231,
+  "powerRpm": "3800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om612"
+    }
+  ],
+  "torqueNm": 540,
+  "torqueRpm": "2000",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "113.941",
+  "cylinders": 8,
+  "displacementCc": 4266,
+  "family": "M113",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M113 113.941",
+  "powerHp": 275,
+  "powerKw": 205,
+  "powerPs": 279,
+  "powerRpm": "5750",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m113"
+    }
+  ],
+  "torqueNm": 400,
+  "torqueRpm": "3000",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "199.980",
+  "cylinders": 6,
+  "displacementCc": 2996,
+  "family": "M199",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M199 199.980",
+  "powerHp": 173,
+  "powerKw": 129,
+  "powerPs": 175,
+  "powerRpm": "5400",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m199"
+    }
+  ],
+  "torqueNm": 255,
+  "torqueRpm": "4300",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "601.913",
+  "cylinders": 4,
+  "displacementCc": 1997,
+  "family": "OM601",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM601 601.913",
+  "powerHp": 74,
+  "powerKw": 55,
+  "powerPs": 75,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om601"
+    }
+  ],
+  "torqueNm": 130,
+  "torqueRpm": "2000",
+  "type": "item"
+}

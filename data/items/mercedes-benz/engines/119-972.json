@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "119.972",
+  "cylinders": 8,
+  "displacementCc": 4973,
+  "family": "M119",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M119 119.972",
+  "powerHp": 315,
+  "powerKw": 235,
+  "powerPs": 320,
+  "powerRpm": "5600",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m119"
+    }
+  ],
+  "torqueNm": 470,
+  "torqueRpm": "3900",
+  "type": "item"
+}

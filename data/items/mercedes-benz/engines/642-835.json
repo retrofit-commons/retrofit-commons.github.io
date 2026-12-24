@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "642.835",
+  "cylinders": 6,
+  "displacementCc": 2987,
+  "family": "OM642",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM642 642.835",
+  "powerHp": 261,
+  "powerKw": 195,
+  "powerPs": 265,
+  "powerRpm": "3800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om642"
+    }
+  ],
+  "torqueNm": 620,
+  "torqueRpm": "1600",
+  "type": "item"
+}

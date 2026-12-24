@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "117.963",
+  "cylinders": 8,
+  "displacementCc": 4973,
+  "family": "M117",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M117 117.963",
+  "powerHp": 228,
+  "powerKw": 170,
+  "powerPs": 231,
+  "powerRpm": "5200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m117"
+    }
+  ],
+  "torqueNm": 405,
+  "torqueRpm": "3750",
+  "type": "item"
+}

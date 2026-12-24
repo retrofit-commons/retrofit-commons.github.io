@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "180.941",
+  "cylinders": 6,
+  "displacementCc": 2195,
+  "family": "M180",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M180 180.941",
+  "powerHp": 108,
+  "powerKw": 81,
+  "powerPs": 110,
+  "powerRpm": "5000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m180"
+    }
+  ],
+  "torqueNm": 172,
+  "torqueRpm": "3500",
+  "type": "item"
+}

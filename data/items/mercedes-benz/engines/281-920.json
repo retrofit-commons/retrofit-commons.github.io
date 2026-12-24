@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "281.920",
+  "cylinders": 3,
+  "displacementCc": 898,
+  "family": "M281",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M281 281.920",
+  "powerHp": 89,
+  "powerKw": 66,
+  "powerPs": 90,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m281"
+    }
+  ],
+  "torqueNm": 135,
+  "torqueRpm": "2500",
+  "type": "item"
+}

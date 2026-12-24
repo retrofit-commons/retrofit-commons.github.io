@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "615.941",
+  "cylinders": 4,
+  "displacementCc": 2197,
+  "family": "OM615",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM615 615.941",
+  "powerHp": 59,
+  "powerKw": 44,
+  "powerPs": 60,
+  "powerRpm": "4200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om615"
+    }
+  ],
+  "torqueNm": 126,
+  "torqueRpm": "2400",
+  "type": "item"
+}

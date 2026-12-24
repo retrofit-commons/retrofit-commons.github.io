@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "276.850",
+  "cylinders": 6,
+  "displacementCc": 3498,
+  "family": "M276",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M276 276.850",
+  "powerHp": 329,
+  "powerKw": 245,
+  "powerPs": 333,
+  "powerRpm": "5250",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m276"
+    }
+  ],
+  "torqueNm": 480,
+  "torqueRpm": "1200",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "611.961",
+  "cylinders": 4,
+  "displacementCc": 2148,
+  "family": "OM611",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM611 611.961",
+  "powerHp": 141,
+  "powerKw": 105,
+  "powerPs": 143,
+  "powerRpm": "4200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om611"
+    }
+  ],
+  "torqueNm": 315,
+  "torqueRpm": "1800",
+  "type": "item"
+}

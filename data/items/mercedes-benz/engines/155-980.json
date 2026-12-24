@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "155.980",
+  "cylinders": 8,
+  "displacementCc": 5439,
+  "family": "M155",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M155 155.980",
+  "powerHp": 617,
+  "powerKw": 460,
+  "powerPs": 625,
+  "powerRpm": "6500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m155"
+    }
+  ],
+  "torqueNm": 780,
+  "torqueRpm": "3250",
+  "type": "item"
+}

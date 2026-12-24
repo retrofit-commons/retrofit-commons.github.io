@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "272.965",
+  "cylinders": 6,
+  "displacementCc": 3498,
+  "family": "M272",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M272 272.965",
+  "powerHp": 268,
+  "powerKw": 200,
+  "powerPs": 272,
+  "powerRpm": "6000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m272"
+    }
+  ],
+  "torqueNm": 350,
+  "torqueRpm": "2400",
+  "type": "item"
+}

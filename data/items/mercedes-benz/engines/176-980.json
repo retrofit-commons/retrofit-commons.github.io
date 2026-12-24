@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "176.980",
+  "cylinders": 8,
+  "displacementCc": 3982,
+  "family": "M176",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M176 176.980",
+  "powerHp": 416,
+  "powerKw": 310,
+  "powerPs": 421,
+  "powerRpm": "5250",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m176"
+    }
+  ],
+  "torqueNm": 610,
+  "torqueRpm": "2250",
+  "type": "item"
+}

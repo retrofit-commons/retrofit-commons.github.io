@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "186.921",
+  "cylinders": 6,
+  "displacementCc": 2996,
+  "family": "M186",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M186 186.921",
+  "powerHp": 125,
+  "powerKw": 93,
+  "powerPs": 126,
+  "powerRpm": "4500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m186"
+    }
+  ],
+  "torqueNm": 221,
+  "torqueRpm": "2600",
+  "type": "item"
+}

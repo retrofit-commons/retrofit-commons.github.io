@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "603.961",
+  "cylinders": 6,
+  "displacementCc": 2996,
+  "family": "OM603",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM603 603.961",
+  "powerHp": 148,
+  "powerKw": 110,
+  "powerPs": 150,
+  "powerRpm": "4600",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om603"
+    }
+  ],
+  "torqueNm": 273,
+  "torqueRpm": "2400",
+  "type": "item"
+}

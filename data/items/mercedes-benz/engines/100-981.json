@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "100.981",
+  "cylinders": 8,
+  "displacementCc": 6332,
+  "family": "M100",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M100 100.981",
+  "powerHp": 247,
+  "powerKw": 184,
+  "powerPs": 250,
+  "powerRpm": "4000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m100"
+    }
+  ],
+  "torqueNm": 500,
+  "torqueRpm": "2800",
+  "type": "item"
+}

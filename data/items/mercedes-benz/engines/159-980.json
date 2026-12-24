@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "159.980",
+  "cylinders": 8,
+  "displacementCc": 6208,
+  "family": "M159",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M159 159.980",
+  "powerHp": 563,
+  "powerKw": 420,
+  "powerPs": 571,
+  "powerRpm": "6800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m159"
+    }
+  ],
+  "torqueNm": 650,
+  "torqueRpm": "4750",
+  "type": "item"
+}

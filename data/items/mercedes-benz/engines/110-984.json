@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "110.984",
+  "cylinders": 6,
+  "displacementCc": 2746,
+  "family": "M110",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M110 110.984",
+  "powerHp": 182,
+  "powerKw": 136,
+  "powerPs": 185,
+  "powerRpm": "5800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m110"
+    }
+  ],
+  "torqueNm": 240,
+  "torqueRpm": "4500",
+  "type": "item"
+}

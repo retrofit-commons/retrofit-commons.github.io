@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "274.920",
+  "cylinders": 4,
+  "displacementCc": 1991,
+  "family": "M274",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M274 274.920",
+  "powerHp": 181,
+  "powerKw": 135,
+  "powerPs": 184,
+  "powerRpm": "5250",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m274"
+    }
+  ],
+  "torqueNm": 300,
+  "torqueRpm": "1200",
+  "type": "item"
+}

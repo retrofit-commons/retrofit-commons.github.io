@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "256.930",
+  "cylinders": 6,
+  "displacementCc": 2999,
+  "family": "M256",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M256 256.930",
+  "powerHp": 429,
+  "powerKw": 320,
+  "powerPs": 435,
+  "powerRpm": "6100",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m256"
+    }
+  ],
+  "torqueNm": 770,
+  "torqueRpm": "1800",
+  "type": "item"
+}

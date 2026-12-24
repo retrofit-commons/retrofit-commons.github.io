@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "102.979",
+  "cylinders": 4,
+  "displacementCc": 2298,
+  "family": "M102",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M102 102.979",
+  "powerHp": 120,
+  "powerKw": 90,
+  "powerPs": 122,
+  "powerRpm": "5100",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m102"
+    }
+  ],
+  "torqueNm": 188,
+  "torqueRpm": "4000",
+  "type": "item"
+}

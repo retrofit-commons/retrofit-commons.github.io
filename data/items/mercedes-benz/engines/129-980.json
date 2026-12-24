@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "129.980",
+  "cylinders": 6,
+  "displacementCc": 2496,
+  "family": "M129",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M129 129.980",
+  "powerHp": 148,
+  "powerKw": 110,
+  "powerPs": 150,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m129"
+    }
+  ],
+  "torqueNm": 216,
+  "torqueRpm": "4200",
+  "type": "item"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "628.962",
+  "cylinders": 8,
+  "displacementCc": 3996,
+  "family": "OM628",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM628 628.962",
+  "powerHp": 247,
+  "powerKw": 184,
+  "powerPs": 250,
+  "powerRpm": "4400",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om628"
+    }
+  ],
+  "torqueNm": 560,
+  "torqueRpm": "1700",
+  "type": "item"
+}

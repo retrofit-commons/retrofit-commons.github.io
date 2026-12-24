@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "622.951",
+  "cylinders": 4,
+  "displacementCc": 1598,
+  "family": "OM622",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM622 622.951",
+  "powerHp": 87,
+  "powerKw": 65,
+  "powerPs": 88,
+  "powerRpm": "3800",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om622"
+    }
+  ],
+  "torqueNm": 230,
+  "torqueRpm": "1500",
+  "type": "item"
+}

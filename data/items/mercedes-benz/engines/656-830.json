@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "656.830",
+  "cylinders": 6,
+  "displacementCc": 2989,
+  "family": "OM656",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM656 656.830",
+  "powerHp": 362,
+  "powerKw": 270,
+  "powerPs": 367,
+  "powerRpm": "4000",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om656"
+    }
+  ],
+  "torqueNm": 750,
+  "torqueRpm": "1350",
+  "type": "item"
+}

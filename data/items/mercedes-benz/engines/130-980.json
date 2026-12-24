@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "130.980",
+  "cylinders": 6,
+  "displacementCc": 2778,
+  "family": "M130",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M130 130.980",
+  "powerHp": 158,
+  "powerKw": 118,
+  "powerPs": 160,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m130"
+    }
+  ],
+  "torqueNm": 240,
+  "torqueRpm": "4250",
+  "type": "item"
+}

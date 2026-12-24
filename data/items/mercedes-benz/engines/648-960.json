@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "648.960",
+  "cylinders": 6,
+  "displacementCc": 3222,
+  "family": "OM648",
+  "fuel": "diesel",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "OM648 648.960",
+  "powerHp": 201,
+  "powerKw": 150,
+  "powerPs": 204,
+  "powerRpm": "4200",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/om648"
+    }
+  ],
+  "torqueNm": 500,
+  "torqueRpm": "1800",
+  "type": "item"
+}

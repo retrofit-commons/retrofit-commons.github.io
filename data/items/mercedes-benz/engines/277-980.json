@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "277.980",
+  "cylinders": 12,
+  "displacementCc": 5980,
+  "family": "M277",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M277 277.980",
+  "powerHp": 523,
+  "powerKw": 390,
+  "powerPs": 530,
+  "powerRpm": "4900",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m277"
+    }
+  ],
+  "torqueNm": 830,
+  "torqueRpm": "1900",
+  "type": "item"
+}

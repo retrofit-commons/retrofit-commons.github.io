@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/engine.schema.json",
+  "code": "120.990",
+  "cylinders": 12,
+  "displacementCc": 7291,
+  "family": "M120",
+  "fuel": "petrol",
+  "kind": "kinds/engine",
+  "maker": "organisations/mercedes-benz",
+  "name": "M120 120.990",
+  "powerHp": 518,
+  "powerKw": 386,
+  "powerPs": 525,
+  "powerRpm": "5500",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://sportlichleicht.com/engines/m120"
+    }
+  ],
+  "torqueNm": 750,
+  "torqueRpm": "4000",
+  "type": "item"
+}
