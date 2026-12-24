@@ -27,5 +27,133 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CL-Class_(C215)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "cl-500-215-375": {
+      "code": "215.375",
+      "engineType": "113.960",
+      "from": "1999-08",
+      "name": "CL 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2006-02",
+      "unitsProduced": "32,224 | combined *"
+    },
+    "cl-55-amg-215-373": {
+      "code": "215.373",
+      "engineType": "113.986",
+      "from": "2000-08",
+      "name": "CL 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "combined *"
+    },
+    "cl-55-amg-215-374": {
+      "code": "215.374",
+      "engineType": "113.991",
+      "from": "2002-09",
+      "name": "CL 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2005-12",
+      "unitsProduced": "4,163"
+    },
+    "cl-55-amg-215-375": {
+      "code": "215.375",
+      "engineType": "113.986",
+      "from": "1999-09",
+      "name": "CL 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2000-07",
+      "unitsProduced": "2,217"
+    },
+    "cl-55-amg-f1-limited-edition-215-373": {
+      "code": "215.373",
+      "engineType": "113.986",
+      "from": "2000",
+      "name": "CL 55 AMG F1 Limited Edition",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2000",
+      "unitsProduced": "55"
+    },
+    "cl-600-215-376": {
+      "code": "215.376",
+      "engineType": "275.950",
+      "from": "2002-09",
+      "name": "CL 600",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2005-12",
+      "unitsProduced": "2,255"
+    },
+    "cl-600-215-378": {
+      "code": "215.378",
+      "engineType": "137.970",
+      "from": "2000-01",
+      "name": "CL 600",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "6,348"
+    },
+    "cl-63-amg-215-378": {
+      "code": "215.378",
+      "engineType": "137.980",
+      "from": "2001-09",
+      "name": "CL 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2002-06",
+      "unitsProduced": "combined *"
+    },
+    "cl-65-amg-215-379": {
+      "code": "215.379",
+      "engineType": "275.980",
+      "from": "2004-03",
+      "name": "CL 65 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c215"
+        }
+      ],
+      "to": "2005-12",
+      "unitsProduced": "777"
+    }
+  }
 }

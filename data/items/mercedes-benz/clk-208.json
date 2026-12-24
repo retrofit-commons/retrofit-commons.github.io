@@ -39,5 +39,244 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "clk-200-208-335": {
+      "code": "208.335",
+      "engineType": "111.945",
+      "from": "1997-04",
+      "name": "CLK 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "45,890 | combined *"
+    },
+    "clk-200-208-435": {
+      "code": "208.435",
+      "engineType": "111.945",
+      "from": "1998-05",
+      "name": "CLK 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "9,077 | combined *"
+    },
+    "clk-200-kompressor-208-344": {
+      "code": "208.344",
+      "engineType": "111.956",
+      "from": "2000-05",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2002-05",
+      "unitsProduced": "24,639"
+    },
+    "clk-200-kompressor-208-345": {
+      "code": "208.345",
+      "engineType": "111.944",
+      "from": "1997-03",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "15,985 | combined *"
+    },
+    "clk-200-kompressor-208-444": {
+      "code": "208.444",
+      "engineType": "111.956",
+      "from": "2000-05",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2003-03",
+      "unitsProduced": "12,906"
+    },
+    "clk-200-kompressor-208-445": {
+      "code": "208.445",
+      "engineType": "111.944",
+      "from": "1998-05",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "2,654 | combined *"
+    },
+    "clk-230-kompressor-208-347": {
+      "code": "208.347",
+      "engineType": "111.975",
+      "from": "1997-04",
+      "name": "CLK 230 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "37,479 | combined *"
+    },
+    "clk-230-kompressor-208-348": {
+      "code": "208.348",
+      "engineType": "111.982",
+      "from": "2000-05",
+      "name": "CLK 230 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2002-05",
+      "unitsProduced": "14,555"
+    },
+    "clk-230-kompressor-208-447": {
+      "code": "208.447",
+      "engineType": "111.975",
+      "from": "1998-05",
+      "name": "CLK 230 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "13,527 | combined *"
+    },
+    "clk-230-kompressor-208-448": {
+      "code": "208.448",
+      "engineType": "111.982",
+      "from": "2000-05",
+      "name": "CLK 230 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2003-03",
+      "unitsProduced": "10,317"
+    },
+    "clk-320-208-365": {
+      "code": "208.365",
+      "engineType": "112.940",
+      "from": "1997-05",
+      "name": "CLK 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2002-05",
+      "unitsProduced": "68,778 | combined *"
+    },
+    "clk-320-208-465": {
+      "code": "208.465",
+      "engineType": "112.940",
+      "from": "1998-05",
+      "name": "CLK 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2003-03",
+      "unitsProduced": "44,781 | combined *"
+    },
+    "clk-430-208-370": {
+      "code": "208.370",
+      "engineType": "113.943",
+      "from": "1998-06",
+      "name": "CLK 430",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2002-05",
+      "unitsProduced": "22,660 | combined *"
+    },
+    "clk-430-208-470": {
+      "code": "208.470",
+      "engineType": "113.943",
+      "from": "1999-07",
+      "name": "CLK 430",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2003-03",
+      "unitsProduced": "20,467"
+    },
+    "clk-55-amg-208-374": {
+      "code": "208.374",
+      "engineType": "113.984",
+      "from": "1999-10",
+      "name": "CLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c208"
+        }
+      ],
+      "to": "2002-05",
+      "unitsProduced": "3,381"
+    },
+    "clk-55-amg-208-470": {
+      "code": "208.470",
+      "engineType": "113.984",
+      "from": "1999-10",
+      "name": "CLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2001-05",
+      "unitsProduced": "combined *"
+    },
+    "clk-55-amg-208-474": {
+      "code": "208.474",
+      "engineType": "113.984",
+      "from": "2001-05",
+      "name": "CLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a208"
+        }
+      ],
+      "to": "2002-06"
+    }
+  }
 }

@@ -27,5 +27,112 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R170)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "slk-200-170-435": {
+      "code": "170.435",
+      "engineType": "111.946",
+      "from": "1996-07",
+      "gearing": "717.417 · / 717.418 · / 722.602",
+      "name": "SLK 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2000-02",
+      "unitsProduced": "44,846"
+    },
+    "slk-200-compressor-170-444": {
+      "code": "170.444",
+      "engineType": "111.958",
+      "from": "2000-02",
+      "gearing": "716.622 · / 716.630 · / 722.616",
+      "name": "SLK 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2004-04",
+      "unitsProduced": "113,520"
+    },
+    "slk-200-compressor-170-445": {
+      "code": "170.445",
+      "engineType": "111.943",
+      "from": "1996-08",
+      "gearing": "717.460",
+      "name": "SLK 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2000-02",
+      "unitsProduced": "12,353"
+    },
+    "slk-230-compressor-170-447": {
+      "code": "170.447",
+      "engineType": "111.973",
+      "from": "1996-07",
+      "gearing": "717.460 · / 722.605",
+      "name": "SLK 230 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2000-02",
+      "unitsProduced": "55,449"
+    },
+    "slk-230-compressor-170-449": {
+      "code": "170.449",
+      "engineType": "111.983",
+      "from": "2000-02",
+      "gearing": "716.622 · / 716.630 · / 716.662 · / 722.616",
+      "name": "SLK 230 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2004-04",
+      "unitsProduced": "47,305"
+    },
+    "slk-32-amg-170-466": {
+      "code": "170.466",
+      "engineType": "112.960",
+      "from": "2001-01",
+      "gearing": "722.641",
+      "name": "SLK 32 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2004-03",
+      "unitsProduced": "4,333"
+    },
+    "slk-320-170-465": {
+      "code": "170.465",
+      "engineType": "112.947",
+      "from": "2000-02",
+      "gearing": "716.660 · / 716.667 · / 722.618",
+      "name": "SLK 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r170"
+        }
+      ],
+      "to": "2004-04",
+      "unitsProduced": "33,416"
+    }
+  }
 }

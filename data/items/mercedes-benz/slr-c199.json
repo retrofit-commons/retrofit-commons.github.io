@@ -39,5 +39,67 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "slr-199-376": {
+      "code": "199.376",
+      "engineType": "155.980",
+      "from": "2004-04",
+      "gearing": "722.648",
+      "name": "SLR",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c199"
+        }
+      ],
+      "to": "2008-06",
+      "unitsProduced": "combined *"
+    },
+    "slr-722-gt-199-376": {
+      "code": "199.376",
+      "engineType": "155.980",
+      "from": "2006-08",
+      "gearing": "722.648",
+      "name": "SLR 722 GT",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c199"
+        }
+      ],
+      "to": "2008-06",
+      "unitsProduced": "21"
+    },
+    "slr-722-s-199-476": {
+      "code": "199.476",
+      "engineType": "155.980",
+      "from": "2009",
+      "gearing": "722.648",
+      "name": "SLR 722 S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r199"
+        }
+      ],
+      "to": "2009",
+      "unitsProduced": "150"
+    },
+    "slr-mclaren-roadster-199-476": {
+      "code": "199.476",
+      "engineType": "155.980",
+      "from": "2007-08",
+      "gearing": "722.648",
+      "name": "SLR McLaren Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r199"
+        }
+      ],
+      "to": "2009-05",
+      "unitsProduced": "670"
+    }
+  }
 }

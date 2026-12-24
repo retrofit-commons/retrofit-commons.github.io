@@ -27,5 +27,146 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R172)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "slc-180-172-431": {
+      "code": "172.431",
+      "engineType": "274.910",
+      "from": "2016-01",
+      "gearing": "725.008",
+      "name": "SLC 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ]
+    },
+    "slc-200-172-434": {
+      "code": "172.434",
+      "engineType": "274.920",
+      "from": "2015-05",
+      "gearing": "725.008",
+      "name": "SLC 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ]
+    },
+    "slc-250-d-172-404": {
+      "code": "172.404",
+      "engineType": "651.980",
+      "from": "2015-05",
+      "gearing": "725.018",
+      "name": "SLC 250 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ],
+      "to": "2017-04"
+    },
+    "slc-300-172-438": {
+      "code": "172.438",
+      "engineType": "274.920",
+      "from": "2015-05",
+      "gearing": "725.008",
+      "name": "SLC 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ]
+    },
+    "slc-43-172-466": {
+      "code": "172.466",
+      "engineType": "276.822",
+      "from": "2016-01",
+      "gearing": "725.018",
+      "name": "SLC 43",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ]
+    },
+    "slk-200-172-448": {
+      "code": "172.448",
+      "engineType": "271.861",
+      "from": "2010-12",
+      "gearing": "711.655 · / 722.997",
+      "name": "SLK 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ],
+      "to": "2015-07",
+      "unitsProduced": "54,671"
+    },
+    "slk-250-172-447": {
+      "code": "172.447",
+      "engineType": "271.861",
+      "from": "2010-12",
+      "gearing": "711.653 · / 722.997",
+      "name": "SLK 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ],
+      "to": "2015-06",
+      "unitsProduced": "23,316"
+    },
+    "slk-250-cdi-172-403": {
+      "code": "172.403",
+      "engineType": "651.980",
+      "from": "2011-09",
+      "gearing": "711.670 · / 722.908",
+      "name": "SLK 250 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ],
+      "to": "2015-06",
+      "unitsProduced": "17,990"
+    },
+    "slk-350-172-457": {
+      "code": "172.457",
+      "engineType": "276.956",
+      "from": "2010-12",
+      "gearing": "722.906",
+      "name": "SLK 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ],
+      "to": "2015-05"
+    },
+    "slk-55-amg-172-475": {
+      "code": "172.475",
+      "engineType": "152.980",
+      "from": "2011-09",
+      "gearing": "722.909",
+      "name": "SLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r172"
+        }
+      ],
+      "to": "2015-05"
+    }
+  }
 }

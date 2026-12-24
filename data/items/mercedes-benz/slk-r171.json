@@ -27,5 +27,106 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R171)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "slk-200-compressor-171-442": {
+      "code": "171.442",
+      "engineType": "271.944",
+      "from": "2003-12",
+      "gearing": "711.656 · / 716.628 · / 716.631 · / 722.695",
+      "name": "SLK 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2007-12",
+      "unitsProduced": "106,542"
+    },
+    "slk-200-compressor-171-445": {
+      "code": "171.445",
+      "engineType": "271.954",
+      "from": "2008-01",
+      "name": "SLK 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2011-02"
+    },
+    "slk-280-171-454": {
+      "code": "171.454",
+      "engineType": "272.942",
+      "from": "2005-04",
+      "gearing": "711.654 · / 716.660 · / 716.669 · / 722.999",
+      "name": "SLK 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2007-12",
+      "unitsProduced": "40,415"
+    },
+    "slk-350-171-456": {
+      "code": "171.456",
+      "engineType": "272.963",
+      "from": "2004-05",
+      "gearing": "711.654 · / 716.660 · / 716.669 · / 722.906",
+      "name": "SLK 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2007-12",
+      "unitsProduced": "44,905"
+    },
+    "slk-350-171-458": {
+      "code": "171.458",
+      "engineType": "272.969",
+      "from": "2008-01",
+      "name": "SLK 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2011-02"
+    },
+    "slk-55-amg-171-473": {
+      "code": "171.473",
+      "engineType": "113.989",
+      "from": "2004-09",
+      "gearing": "722.907",
+      "name": "SLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2007-12"
+    },
+    "slk-55-amg-black-series-171-473": {
+      "code": "171.473",
+      "engineType": "113.989",
+      "from": "2006-07",
+      "gearing": "722.907",
+      "name": "SLK 55 AMG Black Series",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r171"
+        }
+      ],
+      "to": "2007-12"
+    }
+  }
 }

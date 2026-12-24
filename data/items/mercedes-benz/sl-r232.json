@@ -27,5 +27,55 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "sl-43-232-450": {
+      "code": "232.450",
+      "engineType": "139",
+      "gearing": "725.1",
+      "name": "SL 43",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r232"
+        }
+      ]
+    },
+    "sl-55-4matic-232-480": {
+      "code": "232.480",
+      "engineType": "177",
+      "gearing": "725.1",
+      "name": "SL 55 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r232"
+        }
+      ]
+    },
+    "sl-63-4matic-232-481": {
+      "code": "232.481",
+      "engineType": "177",
+      "gearing": "725.1",
+      "name": "SL 63 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r232"
+        }
+      ]
+    },
+    "sl-63-s-e-performance-232-482": {
+      "code": "232.482",
+      "engineType": "177",
+      "gearing": "725.1",
+      "name": "SL 63 S E Performance",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r232"
+        }
+      ]
+    }
+  }
 }

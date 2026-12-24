@@ -39,5 +39,469 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W220)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "s-280-220-063": {
+      "code": "220.063",
+      "engineType": "112.922",
+      "from": "1998-12",
+      "gearing": "722.6",
+      "name": "S 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-08",
+      "unitsProduced": "12,157"
+    },
+    "s-280-lwb-220-163": {
+      "code": "220.163",
+      "engineType": "112.922",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 280 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "3,596"
+    },
+    "s-320-220-065": {
+      "code": "220.065",
+      "engineType": "112.944",
+      "from": "1998-07",
+      "gearing": "722.6",
+      "name": "S 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "47,349"
+    },
+    "s-320-cdi-220-025": {
+      "code": "220.025",
+      "engineType": "648.960",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-08",
+      "unitsProduced": "18,342"
+    },
+    "s-320-cdi-220-026": {
+      "code": "220.026",
+      "engineType": "613.961",
+      "from": "1999-11",
+      "gearing": "722.6",
+      "name": "S 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "29,861"
+    },
+    "s-320-cdi-lwb-220-125": {
+      "code": "220.125",
+      "engineType": "648.960",
+      "from": "2002-10",
+      "gearing": "722.6",
+      "name": "S 320 CDI LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07"
+    },
+    "s-320-cdi-lwb-220-126": {
+      "code": "220.126",
+      "engineType": "613.961",
+      "from": "2001-09",
+      "gearing": "722.6",
+      "name": "S 320 CDI LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-07",
+      "unitsProduced": "335"
+    },
+    "s-320-lwb-220-165": {
+      "code": "220.165",
+      "engineType": "112.944",
+      "from": "1998-07",
+      "gearing": "722.6",
+      "name": "S 320 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "41,428"
+    },
+    "s-350-220-067": {
+      "code": "220.067",
+      "engineType": "112.972",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-08",
+      "unitsProduced": "14,165"
+    },
+    "s-350-4matic-220-087": {
+      "code": "220.087",
+      "engineType": "112.975",
+      "from": "2003-06",
+      "gearing": "722.6",
+      "name": "S 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "633"
+    },
+    "s-350-4matic-lwb-220-187": {
+      "code": "220.187",
+      "engineType": "112.975",
+      "from": "2003-06",
+      "gearing": "722.6",
+      "name": "S 350 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "850"
+    },
+    "s-350-lwb-220-167": {
+      "code": "220.167",
+      "engineType": "112.972",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 350 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-08",
+      "unitsProduced": "28,567"
+    },
+    "s-400-cdi-220-028": {
+      "code": "220.028",
+      "engineType": "628.960",
+      "from": "2000-07",
+      "gearing": "722.6",
+      "name": "S 400 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "7,874"
+    },
+    "s-400-cdi-lwb-220-128": {
+      "code": "220.128",
+      "engineType": "628.960",
+      "from": "2000-08",
+      "gearing": "722.6",
+      "name": "S 400 CDI LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "3,058"
+    },
+    "s-430-220-070": {
+      "code": "220.070",
+      "engineType": "113.941",
+      "from": "1998-09",
+      "gearing": "722.6 · / 722.9",
+      "name": "S 430",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "11,344"
+    },
+    "s-430-4matic-220-083": {
+      "code": "220.083",
+      "engineType": "113.948",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 430 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "1,423"
+    },
+    "s-430-4matic-lwb-220-183": {
+      "code": "220.183",
+      "engineType": "113.948",
+      "from": "2002-08",
+      "gearing": "722.6",
+      "name": "S 430 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-09",
+      "unitsProduced": "10,847"
+    },
+    "s-430-lwb-220-170": {
+      "code": "220.170",
+      "engineType": "113.941",
+      "from": "1998-09",
+      "gearing": "722.6 · / 722.9",
+      "name": "S 430 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-08",
+      "unitsProduced": "75,328"
+    },
+    "s-500-220-075": {
+      "code": "220.075",
+      "engineType": "113.960",
+      "from": "1998-09",
+      "gearing": "722.6 · / 722.9",
+      "name": "S 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "21,391"
+    },
+    "s-500-4matic-220-084": {
+      "code": "220.084",
+      "engineType": "113.966",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "1,445"
+    },
+    "s-500-4matic-lwb-220-184": {
+      "code": "220.184",
+      "engineType": "113.966",
+      "from": "2002-08",
+      "gearing": "722.6",
+      "name": "S 500 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-09",
+      "unitsProduced": "13,668"
+    },
+    "s-500-lwb-220-175": {
+      "code": "220.175",
+      "engineType": "113.960",
+      "from": "1998-07",
+      "gearing": "722.633 · / 722.9",
+      "name": "S 500 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-12",
+      "unitsProduced": "108,823"
+    },
+    "s-55-amg-220-073": {
+      "code": "220.073",
+      "engineType": "113.986",
+      "from": "2000-08",
+      "gearing": "722.6",
+      "name": "S 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-08"
+    },
+    "s-55-amg-220-075": {
+      "code": "220.075",
+      "engineType": "113.986",
+      "from": "1999-03",
+      "gearing": "722.6",
+      "name": "S 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2000-07",
+      "unitsProduced": "combined *"
+    },
+    "s-55-amg-kompressor-220-074": {
+      "code": "220.074",
+      "engineType": "113.991",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 55 AMG Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "469"
+    },
+    "s-55-amg-kompressor-lwb-220-174": {
+      "code": "220.174",
+      "engineType": "113.991",
+      "from": "2002-09",
+      "gearing": "722.6",
+      "name": "S 55 AMG Kompressor LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "5,469"
+    },
+    "s-55-amg-lwb-220-173": {
+      "code": "220.173",
+      "engineType": "113.986",
+      "from": "2000-10",
+      "gearing": "722.6",
+      "name": "S 55 AMG LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-08"
+    },
+    "s-600-lwb-220-176": {
+      "code": "220.176",
+      "engineType": "275.950",
+      "from": "2002-08",
+      "gearing": "722.6",
+      "name": "S 600 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-12",
+      "unitsProduced": "7,944"
+    },
+    "s-600-lwb-220-178": {
+      "code": "220.178",
+      "engineType": "137.970",
+      "from": "2000-01",
+      "gearing": "722.6",
+      "name": "S 600 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "11,693"
+    },
+    "s-63-amg-lwb-220-178": {
+      "code": "220.178",
+      "engineType": "137.980",
+      "from": "2001-09",
+      "gearing": "722.6",
+      "name": "S 63 AMG LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2002",
+      "unitsProduced": "combined *"
+    },
+    "s-65-amg-lwb-220-179": {
+      "code": "220.179",
+      "engineType": "275.980",
+      "from": "2004-03",
+      "gearing": "722.6",
+      "name": "S 65 AMG LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w220"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "630"
+    }
+  }
 }

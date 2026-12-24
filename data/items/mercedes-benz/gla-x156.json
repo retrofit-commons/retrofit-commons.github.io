@@ -27,5 +27,159 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "gla-180-156-942": {
+      "code": "156.942",
+      "engineType": "270.910",
+      "from": "2015-02",
+      "name": "GLA 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ]
+    },
+    "gla-180-cdi-156-912": {
+      "code": "156.912",
+      "engineType": "607.951",
+      "from": "2014-09",
+      "name": "GLA 180 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2018-05"
+    },
+    "gla-200-156-943": {
+      "code": "156.943",
+      "engineType": "270.910",
+      "from": "2013-12",
+      "name": "GLA 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ]
+    },
+    "gla-200-cdi-156-908": {
+      "code": "156.908",
+      "engineType": "651.930",
+      "from": "2013-12",
+      "name": "GLA 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2019-04"
+    },
+    "gla-200-cdi-4matic-156-902": {
+      "code": "156.902",
+      "engineType": "651.930",
+      "from": "2013-12",
+      "name": "GLA 200 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2018-05"
+    },
+    "gla-220-4matic-156-947": {
+      "code": "156.947",
+      "engineType": "270.920",
+      "from": "2017-01",
+      "name": "GLA 220 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ]
+    },
+    "gla-220-cdi-156-903": {
+      "code": "156.903",
+      "engineType": "651.930",
+      "from": "2013-12",
+      "name": "GLA 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2019-04"
+    },
+    "gla-220-cdi-4matic-156-905": {
+      "code": "156.905",
+      "engineType": "651.930",
+      "from": "2013-12",
+      "name": "GLA 220 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2019-04"
+    },
+    "gla-250-156-944": {
+      "code": "156.944",
+      "engineType": "270.920",
+      "from": "2013-12",
+      "name": "GLA 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ]
+    },
+    "gla-250-4matic-156-946": {
+      "code": "156.946",
+      "engineType": "270.920",
+      "from": "2013-12",
+      "gearing": "724.011",
+      "name": "GLA 250 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ]
+    },
+    "gla-45-156-952": {
+      "code": "156.952",
+      "engineType": "133.980",
+      "from": "2015-09",
+      "name": "GLA 45",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2019-04"
+    },
+    "gla-45-amg-156-952": {
+      "code": "156.952",
+      "engineType": "133.980",
+      "from": "2014-07",
+      "name": "GLA 45 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x156"
+        }
+      ],
+      "to": "2015-08"
+    }
+  }
 }

@@ -39,5 +39,413 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "c-180-202-018": {
+      "code": "202.018",
+      "engineType": "111.920 | 111.921",
+      "from": "1993-03",
+      "name": "C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "583,514 | combined *"
+    },
+    "c-180-202-078": {
+      "code": "202.078",
+      "engineType": "111.920 · 111.921",
+      "from": "1996-06",
+      "gearing": "717.416 · / 717.417 · / 717.418 · / 722.602 · / 722.603",
+      "name": "C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2000-09"
+    },
+    "c-180-202-081": {
+      "code": "202.081",
+      "engineType": "111.952",
+      "from": "2000-09",
+      "gearing": "716.624 · / 722.615",
+      "name": "C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-200-202-020": {
+      "code": "202.020",
+      "engineType": "111.941 | 111.945",
+      "from": "1994-01",
+      "name": "C 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "193,514 | combined *"
+    },
+    "c-200-202-080": {
+      "code": "202.080",
+      "engineType": "111.941 · 111.945",
+      "from": "1996-06",
+      "gearing": "717.417 · / 717.418 · / 722.602",
+      "name": "C 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-200-cdi-202-194": {
+      "code": "202.194",
+      "engineType": "611.960",
+      "from": "1998-03",
+      "gearing": "717.466 · / 722.614 · / 722.699",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-200-compressor-202-025": {
+      "code": "202.025",
+      "engineType": "111.944",
+      "from": "1995-09",
+      "name": "C 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "12,344"
+    },
+    "c-200-d-202-180": {
+      "code": "202.180",
+      "engineType": "604.915",
+      "from": "1996-10",
+      "gearing": "717.416 · / 717.418 · / 722.602 · / 722.603",
+      "name": "C 200 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-200-diesel-202-120": {
+      "code": "202.120",
+      "engineType": "601.913",
+      "from": "1993-02",
+      "name": "C 200 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1995-10",
+      "unitsProduced": "39,207"
+    },
+    "c-200-diesel-202-122": {
+      "code": "202.122",
+      "engineType": "604.915",
+      "from": "1996-04",
+      "name": "C 200 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "1,063"
+    },
+    "c-200-kompressor-202-082": {
+      "code": "202.082",
+      "engineType": "111.944",
+      "from": "1996-11",
+      "gearing": "717.460 · / 722.605",
+      "name": "C 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2000-08"
+    },
+    "c-200-kompressor-202-087": {
+      "code": "202.087",
+      "engineType": "111.956",
+      "from": "2000-09",
+      "gearing": "716.627 · / 722.616",
+      "name": "C 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-220-202-022": {
+      "code": "202.022",
+      "engineType": "111.961",
+      "from": "1993-03",
+      "name": "C 220",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1996-08",
+      "unitsProduced": "140,915"
+    },
+    "c-220-cdi-202-193": {
+      "code": "202.193",
+      "engineType": "611.960",
+      "from": "1997-09",
+      "gearing": "717.460 · / 717.466 · / 722.612 · / 722.614",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-220-d-202-182": {
+      "code": "202.182",
+      "engineType": "604.910",
+      "from": "1996-06",
+      "gearing": "717.416 · / 717.418 · / 722.602 · / 722.603",
+      "name": "C 220 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-220-diesel-202-121": {
+      "code": "202.121",
+      "engineType": "604.910",
+      "from": "1993-08",
+      "name": "C 220 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "146,193"
+    },
+    "c-230-202-023": {
+      "code": "202.023",
+      "engineType": "111.974",
+      "from": "1996-05",
+      "name": "C 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "59,706"
+    },
+    "c-230-202-083": {
+      "code": "202.083",
+      "engineType": "111.974",
+      "from": "1996-06",
+      "gearing": "717.417 · / 722.600",
+      "name": "C 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "1998-06"
+    },
+    "c-230-compressor-202-024": {
+      "code": "202.024",
+      "engineType": "111.975",
+      "from": "1995-09",
+      "name": "C 230 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "63,595"
+    },
+    "c-230-kompressor-202-085": {
+      "code": "202.085",
+      "engineType": "111.975",
+      "from": "1997-06",
+      "gearing": "717.460 · / 722.605",
+      "name": "C 230 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2000-09"
+    },
+    "c-240-202-086": {
+      "code": "202.086",
+      "engineType": "112.910",
+      "from": "1997-06",
+      "gearing": "717.464 · / 722.609",
+      "name": "C 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2000-09"
+    },
+    "c-240-202-088": {
+      "code": "202.088",
+      "engineType": "112.915",
+      "from": "2000-09",
+      "gearing": "716.626 · / 722.698",
+      "name": "C 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-250-diesel-202-125": {
+      "code": "202.125",
+      "engineType": "605.910",
+      "from": "1993-06",
+      "name": "C 250 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1996-07",
+      "unitsProduced": "44,801"
+    },
+    "c-250-turbodiesel-202-128": {
+      "code": "202.128",
+      "engineType": "605.960",
+      "from": "1995-09",
+      "name": "C 250 Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "59,772"
+    },
+    "c-250-turbodiesel-202-188": {
+      "code": "202.188",
+      "engineType": "605.960",
+      "from": "1996-06",
+      "gearing": "717.460 · / 722.604 · / 722.612",
+      "name": "C 250 Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-280-202-028": {
+      "code": "202.028",
+      "engineType": "104.941",
+      "from": "1993-05",
+      "name": "C 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-07",
+      "unitsProduced": "103,374"
+    },
+    "c-280-202-089": {
+      "code": "202.089",
+      "engineType": "112.920",
+      "from": "1997-06",
+      "gearing": "717.465 · / 716.626 · / 722.606 · / 722.617",
+      "name": "C 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2001-01"
+    },
+    "c-36-amg-202-028": {
+      "code": "202.028",
+      "engineType": "104.993",
+      "from": "1993-09",
+      "name": "C 36 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w202"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "5,221"
+    },
+    "c-43-amg-202-093": {
+      "code": "202.093",
+      "engineType": "113.944",
+      "from": "1997-08",
+      "gearing": "722.621 · / 722.631",
+      "name": "C 43 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s202"
+        }
+      ],
+      "to": "2000-05"
+    }
+  }
 }

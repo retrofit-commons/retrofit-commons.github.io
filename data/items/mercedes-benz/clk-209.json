@@ -39,5 +39,403 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "clk-200-cgi-209-343": {
+      "code": "209.343",
+      "engineType": "271.942",
+      "from": "2003-07",
+      "name": "CLK 200 CGI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2005-04",
+      "unitsProduced": "482"
+    },
+    "clk-200-cgi-209-443": {
+      "code": "209.443",
+      "engineType": "271.942",
+      "from": "2002-02",
+      "name": "CLK 200 CGI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2003-02",
+      "unitsProduced": "35"
+    },
+    "clk-200-kompressor-209-341": {
+      "code": "209.341",
+      "engineType": "271.950",
+      "from": "2006-12",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-200-kompressor-209-342": {
+      "code": "209.342",
+      "engineType": "271.940",
+      "from": "2002-07",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2006-12",
+      "unitsProduced": "combined * | 45,848"
+    },
+    "clk-200-kompressor-209-441": {
+      "code": "209.441",
+      "engineType": "271.950",
+      "from": "2006-12",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-200-kompressor-209-442": {
+      "code": "209.442",
+      "engineType": "271.940",
+      "from": "2003-02",
+      "gearing": "722.695",
+      "name": "CLK 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2007-04",
+      "unitsProduced": "28,951 | combined *"
+    },
+    "clk-220-cdi-209-308": {
+      "code": "209.308",
+      "engineType": "646.963",
+      "from": "2005-05",
+      "name": "CLK 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-240-209-361": {
+      "code": "209.361",
+      "engineType": "112.912",
+      "from": "2002-02",
+      "name": "CLK 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2005-05",
+      "unitsProduced": "23,345"
+    },
+    "clk-240-209-461": {
+      "code": "209.461",
+      "engineType": "112.912",
+      "from": "2003-03",
+      "name": "CLK 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2005-05",
+      "unitsProduced": "6,209"
+    },
+    "clk-270-cdi-209-316": {
+      "code": "209.316",
+      "engineType": "646",
+      "from": "2002-09",
+      "name": "CLK 270 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2005-05",
+      "unitsProduced": "38,393"
+    },
+    "clk-280-209-354": {
+      "code": "209.354",
+      "engineType": "272.940",
+      "from": "2005-06",
+      "name": "CLK 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-280-209-454": {
+      "code": "209.454",
+      "engineType": "272.940",
+      "from": "2005-07",
+      "name": "CLK 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-320-209-365": {
+      "code": "209.365",
+      "engineType": "112.955",
+      "from": "2002-02",
+      "gearing": "722.618",
+      "name": "CLK 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2005-05",
+      "unitsProduced": "39,897"
+    },
+    "clk-320-209-465": {
+      "code": "209.465",
+      "engineType": "112.955",
+      "from": "2003-03",
+      "name": "CLK 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2005-05",
+      "unitsProduced": "24,068"
+    },
+    "clk-320-cdi-209-320": {
+      "code": "209.320",
+      "engineType": "642.910",
+      "from": "2005-05",
+      "name": "CLK 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-320-cdi-209-420": {
+      "code": "209.420",
+      "engineType": "642.910",
+      "from": "2005-10",
+      "name": "CLK 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-350-209-356": {
+      "code": "209.356",
+      "engineType": "272.960",
+      "from": "2005-06",
+      "name": "CLK 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-350-209-456": {
+      "code": "209.456",
+      "engineType": "272.960",
+      "from": "2005-05",
+      "name": "CLK 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-500-209-372": {
+      "code": "209.372",
+      "engineType": "273.967",
+      "name": "CLK 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ]
+    },
+    "clk-500-209-375": {
+      "code": "209.375",
+      "engineType": "113.968",
+      "from": "2002-02",
+      "name": "CLK 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2006-06",
+      "unitsProduced": "16,941 | combined *"
+    },
+    "clk-500-209-472": {
+      "code": "209.472",
+      "engineType": "273.967",
+      "from": "2006-06",
+      "name": "CLK 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-500-209-475": {
+      "code": "209.475",
+      "engineType": "113.968",
+      "from": "2003-04",
+      "name": "CLK 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2006-06",
+      "unitsProduced": "15,912 | combined *"
+    },
+    "clk-500-designo-by-giorgio-armani-209-475": {
+      "code": "209.475",
+      "engineType": "113.968",
+      "from": "2005",
+      "name": "CLK 500 designo by Giorgio Armani",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2005",
+      "unitsProduced": "100"
+    },
+    "clk-55-amg-209-376": {
+      "code": "209.376",
+      "engineType": "113.987",
+      "from": "2002-09",
+      "name": "CLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2006-05",
+      "unitsProduced": "2,893 | combined *"
+    },
+    "clk-55-amg-209-476": {
+      "code": "209.476",
+      "engineType": "113.987",
+      "from": "2003-04",
+      "name": "CLK 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2006-05",
+      "unitsProduced": "2,711 | combined *"
+    },
+    "clk-63-amg-209-377": {
+      "code": "209.377",
+      "engineType": "156.982",
+      "from": "2006-06",
+      "gearing": "722.907",
+      "name": "CLK 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-63-amg-209-477": {
+      "code": "209.477",
+      "engineType": "156.982",
+      "from": "2006-06",
+      "name": "CLK 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2010"
+    },
+    "clk-dtm-amg-209-342": {
+      "code": "209.342",
+      "engineType": "113.994",
+      "from": "2004",
+      "gearing": "722.695",
+      "name": "CLK DTM AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c209"
+        }
+      ],
+      "to": "2004",
+      "unitsProduced": "100"
+    },
+    "clk-dtm-amg-209-442": {
+      "code": "209.442",
+      "engineType": "113.994",
+      "from": "2006",
+      "gearing": "722.649",
+      "name": "CLK DTM AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a209"
+        }
+      ],
+      "to": "2006",
+      "unitsProduced": "80"
+    }
+  }
 }

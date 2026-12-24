@@ -39,5 +39,833 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "e-200-210-035": {
+      "code": "210.035",
+      "engineType": "111.942 | 111.945",
+      "from": "1995-05",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "144,362 | combined *"
+    },
+    "e-200-cdi-210-007": {
+      "code": "210.007",
+      "engineType": "611.960 | 611.961",
+      "from": "1998-06",
+      "name": "E 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "48,573 | combined *"
+    },
+    "e-200-compressor-210-045": {
+      "code": "210.045",
+      "engineType": "111.947",
+      "from": "1997-08",
+      "name": "E 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "15,432 | combined *"
+    },
+    "e-200-compressor-210-048": {
+      "code": "210.048",
+      "engineType": "111.957",
+      "from": "2000-05",
+      "name": "E 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "37,235"
+    },
+    "e-200-diesel-210-003": {
+      "code": "210.003",
+      "engineType": "604.917",
+      "from": "1996-06",
+      "name": "E 200 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1998-07",
+      "unitsProduced": "688"
+    },
+    "e-200-kompressor-wagon-210-245": {
+      "code": "210.245",
+      "engineType": "111.947",
+      "from": "1997-08",
+      "gearing": "717.460 | 716.622",
+      "name": "E 200 Kompressor Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "2,083 | combined *"
+    },
+    "e-200-wagon-210-235": {
+      "code": "210.235",
+      "engineType": "111.945",
+      "from": "1996-04",
+      "gearing": "716.620",
+      "name": "E 200 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "12,841 | combined *"
+    },
+    "e-200-wagon-210-248": {
+      "code": "210.248",
+      "engineType": "111.957",
+      "from": "2000-05",
+      "gearing": "716.622",
+      "name": "E 200 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "6,658"
+    },
+    "e-220-cdi-210-006": {
+      "code": "210.006",
+      "engineType": "611.960 | 611.961",
+      "from": "1998-06",
+      "name": "E 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "94,531 | combined *"
+    },
+    "e-220-cdi-lwb-rolling-chassis-210-606": {
+      "code": "210.606",
+      "engineType": "611.960 | 611.961",
+      "from": "1998-06",
+      "gearing": "722.614",
+      "name": "E 220 CDI LWB Rolling Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "987 | combined *"
+    },
+    "e-220-cdi-wagon-210-206": {
+      "code": "210.206",
+      "engineType": "611.960 | 611.961",
+      "from": "1998-06",
+      "gearing": "717.466 | 716.640",
+      "name": "E 220 CDI Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "40,037 | combined *"
+    },
+    "e-220-diesel-210-004": {
+      "code": "210.004",
+      "engineType": "604.910",
+      "from": "1995-05",
+      "name": "E 220 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1999-06",
+      "unitsProduced": "64,531"
+    },
+    "e-230-210-037": {
+      "code": "210.037",
+      "engineType": "111.970",
+      "from": "1995-05",
+      "name": "E 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1998-06",
+      "unitsProduced": "109,527"
+    },
+    "e-230-wagon-210-237": {
+      "code": "210.237",
+      "engineType": "111.970",
+      "from": "1996-04",
+      "gearing": "717.417",
+      "name": "E 230 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1998-01",
+      "unitsProduced": "10,773"
+    },
+    "e-240-2-6-liter-engine-210-062": {
+      "code": "210.062",
+      "engineType": "112.914",
+      "from": "2000-05",
+      "name": "E 240 (2.6-liter engine)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-02",
+      "unitsProduced": "35,354"
+    },
+    "e-240-210-061": {
+      "code": "210.061",
+      "engineType": "112.911",
+      "from": "1997-08",
+      "name": "E 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "94,455 | combined *"
+    },
+    "e-240-wagon-210-261": {
+      "code": "210.261",
+      "engineType": "112.911",
+      "from": "1997-08",
+      "gearing": "717.463 · / 722.609 · / 722.698 | 716.621",
+      "name": "E 240 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2000-06",
+      "unitsProduced": "combined * | 21,154"
+    },
+    "e-240-wagon-210-262": {
+      "code": "210.262",
+      "engineType": "112.914",
+      "from": "2000-05",
+      "gearing": "716.623",
+      "name": "E 240 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "9,503"
+    },
+    "e-250-diesel-210-010": {
+      "code": "210.010",
+      "engineType": "605.912",
+      "from": "1995-06",
+      "name": "E 250 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "14,520"
+    },
+    "e-250-diesel-lwb-rolling-chassis-210-610": {
+      "code": "210.610",
+      "engineType": "605.912",
+      "from": "1996-07",
+      "gearing": "717.417",
+      "name": "E 250 Diesel LWB Rolling Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1998-06",
+      "unitsProduced": "264"
+    },
+    "e-250-diesel-wagon-210-210": {
+      "code": "210.210",
+      "engineType": "605.912",
+      "from": "1996-05",
+      "gearing": "717.417",
+      "name": "E 250 Diesel Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1999-06",
+      "unitsProduced": "1,399"
+    },
+    "e-250-turbodiesel-210-015": {
+      "code": "210.015",
+      "engineType": "605.962",
+      "from": "1997-09",
+      "name": "E 250 Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "11,262"
+    },
+    "e-250-turbodiesel-wagon-210-215": {
+      "code": "210.215",
+      "engineType": "605.962",
+      "from": "1997-09",
+      "gearing": "717.460",
+      "name": "E 250 Turbodiesel Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "2,253"
+    },
+    "e-270-cdi-210-016": {
+      "code": "210.016",
+      "engineType": "612.961",
+      "from": "1999-07",
+      "name": "E 270 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-02",
+      "unitsProduced": "46,647"
+    },
+    "e-270-cdi-lwb-rolling-chassis-210-616": {
+      "code": "210.616",
+      "engineType": "612.961",
+      "from": "1999-07",
+      "gearing": "722.634",
+      "name": "E 270 CDI LWB Rolling Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12"
+    },
+    "e-270-cdi-wagon-210-216": {
+      "code": "210.216",
+      "engineType": "612.961",
+      "from": "1999-07",
+      "gearing": "716.641",
+      "name": "E 270 CDI Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "24,847"
+    },
+    "e-280-210-053": {
+      "code": "210.053",
+      "engineType": "104.945",
+      "from": "1995-12",
+      "name": "E 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1997-03",
+      "unitsProduced": "25,548"
+    },
+    "e-280-210-063": {
+      "code": "210.063",
+      "engineType": "112.921",
+      "from": "1999-07",
+      "name": "E 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-02",
+      "unitsProduced": "combined *"
+    },
+    "e-280-4matic-210-081": {
+      "code": "210.081",
+      "engineType": "112.921",
+      "from": "1997-02",
+      "name": "E 280 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "5,318 | combined *"
+    },
+    "e-280-4matic-wagon-210-281": {
+      "code": "210.281",
+      "engineType": "112.921",
+      "from": "1997-02",
+      "gearing": "722.665",
+      "name": "E 280 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-09",
+      "unitsProduced": "4,049 | combined *"
+    },
+    "e-280-lwb-rolling-chassis-210-663": {
+      "code": "210.663",
+      "engineType": "112.921",
+      "from": "1997-03",
+      "gearing": "722.606 | 716.623",
+      "name": "E 280 LWB Rolling Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-11",
+      "unitsProduced": "576 | combined *"
+    },
+    "e-280-v6-engine-210-063": {
+      "code": "210.063",
+      "engineType": "112.921",
+      "from": "1997-02",
+      "name": "E 280 (V6 engine)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "42,269"
+    },
+    "e-280-wagon-210-263": {
+      "code": "210.263",
+      "engineType": "112.921",
+      "from": "1999-07",
+      "gearing": "716.623",
+      "name": "E 280 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-11",
+      "unitsProduced": "2,540"
+    },
+    "e-290-turbodiesel-210-017": {
+      "code": "210.017",
+      "engineType": "602.982",
+      "from": "1996-03",
+      "name": "E 290 Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1999-06",
+      "unitsProduced": "53,191"
+    },
+    "e-290-turbodiesel-lwb-rolling-chassis-210-617": {
+      "code": "210.617",
+      "engineType": "602.982",
+      "from": "1996-07",
+      "gearing": "717.460",
+      "name": "E 290 Turbodiesel LWB Rolling Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "1,181"
+    },
+    "e-290-turbodiesel-wagon-210-217": {
+      "code": "210.217",
+      "engineType": "602.982",
+      "from": "1996-04",
+      "gearing": "717.460",
+      "name": "E 290 Turbodiesel Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "18,992"
+    },
+    "e-300-diesel-210-020": {
+      "code": "210.020",
+      "engineType": "606.912",
+      "from": "1995-05",
+      "name": "E 300 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1997-03",
+      "unitsProduced": "27,834"
+    },
+    "e-300-turbodiesel-210-025": {
+      "code": "210.025",
+      "engineType": "606.962",
+      "from": "1997-04",
+      "name": "E 300 Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "53,437"
+    },
+    "e-300-turbodiesel-wagon-210-225": {
+      "code": "210.225",
+      "engineType": "606.962",
+      "from": "1997-04",
+      "gearing": "722.608",
+      "name": "E 300 Turbodiesel Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1999-07",
+      "unitsProduced": "15,712"
+    },
+    "e-320-210-055": {
+      "code": "210.055",
+      "engineType": "104.995",
+      "from": "1995-05",
+      "gearing": "722.329",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "99,043"
+    },
+    "e-320-210-065": {
+      "code": "210.065",
+      "engineType": "112.941",
+      "from": "1997-02",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "188,061 | combined *"
+    },
+    "e-320-4matic-210-082": {
+      "code": "210.082",
+      "engineType": "112.941",
+      "from": "1997-06",
+      "name": "E 320 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "33,292 | combined *"
+    },
+    "e-320-4matic-wagon-210-282": {
+      "code": "210.282",
+      "engineType": "112.941",
+      "from": "1997-06",
+      "gearing": "722.664",
+      "name": "E 320 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-09",
+      "unitsProduced": "20,391 | combined *"
+    },
+    "e-320-cdi-210-026": {
+      "code": "210.026",
+      "engineType": "613.961",
+      "from": "1999-08",
+      "name": "E 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "33,643"
+    },
+    "e-320-cdi-wagon-210-226": {
+      "code": "210.226",
+      "engineType": "613.961",
+      "from": "1999-08",
+      "gearing": "722.626",
+      "name": "E 320 CDI Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "23,904"
+    },
+    "e-320-wagon-210-265": {
+      "code": "210.265",
+      "engineType": "112.941",
+      "from": "1997-03",
+      "gearing": "722.607",
+      "name": "E 320 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "29,078 | combined *"
+    },
+    "e-420-210-072": {
+      "code": "210.072",
+      "engineType": "119.985",
+      "from": "1996-02",
+      "gearing": "722.625",
+      "name": "E 420",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1998-02",
+      "unitsProduced": "31,159"
+    },
+    "e-420-wagon-210-272": {
+      "code": "210.272",
+      "engineType": "119.985",
+      "from": "1996-04",
+      "gearing": "722.625",
+      "name": "E 420 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "1997-09",
+      "unitsProduced": "2,903"
+    },
+    "e-430-210-070": {
+      "code": "210.070",
+      "engineType": "113.940",
+      "from": "1997-08",
+      "name": "E 430",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "46,461 | combined *"
+    },
+    "e-430-4matic-210-083": {
+      "code": "210.083",
+      "engineType": "113.940",
+      "from": "1999-08",
+      "name": "E 430 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "7,722"
+    },
+    "e-430-4matic-wagon-210-283": {
+      "code": "210.283",
+      "engineType": "113.940",
+      "from": "1999-08",
+      "gearing": "722.669",
+      "name": "E 430 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-09",
+      "unitsProduced": "1,404"
+    },
+    "e-430-wagon-210-270": {
+      "code": "210.270",
+      "engineType": "113.940",
+      "from": "1997-08",
+      "gearing": "722.623",
+      "name": "E 430 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-12",
+      "unitsProduced": "4,877 | combined *"
+    },
+    "e-50-amg-210-072": {
+      "code": "210.072",
+      "engineType": "119",
+      "from": "1996-01",
+      "name": "E 50 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "1997-08",
+      "unitsProduced": "combined *"
+    },
+    "e-55-amg-210-074": {
+      "code": "210.074",
+      "engineType": "113.980",
+      "from": "1997-10",
+      "name": "E 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-03",
+      "unitsProduced": "10,073 | combined *"
+    },
+    "e-55-amg-4matic-210-083": {
+      "code": "210.083",
+      "engineType": "113.980",
+      "from": "1999-11",
+      "name": "E 55 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w210"
+        }
+      ],
+      "to": "2002-01",
+      "unitsProduced": "combined *"
+    },
+    "e-55-amg-4matic-wagon-210-283": {
+      "code": "210.283",
+      "engineType": "113.980",
+      "from": "1999-11",
+      "gearing": "722.669",
+      "name": "E 55 AMG 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-01",
+      "unitsProduced": "combined *"
+    },
+    "e-55-amg-wagon-210-274": {
+      "code": "210.274",
+      "engineType": "113.980",
+      "from": "1998-04",
+      "gearing": "722.624",
+      "name": "E 55 AMG Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        }
+      ],
+      "to": "2002-01",
+      "unitsProduced": "1,723 | combined *"
+    }
+  }
 }

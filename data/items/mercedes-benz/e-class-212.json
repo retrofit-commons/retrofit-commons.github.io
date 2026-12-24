@@ -63,5 +63,2355 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W212)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "e-200-207-334": {
+      "code": "207.334",
+      "engineType": "274.920",
+      "from": "2013-04",
+      "gearing": "716.6 · / 722.9",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "21,852"
+    },
+    "e-200-207-434": {
+      "code": "207.434",
+      "engineType": "274.920",
+      "from": "2013-04",
+      "gearing": "716.6 · / 722.9",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "7,403"
+    },
+    "e-200-212-034": {
+      "code": "212.034",
+      "engineType": "274.920",
+      "from": "2013-03",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "48,107"
+    },
+    "e-200-bluetec-212-006": {
+      "code": "212.006",
+      "engineType": "651.925",
+      "from": "2014-09",
+      "name": "E 200 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "12,981"
+    },
+    "e-200-bluetec-wagon-212-206": {
+      "code": "212.206",
+      "engineType": "651.925",
+      "from": "2014-09",
+      "gearing": "722.9",
+      "name": "E 200 BlueTEC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "8,741"
+    },
+    "e-200-cdi-212-005": {
+      "code": "212.005",
+      "engineType": "651.925",
+      "from": "2013-03",
+      "name": "E 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "55,081"
+    },
+    "e-200-cdi-blueefficiency-212-005": {
+      "code": "212.005",
+      "engineType": "651.925",
+      "from": "2009-07",
+      "gearing": "722.694",
+      "name": "E 200 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-200-cdi-blueefficiency-wagon-212-205": {
+      "code": "212.205",
+      "engineType": "651.925",
+      "from": "2009-11",
+      "gearing": "722.6",
+      "name": "E 200 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-200-cdi-wagon-212-205": {
+      "code": "212.205",
+      "engineType": "651.925",
+      "from": "2013-02",
+      "gearing": "722.9",
+      "name": "E 200 CDI Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2015-07",
+      "unitsProduced": "24,264"
+    },
+    "e-200-cgi-212-048": {
+      "code": "212.048",
+      "engineType": "271.860",
+      "from": "2009-07",
+      "gearing": "722.997",
+      "name": "E 200 CGI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "77,049"
+    },
+    "e-200-cgi-blueefficiency-e-200-blueefficiency-207-348": {
+      "code": "207.348",
+      "engineType": "271.860",
+      "from": "2010-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "E 200 CGI BlueEFFICIENCY / E 200 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "13,904"
+    },
+    "e-200-cgi-blueefficiency-e-200-blueefficiency-207-448": {
+      "code": "207.448",
+      "engineType": "271.860",
+      "from": "2010-03",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "E 200 CGI BlueEFFICIENCY / E 200 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "8,638"
+    },
+    "e-200-cgi-blueefficiency-e-200-blueefficiency-wagon-212-248": {
+      "code": "212.248",
+      "engineType": "271.860",
+      "from": "2009-12",
+      "gearing": "722.6",
+      "name": "E 200 CGI BlueEFFICIENCY / E 200 BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "8,292"
+    },
+    "e-200-natural-gas-drive-212-035": {
+      "code": "212.035",
+      "engineType": "274.920",
+      "from": "2013-07",
+      "name": "E 200 Natural Gas Drive",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "1,046"
+    },
+    "e-200-ngt-blueefficiency-212-041": {
+      "code": "212.041",
+      "engineType": "271.958",
+      "from": "2011-02",
+      "name": "E 200 NGT BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "3,289"
+    },
+    "e-200-wagon-212-234": {
+      "code": "212.234",
+      "engineType": "274.920",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 200 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "4,538"
+    },
+    "e-220-bluetec-212-001": {
+      "code": "212.001",
+      "engineType": "651.924",
+      "from": "2014-07",
+      "name": "E 220 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "39,256"
+    },
+    "e-220-bluetec-4matic-212-011": {
+      "code": "212.011",
+      "engineType": "651.924",
+      "from": "2015-03",
+      "name": "E 220 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "2,149"
+    },
+    "e-220-bluetec-4matic-wagon-212-211": {
+      "code": "212.211",
+      "engineType": "651.924",
+      "from": "2015-03",
+      "gearing": "722.9",
+      "name": "E 220 BlueTEC 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "3,406"
+    },
+    "e-220-bluetec-blueefficiency-edition-212-001": {
+      "code": "212.001",
+      "engineType": "651.924",
+      "from": "2013-09",
+      "gearing": "725.014",
+      "name": "E 220 BlueTEC BlueEFFICIENCY Edition",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "combined *"
+    },
+    "e-220-bluetec-blueefficiency-edition-wagon-212-201": {
+      "code": "212.201",
+      "engineType": "651.924",
+      "from": "2014-09",
+      "gearing": "725.0",
+      "name": "E 220 BlueTEC BlueEFFICIENCY Edition Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "combined *"
+    },
+    "e-220-bluetec-e-220-d-207-301": {
+      "code": "207.301",
+      "engineType": "651.911",
+      "from": "2014-09",
+      "gearing": "716.6 · / 725.0",
+      "name": "E 220 BlueTEC / E 220 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "5,921"
+    },
+    "e-220-bluetec-e-220-d-207-401": {
+      "code": "207.401",
+      "engineType": "651.911",
+      "from": "2014-09",
+      "gearing": "725.0",
+      "name": "E 220 BlueTEC / E 220 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "5,944"
+    },
+    "e-220-bluetec-wagon-212-201": {
+      "code": "212.201",
+      "engineType": "651.924",
+      "from": "2014-09",
+      "gearing": "725.0",
+      "name": "E 220 BlueTEC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "19,735"
+    },
+    "e-220-cdi-207-302": {
+      "code": "207.302",
+      "engineType": "651.911",
+      "from": "2013-04",
+      "gearing": "716.6 · / 722.9",
+      "name": "E 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "17,861"
+    },
+    "e-220-cdi-207-402": {
+      "code": "207.402",
+      "engineType": "651.911",
+      "from": "2013-04",
+      "gearing": "716.6 · / 722.9",
+      "name": "E 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "13,737"
+    },
+    "e-220-cdi-212-002": {
+      "code": "212.002",
+      "engineType": "651.924",
+      "from": "2013-03",
+      "name": "E 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "125,302"
+    },
+    "e-220-cdi-blueefficiency-207-302": {
+      "code": "207.302",
+      "engineType": "651.911",
+      "from": "2010-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "E 220 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-220-cdi-blueefficiency-207-402": {
+      "code": "207.402",
+      "engineType": "651.911",
+      "from": "2010-04",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "E 220 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-220-cdi-blueefficiency-212-002": {
+      "code": "212.002",
+      "engineType": "651.924",
+      "from": "2009-02",
+      "gearing": "722.646",
+      "name": "E 220 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-220-cdi-blueefficiency-wagon-212-202": {
+      "code": "212.202",
+      "engineType": "651.924",
+      "from": "2009-09",
+      "gearing": "722.6",
+      "name": "E 220 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-220-cdi-wagon-212-202": {
+      "code": "212.202",
+      "engineType": "651.924",
+      "from": "2013-02",
+      "gearing": "722.9",
+      "name": "E 220 CDI Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "47,015"
+    },
+    "e-250-207-336": {
+      "code": "207.336",
+      "engineType": "274.920",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "12,452"
+    },
+    "e-250-207-436": {
+      "code": "207.436",
+      "engineType": "274.920",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "7,378"
+    },
+    "e-250-212-036": {
+      "code": "212.036",
+      "engineType": "274.920",
+      "from": "2013-03",
+      "name": "E 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "30,052"
+    },
+    "e-250-bluetec-212-004": {
+      "code": "212.004",
+      "engineType": "651.924",
+      "from": "2013-07",
+      "name": "E 250 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "4,788"
+    },
+    "e-250-bluetec-4matic-212-097": {
+      "code": "212.097",
+      "engineType": "651.924",
+      "from": "2013-07",
+      "name": "E 250 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "15,374"
+    },
+    "e-250-bluetec-4matic-wagon-212-297": {
+      "code": "212.297",
+      "engineType": "651.924",
+      "from": "2014-09",
+      "gearing": "722.9",
+      "name": "E 250 BlueTEC 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "4,179"
+    },
+    "e-250-bluetec-e-250-d-207-304": {
+      "code": "207.304",
+      "engineType": "651.911",
+      "from": "2014-09",
+      "gearing": "716.6 · / 725.0",
+      "name": "E 250 BlueTEC / E 250 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-11",
+      "unitsProduced": "664"
+    },
+    "e-250-bluetec-e-250-d-207-404": {
+      "code": "207.404",
+      "engineType": "651.911",
+      "from": "2014-10",
+      "gearing": "725.0",
+      "name": "E 250 BlueTEC / E 250 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-11",
+      "unitsProduced": "686"
+    },
+    "e-250-bluetec-wagon-212-204": {
+      "code": "212.204",
+      "engineType": "651.924",
+      "from": "2014-09",
+      "gearing": "725.0",
+      "name": "E 250 BlueTEC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "2,919"
+    },
+    "e-250-cdi-207-303": {
+      "code": "207.303",
+      "engineType": "651.911",
+      "from": "2013-04",
+      "gearing": "716.6 · / 722.9",
+      "name": "E 250 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-09",
+      "unitsProduced": "18,400"
+    },
+    "e-250-cdi-207-403": {
+      "code": "207.403",
+      "engineType": "651.911",
+      "from": "2013-04",
+      "gearing": "716.6 · / 722.9",
+      "name": "E 250 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2015-06",
+      "unitsProduced": "10,330"
+    },
+    "e-250-cdi-212-003": {
+      "code": "212.003",
+      "engineType": "651.924",
+      "from": "2013-03",
+      "name": "E 250 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "62,697"
+    },
+    "e-250-cdi-4matic-212-082": {
+      "code": "212.082",
+      "engineType": "651.924",
+      "from": "2013-03",
+      "name": "E 250 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "16,800"
+    },
+    "e-250-cdi-4matic-blueefficiency-212-082": {
+      "code": "212.082",
+      "engineType": "651.924",
+      "from": "2011-02",
+      "name": "E 250 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-250-cdi-4matic-blueefficiency-wagon-212-282": {
+      "code": "212.282",
+      "engineType": "651.924",
+      "from": "2011-03",
+      "gearing": "722.9",
+      "name": "E 250 CDI 4MATIC BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-250-cdi-4matic-wagon-212-282": {
+      "code": "212.282",
+      "engineType": "651.924",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 250 CDI 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2014-08",
+      "unitsProduced": "8,685"
+    },
+    "e-250-cdi-blueefficiency-207-303": {
+      "code": "207.303",
+      "engineType": "651.911",
+      "from": "2009-06",
+      "gearing": "716.6 · / 722.6 · / 722.908",
+      "name": "E 250 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-250-cdi-blueefficiency-207-403": {
+      "code": "207.403",
+      "engineType": "651.911",
+      "from": "2010-01",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "E 250 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-250-cdi-blueefficiency-212-003": {
+      "code": "212.003",
+      "engineType": "651.924",
+      "from": "2009-02",
+      "name": "E 250 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-250-cdi-blueefficiency-wagon-212-203": {
+      "code": "212.203",
+      "engineType": "651.924",
+      "from": "2009-09",
+      "gearing": "722.6",
+      "name": "E 250 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-250-cdi-wagon-212-203": {
+      "code": "212.203",
+      "engineType": "651.924",
+      "from": "2013-02",
+      "gearing": "722.9",
+      "name": "E 250 CDI Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "22,200"
+    },
+    "e-250-cgi-blueefficiency-e-250-blueefficiency-207-347": {
+      "code": "207.347",
+      "engineType": "271.860",
+      "from": "2009-09",
+      "gearing": "722.997",
+      "name": "E 250 CGI BlueEFFICIENCY / E 250 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "29,761"
+    },
+    "e-250-cgi-blueefficiency-e-250-blueefficiency-207-447": {
+      "code": "207.447",
+      "engineType": "271.860",
+      "from": "2010-01",
+      "gearing": "722.6 · / 722.9",
+      "name": "E 250 CGI BlueEFFICIENCY / E 250 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "11,086"
+    },
+    "e-250-cgi-blueefficiency-e-250-blueefficiency-wagon-212-247": {
+      "code": "212.247",
+      "engineType": "271.860",
+      "from": "2009-12",
+      "gearing": "722.6",
+      "name": "E 250 CGI BlueEFFICIENCY / E 250 BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "6,803"
+    },
+    "e-250-cgi-e-250-212-047": {
+      "code": "212.047",
+      "engineType": "271.860",
+      "from": "2009-07",
+      "name": "E 250 CGI / E 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "50,498"
+    },
+    "e-250-wagon-212-236": {
+      "code": "212.236",
+      "engineType": "274.920",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 250 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "5,808"
+    },
+    "e-300-207-355": {
+      "code": "207.355",
+      "engineType": "276.957",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-04",
+      "unitsProduced": "780"
+    },
+    "e-300-207-455": {
+      "code": "207.455",
+      "engineType": "276.957",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "526"
+    },
+    "e-300-212-054": {
+      "code": "212.054",
+      "engineType": "272.952",
+      "from": "2009-03",
+      "gearing": "722.999",
+      "name": "E 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-12"
+    },
+    "e-300-212-055": {
+      "code": "212.055",
+      "engineType": "276.952",
+      "from": "2013-03",
+      "name": "E 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "28,127"
+    },
+    "e-300-4matic-212-080": {
+      "code": "212.080",
+      "engineType": "276.952",
+      "from": "2013-03",
+      "name": "E 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-01",
+      "unitsProduced": "11,684"
+    },
+    "e-300-4matic-blueefficiency-212-080": {
+      "code": "212.080",
+      "engineType": "276.952",
+      "from": "2012-02",
+      "name": "E 300 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "combined *"
+    },
+    "e-300-4matic-blueefficiency-wagon-212-280": {
+      "code": "212.280",
+      "engineType": "276.952",
+      "from": "2011-10",
+      "gearing": "722.9",
+      "name": "E 300 4MATIC BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-300-4matic-wagon-212-280": {
+      "code": "212.280",
+      "engineType": "276.952",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 300 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-04",
+      "unitsProduced": "999"
+    },
+    "e-300-blueefficiency-207-355": {
+      "code": "207.355",
+      "engineType": "276.957",
+      "from": "2011-04",
+      "gearing": "722.9",
+      "name": "E 300 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-300-blueefficiency-207-455": {
+      "code": "207.455",
+      "engineType": "276.957",
+      "from": "2011-07",
+      "gearing": "722.9",
+      "name": "E 300 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-300-blueefficiency-212-055": {
+      "code": "212.055",
+      "engineType": "276.952",
+      "from": "2011-08",
+      "name": "E 300 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-300-blueefficiency-wagon-212-255": {
+      "code": "212.255",
+      "engineType": "276.952",
+      "from": "2011-09",
+      "gearing": "722.9",
+      "name": "E 300 BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-300-bluetec-212-027": {
+      "code": "212.027",
+      "engineType": "642.852",
+      "from": "2013-03",
+      "name": "E 300 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "2,564"
+    },
+    "e-300-bluetec-hybrid-212-098": {
+      "code": "212.098",
+      "engineType": "651.924",
+      "from": "2012-06",
+      "name": "E 300 BlueTEC HYBRID",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-10",
+      "unitsProduced": "combined * | 18,448"
+    },
+    "e-300-bluetec-hybrid-wagon-212-298": {
+      "code": "212.298",
+      "engineType": "651.924",
+      "from": "2012-07",
+      "gearing": "722.9",
+      "name": "E 300 BlueTEC HYBRID Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "combined * | 5,413"
+    },
+    "e-300-bluetec-wagon-212-227": {
+      "code": "212.227",
+      "engineType": "642.852",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 300 BlueTEC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "3,063"
+    },
+    "e-300-cdi-blueefficiency-212-020": {
+      "code": "212.020",
+      "engineType": "642.850",
+      "from": "2010-02",
+      "name": "E 300 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2010-10",
+      "unitsProduced": "1,585"
+    },
+    "e-300-cdi-blueefficiency-212-021": {
+      "code": "212.021",
+      "engineType": "642.852",
+      "from": "2011-12",
+      "name": "E 300 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "1,343"
+    },
+    "e-300-cdi-blueefficiency-wagon-212-220": {
+      "code": "212.220",
+      "engineType": "642.850",
+      "from": "2010-03",
+      "gearing": "722.9",
+      "name": "E 300 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2010-10",
+      "unitsProduced": "1,198"
+    },
+    "e-300-cdi-blueefficiency-wagon-212-221": {
+      "code": "212.221",
+      "engineType": "642.852",
+      "from": "2011-12",
+      "gearing": "722.9",
+      "name": "E 300 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "1,312"
+    },
+    "e-300-wagon-212-255": {
+      "code": "212.255",
+      "engineType": "276.952",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 300 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-04",
+      "unitsProduced": "1,114"
+    },
+    "e-320-207-362": {
+      "code": "207.362",
+      "engineType": "276.820",
+      "from": "2013-12",
+      "gearing": "722.9",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-11",
+      "unitsProduced": "749"
+    },
+    "e-320-207-462": {
+      "code": "207.462",
+      "engineType": "276.820",
+      "from": "2014-09",
+      "gearing": "722.9",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-09",
+      "unitsProduced": "443"
+    },
+    "e-350-207-359": {
+      "code": "207.359",
+      "engineType": "276.957",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "17,988"
+    },
+    "e-350-207-459": {
+      "code": "207.459",
+      "engineType": "276.957",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "23,875"
+    },
+    "e-350-212-059": {
+      "code": "212.059",
+      "engineType": "276.952",
+      "from": "2013-03",
+      "name": "E 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-03",
+      "unitsProduced": "114,102"
+    },
+    "e-350-4matic-207-388": {
+      "code": "207.388",
+      "engineType": "276.957",
+      "from": "2012-02",
+      "gearing": "722.960",
+      "name": "E 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-10",
+      "unitsProduced": "5,941"
+    },
+    "e-350-4matic-212-087": {
+      "code": "212.087",
+      "engineType": "272.977",
+      "from": "2009-06",
+      "name": "E 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2011-09",
+      "unitsProduced": "52,234"
+    },
+    "e-350-4matic-212-088": {
+      "code": "212.088",
+      "engineType": "276.952",
+      "from": "2013-03",
+      "name": "E 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-03",
+      "unitsProduced": "96,289"
+    },
+    "e-350-4matic-blueefficiency-212-088": {
+      "code": "212.088",
+      "engineType": "276.952",
+      "from": "2011-09",
+      "name": "E 350 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-350-4matic-blueefficiency-wagon-212-288": {
+      "code": "212.288",
+      "engineType": "276.952",
+      "from": "2011-09",
+      "gearing": "722.9",
+      "name": "E 350 4MATIC BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-350-4matic-wagon-212-287": {
+      "code": "212.287",
+      "engineType": "272.977",
+      "from": "2009-12",
+      "gearing": "722.9",
+      "name": "E 350 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2011-10",
+      "unitsProduced": "4,329"
+    },
+    "e-350-4matic-wagon-212-288": {
+      "code": "212.288",
+      "engineType": "276.952",
+      "from": "2013-02",
+      "gearing": "722.9",
+      "name": "E 350 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "9,788"
+    },
+    "e-350-blueefficiency-207-359": {
+      "code": "207.359",
+      "engineType": "276.957",
+      "from": "2011-05",
+      "gearing": "722.9",
+      "name": "E 350 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-350-blueefficiency-207-459": {
+      "code": "207.459",
+      "engineType": "276.957",
+      "from": "2011-05",
+      "gearing": "722.9",
+      "name": "E 350 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-350-blueefficiency-212-059": {
+      "code": "212.059",
+      "engineType": "276.952",
+      "from": "2011-09",
+      "gearing": "722.906",
+      "name": "E 350 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "combined *"
+    },
+    "e-350-blueefficiency-wagon-212-259": {
+      "code": "212.259",
+      "engineType": "276.952",
+      "from": "2011-09",
+      "gearing": "722.9",
+      "name": "E 350 BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-350-bluetec-207-326": {
+      "code": "207.326",
+      "engineType": "642.838",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "combined *"
+    },
+    "e-350-bluetec-207-426": {
+      "code": "207.426",
+      "engineType": "642.838",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "combined *"
+    },
+    "e-350-bluetec-212-024": {
+      "code": "212.024",
+      "engineType": "642.850",
+      "from": "2009-08",
+      "name": "E 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "10,303"
+    },
+    "e-350-bluetec-212-026": {
+      "code": "212.026",
+      "engineType": "642.852",
+      "from": "2013-03",
+      "name": "E 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "8,968"
+    },
+    "e-350-bluetec-4matic-212-094": {
+      "code": "212.094",
+      "engineType": "642.858",
+      "from": "2013-03",
+      "name": "E 350 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "6,734"
+    },
+    "e-350-bluetec-4matic-wagon-212-294": {
+      "code": "212.294",
+      "engineType": "642.852",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 350 BlueTEC 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "8,845"
+    },
+    "e-350-bluetec-e-350-d-207-326": {
+      "code": "207.326",
+      "engineType": "642.838",
+      "from": "2014-09",
+      "gearing": "725.0",
+      "name": "E 350 BlueTEC / E 350 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "4,634"
+    },
+    "e-350-bluetec-e-350-d-207-426": {
+      "code": "207.426",
+      "engineType": "642.838",
+      "from": "2014-09",
+      "gearing": "725.0",
+      "name": "E 350 BlueTEC / E 350 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "5,626"
+    },
+    "e-350-bluetec-wagon-212-224": {
+      "code": "212.224",
+      "engineType": "642.850",
+      "from": "2009-12",
+      "gearing": "722.9",
+      "name": "E 350 BlueTEC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "2,821"
+    },
+    "e-350-bluetec-wagon-212-226": {
+      "code": "212.226",
+      "engineType": "642.852",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 350 BlueTEC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "8,034"
+    },
+    "e-350-cdi-4matic-blueefficiency-212-089": {
+      "code": "212.089",
+      "engineType": "642.856",
+      "from": "2009-08",
+      "name": "E 350 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2010-12",
+      "unitsProduced": "5,528"
+    },
+    "e-350-cdi-4matic-blueefficiency-212-093": {
+      "code": "212.093",
+      "engineType": "642.856",
+      "from": "2010-11",
+      "name": "E 350 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "7,050"
+    },
+    "e-350-cdi-4matic-blueefficiency-wagon-212-289": {
+      "code": "212.289",
+      "engineType": "642.856",
+      "from": "2009-12",
+      "gearing": "722.9",
+      "name": "E 350 CDI 4MATIC BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2011-02",
+      "unitsProduced": "4,553"
+    },
+    "e-350-cdi-4matic-blueefficiency-wagon-212-293": {
+      "code": "212.293",
+      "engineType": "642.858",
+      "from": "2010-11",
+      "gearing": "722.9",
+      "name": "E 350 CDI 4MATIC BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "7,522"
+    },
+    "e-350-cdi-blueefficiency-207-322": {
+      "code": "207.322",
+      "engineType": "642.836",
+      "from": "2009-02",
+      "gearing": "722.9",
+      "name": "E 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2011-05",
+      "unitsProduced": "18,225"
+    },
+    "e-350-cdi-blueefficiency-207-323": {
+      "code": "207.323",
+      "engineType": "642.838",
+      "from": "2011-06",
+      "gearing": "722.9",
+      "name": "E 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "4,852"
+    },
+    "e-350-cdi-blueefficiency-207-422": {
+      "code": "207.422",
+      "engineType": "642.836",
+      "from": "2010-01",
+      "gearing": "722.9",
+      "name": "E 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2011-07",
+      "unitsProduced": "6,319"
+    },
+    "e-350-cdi-blueefficiency-207-423": {
+      "code": "207.423",
+      "engineType": "642.838",
+      "from": "2011-06",
+      "gearing": "722.9",
+      "name": "E 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-04",
+      "unitsProduced": "4,142"
+    },
+    "e-350-cdi-blueefficiency-212-023": {
+      "code": "212.023",
+      "engineType": "642.852",
+      "from": "2010-09",
+      "name": "E 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-11",
+      "unitsProduced": "11,155"
+    },
+    "e-350-cdi-blueefficiency-e-300-cdi-blueefficiency-212-025": {
+      "code": "212.025",
+      "engineType": "642.850",
+      "from": "2009-02",
+      "name": "E 350 CDI BlueEFFICIENCY / E 300 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "24,611"
+    },
+    "e-350-cdi-blueefficiency-e-300-cdi-blueefficiency-wagon-212-225": {
+      "code": "212.225",
+      "engineType": "642.850",
+      "from": "2009-09",
+      "gearing": "722.9",
+      "name": "E 350 CDI BlueEFFICIENCY / E 300 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2011-11",
+      "unitsProduced": "10,736"
+    },
+    "e-350-cdi-blueefficiency-wagon-212-223": {
+      "code": "212.223",
+      "engineType": "642.852",
+      "from": "2010-09",
+      "gearing": "722.9",
+      "name": "E 350 CDI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "8,111"
+    },
+    "e-350-cgi-blueefficiency-207-357": {
+      "code": "207.357",
+      "engineType": "272.982 · 272.984",
+      "from": "2009-03",
+      "gearing": "722.9",
+      "name": "E 350 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2011-06",
+      "unitsProduced": "20,875"
+    },
+    "e-350-cgi-blueefficiency-207-457": {
+      "code": "207.457",
+      "engineType": "272.984",
+      "from": "2010-01",
+      "gearing": "722.9",
+      "name": "E 350 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2011-06",
+      "unitsProduced": "2,373"
+    },
+    "e-350-cgi-blueefficiency-212-057": {
+      "code": "212.057",
+      "engineType": "272.983",
+      "from": "2009-02",
+      "name": "E 350 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "6,570"
+    },
+    "e-350-cgi-blueefficiency-wagon-212-257": {
+      "code": "212.257",
+      "engineType": "272.983",
+      "from": "2009-09",
+      "gearing": "722.9",
+      "name": "E 350 CGI BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2011-09",
+      "unitsProduced": "1,819"
+    },
+    "e-350-wagon-212-259": {
+      "code": "212.259",
+      "engineType": "276.952",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 350 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2014-08",
+      "unitsProduced": "1,287"
+    },
+    "e-400-207-361": {
+      "code": "207.361",
+      "engineType": "276.850",
+      "from": "2014-09",
+      "gearing": "722.9",
+      "name": "E 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-10",
+      "unitsProduced": "728"
+    },
+    "e-400-207-365": {
+      "code": "207.365",
+      "engineType": "276.820",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "6,398"
+    },
+    "e-400-207-461": {
+      "code": "207.461",
+      "engineType": "276.850",
+      "from": "2014-09",
+      "gearing": "722.9",
+      "name": "E 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "1,037"
+    },
+    "e-400-207-465": {
+      "code": "207.465",
+      "engineType": "276.820",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "10,114"
+    },
+    "e-400-212-061": {
+      "code": "212.061",
+      "engineType": "276.820",
+      "from": "2014-09",
+      "name": "E 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "693"
+    },
+    "e-400-212-065": {
+      "code": "212.065",
+      "engineType": "276.850",
+      "from": "2013-03",
+      "name": "E 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "5,984"
+    },
+    "e-400-4matic-212-067": {
+      "code": "212.067",
+      "engineType": "276.850",
+      "from": "2013-03",
+      "name": "E 400 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-03",
+      "unitsProduced": "5,616"
+    },
+    "e-400-4matic-212-099": {
+      "code": "212.099",
+      "engineType": "276.850",
+      "from": "2014-09",
+      "name": "E 400 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-01",
+      "unitsProduced": "391"
+    },
+    "e-400-4matic-wagon-212-267": {
+      "code": "212.267",
+      "engineType": "276.820",
+      "from": "2013-06",
+      "gearing": "722.9",
+      "name": "E 400 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "729"
+    },
+    "e-400-4matic-wagon-212-299": {
+      "code": "212.299",
+      "engineType": "276.850",
+      "from": "2014-09",
+      "gearing": "722.9",
+      "name": "E 400 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "534"
+    },
+    "e-400-hybrid-212-095": {
+      "code": "212.095",
+      "engineType": "276.952",
+      "from": "2011-09",
+      "name": "E 400 HYBRID",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-09",
+      "unitsProduced": "combined * | 1,291"
+    },
+    "e-400-wagon-212-261": {
+      "code": "212.261",
+      "engineType": "276.850",
+      "from": "2014-07",
+      "gearing": "722.9",
+      "name": "E 400 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "540"
+    },
+    "e-400-wagon-212-265": {
+      "code": "212.265",
+      "engineType": "276.820",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 400 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2015-11",
+      "unitsProduced": "252"
+    },
+    "e-500-207-372": {
+      "code": "207.372",
+      "engineType": "273.966",
+      "from": "2009-02",
+      "gearing": "722.9",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2011-09",
+      "unitsProduced": "6,384"
+    },
+    "e-500-207-373": {
+      "code": "207.373",
+      "engineType": "278.922",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "3,682"
+    },
+    "e-500-207-472": {
+      "code": "207.472",
+      "engineType": "273.966",
+      "from": "2010-01",
+      "gearing": "722.9",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2011-09",
+      "unitsProduced": "4,268"
+    },
+    "e-500-207-473": {
+      "code": "207.473",
+      "engineType": "278.922",
+      "from": "2013-04",
+      "gearing": "722.9",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2016-12",
+      "unitsProduced": "6,742"
+    },
+    "e-500-212-072": {
+      "code": "212.072",
+      "engineType": "273.971",
+      "from": "2009-02",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2011-09",
+      "unitsProduced": "8,856"
+    },
+    "e-500-212-073": {
+      "code": "212.073",
+      "engineType": "278.922",
+      "from": "2013-03",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "1,345"
+    },
+    "e-500-4matic-212-090": {
+      "code": "212.090",
+      "engineType": "273.970",
+      "from": "2009-07",
+      "name": "E 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2011-09",
+      "unitsProduced": "6,852"
+    },
+    "e-500-4matic-212-091": {
+      "code": "212.091",
+      "engineType": "278.922",
+      "from": "2013-03",
+      "name": "E 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "6,104"
+    },
+    "e-500-4matic-blueefficiency-212-091": {
+      "code": "212.091",
+      "engineType": "278.922",
+      "from": "2011-09",
+      "name": "E 500 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-500-4matic-blueefficiency-wagon-212-291": {
+      "code": "212.291",
+      "engineType": "278.922",
+      "from": "2011-07",
+      "gearing": "722.9",
+      "name": "E 500 4MATIC BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-500-4matic-wagon-212-291": {
+      "code": "212.291",
+      "engineType": "278.922",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 500 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-06",
+      "unitsProduced": "1,107"
+    },
+    "e-500-blueefficiency-207-373": {
+      "code": "207.373",
+      "engineType": "278.922",
+      "from": "2011-09",
+      "gearing": "722.9",
+      "name": "E 500 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-500-blueefficiency-207-473": {
+      "code": "207.473",
+      "engineType": "278.922",
+      "from": "2011-09",
+      "gearing": "722.9",
+      "name": "E 500 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a207"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-500-blueefficiency-212-073": {
+      "code": "212.073",
+      "engineType": "278.922",
+      "from": "2011-07",
+      "name": "E 500 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "combined *"
+    },
+    "e-500-blueefficiency-wagon-212-273": {
+      "code": "212.273",
+      "engineType": "278.922",
+      "from": "2011-02",
+      "gearing": "722.9",
+      "name": "E 500 BlueEFFICIENCY Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-03",
+      "unitsProduced": "combined *"
+    },
+    "e-500-wagon-212-272": {
+      "code": "212.272",
+      "engineType": "273.971",
+      "from": "2009-09",
+      "gearing": "722.9",
+      "name": "E 500 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "704"
+    },
+    "e-500-wagon-212-273": {
+      "code": "212.273",
+      "engineType": "278.922",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 500 Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "442"
+    },
+    "e-63-amg-212-074": {
+      "code": "212.074",
+      "engineType": "157.981",
+      "from": "2011-09",
+      "name": "E 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "combined * | 3,047"
+    },
+    "e-63-amg-212-077": {
+      "code": "212.077",
+      "engineType": "156.985",
+      "from": "2009-03",
+      "name": "E 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "5,224"
+    },
+    "e-63-amg-4matic-212-092": {
+      "code": "212.092",
+      "engineType": "157.981",
+      "from": "2013-06",
+      "name": "E 63 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "933"
+    },
+    "e-63-amg-4matic-wagon-212-292": {
+      "code": "212.292",
+      "engineType": "157.981",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 63 AMG 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "392"
+    },
+    "e-63-amg-s-4matic-212-076": {
+      "code": "212.076",
+      "engineType": "157.981",
+      "from": "2013-06",
+      "name": "E 63 AMG S 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        }
+      ],
+      "to": "2016-02",
+      "unitsProduced": "4,356"
+    },
+    "e-63-amg-wagon-212-274": {
+      "code": "212.274",
+      "engineType": "157.981",
+      "from": "2011-07",
+      "gearing": "722.9",
+      "name": "E 63 AMG Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "903"
+    },
+    "e-63-amg-wagon-212-277": {
+      "code": "212.277",
+      "engineType": "156.985",
+      "from": "2010-03",
+      "gearing": "722.9",
+      "name": "E 63 AMG Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "500"
+    },
+    "e-63-s-amg-4matic-wagon-212-276": {
+      "code": "212.276",
+      "engineType": "157.981",
+      "from": "2013-03",
+      "gearing": "722.9",
+      "name": "E 63 S AMG 4MATIC Wagon",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s212"
+        }
+      ],
+      "to": "2016-05",
+      "unitsProduced": "1,848"
+    }
+  }
 }

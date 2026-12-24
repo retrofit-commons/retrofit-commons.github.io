@@ -63,5 +63,851 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "amg-s-63-217-387": {
+      "code": "217.387",
+      "engineType": "177.980",
+      "from": "2018-12",
+      "gearing": "725.096",
+      "name": "AMG S 63",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2020-07"
+    },
+    "amg-s-63-4matic-217-388": {
+      "code": "217.388",
+      "engineType": "177.980",
+      "from": "2017-10",
+      "gearing": "725.096",
+      "name": "AMG S 63 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2020-07"
+    },
+    "s-300-bluetec-hybrid-222-004": {
+      "code": "222.004",
+      "engineType": "651.921",
+      "from": "2014-03",
+      "gearing": "724.208",
+      "name": "S 300 BlueTEC Hybrid",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-300-bluetec-hybrid-lwb-222-104": {
+      "code": "222.104",
+      "engineType": "651.921",
+      "from": "2014-03",
+      "gearing": "724.208",
+      "name": "S 300 BlueTEC Hybrid LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-320-lwb-222-150": {
+      "code": "222.150",
+      "name": "S 320 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-320-lwb-222-162": {
+      "code": "222.162",
+      "engineType": "276.824",
+      "gearing": "722.904 · / 725.011 · / 725.014",
+      "name": "S 320 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-350-bluetec-222-032": {
+      "code": "222.032",
+      "engineType": "642.861",
+      "from": "2013-06",
+      "gearing": "722.903 · / 725.001 · / 725.011 · / 725.015",
+      "name": "S 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-350-bluetec-4matic-222-033": {
+      "code": "222.033",
+      "engineType": "642.861 · 642.867",
+      "from": "2014-03",
+      "gearing": "722.966 · / 725.041 · / 725.045",
+      "name": "S 350 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-350-bluetec-4matic-lwb-222-133": {
+      "code": "222.133",
+      "engineType": "642.861 · 642.867",
+      "from": "2014-03",
+      "gearing": "722.966 · / 725.041 · / 725.045",
+      "name": "S 350 BlueTEC 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-350-bluetec-lwb-222-132": {
+      "code": "222.132",
+      "engineType": "642.861",
+      "from": "2013-06",
+      "gearing": "722.903 · / 725.001 · / 725.011 · / 725.015",
+      "name": "S 350 BlueTEC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-350-cdi-lwb-222-123": {
+      "code": "222.123",
+      "engineType": "642.861",
+      "from": "2013-06",
+      "gearing": "722.903 · / 725.001 · / 725.011",
+      "name": "S 350 CDI LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-350-d-222-020": {
+      "code": "222.020",
+      "from": "2017-07",
+      "name": "S 350 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-350-d-4matic-222-021": {
+      "code": "222.021",
+      "from": "2017-07",
+      "name": "S 350 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-350-d-4matic-lwb-222-121": {
+      "code": "222.121",
+      "from": "2017-07",
+      "name": "S 350 d 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-350-d-lwb-222-120": {
+      "code": "222.120",
+      "from": "2017-07",
+      "name": "S 350 d LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-350-lwb-222-155": {
+      "code": "222.155",
+      "name": "S 350 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-350-lwb-222-156": {
+      "code": "222.156",
+      "name": "S 350 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-400-4matic-217-364": {
+      "code": "217.364",
+      "engineType": "276.824",
+      "from": "2015-10",
+      "gearing": "722.961",
+      "name": "S 400 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2017-09"
+    },
+    "s-400-4matic-222-067": {
+      "code": "222.067",
+      "engineType": "276.824",
+      "from": "2015-04",
+      "gearing": "722.961 · / 725.041 · / 725.044",
+      "name": "S 400 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-400-4matic-lwb-222-167": {
+      "code": "222.167",
+      "engineType": "276.824",
+      "from": "2015-04",
+      "gearing": "722.961 · / 725.041 · / 725.044",
+      "name": "S 400 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-400-d-222-034": {
+      "code": "222.034",
+      "from": "2017-07",
+      "name": "S 400 d",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-400-d-4matic-222-035": {
+      "code": "222.035",
+      "from": "2017-07",
+      "name": "S 400 d 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-400-d-4matic-lwb-222-135": {
+      "code": "222.135",
+      "from": "2017-07",
+      "name": "S 400 d 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-400-d-lwb-222-134": {
+      "code": "222.134",
+      "from": "2017-07",
+      "name": "S 400 d LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-400-hybrid-222-057": {
+      "code": "222.057",
+      "engineType": "276.960",
+      "from": "2013-06",
+      "gearing": "724.206 · / 725.011 · / 725.014",
+      "name": "S 400 Hybrid",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-400-hybrid-lwb-222-157": {
+      "code": "222.157",
+      "engineType": "276.960",
+      "from": "2013-06",
+      "gearing": "724.206 · / 725.011 · / 725.014",
+      "name": "S 400 Hybrid LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-400-lwb-222-165": {
+      "code": "222.165",
+      "engineType": "276.824",
+      "gearing": "722.904 · / 725.011 · / 725.014",
+      "name": "S 400 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-450-222-058": {
+      "code": "222.058",
+      "from": "2017-07",
+      "name": "S 450",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-450-222-066": {
+      "code": "222.066",
+      "engineType": "276.824",
+      "name": "S 450",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-450-4matic-217-364": {
+      "code": "217.364",
+      "engineType": "276.824",
+      "from": "2017-09",
+      "gearing": "725.048",
+      "name": "S 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2020-07"
+    },
+    "s-450-4matic-222-059": {
+      "code": "222.059",
+      "from": "2017-07",
+      "name": "S 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-450-4matic-222-064": {
+      "code": "222.064",
+      "name": "S 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-450-4matic-222-964": {
+      "code": "222.964",
+      "name": "S 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-450-4matic-lwb-222-159": {
+      "code": "222.159",
+      "from": "2017-07",
+      "name": "S 450 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-450-4matic-lwb-222-164": {
+      "code": "222.164",
+      "name": "S 450 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-450-lwb-222-158": {
+      "code": "222.158",
+      "from": "2017-07",
+      "name": "S 450 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-450-lwb-222-166": {
+      "code": "222.166",
+      "name": "S 450 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-500-217-382": {
+      "code": "217.382",
+      "engineType": "278.929",
+      "from": "2014-11",
+      "gearing": "725.011",
+      "name": "S 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2017-10"
+    },
+    "s-500-222-060": {
+      "code": "222.060",
+      "from": "2017-07",
+      "name": "S 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-500-222-082": {
+      "code": "222.082",
+      "engineType": "278.929",
+      "from": "2013-06",
+      "gearing": "722.909 · / 725.001 · / 725.011 · / 725.015",
+      "name": "S 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-500-4matic-217-384": {
+      "code": "217.384",
+      "engineType": "278.910",
+      "from": "2014-11",
+      "gearing": "722.967",
+      "name": "S 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2017-10"
+    },
+    "s-500-4matic-217-385": {
+      "code": "217.385",
+      "engineType": "278.929",
+      "from": "2014-04",
+      "gearing": "722.967 · / 725.045",
+      "name": "S 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2017-10"
+    },
+    "s-500-4matic-222-085": {
+      "code": "222.085",
+      "engineType": "278.929",
+      "from": "2013-09",
+      "gearing": "722.967 · / 725.041 · / 725.045 · / 725.051",
+      "name": "S 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-500-4matic-lwb-222-169": {
+      "code": "222.169",
+      "name": "S 500 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ]
+    },
+    "s-500-4matic-lwb-222-184": {
+      "code": "222.184",
+      "engineType": "278.910",
+      "from": "2013-09",
+      "gearing": "722.967 · / 725.041 · / 725.051",
+      "name": "S 500 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-500-4matic-lwb-222-185": {
+      "code": "222.185",
+      "engineType": "278.929",
+      "from": "2013-09",
+      "gearing": "722.967 · / 725.041 · / 725.045 · / 725.051",
+      "name": "S 500 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-500-e-lwb-222-163": {
+      "code": "222.163",
+      "engineType": "276.824",
+      "from": "2014-09",
+      "gearing": "724.204",
+      "name": "S 500 e LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-500-lwb-222-160": {
+      "code": "222.160",
+      "from": "2017-07",
+      "name": "S 500 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-500-lwb-222-182": {
+      "code": "222.182",
+      "engineType": "278.929",
+      "from": "2013-06",
+      "gearing": "722.909 · / 725.001 · / 725.011 · / 725.015",
+      "name": "S 500 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-560-217-383": {
+      "code": "217.383",
+      "engineType": "176.980",
+      "from": "2017-10",
+      "gearing": "725.011",
+      "name": "S 560",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2020-07"
+    },
+    "s-560-222-083": {
+      "code": "222.083",
+      "from": "2017-07",
+      "name": "S 560",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-560-4matic-217-386": {
+      "code": "217.386",
+      "engineType": "176.980",
+      "from": "2017-10",
+      "gearing": "725.045",
+      "name": "S 560 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2020-07"
+    },
+    "s-560-4matic-222-086": {
+      "code": "222.086",
+      "from": "2017-07",
+      "name": "S 560 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-560-4matic-lwb-222-186": {
+      "code": "222.186",
+      "from": "2017-07",
+      "name": "S 560 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-560-e-lwb-222-173": {
+      "code": "222.173",
+      "from": "2018-10",
+      "name": "S 560 e LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-560-lwb-222-183": {
+      "code": "222.183",
+      "from": "2017-07",
+      "name": "S 560 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-600-lwb-222-176": {
+      "code": "222.176",
+      "engineType": "277.980",
+      "from": "2014-04",
+      "gearing": "722.932",
+      "name": "S 600 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-63-amg-217-377": {
+      "code": "217.377",
+      "engineType": "157.985",
+      "from": "2014-07",
+      "gearing": "722.931",
+      "name": "S 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2017-10"
+    },
+    "s-63-amg-222-077": {
+      "code": "222.077",
+      "engineType": "157.985",
+      "from": "2013-09",
+      "gearing": "722.931",
+      "name": "S 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-63-amg-4matic-217-378": {
+      "code": "217.378",
+      "engineType": "157.985",
+      "from": "2014-04",
+      "gearing": "722.971",
+      "name": "S 63 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2017-10"
+    },
+    "s-63-amg-4matic-lwb-222-178": {
+      "code": "222.178",
+      "engineType": "157.985",
+      "from": "2013-09",
+      "gearing": "722.971",
+      "name": "S 63 AMG 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-63-amg-4matic-lwb-222-188": {
+      "code": "222.188",
+      "from": "2017-07",
+      "name": "S 63 AMG 4MATIC+ LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2020-09"
+    },
+    "s-63-amg-lwb-222-177": {
+      "code": "222.177",
+      "engineType": "157.985",
+      "from": "2013-09",
+      "gearing": "722.931",
+      "name": "S 63 AMG LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-63-amg-lwb-222-187": {
+      "code": "222.187",
+      "engineType": "157.985",
+      "from": "2013-09",
+      "name": "S 63 AMG LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2017-06"
+    },
+    "s-65-amg-217-379": {
+      "code": "217.379",
+      "engineType": "279.980",
+      "from": "2014-07",
+      "gearing": "722.932",
+      "name": "S 65 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c217"
+        }
+      ],
+      "to": "2019-05"
+    },
+    "s-65-amg-lwb-222-179": {
+      "code": "222.179",
+      "engineType": "279.980",
+      "from": "2014-03",
+      "gearing": "722.932",
+      "name": "S 65 AMG LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w222"
+        }
+      ],
+      "to": "2019-08"
+    }
+  }
 }

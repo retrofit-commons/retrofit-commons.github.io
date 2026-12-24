@@ -39,5 +39,156 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_(W218)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "cls-250-cdi-blueefficiency-218-303": {
+      "code": "218.303",
+      "engineType": "651.924",
+      "from": "2011-03",
+      "name": "CLS 250 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2017-07",
+      "unitsProduced": "12,711"
+    },
+    "cls-350-218-359": {
+      "code": "218.359",
+      "engineType": "276.952",
+      "from": "2010-10",
+      "gearing": "722.906",
+      "name": "CLS 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "21,561"
+    },
+    "cls-350-bluetec-218-326": {
+      "code": "218.326",
+      "engineType": "642.852",
+      "from": "2013-03",
+      "name": "CLS 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09"
+    },
+    "cls-350-bluetec-4matic-218-394": {
+      "code": "218.394",
+      "engineType": "642.858",
+      "from": "2013-03",
+      "name": "CLS 350 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09"
+    },
+    "cls-350-cdi-4matic-blueefficiency-218-393": {
+      "code": "218.393",
+      "engineType": "642.854",
+      "from": "2011-08",
+      "gearing": "722.966",
+      "name": "CLS 350 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "6,685"
+    },
+    "cls-350-cdi-blueefficiency-218-323": {
+      "code": "218.323",
+      "engineType": "642.853",
+      "from": "2010-10",
+      "name": "CLS 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "16,987"
+    },
+    "cls-500-218-373": {
+      "code": "218.373",
+      "engineType": "278.922",
+      "from": "2011-03",
+      "name": "CLS 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09"
+    },
+    "cls-500-4matic-218-391": {
+      "code": "218.391",
+      "engineType": "278.922",
+      "from": "2011-07",
+      "name": "CLS 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2014-09"
+    },
+    "cls-63-amg-218-374": {
+      "code": "218.374",
+      "engineType": "157.981",
+      "from": "2011-03",
+      "name": "CLS 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2017-12"
+    },
+    "cls-63-amg-4matic-218-392": {
+      "code": "218.392",
+      "engineType": "157.981",
+      "from": "2013-06",
+      "name": "CLS 63 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2017-12"
+    },
+    "cls-63-amg-s-4matic-218-376": {
+      "code": "218.376",
+      "engineType": "157.981",
+      "from": "2013-06",
+      "name": "CLS 63 AMG S 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c218"
+        }
+      ],
+      "to": "2017-12"
+    }
+  }
 }

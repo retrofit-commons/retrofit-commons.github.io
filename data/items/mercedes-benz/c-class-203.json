@@ -51,5 +51,703 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W203)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "c-180-203-035": {
+      "code": "203.035",
+      "engineType": "111.951",
+      "from": "2000-08",
+      "gearing": "716.620",
+      "name": "C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "89,892"
+    },
+    "c-180-203-235": {
+      "code": "203.235",
+      "engineType": "111.951",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2002-05"
+    },
+    "c-180-compressor-203-046": {
+      "code": "203.046",
+      "engineType": "271.946",
+      "from": "2002-05",
+      "gearing": "711.656",
+      "name": "C 180 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "202,557 | combined *"
+    },
+    "c-180-kompressor-203-246": {
+      "code": "203.246",
+      "engineType": "271.946",
+      "from": "2002-05",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 180 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-200-cdi-203-004": {
+      "code": "203.004",
+      "engineType": "611.962",
+      "from": "2000-07",
+      "gearing": "716.601",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2003-06",
+      "unitsProduced": "77,875"
+    },
+    "c-200-cdi-203-007": {
+      "code": "203.007",
+      "engineType": "646.962",
+      "from": "2003-05",
+      "gearing": "711.655",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "77,458 | combined *"
+    },
+    "c-200-cdi-203-204": {
+      "code": "203.204",
+      "engineType": "611.962",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2003-04"
+    },
+    "c-200-cdi-203-207": {
+      "code": "203.207",
+      "engineType": "646.962 · 646.963",
+      "from": "2003-04",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-200-cgi-203-043": {
+      "code": "203.043",
+      "engineType": "271.942",
+      "from": "2003-08",
+      "gearing": "711.656",
+      "name": "C 200 CGI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-04",
+      "unitsProduced": "253 | combined *"
+    },
+    "c-200-cgi-kompressor-203-243": {
+      "code": "203.243",
+      "engineType": "271.942",
+      "from": "2003-07",
+      "gearing": "716.6",
+      "name": "C 200 CGI Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-200-compressor-203-042": {
+      "code": "203.042",
+      "engineType": "271.940",
+      "from": "2002-02",
+      "gearing": "711.656",
+      "name": "C 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "101,912 | combined *"
+    },
+    "c-200-compressor-203-045": {
+      "code": "203.045",
+      "engineType": "111.955",
+      "from": "2000-02",
+      "gearing": "716.622",
+      "name": "C 200 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2002-08",
+      "unitsProduced": "121,298"
+    },
+    "c-200-kompressor-203-242": {
+      "code": "203.242",
+      "engineType": "271.940",
+      "from": "2002-05",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-200-kompressor-203-245": {
+      "code": "203.245",
+      "engineType": "111.955",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2002-05"
+    },
+    "c-220-cdi-203-006": {
+      "code": "203.006",
+      "engineType": "611.962",
+      "from": "2000-03",
+      "gearing": "716.640",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2003-06",
+      "unitsProduced": "163,898"
+    },
+    "c-220-cdi-203-008": {
+      "code": "203.008",
+      "engineType": "646.963",
+      "from": "2003-05",
+      "gearing": "711.653",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "133,601 | combined *"
+    },
+    "c-220-cdi-203-206": {
+      "code": "203.206",
+      "engineType": "611.962",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2004-02"
+    },
+    "c-220-cdi-203-208": {
+      "code": "203.208",
+      "engineType": "646.963",
+      "from": "2004-02",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-230-203-052": {
+      "code": "203.052",
+      "engineType": "272.920",
+      "from": "2005-06",
+      "gearing": "711.654",
+      "name": "C 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "84,344"
+    },
+    "c-230-203-252": {
+      "code": "203.252",
+      "engineType": "272.920",
+      "from": "2005-01",
+      "gearing": "716.6 · / 722.9",
+      "name": "C 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-230-compressor-203-040": {
+      "code": "203.040",
+      "engineType": "271.948",
+      "from": "2002-11",
+      "gearing": "711.656",
+      "name": "C 230 Compressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "86,390 | combined *"
+    },
+    "c-230-kompressor-203-240": {
+      "code": "203.240",
+      "engineType": "271.948",
+      "from": "2004-02",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 230 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-240-203-061": {
+      "code": "203.061",
+      "engineType": "112.912",
+      "from": "2000-02",
+      "gearing": "711.656",
+      "name": "C 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "160,286 | combined *"
+    },
+    "c-240-203-261": {
+      "code": "203.261",
+      "engineType": "112.912",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 240",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-240-4matic-203-081": {
+      "code": "203.081",
+      "engineType": "112.916",
+      "from": "2002-07",
+      "gearing": "722.667",
+      "name": "C 240 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "29,410 | combined *"
+    },
+    "c-240-4matic-203-281": {
+      "code": "203.281",
+      "engineType": "112.916",
+      "from": "2002-07",
+      "gearing": "722.6",
+      "name": "C 240 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-270-cdi-203-016": {
+      "code": "203.016",
+      "engineType": "612.962",
+      "from": "2000-11",
+      "gearing": "711.653",
+      "name": "C 270 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "49,343 | combined *"
+    },
+    "c-270-cdi-203-216": {
+      "code": "203.216",
+      "engineType": "612.962",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 270 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-280-203-054": {
+      "code": "203.054",
+      "engineType": "272.940",
+      "from": "2005-06",
+      "gearing": "711.654",
+      "name": "C 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "15,271"
+    },
+    "c-280-203-254": {
+      "code": "203.254",
+      "engineType": "272.940",
+      "from": "2005-01",
+      "gearing": "716.6 · / 722.9",
+      "name": "C 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-280-4matic-203-092": {
+      "code": "203.092",
+      "engineType": "272.941",
+      "from": "2005-06",
+      "gearing": "722.690",
+      "name": "C 280 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-03",
+      "unitsProduced": "28,086"
+    },
+    "c-280-4matic-203-292": {
+      "code": "203.292",
+      "engineType": "272.941",
+      "from": "2005-01",
+      "gearing": "722.6",
+      "name": "C 280 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-30-cdi-amg-203-018": {
+      "code": "203.018",
+      "engineType": "612.990",
+      "from": "2003-02",
+      "gearing": "722.642",
+      "name": "C 30 CDI AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2004-11",
+      "unitsProduced": "774 | combined *"
+    },
+    "c-30-cdi-amg-203-218": {
+      "code": "203.218",
+      "engineType": "612.990",
+      "from": "2003-01",
+      "gearing": "722.6",
+      "name": "C 30 CDI AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-32-amg-203-065": {
+      "code": "203.065",
+      "engineType": "112.961",
+      "from": "2001-04",
+      "gearing": "722.641",
+      "name": "C 32 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2004-03",
+      "unitsProduced": "6,695"
+    },
+    "c-32-amg-203-265": {
+      "code": "203.265",
+      "engineType": "112.961",
+      "from": "2001-03",
+      "gearing": "722.6",
+      "name": "C 32 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2004-02"
+    },
+    "c-320-203-064": {
+      "code": "203.064",
+      "engineType": "112.946",
+      "from": "2000-03",
+      "gearing": "711.654",
+      "name": "C 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "73,085 | combined *"
+    },
+    "c-320-203-264": {
+      "code": "203.264",
+      "engineType": "112.946",
+      "from": "2001-03",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-320-4matic-203-084": {
+      "code": "203.084",
+      "engineType": "112.953",
+      "from": "2002-08",
+      "gearing": "722.668",
+      "name": "C 320 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2005-06",
+      "unitsProduced": "9,673 | combined *"
+    },
+    "c-320-4matic-203-284": {
+      "code": "203.284",
+      "engineType": "112.953",
+      "from": "2002-07",
+      "gearing": "722.6",
+      "name": "C 320 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2005-05"
+    },
+    "c-320-cdi-203-020": {
+      "code": "203.020",
+      "engineType": "642.910",
+      "from": "2005-03",
+      "gearing": "722.902",
+      "name": "C 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-02",
+      "unitsProduced": "6,469"
+    },
+    "c-320-cdi-203-220": {
+      "code": "203.220",
+      "engineType": "642.910",
+      "from": "2005-06",
+      "gearing": "711.6 · / 722.9",
+      "name": "C 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-350-203-056": {
+      "code": "203.056",
+      "engineType": "272.960",
+      "from": "2005-06",
+      "gearing": "711.654",
+      "name": "C 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-01",
+      "unitsProduced": "4,695"
+    },
+    "c-350-203-256": {
+      "code": "203.256",
+      "engineType": "272.960",
+      "from": "2005-01",
+      "gearing": "716.6 · / 722.9",
+      "name": "C 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-350-4matic-203-087": {
+      "code": "203.087",
+      "engineType": "272.970",
+      "from": "2005-07",
+      "gearing": "722.676",
+      "name": "C 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-01",
+      "unitsProduced": "2,619"
+    },
+    "c-350-4matic-203-287": {
+      "code": "203.287",
+      "engineType": "272.970",
+      "from": "2005-01",
+      "gearing": "722.6",
+      "name": "C 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    },
+    "c-55-amg-203-076": {
+      "code": "203.076",
+      "engineType": "113.988",
+      "from": "2004-05",
+      "gearing": "722.642",
+      "name": "C 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w203"
+        }
+      ],
+      "to": "2007-02",
+      "unitsProduced": "4,021"
+    },
+    "c-55-amg-203-276": {
+      "code": "203.276",
+      "engineType": "113.988",
+      "from": "2004-02",
+      "gearing": "722.6",
+      "name": "C 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s203"
+        }
+      ],
+      "to": "2007-08"
+    }
+  }
 }

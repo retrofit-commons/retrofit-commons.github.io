@@ -39,5 +39,67 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "sls-amg-197-477": {
+      "code": "197.477",
+      "engineType": "159.980",
+      "from": "2011-08",
+      "gearing": "700.400",
+      "name": "SLS AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r197"
+        }
+      ],
+      "to": "2014-05",
+      "unitsProduced": "2,292"
+    },
+    "sls-amg-gt-197-378": {
+      "code": "197.378",
+      "engineType": "159.980",
+      "from": "2012-11",
+      "gearing": "700.400",
+      "name": "SLS AMG GT",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c197"
+        }
+      ],
+      "to": "2014-08",
+      "unitsProduced": "537"
+    },
+    "sls-amg-gt-197-478": {
+      "code": "197.478",
+      "engineType": "159.980",
+      "from": "2012-11",
+      "gearing": "700.400",
+      "name": "SLS AMG GT",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r197"
+        }
+      ],
+      "to": "2014-06",
+      "unitsProduced": "507"
+    },
+    "sls-amg-sls-amg-black-series-197-377": {
+      "code": "197.377",
+      "engineType": "159.980",
+      "from": "2010-01",
+      "gearing": "700.400",
+      "name": "SLS AMG / SLS AMG Black Series",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c197"
+        }
+      ],
+      "to": "2014-08",
+      "unitsProduced": "8,114"
+    }
+  }
 }

@@ -39,5 +39,100 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "gt-190-377": {
+      "code": "190.377",
+      "engineType": "178.980",
+      "from": "2015-03",
+      "gearing": "700.402",
+      "name": "GT",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c190"
+        }
+      ],
+      "to": "2017-03"
+    },
+    "gt-190-477": {
+      "code": "190.477",
+      "engineType": "178.980",
+      "from": "2017-03",
+      "gearing": "700.402",
+      "name": "GT",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r190"
+        }
+      ]
+    },
+    "gt-c-190-380": {
+      "code": "190.380",
+      "engineType": "178.980",
+      "from": "2017-03",
+      "gearing": "700.402",
+      "name": "GT C",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c190"
+        }
+      ]
+    },
+    "gt-c-190-480": {
+      "code": "190.480",
+      "engineType": "178.980",
+      "from": "2017-03",
+      "gearing": "700.402",
+      "name": "GT C",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r190"
+        }
+      ]
+    },
+    "gt-r-190-379": {
+      "code": "190.379",
+      "engineType": "178.980",
+      "from": "2017-03",
+      "gearing": "700.402",
+      "name": "GT R",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c190"
+        }
+      ]
+    },
+    "gt-s-190-378": {
+      "code": "190.378",
+      "engineType": "178.980",
+      "from": "2015-03",
+      "gearing": "700.402",
+      "name": "GT S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c190"
+        }
+      ],
+      "to": "2017-03"
+    },
+    "gt-s-190-478": {
+      "code": "190.478",
+      "engineType": "178.980",
+      "from": "2018-05",
+      "gearing": "700.402",
+      "name": "GT S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r190"
+        }
+      ]
+    }
+  }
 }

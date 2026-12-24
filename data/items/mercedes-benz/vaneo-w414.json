@@ -27,5 +27,77 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vaneo"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "vaneo-1-6-type-414-700-13-me6-414-700": {
+      "code": "414.700",
+      "engineType": "166.961",
+      "from": "2001-12",
+      "name": "Vaneo 1.6 — type 414.700.13 (+ ME6)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w414"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "8,771"
+    },
+    "vaneo-1-9-type-414-700-13-me7-414-700": {
+      "code": "414.700",
+      "engineType": "166.991",
+      "from": "2001-12",
+      "name": "Vaneo 1.9 — type 414.700.13 (+ ME7)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w414"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "9,616"
+    },
+    "vaneo-cdi-1-7-type-414-700-13-me2-414-700": {
+      "code": "414.700",
+      "engineType": "668.914",
+      "from": "2001-11",
+      "name": "Vaneo CDI 1.7 — type 414.700.13 (+ ME2)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w414"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "34,146"
+    },
+    "vaneo-cdi-type-414-700-13-me1-414-700": {
+      "code": "414.700",
+      "engineType": "668.914",
+      "from": "2001-12",
+      "name": "Vaneo CDI — type 414.700.13 (+ ME1)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w414"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "1,175"
+    },
+    "vaneo-type-414-700-13-me5-414-700": {
+      "code": "414.700",
+      "engineType": "166.961",
+      "from": "2001-12",
+      "name": "Vaneo — type 414.700.13 (+ ME5)",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w414"
+        }
+      ],
+      "to": "2005-07",
+      "unitsProduced": "1,761"
+    }
+  }
 }
