@@ -110,14 +110,17 @@ export function Statements({ page, list = false }: Readonly<{ page: Page; list?:
   return page.host === undefined ? <Tables tables={page.tables} /> : <HostTables host={page.host} id={page.id} headings={page.tables.map(({ heading }) => heading)} list={list} />
 }
 
+/** The most things named under one reason: a full position rules out every other thing that takes it, so a page naming them all would grow with each one recorded. */
+const named = 30
+
 /** What cannot be had with it, and why. */
 export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.ruledOut.length === 0 ? null : (
     <Section heading="Ruled out">
       <List size="sm" withPadding>
         {page.ruledOut.map(({ why, things }) => (
-          <ListItem key={things.map(({ link }) => link).join(" ")}>
-            {things.map(({ text, link }, index) => (
+          <ListItem key={things[0]?.link}>
+            {things.slice(0, named).map(({ text, link }, index) => (
               <span key={link}>
                 {index === 0 ? "" : ", "}
                 <Anchor href={link} inherit>
@@ -125,6 +128,7 @@ export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
                 </Anchor>
               </span>
             ))}
+            {things.length > named ? ` and ${String(things.length - named)} more` : null}
             {": because "}
             <Phrase parts={why} />
           </ListItem>
