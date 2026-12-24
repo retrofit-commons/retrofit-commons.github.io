@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname } from "node:path"
 import { z } from "zod"
 import { combinePhases } from "./fields.ts"
-import { isCar, matchVariant, mergeVariant, newKey, type Variant } from "./merge.ts"
+import { isCar, matchVariant, mergeVariant, newKey, titleName, type Variant } from "./merge.ts"
 import { incompleteHosts, modelPages, type Series } from "./pages.ts"
 
 const [cache] = process.argv.slice(2)
@@ -50,7 +50,7 @@ for (const host of new Set(pages.map((page) => page.series.host))) {
   const described = Map.groupBy(ofHost, (page) => {
     const found = matchVariant(variants, page.name, page.fields.code)
     if (found !== undefined) return found
-    const key = newKey(page.name, page.fields.code)
+    const key = newKey(titleName(page.name), page.fields.code)
     // A recorded variant under this key with another name or code is a different variant.
     const taken = variants[key]
     if (taken !== undefined) throw new Error(`${page.url}: ${key} is already ${taken.name}`)
@@ -58,7 +58,7 @@ for (const host of new Set(pages.map((page) => page.series.host))) {
     return key
   })
   for (const [key, phases] of described) {
-    const variant = variants[key] ?? { name: phases[0]?.name ?? key }
+    const variant = variants[key] ?? { name: titleName(phases[0]?.name ?? key) }
     const inOrder = phases.toSorted((first, second) => first.series.years.localeCompare(second.series.years))
     variants[key] = mergeVariant(variant, combinePhases(inOrder.map((page) => ({ years: page.series.years, fields: page.fields }))), inOrder.map(({ url }) => ({ url, retrieved: retrieved(variant, url) })))
   }

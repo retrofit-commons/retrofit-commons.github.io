@@ -25,23 +25,135 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz GLK-Class (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLK-Class"
+    },
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/204-series-GLK-2012---2015.xhtml?oid=6013001"
     }
   ],
   "type": "item",
   "variant": {
     "glk-200-204-934": {
+      "acceleration": "8.8 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "toothed chain",
+      "climbingAbility": "70 %",
       "code": "204.934",
-      "engineType": "274.920",
+      "combustionPrinciple": "four-stroke petrol engine with turbocharger and intercooler",
+      "compressionRatio": "9.8",
+      "coolantCapacity": "8.4 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 E 20 R",
+      "displacement": "1991 cc",
+      "doors": "5",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "274.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-200-2013---2015.xhtml?oid=189873471"
+              }
+            ],
+            "value": "M 274 E 20 DEH LA R / 274.920"
+          }
+        ]
+      },
+      "exhaustTreatment": "3-way catalytic converter + additional DeNOx catalytic converter",
+      "finalDriveRatio": "2.82",
+      "fordingDepth": "300 mm",
+      "forwardGears": "6",
       "from": "2013-12",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1100 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "9.1-9.2 / 6.1-6.2 / 7.2-7.3 l per 100 km (premium petrol)",
+      "fuelSystem": "gasoline direct injection",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "66 / 8.0 l",
+      "gearRatios": "I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.00; VI. 0.83; R. 4.57",
+      "gearShift": "manual with linkage",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "2-shaft transmission",
+      "gearing": "manual",
+      "generator": "three-phase AC",
+      "grossWeight": "2310 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1735 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "210 km/h",
       "name": "GLK 200",
+      "oilChangeQuantity": "5.7 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 135,
+      "powerPs": 184,
+      "powerRpm": "5500",
+      "prices": "03.2014: EUR 37,128.00 02.2015: EUR 37,485.00",
+      "productionPeriod": "07.2013 / 12.2013 - 10.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "135 kW / 184 DIN/hp at 5500 rpm",
+      "ratedTorque": "300 Nm at 1200 - 4000 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1300 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-200-2013---2015.xhtml?oid=189873471"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "92.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-10",
-      "unitsProduced": "12,041"
+      "torqueNm": 300,
+      "torqueRpm": "1200 - 4000",
+      "trailerLoad": "750 / 2000 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "12,041",
+      "valveOperation": "2 overhead camshafts (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-200-cdi-204-901": {
       "code": "204.901",
@@ -58,32 +170,248 @@
       "unitsProduced": "combined *"
     },
     "glk-200-cdi-blueefficiency-glk-200-cdi-204-901": {
+      "acceleration": "10.3 s | 10.8 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "single roller chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.901",
-      "engineType": "651.912",
+      "combustionPrinciple": "four-stroke diesel engine with turbocharger and intercooler",
+      "compressionRatio": "16.2",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 D 22 R",
+      "displacement": "2143 cc",
+      "doors": "5",
+      "dragCoefficient": "0.34",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "651.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-200-CDI-BlueEFFICIENCY-2012---2015-from-042013-GLK-200-CDI.xhtml?oid=189873158"
+              }
+            ],
+            "value": "OM 651 D 22 red / 651.916"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "2.82 | 3.66",
+      "fordingDepth": "300 mm",
+      "forwardGears": "6 | 7",
       "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1210 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "6.5 / 4.9-5.1 / 5.5-5.6 l per 100 km (diesel fuel) | 6.4-6.8 / 4.9-5.5 / 5.5-6.0 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "59 / 8.0 l",
+      "gearRatios": "I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.00; VI. 0.83; R. 4.57 | I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "manual with linkage | electrohydraulic",
+      "gearboxAvailability": "as standard | optional",
+      "gearboxDesign": "2-shaft transmission | epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "manual | automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2420 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1845 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "195 km/h | 190 km/h",
       "name": "GLK 200 CDI BlueEFFICIENCY / GLK 200 CDI",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "prices": "03.2012: EUR 36,235.50 04.2013: EUR 36,652.00 03.2014: EUR 37,068.50 02.2015: EUR 37,425.50",
+      "productionPeriod": "06.2012 - 06.2015",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "105 kW / 143 DIN/hp at 3200 - 4600 rpm",
+      "ratedTorque": "350 Nm at 1200 - 2800 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1300 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-200-CDI-BlueEFFICIENCY-2012---2015-from-042013-GLK-200-CDI.xhtml?oid=189873158"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechnical",
+      "stroke": "99.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-06",
-      "unitsProduced": "14,318"
+      "torqueNm": 350,
+      "torqueRpm": "1200 - 2800",
+      "trailerLoad": "750 / 2000 kg (with automatic transmission: 2400 kg)",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "14,318",
+      "valveOperation": "2 overhead camshafts",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-220-bluetec-4matic-204-997": {
+      "acceleration": "8.8 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "13.9°",
+      "camshaftDrive": "single roller chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.997",
-      "engineType": "651.912",
+      "combustionPrinciple": "four-stroke diesel engine with two-stage turbocharger and intercooler",
+      "compressionRatio": "16.2",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 D 22 B4",
+      "displacement": "2143 cc",
+      "doors": "5",
+      "dragCoefficient": "0.34",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS; central differential with pre-lock clutch",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "651.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-220-BlueTEC-4MATIC-2012---2015.xhtml?oid=189873468"
+              }
+            ],
+            "value": "OM 651 D 22 / 651.912"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "3.07",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
       "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1245 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "7.0-7.5 / 5.5-5.8 / 6.1-6.5 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "59 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2500 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1925 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "205 km/h",
       "name": "GLK 220 BlueTEC 4MATIC",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "prices": "03.2012: EUR 44,149.00 04.2013: EUR 44,684.50 03.2014: EUR 44,863.00 02.2015: EUR 44,863.00",
+      "productionPeriod": "12.2011 / 06.2012 - 05.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 DIN/hp at 3200 - 4200 rpm",
+      "ratedTorque": "400 Nm at 1400 - 2800 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1340 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-220-BlueTEC-4MATIC-2012---2015.xhtml?oid=189873468"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechnical",
+      "stroke": "99.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-05",
-      "unitsProduced": "6,420"
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 400,
+      "torqueRpm": "1400 - 2800",
+      "trailerLoad": "750 / 2400 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "6,420",
+      "valveOperation": "2 overhead camshafts",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-220-cdi-204-902": {
       "code": "204.902",
@@ -115,74 +443,624 @@
       "unitsProduced": "combined *"
     },
     "glk-220-cdi-4matic-blueefficiency-glk-220-cdi-4matic-204-984": {
+      "acceleration": "8.8 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "single roller chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.984",
-      "engineType": "651.912",
+      "combustionPrinciple": "four-stroke diesel engine with two-stage turbocharger and intercooler",
+      "compressionRatio": "16.2",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 D 22 4",
+      "displacement": "2143 cc",
+      "doors": "5",
+      "dragCoefficient": "0.34",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS; central differential with pre-lock clutch",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "651.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-220-CDI-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-220-CDI-4MATIC.xhtml?oid=189873467"
+              }
+            ],
+            "value": "OM 651 D 22 / 651.912"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "3.07",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
       "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1245 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "7.0-7.5 / 5.5-5.9 / 6.1-6.5 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "59 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2455 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1880 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "205 km/h",
       "name": "GLK 220 CDI 4MATIC BlueEFFICIENCY / GLK 220 CDI 4MATIC",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "prices": "03.2012: EUR 42,721.00 04.2013: EUR 43,256.50 03.2014: EUR 43,673.00 02.2015: EUR 44,149.00",
+      "productionPeriod": "06.2012 - 06.2015",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "125 kW / 170 DIN/hp at 3200 - 4200 rpm",
+      "ratedTorque": "400 Nm at 1400 - 2800 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1300 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-220-CDI-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-220-CDI-4MATIC.xhtml?oid=189873467"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechnical",
+      "stroke": "99.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-06",
-      "unitsProduced": "130,779"
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 400,
+      "torqueRpm": "1400 - 2800",
+      "trailerLoad": "750 / 2400 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "130,779",
+      "valveOperation": "2 overhead camshafts",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-220-cdi-blueefficiency-glk-220-cdi-204-902": {
+      "acceleration": "8.5 s | 8.7 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "single roller chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.902",
-      "engineType": "651.912",
+      "combustionPrinciple": "four-stroke diesel engine with two-stage turbocharger and intercooler",
+      "compressionRatio": "16.2",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 D 22",
+      "displacement": "2143 cc",
+      "doors": "5",
+      "dragCoefficient": "0.34",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "651.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-220-CDI-BlueEFFICIENCY-2012---2015-from-042013-GLK-220-CDI.xhtml?oid=189873466"
+              }
+            ],
+            "value": "OM 651 D 22 / 651.916"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "2.82 | 3.07",
+      "fordingDepth": "300 mm",
+      "forwardGears": "6 | 7",
       "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1195 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "6.5 / 4.9-5.1 / 5.5-5.6 l per 100 km (diesel fuel) | 6.4-6.8 / 4.9-5.5 / 5.5-6.0 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "59 / 8.0 l",
+      "gearRatios": "I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.00; VI. 0.83; R. 4.57 | I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "manual with linkage | electrohydraulic",
+      "gearboxAvailability": "as standard | optional",
+      "gearboxDesign": "2-shaft transmission | epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "manual | automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2400 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1825 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "205 km/h | 205 km/h",
       "name": "GLK 220 CDI BlueEFFICIENCY / GLK 220 CDI",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "prices": "03.2012: EUR 38,377.50 04.2013: EUR 38,794.00 03.2014: EUR 39,210.50 02.2015: EUR 39,686.50",
+      "productionPeriod": "06.2012 - 05.2015",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "125 kW / 170 DIN/hp at 3200 - 4200 rpm",
+      "ratedTorque": "400 Nm at 1400 - 2800 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1295 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-220-CDI-BlueEFFICIENCY-2012---2015-from-042013-GLK-220-CDI.xhtml?oid=189873466"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechnical",
+      "stroke": "99.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-05",
-      "unitsProduced": "15,897"
+      "torqueNm": 400,
+      "torqueRpm": "1400 - 2800",
+      "trailerLoad": "750 / 2000 kg (with automatic transmission: 2400 kg)",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "15,897",
+      "valveOperation": "2 overhead camshafts",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-250-204-936": {
+      "acceleration": "7.8 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "toothed chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.936",
-      "engineType": "274.920",
+      "combustionPrinciple": "four-stroke petrol engine with turbocharger and intercooler",
+      "compressionRatio": "9.8",
+      "coolantCapacity": "8.4 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 E 20",
+      "displacement": "1991 cc",
+      "doors": "5",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "274.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-250-2013---2015.xhtml?oid=189873472"
+              }
+            ],
+            "value": "M 274 E 20 DEH LA / 274.920"
+          }
+        ]
+      },
+      "exhaustTreatment": "3-way catalytic converter + additional DeNOx catalytic converter",
+      "finalDriveRatio": "3.27",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
       "from": "2013-12",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1125 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "8.5-8.6 / 6.2-6.3 / 7.0-7.1 l per 100 km (premium petrol)",
+      "fuelSystem": "gasoline direct injection",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "66 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2340 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1765 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "215 km/h",
       "name": "GLK 250",
+      "oilChangeQuantity": "5.7 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 155,
+      "powerPs": 211,
+      "powerRpm": "5500",
+      "prices": "03.2014: EUR 42,007.00 02.2015: EUR 42,364.00",
+      "productionPeriod": "11.2013 / 12.2013 - 05.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "155 kW / 211 DIN/hp at 5500 rpm",
+      "ratedTorque": "350 Nm at 1200 - 4000 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1305 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-250-2013---2015.xhtml?oid=189873472"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "92.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-05",
-      "unitsProduced": "281"
+      "torqueNm": 350,
+      "torqueRpm": "1200 - 4000",
+      "trailerLoad": "750 / 2300 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "281",
+      "valveOperation": "2 overhead camshafts (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-250-4matic-204-937": {
+      "acceleration": "7.9 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "toothed chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.937",
-      "engineType": "274.920",
+      "combustionPrinciple": "four-stroke petrol engine with turbocharger and intercooler",
+      "compressionRatio": "9.8",
+      "coolantCapacity": "8.4 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 E 20 4",
+      "displacement": "1991 cc",
+      "doors": "5",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS; central differential with pre-lock clutch",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "274.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-250-4MATIC-2013---2015.xhtml?oid=189873473"
+              }
+            ],
+            "value": "M 274 E 20 DEH LA / 274.920"
+          }
+        ]
+      },
+      "exhaustTreatment": "3-way catalytic converter + additional DeNOx catalytic converter",
+      "finalDriveRatio": "3.67",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
       "from": "2013-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1180 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "9.1-10.8 / 6.6-7.3 / 7.5-8.6 l per 100 km (premium petrol)",
+      "fuelSystem": "gasoline direct injection",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "66 / 8.0 l",
+      "gearRatios": "I. 4,38; II. 2,86; III. 1,92; IV. 1,37; V. 1,00; VI. 0,82; VII. 0,73; R. 3,42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2400 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1825 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "215 km/h",
       "name": "GLK 250 4MATIC",
+      "oilChangeQuantity": "5.7 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 155,
+      "powerPs": 211,
+      "powerRpm": "5500",
+      "prices": "04.2013: EUR 44,149.00 03.2014: EUR 44,149.00 02.2015: EUR 44,506.00",
+      "productionPeriod": "02.2013 / 06.2013 - 12.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "155 kW / 211 DIN/hp at 5500 rpm",
+      "ratedTorque": "350 Nm at 1200 - 4000 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1310 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-250-4MATIC-2013---2015.xhtml?oid=189873473"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "92.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-12",
-      "unitsProduced": "69,061"
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 350,
+      "torqueRpm": "1200 - 4000",
+      "trailerLoad": "750 / 2400 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "69,061",
+      "valveOperation": "2 overhead camshafts (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-250-bluetec-4matic-204-904": {
+      "acceleration": "8.0 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "13.9°",
+      "camshaftDrive": "single roller chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.904",
-      "engineType": "651.912",
+      "combustionPrinciple": "four-stroke diesel engine with two-stage turbocharger and intercooler",
+      "compressionRatio": "16.2",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "X 204 D 22 GB 4",
+      "displacement": "2143 cc",
+      "doors": "5",
+      "dragCoefficient": "0.34",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS; central differential with pre-lock clutch",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "651.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-250-BlueTEC-4MATIC-2012---2015.xhtml?oid=189873469"
+              }
+            ],
+            "value": "OM 651 D 22 G / 651.912"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "3.07",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
       "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1245 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "7.0-7.5 / 5.5-5.8 / 6.1-6.5 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "59 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2500 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1925 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "210 km/h",
       "name": "GLK 250 BlueTEC 4MATIC",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 150,
+      "powerPs": 204,
+      "powerRpm": "3800",
+      "prices": "03.2012: EUR 46,142.25 04.2013: EUR 46,677.75 03.2014: EUR 46,856.25 02.2015: EUR 46,856.25",
+      "productionPeriod": "11.2011 / 06.2012 - 06.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 kW / 204 DIN/hp at 3800 rpm",
+      "ratedTorque": "500 Nm at 1600 - 1800 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1340 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-250-BlueTEC-4MATIC-2012---2015.xhtml?oid=189873469"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechnical",
+      "stroke": "99.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-06",
-      "unitsProduced": "32,327"
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 500,
+      "torqueRpm": "1600 - 1800",
+      "trailerLoad": "750 / 2400 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "32,327",
+      "valveOperation": "2 overhead camshafts",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-250-cdi-4matic-blueefficiency-204-982": {
       "code": "204.982",
@@ -283,18 +1161,193 @@
       "unitsProduced": "61,185"
     },
     "glk-350-4matic-blueefficiency-204-988": {
+      "acceleration": "6.5 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "92.9 mm",
+      "breakoverAngle": "14.0°",
+      "camshaftDrive": "toothed chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.988",
-      "engineType": "276.957",
-      "from": "2011-02",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "12.0",
+      "coolantCapacity": "8.4 l",
+      "cylinderArrangement": "6 / 60° V",
+      "designName": "X 204 E 35 4",
+      "displacement": "3498 cc",
+      "doors": "5",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS; central differential with pre-lock clutch",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "276.957"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-350-4MATIC.xhtml?oid=189873475"
+              }
+            ],
+            "value": "M 276 E 35 DES / 276.957"
+          }
+        ]
+      },
+      "exhaustTreatment": "3-way catalytic converter + additional DeNOx catalytic converter",
+      "finalDriveRatio": "3.27",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "2011-02"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-350-4MATIC.xhtml?oid=189873475"
+              }
+            ],
+            "value": "2012-06"
+          }
+        ]
+      },
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1200 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "10.3-10.8 / 6.8-7.3 / 8.1-8.6 l per 100 km (premium petrol)",
+      "fuelSystem": "spray-guided gasoline direct injection with piezo-controlled injectors",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "66 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "optional",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2420 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "direct coil ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1845 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "238 km/h",
       "name": "GLK 350 4MATIC BlueEFFICIENCY",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 225,
+      "powerPs": 306,
+      "powerRpm": "6500",
+      "prices": "03.2012: EUR 50,099.00 04.2013: EUR 51,586.50 03.2014: EUR 52,003.00 02.2015: EUR 52,360.00",
+      "productionPeriod": "06.2012 - 06.2015",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "225 kW / 306 DIN/hp at 6500 rpm",
+      "ratedTorque": "370 Nm at 3500 - 5250 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1310 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-350-4MATIC.xhtml?oid=189873475"
         }
       ],
-      "to": "2012-05",
-      "unitsProduced": "combined *"
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "86.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "2012-05"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-350-4MATIC.xhtml?oid=189873475"
+              }
+            ],
+            "value": "2015-06"
+          }
+        ]
+      },
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 370,
+      "torqueRpm": "3500 - 5250",
+      "trailerLoad": "750 / 2400 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-4MATIC-BlueEFFICIENCY-2012---2015-from-042013-GLK-350-4MATIC.xhtml?oid=189873475"
+              }
+            ],
+            "value": "61,185"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
     },
     "glk-350-cdi-4matic-204-992": {
       "code": "204.992",
@@ -311,18 +1364,217 @@
       "unitsProduced": "5,963"
     },
     "glk-350-cdi-4matic-204-993": {
+      "acceleration": "6.4 s",
+      "approachAngle": "22.8° / 24.6°",
+      "bore": "83.0 mm",
+      "breakoverAngle": "14.3°",
+      "camshaftDrive": "duplex roller chain",
+      "climbingAbility": "70 %",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "204.993",
-      "engineType": "642.835",
+      "combustionPrinciple": "four-stroke diesel engine with turbocharger and intercooler",
+      "compressionRatio": "15.5",
+      "coolantCapacity": "11.5 l",
+      "cylinderArrangement": "6 / 72° V",
+      "designName": "X 204 D 30 G4",
+      "displacement": "2987 cc",
+      "doors": "5",
+      "dragCoefficient": "0.35",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS; central differential with pre-lock clutch",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x204"
+              }
+            ],
+            "value": "642.835"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-CDI-4MATIC-2012---2015-from-102012-GLK-350-CDI-4MATIC-BlueEFFICIENCY-from-042013-GLK-350-CDI-4MATIC.xhtml?oid=189873470"
+              }
+            ],
+            "value": "OM 642 D 30 LS / 642.835"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "2.82",
+      "fordingDepth": "300 mm",
+      "forwardGears": "7",
       "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontAxleLoad": "1270 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/60 R17",
+      "fuelConsumption": "8.2-8.4 / 6.1-6.4 / 6.9-7.1 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "66 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2500 kg",
+      "height": "1669 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1925 kg",
+      "length": "4536 mm",
+      "maximumSpeed": "232 km/h",
       "name": "GLK 350 CDI 4MATIC",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 195,
+      "powerPs": 265,
+      "powerRpm": "3800",
+      "prices": "03.2012: EUR 49,742.00 04.2013: EUR 50,694.00 03.2014: EUR 51,110.50 02.2015: EUR 51,467.50",
+      "productionPeriod": "11.2011 / 06.2012 - 05.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "195 kW / 265 DIN/hp at 3800 rpm",
+      "ratedTorque": "620 Nm at 1600 - 2400 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearAxleLoad": "1320 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/60 R17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x204"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-CDI-4MATIC-2012---2015-from-102012-GLK-350-CDI-4MATIC-BlueEFFICIENCY-from-042013-GLK-350-CDI-4MATIC.xhtml?oid=189873470"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "92.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "tiltAngle": "35.0°",
       "to": "2015-05",
-      "unitsProduced": "7,083"
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 620,
+      "torqueRpm": "1600 - 2400",
+      "trailerLoad": "750 / 2500 kg",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "7,083",
+      "valveOperation": "2 overhead camshafts per cylinder bank",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1840 mm"
+    },
+    "glk-350-only-as-export-model-for-north-america-204-957": {
+      "bore": "92.9 mm",
+      "camshaftDrive": "toothed chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
+      "code": "204.957",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "12.0",
+      "coolantCapacity": "8.4 l",
+      "cylinderArrangement": "6 / 60° V",
+      "designName": "X 204 E 35",
+      "displacement": "3498 cc",
+      "doors": "5",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": "M 276 E 35 DES / 276.957",
+      "finalDriveRatio": "3.27",
+      "forwardGears": "7",
+      "from": "2012-06",
+      "frontAxle": "multi-link independent suspension / McPherson strut",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "7.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1574 mm",
+      "frontTyres": "235/50 R19",
+      "fuelSystem": "spray-guided gasoline direct injection with piezo-controlled injectors",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "66 / 8.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "optional",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": "automatic",
+      "generator": "three-phase AC",
+      "grossWeight": "2420 kg",
+      "height": "1699 mm",
+      "ignitionSystem": "direct coil ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1845 kg",
+      "length": "4529 mm",
+      "maximumSpeed": "209 km/h (130 mph - electronically limited)",
+      "name": "GLK 350 (only as export model for North America)",
+      "oilChangeQuantity": "6.5 l",
+      "parkingBrake": "mechanically; foot-operated parking brake (manual release)",
+      "payload": "575 kg",
+      "powerKw": 225,
+      "powerPs": 306,
+      "powerRpm": "6500",
+      "prices": "2013: USD 37,090.00 2014: USD 37,480.00",
+      "productionPeriod": "11.2011 / 06.2012 - 06.2015",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 kW / 306 DIN/hp at 6500 rpm",
+      "ratedTorque": "370 Nm at 3500 - 5250 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "7.5 J x 19",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1597 mm",
+      "rearTyres": "235/50 R19",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GLK-350-2012---2015-only-as-export-model-for-North-America.xhtml?oid=189873474"
+        }
+      ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber with SSD, torsion bar stabilizer / coil spring, single-tube gas pressure shock absorber with SSD, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "86.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
+      "to": "2015-06",
+      "torqueNm": 370,
+      "torqueRpm": "3500 - 5250",
+      "turningCircle": "11.65 m",
+      "unitsProduced": "44,853",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2755 mm",
+      "width": "1886 mm"
     }
   }
 }

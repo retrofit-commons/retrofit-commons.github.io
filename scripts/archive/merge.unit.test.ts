@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { matchVariant, mergeVariant, newKey, states } from "./merge.ts"
+import { matchVariant, mergeVariant, newKey, states, titleName } from "./merge.ts"
 
 const page = { url: "https://example.com/archive", retrieved: "2030-01-01" }
 const other = "https://example.com/other"
@@ -32,4 +32,11 @@ void test("a fact only the archive states is replaced, and a dispute it leaves i
 void test("a new variant's key is its name and code as words", () => {
   assert.equal(newKey("R 20 Coupé (B4) »x«", "123.456"), "r-20-coupe-b4-x-123-456")
   assert.equal(newKey("R 20", undefined), "r-20")
+})
+
+void test("a title's years and later name do not make it another variant", () => {
+  const variants = { a: { name: "R 20 CDI", code: "1" }, b: { name: "R 20 d", code: "1" }, c: { name: "R 30 Sport / R 30", code: "2" } }
+  assert.equal(matchVariant(variants, "R 20 CDI Sport, 2012 - 2015 (from 2013: R 20 CDI)", "1"), "a")
+  assert.equal(matchVariant(variants, "R 30 Sport, approx. 2012 - 2015", "2"), "c")
+  assert.equal(titleName("R 40 [auto], 2012 - 2013 (from approx. 04.2013: R 40)"), "R 40 [auto]")
 })

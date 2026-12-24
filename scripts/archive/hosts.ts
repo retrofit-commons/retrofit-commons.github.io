@@ -1,6 +1,15 @@
 /** Which recorded car, and which of its bodies, each of the archive's series pages is about. */
 export const series: Readonly<Record<string, { host: string, body: string, years: string }>> = {
   453367: { host: "data/items/mercedes-benz/e-class-211.json", body: "saloon", years: "2002-2006" },
+  4262: { host: "data/items/mercedes-benz/a-class-w176.json", body: "hatchback", years: "2012-2015" },
+  6002772: { host: "data/items/mercedes-benz/cls-c218.json", body: "coupe", years: "2010-2014" },
+  6016889: { host: "data/items/mercedes-benz/s-class-221.json", body: "saloon", years: "2009-2013" },
+  6016942: { host: "data/items/mercedes-benz/slk-r172.json", body: "roadster", years: "2011-2015" },
+  6001244: { host: "data/items/mercedes-benz/cla-c117.json", body: "coupe", years: "2013-2016" },
+  190342636: { host: "data/items/mercedes-benz/cla-c117.json", body: "shooting-brake", years: "2015-2016" },
+  6012166: { host: "data/items/mercedes-benz/gl-class-x166.json", body: "suv", years: "2012-2015" },
+  6001018: { host: "data/items/mercedes-benz/c-class-204.json", body: "coupe", years: "2011-2015" },
+  6013001: { host: "data/items/mercedes-benz/glk-x204.json", body: "suv", years: "2012-2015" },
   5367: { host: "data/items/mercedes-benz/e-class-211.json", body: "saloon", years: "2006-2009" },
   406083: { host: "data/items/mercedes-benz/e-class-212.json", body: "saloon", years: "2009-2013" },
   6009697: { host: "data/items/mercedes-benz/e-class-212.json", body: "saloon", years: "2013-2016" },

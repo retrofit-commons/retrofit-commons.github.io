@@ -61,7 +61,7 @@
       ],
       "to": "2018-07"
     },
-    "sl-350-2012-2015-231-457": {
+    "sl-350-231-457": {
       "acceleration": "5.9 s",
       "bore": "92.9 mm",
       "camshaftDrive": "toothed chain",
@@ -77,7 +77,28 @@
       "drivenWheels": "rear wheel drive",
       "engineLayout": "in front",
       "engineOrientation": "longitudinally; above the axis",
-      "engineType": "M 276 DES 35 / 276.954",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "276.954"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350-2012---2015.xhtml?oid=188146393"
+              }
+            ],
+            "value": "M 276 DES 35 / 276.954"
+          }
+        ]
+      },
       "exhaustTreatment": "catalytic converter",
       "finalDriveRatio": "3.07",
       "forwardGears": "7",
@@ -100,7 +121,28 @@
       "gearboxAvailability": "as standard",
       "gearboxDesign": "epicyclic gear system",
       "gearboxType": "7G-TRONIC PLUS",
-      "gearing": "automatic",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "722.906"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350-2012---2015.xhtml?oid=188146393"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
       "generator": "three-phase AC / 2520 w",
       "grossWeight": "2065 kg",
       "height": "1314 mm (with closed roof)",
@@ -110,7 +152,7 @@
       "kerbWeight": "1685 kg",
       "length": "4612 mm",
       "maximumSpeed": "250 km/h (electronically limited)",
-      "name": "SL 350, 2012 - 2015",
+      "name": "SL 350",
       "oilChangeQuantity": "6.5 l",
       "parkingBrake": "electrically, automatic and manual release",
       "payload": "380 kg",
@@ -134,6 +176,10 @@
       "sources": [
         {
           "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        },
+        {
+          "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350-2012---2015.xhtml?oid=188146393"
         }
       ],
@@ -153,22 +199,7 @@
       "wheelbase": "2585 mm",
       "width": "1877 mm"
     },
-    "sl-350-231-457": {
-      "code": "231.457",
-      "engineType": "276.954",
-      "from": "2012-01",
-      "gearing": "722.906",
-      "name": "SL 350",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/r231"
-        }
-      ],
-      "to": "2015-12",
-      "unitsProduced": "7,904"
-    },
-    "sl-400-2014-2016-231-465": {
+    "sl-400-231-465": {
       "acceleration": "5.2 s",
       "bore": "88.0 mm",
       "camshaftDrive": "toothed chain",
@@ -185,7 +216,28 @@
       "drivenWheels": "rear wheel drive",
       "engineLayout": "in front",
       "engineOrientation": "longitudinally; above the axis",
-      "engineType": "M 276 E 30 DEH LA / 276.825",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "276.825"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-400-2014---2016.xhtml?oid=188146394"
+              }
+            ],
+            "value": "M 276 E 30 DEH LA / 276.825"
+          }
+        ]
+      },
       "exhaustTreatment": "catalytic converter",
       "finalDriveRatio": "3.07",
       "forwardGears": "7",
@@ -208,7 +260,28 @@
       "gearboxAvailability": "as standard",
       "gearboxDesign": "epicyclic gear system",
       "gearboxType": "7G-TRONIC PLUS",
-      "gearing": "automatic",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "722.904"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-400-2014---2016.xhtml?oid=188146394"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
       "generator": "three-phase AC / 2520 w",
       "grossWeight": "2110 kg",
       "height": "1314 mm (with closed roof)",
@@ -218,7 +291,7 @@
       "kerbWeight": "1730 kg",
       "length": "4612 mm",
       "maximumSpeed": "250 km/h (electronically limited)",
-      "name": "SL 400, 2014 - 2016",
+      "name": "SL 400",
       "oilChangeQuantity": "6.5 l",
       "parkingBrake": "electrically, automatic and manual release",
       "payload": "380 kg",
@@ -242,6 +315,10 @@
       "sources": [
         {
           "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        },
+        {
+          "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-400-2014---2016.xhtml?oid=188146394"
         }
       ],
@@ -261,21 +338,6 @@
       "wheelbase": "2585 mm",
       "width": "1877 mm"
     },
-    "sl-400-231-465": {
-      "code": "231.465",
-      "engineType": "276.825",
-      "from": "2014-06",
-      "gearing": "722.904",
-      "name": "SL 400",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/r231"
-        }
-      ],
-      "to": "2016-03",
-      "unitsProduced": "6,319"
-    },
     "sl-400-231-466": {
       "code": "231.466",
       "engineType": "276.825",
@@ -290,7 +352,7 @@
       ],
       "to": "2020-04"
     },
-    "sl-500-2012-2016-231-473": {
+    "sl-500-231-473": {
       "acceleration": "4.6 s",
       "bore": "92.9 mm",
       "camshaftDrive": "toothed chain",
@@ -306,7 +368,28 @@
       "drivenWheels": "rear wheel drive",
       "engineLayout": "in front",
       "engineOrientation": "longitudinally; above the axis",
-      "engineType": "M 278 DE LA 46 / 278.927",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "278.927"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2012---2016.xhtml?oid=188146395"
+              }
+            ],
+            "value": "M 278 DE LA 46 / 278.927"
+          }
+        ]
+      },
       "exhaustTreatment": "catalytic converter",
       "finalDriveRatio": "2.65",
       "forwardGears": "7",
@@ -329,7 +412,28 @@
       "gearboxAvailability": "as standard",
       "gearboxDesign": "epicyclic gear system",
       "gearboxType": "7G-TRONIC PLUS",
-      "gearing": "automatic",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "722.909 | 725.001"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2012---2016.xhtml?oid=188146395"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
       "generator": "three-phase AC / 2520 w",
       "grossWeight": "2165 kg",
       "height": "1315 mm (with closed roof)",
@@ -339,7 +443,7 @@
       "kerbWeight": "1785 kg",
       "length": "4612 mm",
       "maximumSpeed": "250 km/h (electronically limited)",
-      "name": "SL 500, 2012 - 2016",
+      "name": "SL 500",
       "oilChangeQuantity": "8.0 l",
       "parkingBrake": "electrically, automatic and manual release",
       "payload": "380 kg",
@@ -360,6 +464,10 @@
       "sources": [
         {
           "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        },
+        {
+          "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2012---2016.xhtml?oid=188146395"
         }
       ],
@@ -369,7 +477,28 @@
       "stroke": "86.0 mm",
       "structure": "Roadster with vario-roof",
       "supplyVoltage": "12 v",
-      "to": "2016-03",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "2020-04"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2012---2016.xhtml?oid=188146395"
+              }
+            ],
+            "value": "2016-03"
+          }
+        ]
+      },
       "torqueNm": 700,
       "torqueRpm": "1800 - 3500",
       "turningCircle": "11.04 m",
@@ -380,21 +509,7 @@
       "wheelbase": "2585 mm",
       "width": "1877 mm"
     },
-    "sl-500-231-473": {
-      "code": "231.473",
-      "engineType": "278.927",
-      "from": "2012-01",
-      "gearing": "722.909 | 725.001",
-      "name": "SL 500",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/r231"
-        }
-      ],
-      "to": "2020-04"
-    },
-    "sl-63-amg-2012-2016-from-12-2014-mercedes-amg-sl-63-231-474": {
+    "sl-63-amg-231-474": {
       "acceleration": "4.3 s; with optional equipment \"AMG Performance Package Plus\": 4.2 s",
       "bore": "98.0 mm",
       "camshaftDrive": "toothed chain",
@@ -410,7 +525,28 @@
       "drivenWheels": "rear wheel drive",
       "engineLayout": "in front",
       "engineOrientation": "longitudinally; above the axis",
-      "engineType": "M 157 DE 55 LA / 157.983",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "157.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2012---2016-from-122014-Mercedes-AMG-SL-63.xhtml?oid=188146396"
+              }
+            ],
+            "value": "M 157 DE 55 LA / 157.983"
+          }
+        ]
+      },
       "exhaustTreatment": "catalytic converter",
       "finalDriveRatio": "2.65",
       "forwardGears": "7",
@@ -433,7 +569,28 @@
       "gearboxAvailability": "as standard",
       "gearboxDesign": "epicyclic gear system",
       "gearboxType": "AMG SPEEDSHIFT MCT 7-speed sports transmission",
-      "gearing": "automatic",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "722.931"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2012---2016-from-122014-Mercedes-AMG-SL-63.xhtml?oid=188146396"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
       "generator": "three-phase AC / 2520 w",
       "grossWeight": "2180 kg",
       "height": "1300 mm (with closed roof)",
@@ -443,7 +600,7 @@
       "kerbWeight": "1845 kg",
       "length": "4633 mm",
       "maximumSpeed": "250 km/h (electronically limited)",
-      "name": "SL 63 AMG, 2012 - 2016 (from 12.2014: Mercedes-AMG SL 63)",
+      "name": "SL 63 AMG",
       "oilChangeQuantity": "8.5 l",
       "parkingBrake": "electrically, automatic and manual release",
       "payload": "335 kg",
@@ -464,6 +621,10 @@
       "sources": [
         {
           "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        },
+        {
+          "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2012---2016-from-122014-Mercedes-AMG-SL-63.xhtml?oid=188146396"
         }
       ],
@@ -481,21 +642,7 @@
       "wheelbase": "2585 mm",
       "width": "1877 mm"
     },
-    "sl-63-amg-231-474": {
-      "code": "231.474",
-      "engineType": "157.983",
-      "from": "2012-02",
-      "gearing": "722.931",
-      "name": "SL 63 AMG",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/r231"
-        }
-      ],
-      "to": "2016-03"
-    },
-    "sl-65-amg-2012-2016-from-12-2014-mercedes-amg-sl-65-231-479": {
+    "sl-65-amg-231-479": {
       "acceleration": "4.0 s",
       "bore": "82.6 mm",
       "camshaftDrive": "duplex roller chain",
@@ -511,7 +658,28 @@
       "drivenWheels": "rear wheel drive",
       "engineLayout": "in front",
       "engineOrientation": "longitudinally; above the axis",
-      "engineType": "M 279 KE 60 LA / 279.981",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "279.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2012---2016-from-122014-Mercedes-AMG-SL-65.xhtml?oid=188146397"
+              }
+            ],
+            "value": "M 279 KE 60 LA / 279.981"
+          }
+        ]
+      },
       "exhaustTreatment": "catalytic converter",
       "finalDriveRatio": "2.65",
       "forwardGears": "7",
@@ -534,7 +702,28 @@
       "gearboxAvailability": "as standard",
       "gearboxDesign": "epicyclic gear system",
       "gearboxType": "AMG SPEEDSHIFT PLUS 7G-TRONIC",
-      "gearing": "automatic",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r231"
+              }
+            ],
+            "value": "722.932"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2012---2016-from-122014-Mercedes-AMG-SL-65.xhtml?oid=188146397"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
       "generator": "three-phase AC / 2520 w",
       "grossWeight": "2210 kg",
       "height": "1300 mm",
@@ -543,7 +732,7 @@
       "kerbWeight": "1950 kg",
       "length": "4633 mm",
       "maximumSpeed": "250 km/h (electronically limited)",
-      "name": "SL 65 AMG, 2012 - 2016 (from 12.2014: Mercedes-AMG SL 65)",
+      "name": "SL 65 AMG",
       "oilChangeQuantity": "9.5 l",
       "parkingBrake": "electrically, automatic and manual release",
       "payload": "260 kg",
@@ -567,6 +756,10 @@
       "sources": [
         {
           "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        },
+        {
+          "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2012---2016-from-122014-Mercedes-AMG-SL-65.xhtml?oid=188146397"
         }
       ],
@@ -585,20 +778,6 @@
       "valvesPerCylinder": "3 (2 intake, 1 exhaust)",
       "wheelbase": "2585 mm",
       "width": "1877 mm"
-    },
-    "sl-65-amg-231-479": {
-      "code": "231.479",
-      "engineType": "279.981",
-      "from": "2012-06",
-      "gearing": "722.932",
-      "name": "SL 65 AMG",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/r231"
-        }
-      ],
-      "to": "2016-03"
     }
   }
 }
