@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 328,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The bolt retaining the trailing arm to the front air bellows support may not be tightened to manufacturer specifications. In extreme cases the bolt can work loose and may interfere with a steering link. This can cause the steering to stick for a brief period."
+  ],
+  "code": "R/2014/170",
+  "date": "2014-12-31",
+  "name": "Steering may not perform correctly (UK R/2014/170)",
+  "notes": "United Kingdom recall. DVSA names the model as \"ANTOS\" and states a build window, not a body code. Manufacturer reference: SRL1405.",
+  "remedy": "On affected vehicles check tightness of bolts and where necessary tighten to the correct specification.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-03-09",
+      "of": "items/mercedes-benz/antos/built",
+      "to": "2014-04-10"
+    }
+  ]
+}

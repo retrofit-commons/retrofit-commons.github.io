@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 792,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to an error in the manufacturing process the lower steering shaft universal joint may not have been produced to the correct specification. Under heavy steering forces it is possible for the column shaft to move within the universal joint connection."
+  ],
+  "code": "R/2017/213",
+  "date": "2017-09-14",
+  "name": "Steering shaft may not be to specification (UK R/2017/213)",
+  "notes": "United Kingdom recall. DVSA names the model as \"ACTROS RANGE\" and states a build window, not a body code. Manufacturer reference: SRL1709.",
+  "remedy": "Check dimensions of the universal joint and column shaft and replace where necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-05-25",
+      "of": "items/mercedes-benz/actros/built",
+      "to": "2016-11-17"
+    }
+  ]
+}

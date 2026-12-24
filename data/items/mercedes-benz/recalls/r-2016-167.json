@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 12,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles air lines and/or electric wiring may not have been correctly installed. This may allow them to chafe against the propshaft when the frame is fully powered. This may affect the ABS and if the spring chamber feed pipe is damaged cause the spring brake actuators to operate and lock the wheels on the rear axle."
+  ],
+  "code": "R/2016/167",
+  "date": "2016-08-22",
+  "name": "Abs function may be inoperative (UK R/2016/167)",
+  "notes": "United Kingdom recall. DVSA names the model as \"AROCS\" and states a build window, not a body code. Manufacturer reference: SRL1603.",
+  "remedy": "Inspect affected air lines and wiring; replace where necessary; reroute airlines and wiring.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2013-11-21",
+      "of": "items/mercedes-benz/arocs/built",
+      "to": "2015-03-11"
+    }
+  ]
+}

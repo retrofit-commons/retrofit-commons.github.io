@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 14,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The battery main cable may chafe on a bracket which may lead to a short circuit"
+  ],
+  "code": "R/2005/039",
+  "date": "2005-05-20",
+  "name": "Risk of a short circuit (UK R/2005/039)",
+  "notes": "United Kingdom recall. DVSA names the model as \"ATEGO\" and states a build window, not a body code. Manufacturer reference: C030.",
+  "remedy": "Recalled vehicles will have an additional bracket fitted which has been deficient from production.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2004-01-01",
+      "of": "items/mercedes-benz/atego/built",
+      "to": "2005-03-22"
+    }
+  ]
+}

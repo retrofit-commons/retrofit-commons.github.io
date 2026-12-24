@@ -1,0 +1,12 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kind.schema.json",
+  "host": true,
+  "measures": {
+    "built": {
+      "name": "Build date",
+      "type": "date"
+    }
+  },
+  "name": "Truck or bus",
+  "type": "kind"
+}
