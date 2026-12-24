@@ -40,3 +40,9 @@ void test("a title's years and later name do not make it another variant", () =>
   assert.equal(matchVariant(variants, "R 30 Sport, approx. 2012 - 2015", "2"), "c")
   assert.equal(titleName("R 40 [auto], 2012 - 2013 (from approx. 04.2013: R 40)"), "R 40 [auto]")
 })
+
+void test("a note on where it was sold, or a later name given in German, is no part of the name", () => {
+  assert.equal(titleName("R 20 (only for export until 2017)"), "R 20")
+  assert.equal(titleName("R 50 4MATIC (ab 03.2013: R 50)"), "R 50 4MATIC")
+  assert.equal(matchVariant({ a: { name: "R 50", code: "1" } }, "R 50 Sport (ab 03.2013: R 50)", "1"), "a")
+})
