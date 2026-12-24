@@ -17,6 +17,7 @@ const urlOf = (entry: Source): string => typeof entry === "string" ? entry : ent
 const normalisedName = (name: string): string => name.toLowerCase()
   .replace(/\(special protection model[^)]*\)/u, "")
   .replaceAll("compressor", "kompressor")
+  .replace(/\b(?:long wheelbase|lang)\b/u, "lwb")
   .replace(/[^a-z0-9]/gu, "")
 
 /** The key for a variant that is not recorded yet: its name and type code as lower-case words joined by hyphens. */

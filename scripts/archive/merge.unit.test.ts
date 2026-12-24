@@ -59,3 +59,8 @@ void test("a record of one name is chosen over one that stands for two", () => {
   assert.equal(matchVariant(variants, "R 30, 2009 - 2012", "1"), "b")
   assert.equal(matchVariant(variants, "R 20", "1"), "a")
 })
+
+void test("a long wheelbase written out, in either language, is the same as its abbreviation", () => {
+  const variants = { a: { name: "R 20 LWB", code: "1" } }
+  for (const name of ["R 20 long wheelbase", "R 20 lang"]) assert.equal(matchVariant(variants, name, "1"), "a")
+})
