@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { cardPath, cardSvg, pageUrl, siteUrl, socialMetadata, wrap } from "./social.ts"
+import { cardOwner, cardPath, cardSvg, pageUrl, siteUrl, socialMetadata, wrap } from "./social.ts"
 
 void test("addresses a page and its preview image by its path", () => {
   assert.equal(pageUrl("/"), `${siteUrl}/`)
@@ -40,4 +40,14 @@ void test("keeps page text from being read as markup", () => {
   const svg = cardSvg({ title: "<image href=x>", description: "a & b" })
   assert.ok(!svg.includes("<image"))
   assert.ok(svg.includes("a &amp; b"))
+})
+
+void test("a page deeper than a record shares the preview image of the nearest page above it, or a list above that", () => {
+  const routes = new Map(["/", "/items", "/items/acme/roadster", "/items/acme/roadster/variant/r20", "/items/acme/engines/e1", "/systems/wiring"].map((path) => [path, { path, title: path, description: "" }]))
+  const owner = (path: string): string | undefined => {
+    const page = routes.get(path)
+
+    return page === undefined ? undefined : cardOwner(routes, page).path
+  }
+  assert.deepEqual(["/", "/items/acme/roadster", "/items/acme/roadster/variant/r20", "/items/acme/engines/e1", "/systems/wiring"].map(owner), ["/", "/items/acme/roadster", "/items/acme/roadster", "/items", "/systems/wiring"])
 })

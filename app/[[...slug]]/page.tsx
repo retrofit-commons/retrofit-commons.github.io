@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import type { ReactNode } from "react"
 import { documentTitle } from "../../src/headline.ts"
 import { type Route, site } from "../../src/site.ts"
-import { siteName, socialMetadata } from "../../src/social.ts"
+import { cardOwner, siteName, socialMetadata } from "../../src/social.ts"
 import { PageContent } from "../_components/content.tsx"
 import { Shell } from "../_components/shell.tsx"
 
@@ -28,7 +28,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   const { path, headline, description } = found
 
-  return { title: documentTitle(headline, siteName), description, ...socialMetadata({ path, title: headline, description }) }
+  return { title: documentTitle(headline, siteName), description, ...socialMetadata({ path, title: headline, description }, cardOwner(site().routes, found)) }
 }
 
 export default async function Page(props: Props): Promise<ReactNode> {

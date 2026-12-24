@@ -1,13 +1,17 @@
 import sharp from "sharp"
 import { site } from "../../../src/site.ts"
-import { cardPath, cardSvg } from "../../../src/social.ts"
+import { cardOwner, cardPath, cardSvg } from "../../../src/social.ts"
 
 /* Each page's link preview image, drawn by the build. */
 
 export const dynamic = "force-static"
 export const dynamicParams = false
 
-const images = (): Map<string, { title: string; description: string }> => new Map([...site().routes.values()].map((route) => [cardPath(route.path), route]))
+const images = (): Map<string, { title: string; description: string }> => {
+  const { routes } = site()
+
+  return new Map([...routes.values()].map((route) => cardOwner(routes, route)).map((route) => [cardPath(route.path), route]))
+}
 
 export function generateStaticParams(): { path: string[] }[] {
   return [...images().keys()].map((file) => ({ path: file.split("/").slice(1) }))

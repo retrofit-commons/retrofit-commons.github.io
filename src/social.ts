@@ -36,8 +36,24 @@ interface CardImage {
   alt: string
 }
 
-export function socialMetadata({ path, title, description }: SocialPage): SocialMetadata {
-  const image = { url: `${siteUrl}/${cardPath(path)}`, type: "image/png", ...cardSize, alt: `${title}: ${description}` }
+/** The most parts an address has for its page to draw its own preview image: "/items/<maker>/<name>". */
+const ownCard = 3
+
+/**
+ * The page whose preview image `page` shows. A deeper page, such as a variant of a car, shows that of the nearest page above it, so that images do not grow with every record.
+ */
+export function cardOwner<Page extends SocialPage>(routes: ReadonlyMap<string, Page>, page: Page): Page {
+  const parts = page.path.split("/").filter((part) => part !== "")
+  if (parts.length <= ownCard) return page
+  const above = parts.map((_part, index) => `/${parts.slice(0, parts.length - 1 - index).join("/")}`)
+  const found = above.filter((path) => path.split("/").length - 1 <= ownCard).map((path) => routes.get(path)).find((each) => each !== undefined)
+  if (found === undefined) throw new Error(`no page above ${page.path} has a preview image`)
+
+  return found
+}
+
+export function socialMetadata({ path, title, description }: SocialPage, card: Readonly<SocialPage> = { path, title, description }): SocialMetadata {
+  const image = { url: `${siteUrl}/${cardPath(card.path)}`, type: "image/png", ...cardSize, alt: `${card.title}: ${card.description}` }
 
   return {
     openGraph: { type: "website", siteName, locale: "en_GB", title, description, url: pageUrl(path), images: [image] },
