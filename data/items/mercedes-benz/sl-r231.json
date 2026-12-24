@@ -27,5 +27,121 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R231)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "mercedes-amg-sl-63-231-474": {
+      "code": "231.474",
+      "engineType": "157.983",
+      "from": "2016",
+      "gearing": "722.931",
+      "name": "Mercedes-AMG SL 63",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2019-05"
+    },
+    "mercedes-amg-sl-65-231-479": {
+      "code": "231.479",
+      "engineType": "279.981",
+      "from": "2016",
+      "gearing": "722.932",
+      "name": "Mercedes-AMG SL 65",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2018-07"
+    },
+    "sl-350-231-457": {
+      "code": "231.457",
+      "engineType": "276.954",
+      "from": "2012-01",
+      "gearing": "722.906",
+      "name": "SL 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2015-12",
+      "unitsProduced": "7,904"
+    },
+    "sl-400-231-465": {
+      "code": "231.465",
+      "engineType": "276.825",
+      "from": "2014-06",
+      "gearing": "722.904",
+      "name": "SL 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2016-03",
+      "unitsProduced": "6,319"
+    },
+    "sl-400-231-466": {
+      "code": "231.466",
+      "engineType": "276.825",
+      "from": "2016",
+      "gearing": "725.011",
+      "name": "SL 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2020-04"
+    },
+    "sl-500-231-473": {
+      "code": "231.473",
+      "engineType": "278.927",
+      "from": "2012-01",
+      "gearing": "722.909 | 725.001",
+      "name": "SL 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2020-04"
+    },
+    "sl-63-amg-231-474": {
+      "code": "231.474",
+      "engineType": "157.983",
+      "from": "2012-02",
+      "gearing": "722.931",
+      "name": "SL 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2016-03"
+    },
+    "sl-65-amg-231-479": {
+      "code": "231.479",
+      "engineType": "279.981",
+      "from": "2012-06",
+      "gearing": "722.932",
+      "name": "SL 65 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r231"
+        }
+      ],
+      "to": "2016-03"
+    }
+  }
 }

@@ -27,5 +27,119 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_M-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "ml-230-163-136": {
+      "code": "163.136",
+      "engineType": "111.977",
+      "from": "1998-04",
+      "name": "ML 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2000-03",
+      "unitsProduced": "8,640"
+    },
+    "ml-270-cdi-163-113": {
+      "code": "163.113",
+      "engineType": "612.963",
+      "from": "1999-12",
+      "name": "ML 270 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2004-12",
+      "unitsProduced": "173,247 | combined *"
+    },
+    "ml-320-163-154": {
+      "code": "163.154",
+      "engineType": "112.942",
+      "from": "1997-07",
+      "name": "ML 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2002-11",
+      "unitsProduced": "282,614 | combined *"
+    },
+    "ml-350-163-157": {
+      "code": "163.157",
+      "engineType": "112.970",
+      "from": "2002-11",
+      "name": "ML 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2004-12",
+      "unitsProduced": "69,201"
+    },
+    "ml-400-cdi-163-128": {
+      "code": "163.128",
+      "engineType": "628.963",
+      "from": "2001-09",
+      "name": "ML 400 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2004-12",
+      "unitsProduced": "19,900"
+    },
+    "ml-430-163-172": {
+      "code": "163.172",
+      "engineType": "113.942",
+      "from": "1998-07",
+      "name": "ML 430",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2001-06",
+      "unitsProduced": "50,354"
+    },
+    "ml-500-163-175": {
+      "code": "163.175",
+      "engineType": "113.964",
+      "from": "2001-08",
+      "name": "ML 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2004-12",
+      "unitsProduced": "32,720"
+    },
+    "ml-55-amg-163-174": {
+      "code": "163.174",
+      "engineType": "113.981",
+      "from": "1999-12",
+      "name": "ML 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w163"
+        }
+      ],
+      "to": "2004-01",
+      "unitsProduced": "11,089 | combined *"
+    }
+  }
 }

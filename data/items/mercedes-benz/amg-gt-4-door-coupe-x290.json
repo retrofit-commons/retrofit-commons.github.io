@@ -27,5 +27,69 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "gt-43-290-658": {
+      "code": "290.658",
+      "engineType": "256.930",
+      "from": "2019",
+      "name": "GT 43",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x290"
+        }
+      ]
+    },
+    "gt-43-4matic-290-659": {
+      "code": "290.659",
+      "engineType": "256.930",
+      "from": "2019",
+      "name": "GT 43 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x290"
+        }
+      ]
+    },
+    "gt-53-4matic-290-661": {
+      "code": "290.661",
+      "engineType": "256.930",
+      "from": "2018-12",
+      "name": "GT 53 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x290"
+        }
+      ]
+    },
+    "gt-63-4matic-290-688": {
+      "code": "290.688",
+      "engineType": "177.980",
+      "from": "2018-10",
+      "gearing": "700.402",
+      "name": "GT 63 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x290"
+        }
+      ]
+    },
+    "gt-63-s-4matic-290-689": {
+      "code": "290.689",
+      "engineType": "177.980",
+      "from": "2018-10",
+      "gearing": "700.402",
+      "name": "GT 63 S 4MATIC+",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x290"
+        }
+      ]
+    }
+  }
 }

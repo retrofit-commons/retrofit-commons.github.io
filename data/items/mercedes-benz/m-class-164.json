@@ -27,5 +27,228 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_M-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "ml-280-cdi-4matic-164-120": {
+      "code": "164.120",
+      "engineType": "642.940",
+      "from": "2005-08",
+      "gearing": "722.902",
+      "name": "ML 280 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2008-03",
+      "unitsProduced": "combined *"
+    },
+    "ml-280-cdi-4matic-ml-300-cdi-4matic-blueefficiency-164-120": {
+      "code": "164.120",
+      "engineType": "642.940",
+      "from": "2008-03",
+      "gearing": "722.902",
+      "name": "ML 280 CDI 4MATIC / ML 300 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-07",
+      "unitsProduced": "55,060"
+    },
+    "ml-300-cdi-4matic-blueefficiency-164-121": {
+      "code": "164.121",
+      "engineType": "642.820",
+      "from": "2010-01",
+      "name": "ML 300 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-07",
+      "unitsProduced": "11,522"
+    },
+    "ml-320-cdi-4matic-164-122": {
+      "code": "164.122",
+      "engineType": "642.940",
+      "from": "2005-05",
+      "gearing": "722.902",
+      "name": "ML 320 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2008-03",
+      "unitsProduced": "combined *"
+    },
+    "ml-320-cdi-4matic-ml-350-cdi-4matic-164-122": {
+      "code": "164.122",
+      "engineType": "642.940",
+      "from": "2008-03",
+      "gearing": "722.902",
+      "name": "ML 320 CDI 4MATIC / ML 350 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "161,377"
+    },
+    "ml-350-164-156": {
+      "code": "164.156",
+      "engineType": "272.967",
+      "from": "2009-07",
+      "gearing": "722.906",
+      "name": "ML 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-06",
+      "unitsProduced": "18,109"
+    },
+    "ml-350-4matic-164-186": {
+      "code": "164.186",
+      "engineType": "272.963",
+      "from": "2005-02",
+      "gearing": "722.906",
+      "name": "ML 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "combined * | 228,915"
+    },
+    "ml-350-bluetec-4matic-164-124": {
+      "code": "164.124",
+      "engineType": "642.820",
+      "from": "2009-07",
+      "name": "ML 350 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-07",
+      "unitsProduced": "2,002"
+    },
+    "ml-350-cdi-4matic-164-125": {
+      "code": "164.125",
+      "engineType": "642.820",
+      "from": "2008-09",
+      "name": "ML 350 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "35,499"
+    },
+    "ml-420-cdi-4matic-164-128": {
+      "code": "164.128",
+      "engineType": "629.912",
+      "from": "2006-07",
+      "gearing": "722.903",
+      "name": "ML 420 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2008-03",
+      "unitsProduced": "combined *"
+    },
+    "ml-420-cdi-4matic-ml-450-cdi-4matic-164-128": {
+      "code": "164.128",
+      "engineType": "629.912",
+      "from": "2008-03",
+      "gearing": "722.903",
+      "name": "ML 420 CDI 4MATIC / ML 450 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2010-10",
+      "unitsProduced": "9,160"
+    },
+    "ml-450-hybrid-164-195": {
+      "code": "164.195",
+      "engineType": "272.973",
+      "from": "2009-10",
+      "name": "ML 450 HYBRID",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2010-09",
+      "unitsProduced": "1,058"
+    },
+    "ml-500-4matic-164-172": {
+      "code": "164.172",
+      "engineType": "273.963",
+      "from": "2007-07",
+      "gearing": "722.904",
+      "name": "ML 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-08",
+      "unitsProduced": "combined * | 14,219"
+    },
+    "ml-500-4matic-164-175": {
+      "code": "164.175",
+      "engineType": "113.964",
+      "from": "2005-03",
+      "gearing": "722.901",
+      "name": "ML 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2007-07",
+      "unitsProduced": "21,852"
+    },
+    "ml-63-amg-4matic-164-177": {
+      "code": "164.177",
+      "engineType": "156.980",
+      "from": "2006-04",
+      "gearing": "722.907",
+      "name": "ML 63 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w164"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined * | 13,014"
+    }
+  }
 }

@@ -27,5 +27,90 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GL-Class_(X166)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "amg-gl-63-4matic-166-874": {
+      "code": "166.874",
+      "engineType": "157.982",
+      "from": "2012-09",
+      "gearing": "722.9",
+      "name": "AMG GL 63 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x166"
+        }
+      ],
+      "to": "2015-12"
+    },
+    "gl-350-bluetec-4matic-166-824": {
+      "code": "166.824",
+      "engineType": "642.826",
+      "from": "2012-03",
+      "gearing": "722.9",
+      "name": "GL 350 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x166"
+        }
+      ],
+      "to": "2015-12"
+    },
+    "gl-400-4matic-166-856": {
+      "code": "166.856",
+      "engineType": "276.821",
+      "from": "2013-09",
+      "name": "GL 400 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x166"
+        }
+      ],
+      "to": "2015-12"
+    },
+    "gl-450-4matic-166-864": {
+      "code": "166.864",
+      "engineType": "276.821",
+      "from": "2014-07",
+      "gearing": "722.9",
+      "name": "GL 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x166"
+        }
+      ],
+      "to": "2016-01"
+    },
+    "gl-450-4matic-166-872": {
+      "code": "166.872",
+      "engineType": "278.928",
+      "from": "2012-06",
+      "gearing": "722.9",
+      "name": "GL 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x166"
+        }
+      ],
+      "to": "2014-09",
+      "unitsProduced": "33,368"
+    },
+    "gl-500-4matic-166-873": {
+      "code": "166.873",
+      "engineType": "278.928",
+      "from": "2012-03",
+      "name": "GL 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x166"
+        }
+      ],
+      "to": "2015-12"
+    }
+  }
 }

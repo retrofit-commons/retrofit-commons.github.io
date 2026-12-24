@@ -39,5 +39,404 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "r-280-251-054": {
+      "code": "251.054",
+      "engineType": "272.945",
+      "from": "2007-08",
+      "gearing": "722.999",
+      "name": "R 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-03",
+      "unitsProduced": "combined *"
+    },
+    "r-280-cdi-251-026": {
+      "code": "251.026",
+      "engineType": "642.950",
+      "from": "2007-08",
+      "gearing": "722.902",
+      "name": "R 280 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-12",
+      "unitsProduced": "1,813"
+    },
+    "r-280-cdi-4matic-r-300-cdi-4matic-251-020": {
+      "code": "251.020",
+      "engineType": "642.950",
+      "from": "2006-04",
+      "gearing": "722.902",
+      "name": "R 280 CDI 4MATIC / R 300 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2012-11",
+      "unitsProduced": "3,533"
+    },
+    "r-280-cdi-lwb-251-126": {
+      "code": "251.126",
+      "engineType": "642.950",
+      "from": "2007-08",
+      "gearing": "722.902",
+      "name": "R 280 CDI LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-05",
+      "unitsProduced": "638"
+    },
+    "r-280-lwb-251-154": {
+      "code": "251.154",
+      "engineType": "272.945",
+      "from": "2007-08",
+      "gearing": "722.999",
+      "name": "R 280 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-03",
+      "unitsProduced": "combined *"
+    },
+    "r-300-251-054": {
+      "code": "251.054",
+      "engineType": "272.945",
+      "from": "2010-03",
+      "gearing": "722.999",
+      "name": "R 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2011-07",
+      "unitsProduced": "487"
+    },
+    "r-300-cdi-blueefficiency-251-021": {
+      "code": "251.021",
+      "engineType": "642.872",
+      "from": "2010-07",
+      "name": "R 300 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "1,337"
+    },
+    "r-300-lwb-251-154": {
+      "code": "251.154",
+      "engineType": "272.945",
+      "from": "2010-03",
+      "gearing": "722.999",
+      "name": "R 300 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2014-01",
+      "unitsProduced": "25,335"
+    },
+    "r-320-bluetec-r-350-bluetec-lwb-251-125": {
+      "code": "251.125",
+      "engineType": "642.870",
+      "from": "2008-09",
+      "name": "R 320 BlueTEC / R 350 BlueTEC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-03",
+      "unitsProduced": "combined *"
+    },
+    "r-320-cdi-4matic-r-350-cdi-4matic-251-022": {
+      "code": "251.022",
+      "engineType": "642.950",
+      "from": "2005-09",
+      "gearing": "722.902",
+      "name": "R 320 CDI 4MATIC / R 350 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2011-03",
+      "unitsProduced": "14,911"
+    },
+    "r-320-cdi-4matic-r-350-cdi-4matic-lwb-251-122": {
+      "code": "251.122",
+      "engineType": "642.950",
+      "from": "2005-11",
+      "gearing": "722.902",
+      "name": "R 320 CDI 4MATIC / R 350 CDI 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2012-12",
+      "unitsProduced": "16,440"
+    },
+    "r-350-251-056": {
+      "code": "251.056",
+      "engineType": "272.967",
+      "from": "2007-08",
+      "gearing": "722.906",
+      "name": "R 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-02",
+      "unitsProduced": "144"
+    },
+    "r-350-4matic-251-065": {
+      "code": "251.065",
+      "engineType": "272.967",
+      "from": "2005-11",
+      "gearing": "722.906",
+      "name": "R 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2011-10",
+      "unitsProduced": "combined * | 4,272"
+    },
+    "r-350-4matic-blueefficiency-251-057": {
+      "code": "251.057",
+      "engineType": "276.826",
+      "from": "2011-09",
+      "name": "R 350 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "154"
+    },
+    "r-350-4matic-blueefficiency-lwb-251-157": {
+      "code": "251.157",
+      "engineType": "276.826",
+      "from": "2011-08",
+      "name": "R 350 4MATIC BlueEFFICIENCY LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2014-03",
+      "unitsProduced": "8,777"
+    },
+    "r-350-4matic-lwb-251-165": {
+      "code": "251.165",
+      "engineType": "272.967",
+      "from": "2005-06",
+      "gearing": "722.906",
+      "name": "R 350 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2012-12",
+      "unitsProduced": "combined * | 68,128"
+    },
+    "r-350-bluetec-4matic-lwb-251-124": {
+      "code": "251.124",
+      "engineType": "642.870",
+      "from": "2009-04",
+      "name": "R 350 BlueTEC 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2012-12",
+      "unitsProduced": "combined * | 506"
+    },
+    "r-350-bluetec-lwb-251-125": {
+      "code": "251.125",
+      "engineType": "642.870",
+      "from": "2010-03",
+      "name": "R 350 BlueTEC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "3,443"
+    },
+    "r-350-cdi-4matic-251-023": {
+      "code": "251.023",
+      "engineType": "642.872",
+      "from": "2010-07",
+      "name": "R 350 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "3,049"
+    },
+    "r-350-cdi-4matic-lwb-251-123": {
+      "code": "251.123",
+      "engineType": "642.872",
+      "from": "2010-03",
+      "name": "R 350 CDI 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2013-02",
+      "unitsProduced": "5,406"
+    },
+    "r-350-lwb-251-156": {
+      "code": "251.156",
+      "engineType": "272.967",
+      "from": "2007-07",
+      "gearing": "722.906",
+      "name": "R 350 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2011-07",
+      "unitsProduced": "3,928"
+    },
+    "r-500-4matic-251-072": {
+      "code": "251.072",
+      "engineType": "273.963",
+      "from": "2007-08",
+      "gearing": "722.904",
+      "name": "R 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2010-03",
+      "unitsProduced": "144"
+    },
+    "r-500-4matic-251-075": {
+      "code": "251.075",
+      "engineType": "113.971",
+      "from": "2005-11",
+      "gearing": "722.901",
+      "name": "R 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2007-06",
+      "unitsProduced": "843"
+    },
+    "r-500-4matic-lwb-251-172": {
+      "code": "251.172",
+      "engineType": "273.963",
+      "from": "2007-08",
+      "gearing": "722.904",
+      "name": "R 500 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2013-01",
+      "unitsProduced": "combined * | 2,323"
+    },
+    "r-500-4matic-lwb-251-175": {
+      "code": "251.175",
+      "engineType": "113.971",
+      "from": "2005-06",
+      "gearing": "722.901",
+      "name": "R 500 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2007-06",
+      "unitsProduced": "7,792"
+    },
+    "r-63-amg-4matic-251-077": {
+      "code": "251.077",
+      "engineType": "156.980",
+      "from": "2006-09",
+      "gearing": "722.907",
+      "name": "R 63 AMG 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2007-06",
+      "unitsProduced": "84"
+    },
+    "r-63-amg-4matic-lwb-251-177": {
+      "code": "251.177",
+      "engineType": "156.980",
+      "from": "2006-07",
+      "gearing": "722.907",
+      "name": "R 63 AMG 4MATIC LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w251"
+        }
+      ],
+      "to": "2007-06",
+      "unitsProduced": "238"
+    }
+  }
 }

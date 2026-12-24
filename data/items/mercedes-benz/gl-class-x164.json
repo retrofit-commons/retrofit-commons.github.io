@@ -27,5 +27,153 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GL-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "gl-320-bluetec-gl-350-bluetec-164-825": {
+      "code": "164.825",
+      "engineType": "642.820",
+      "from": "2008-09",
+      "name": "GL 320 BlueTEC / GL 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2009-04",
+      "unitsProduced": "combined *"
+    },
+    "gl-320-cdi-4matic-164-822": {
+      "code": "164.822",
+      "engineType": "642.940",
+      "from": "2006-05",
+      "gearing": "722.902",
+      "name": "GL 320 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2009-04",
+      "unitsProduced": "combined *"
+    },
+    "gl-350-bluetec-164-825": {
+      "code": "164.825",
+      "engineType": "642.820",
+      "from": "2009-09",
+      "name": "GL 350 BlueTEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-07",
+      "unitsProduced": "21,600"
+    },
+    "gl-350-bluetec-4matic-164-824": {
+      "code": "164.824",
+      "engineType": "642.820",
+      "from": "2009-08",
+      "name": "GL 350 BlueTEC 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-06",
+      "unitsProduced": "547"
+    },
+    "gl-350-cdi-4matic-blueefficiency-164-822": {
+      "code": "164.822",
+      "engineType": "642.940",
+      "from": "2009-04",
+      "gearing": "722.902",
+      "name": "GL 350 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-08",
+      "unitsProduced": "34,798"
+    },
+    "gl-350-cdi-4matic-blueefficiency-164-823": {
+      "code": "164.823",
+      "engineType": "642.822",
+      "from": "2010-11",
+      "name": "GL 350 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-06",
+      "unitsProduced": "3,569"
+    },
+    "gl-420-cdi-4matic-164-828": {
+      "code": "164.828",
+      "engineType": "629.912",
+      "from": "2006-05",
+      "gearing": "722.903",
+      "name": "GL 420 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2009-04",
+      "unitsProduced": "combined *"
+    },
+    "gl-450-4matic-164-871": {
+      "code": "164.871",
+      "engineType": "273.923",
+      "from": "2006-03",
+      "gearing": "722.904",
+      "name": "GL 450 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-08",
+      "unitsProduced": "combined * | 114,253"
+    },
+    "gl-450-cdi-4matic-164-828": {
+      "code": "164.828",
+      "engineType": "629.912",
+      "from": "2009-04",
+      "gearing": "722.903",
+      "name": "GL 450 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-06",
+      "unitsProduced": "8,159"
+    },
+    "gl-500-4matic-164-886": {
+      "code": "164.886",
+      "engineType": "273.963",
+      "from": "2006-05",
+      "gearing": "722.904",
+      "name": "GL 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/x164"
+        }
+      ],
+      "to": "2012-08",
+      "unitsProduced": "combined * | 37,382"
+    }
+  }
 }

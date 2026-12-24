@@ -51,5 +51,892 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "c-180-204-231": {
+      "code": "204.231",
+      "engineType": "274.910",
+      "from": "2012-02",
+      "gearing": "716.6 · / 722.9",
+      "name": "C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-180-blueefficiency-204-049": {
+      "code": "204.049",
+      "engineType": "271.820",
+      "from": "2011-01",
+      "name": "C 180 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-06",
+      "unitsProduced": "120,751"
+    },
+    "c-180-blueefficiency-c-180-204-031": {
+      "code": "204.031",
+      "engineType": "274.910",
+      "from": "2012-06",
+      "name": "C 180 BlueEFFICIENCY / C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-04",
+      "unitsProduced": "59,854"
+    },
+    "c-180-cdi-204-200": {
+      "code": "204.200",
+      "engineType": "651.913",
+      "from": "2010-04",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "C 180 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-180-cdi-blueefficiency-c-180-cdi-204-000": {
+      "code": "204.000",
+      "engineType": "651.913",
+      "from": "2010-05",
+      "gearing": "711.653",
+      "name": "C 180 CDI BlueEFFICIENCY / C 180 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-02",
+      "unitsProduced": "19,974"
+    },
+    "c-180-cgi-blueefficiency-204-049": {
+      "code": "204.049",
+      "engineType": "271.820",
+      "from": "2009-12",
+      "name": "C 180 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-180-cgi-c-180-204-249": {
+      "code": "204.249",
+      "engineType": "271.820",
+      "from": "2009-11",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "C 180 CGI / C 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2012-03"
+    },
+    "c-180-kompressor-204-046": {
+      "code": "204.046",
+      "engineType": "271.952",
+      "from": "2007-07",
+      "name": "C 180 KOMPRESSOR",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2009-01",
+      "unitsProduced": "53,814"
+    },
+    "c-180-kompressor-204-246": {
+      "code": "204.246",
+      "engineType": "271.952",
+      "from": "2007-08",
+      "gearing": "716.607 · / 716.635 · / 722.695",
+      "name": "C 180 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2009-10"
+    },
+    "c-180-kompressor-blueefficiency-204-045": {
+      "code": "204.045",
+      "engineType": "271.910",
+      "from": "2008-10",
+      "name": "C 180 KOMPRESSOR BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01"
+    },
+    "c-180-kompressor-blueefficiency-204-245": {
+      "code": "204.245",
+      "engineType": "271.910",
+      "from": "2008-01",
+      "gearing": "716.6 · / 722.6",
+      "name": "C 180 Kompressor BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2010-04"
+    },
+    "c-200-blueefficiency-c-200-204-048": {
+      "code": "204.048",
+      "engineType": "271.860",
+      "from": "2011-01",
+      "name": "C 200 BlueEFFICIENCY / C 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-04",
+      "unitsProduced": "164,976"
+    },
+    "c-200-cdi-204-007": {
+      "code": "204.007",
+      "engineType": "646.811",
+      "from": "2007-07",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2009-12",
+      "unitsProduced": "52,426"
+    },
+    "c-200-cdi-204-201": {
+      "code": "204.201",
+      "engineType": "651.913",
+      "from": "2010-08",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-200-cdi-204-207": {
+      "code": "204.207",
+      "engineType": "646.811",
+      "from": "2007-08",
+      "gearing": "716.655 · / 722.699",
+      "name": "C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2009-12"
+    },
+    "c-200-cdi-blueefficiency-204-001": {
+      "code": "204.001",
+      "engineType": "651.913",
+      "from": "2009-12",
+      "name": "C 200 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-200-cdi-blueefficiency-204-006": {
+      "code": "204.006",
+      "engineType": "646.811",
+      "from": "2008-06",
+      "name": "C 200 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2009-12",
+      "unitsProduced": "9,727"
+    },
+    "c-200-cdi-blueefficiency-c-200-cdi-204-001": {
+      "code": "204.001",
+      "engineType": "651.913",
+      "from": "2011-01",
+      "gearing": "711.653 · / 722.996",
+      "name": "C 200 CDI BlueEFFICIENCY / C 200 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-03",
+      "unitsProduced": "78,220"
+    },
+    "c-200-cgi-blueefficiency-204-048": {
+      "code": "204.048",
+      "engineType": "271.860",
+      "from": "2009-12",
+      "name": "C 200 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-200-cgi-c-200-204-248": {
+      "code": "204.248",
+      "engineType": "271.860 · 271.820",
+      "from": "2009-11",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "C 200 CGI / C 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-200-kompressor-204-041": {
+      "code": "204.041",
+      "engineType": "271.950",
+      "from": "2007-01",
+      "name": "C 200 KOMPRESSOR",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2010-06",
+      "unitsProduced": "161,215"
+    },
+    "c-200-kompressor-204-241": {
+      "code": "204.241",
+      "engineType": "271.950",
+      "from": "2007-08",
+      "gearing": "716.607 · / 716.635 · / 722.695",
+      "name": "C 200 Kompressor",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2010-04"
+    },
+    "c-220-cdi-204-008": {
+      "code": "204.008",
+      "engineType": "646.811",
+      "from": "2007-02",
+      "gearing": "716.657",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2009-12",
+      "unitsProduced": "140,232"
+    },
+    "c-220-cdi-204-202": {
+      "code": "204.202",
+      "engineType": "651.911",
+      "from": "2008-12",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-220-cdi-204-208": {
+      "code": "204.208",
+      "engineType": "646.811",
+      "from": "2007-08",
+      "gearing": "716.657 · / 722.640",
+      "name": "C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2008-11"
+    },
+    "c-220-cdi-4matic-204-084": {
+      "code": "204.084",
+      "engineType": "651.912",
+      "from": "2013-07",
+      "name": "C 220 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-03",
+      "unitsProduced": "1,346"
+    },
+    "c-220-cdi-4matic-204-284": {
+      "code": "204.284",
+      "engineType": "651.912",
+      "from": "2013-02",
+      "gearing": "722.9",
+      "name": "C 220 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-220-cdi-blueefficiency-204-002": {
+      "code": "204.002",
+      "engineType": "651.911",
+      "from": "2009-06",
+      "name": "C 220 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-220-cdi-blueefficiency-c-220-cdi-204-002": {
+      "code": "204.002",
+      "engineType": "651.911",
+      "from": "2011-01",
+      "name": "C 220 CDI BlueEFFICIENCY / C 220 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-04",
+      "unitsProduced": "120,443"
+    },
+    "c-230-204-052": {
+      "code": "204.052",
+      "engineType": "272.921",
+      "from": "2007-07",
+      "name": "C 230",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-04",
+      "unitsProduced": "21,003"
+    },
+    "c-230-c-250-204-252": {
+      "code": "204.252",
+      "engineType": "272.921",
+      "from": "2007-08",
+      "gearing": "716.636 · / 722.998",
+      "name": "C 230 / C 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2012-12"
+    },
+    "c-250-blueefficiency-c-250-204-047": {
+      "code": "204.047",
+      "engineType": "271.860",
+      "from": "2011-01",
+      "name": "C 250 BlueEFFICIENCY / C 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-06",
+      "unitsProduced": "182,904"
+    },
+    "c-250-cdi-204-203": {
+      "code": "204.203",
+      "engineType": "651.911",
+      "from": "2009-01",
+      "gearing": "716.6 · / 722.6 · / 722.9",
+      "name": "C 250 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-250-cdi-4matic-204-282": {
+      "code": "204.282",
+      "engineType": "651.912",
+      "from": "2010-04",
+      "gearing": "722.9",
+      "name": "C 250 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-250-cdi-4matic-blueefficiency-204-082": {
+      "code": "204.082",
+      "engineType": "651.912",
+      "from": "2010-09",
+      "name": "C 250 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-250-cdi-4matic-blueefficiency-c-250-cdi-4matic-204-082": {
+      "code": "204.082",
+      "engineType": "651.912",
+      "from": "2011-01",
+      "name": "C 250 CDI 4MATIC BlueEFFICIENCY / C 250 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-02",
+      "unitsProduced": "6,079"
+    },
+    "c-250-cdi-blueefficiency-204-003": {
+      "code": "204.003",
+      "engineType": "651.911",
+      "from": "2008-06",
+      "name": "C 250 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-250-cdi-blueefficiency-c-250-cdi-204-003": {
+      "code": "204.003",
+      "engineType": "651.911",
+      "from": "2011-01",
+      "name": "C 250 CDI BlueEFFICIENCY / C 250 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-04",
+      "unitsProduced": "32,832"
+    },
+    "c-250-cgi-blueefficiency-204-047": {
+      "code": "204.047",
+      "engineType": "271.860",
+      "from": "2009-04",
+      "name": "C 250 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-250-cgi-c-250-204-247": {
+      "code": "204.247",
+      "engineType": "271.860",
+      "from": "2009-07",
+      "gearing": "722.6 · / 722.9",
+      "name": "C 250 CGI / C 250",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-280-4matic-c-300-4matic-204-081": {
+      "code": "204.081",
+      "engineType": "272.948",
+      "from": "2007-08",
+      "name": "C 280 4MATIC / C 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2012-12",
+      "unitsProduced": "144,370"
+    },
+    "c-280-c-300-204-054": {
+      "code": "204.054",
+      "engineType": "272.947",
+      "from": "2007-02",
+      "gearing": "722.999",
+      "name": "C 280 / C 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-04",
+      "unitsProduced": "170,679"
+    },
+    "c-280-c-300-204-254": {
+      "code": "204.254",
+      "engineType": "272.947",
+      "from": "2007-08",
+      "gearing": "716.671 · / 722.999",
+      "name": "C 280 / C 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2012-03"
+    },
+    "c-300-cdi-4matic-204-292": {
+      "code": "204.292",
+      "engineType": "642.832",
+      "from": "2011-06",
+      "gearing": "722.9",
+      "name": "C 300 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-300-cdi-4matic-blueefficiency-c-300-cdi-4matic-204-092": {
+      "code": "204.092",
+      "engineType": "642.832",
+      "from": "2011-01",
+      "name": "C 300 CDI 4MATIC BlueEFFICIENCY / C 300 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-02",
+      "unitsProduced": "2,239"
+    },
+    "c-320-cdi-4matic-c-350-cdi-4matic-204-089": {
+      "code": "204.089",
+      "engineType": "642.961",
+      "from": "2007-09",
+      "name": "C 320 CDI 4MATIC / C 350 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2009-12",
+      "unitsProduced": "3,931"
+    },
+    "c-320-cdi-4matic-c-350-cdi-4matic-204-289": {
+      "code": "204.289",
+      "engineType": "642.961",
+      "from": "2007-08",
+      "gearing": "722.962",
+      "name": "C 320 CDI 4MATIC / C 350 CDI 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2011-05"
+    },
+    "c-320-cdi-c-350-cdi-204-022": {
+      "code": "204.022",
+      "engineType": "642.960",
+      "from": "2007-04",
+      "name": "C 320 CDI / C 350 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2012-03",
+      "unitsProduced": "17,694"
+    },
+    "c-320-cdi-c-350-cdi-204-222": {
+      "code": "204.222",
+      "engineType": "642.960",
+      "from": "2007-08",
+      "gearing": "711.670 · / 722.902",
+      "name": "C 320 CDI / C 350 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2009-06"
+    },
+    "c-350-204-056": {
+      "code": "204.056",
+      "engineType": "272.961",
+      "from": "2007-02",
+      "name": "C 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-12",
+      "unitsProduced": "33,567"
+    },
+    "c-350-204-256": {
+      "code": "204.256",
+      "engineType": "272.961",
+      "from": "2007-08",
+      "gearing": "722.906",
+      "name": "C 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2011-05"
+    },
+    "c-350-204-257": {
+      "code": "204.257",
+      "engineType": "276.957",
+      "from": "2011-06",
+      "gearing": "722.9",
+      "name": "C 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-350-4matic-204-087": {
+      "code": "204.087",
+      "engineType": "272.970",
+      "from": "2007-03",
+      "name": "C 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-03",
+      "unitsProduced": "5,829"
+    },
+    "c-350-4matic-blueefficiency-c-350-4matic-204-088": {
+      "code": "204.088",
+      "engineType": "276.957",
+      "from": "2011-04",
+      "name": "C 350 4MATIC BlueEFFICIENCY / C 350 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-05",
+      "unitsProduced": "5,876"
+    },
+    "c-350-blueefficiency-c-350-204-057": {
+      "code": "204.057",
+      "engineType": "276.957",
+      "from": "2011-04",
+      "name": "C 350 BlueEFFICIENCY / C 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-05",
+      "unitsProduced": "8,207"
+    },
+    "c-350-cdi-204-223": {
+      "code": "204.223",
+      "engineType": "642.834",
+      "from": "2011-06",
+      "gearing": "722.9",
+      "name": "C 350 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    },
+    "c-350-cdi-204-225": {
+      "code": "204.225",
+      "engineType": "642.830",
+      "from": "2009-07",
+      "gearing": "722.9",
+      "name": "C 350 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2011-05"
+    },
+    "c-350-cdi-4matic-blueefficiency-204-092": {
+      "code": "204.092",
+      "engineType": "642.832",
+      "from": "2009-12",
+      "name": "C 350 CDI 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-01",
+      "unitsProduced": "combined *"
+    },
+    "c-350-cdi-blueefficiency-204-025": {
+      "code": "204.025",
+      "engineType": "642.832",
+      "from": "2009-12",
+      "name": "C 350 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-03",
+      "unitsProduced": "3,653"
+    },
+    "c-350-cdi-blueefficiency-c-350-cdi-204-023": {
+      "code": "204.023",
+      "engineType": "642.834",
+      "from": "2011-06",
+      "name": "C 350 CDI BlueEFFICIENCY / C 350 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-02",
+      "unitsProduced": "3,430"
+    },
+    "c-350-cgi-blueefficiency-204-065": {
+      "code": "204.065",
+      "engineType": "272.982",
+      "from": "2008-10",
+      "name": "C 350 CGI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2011-02",
+      "unitsProduced": "613"
+    },
+    "c-63-amg-204-077": {
+      "code": "204.077",
+      "engineType": "156.985",
+      "from": "2008-01",
+      "name": "C 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w204"
+        }
+      ],
+      "to": "2014-04",
+      "unitsProduced": "combined * | 24,940"
+    },
+    "c-63-amg-204-277": {
+      "code": "204.277",
+      "engineType": "156.985",
+      "from": "2008-02",
+      "gearing": "722.907 · / 722.930",
+      "name": "C 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s204"
+        }
+      ],
+      "to": "2014-08"
+    }
+  }
 }

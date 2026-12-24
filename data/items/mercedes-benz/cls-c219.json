@@ -27,5 +27,126 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS_(C219)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "cls-280-cls-300-219-354": {
+      "code": "219.354",
+      "engineType": "272.943",
+      "from": "2008-01",
+      "gearing": "722.999",
+      "name": "CLS 280 / CLS 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2010-07",
+      "unitsProduced": "6,559"
+    },
+    "cls-320-cdi-219-322": {
+      "code": "219.322",
+      "engineType": "642.920",
+      "from": "2005-07",
+      "gearing": "722.902",
+      "name": "CLS 320 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2010-07",
+      "unitsProduced": "combined * | 48,706"
+    },
+    "cls-350-219-356": {
+      "code": "219.356",
+      "engineType": "272.964",
+      "from": "2004-08",
+      "gearing": "722.906",
+      "name": "CLS 350",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2010-07"
+    },
+    "cls-350-cgi-219-357": {
+      "code": "219.357",
+      "engineType": "272.985",
+      "from": "2006-06",
+      "gearing": "722.906",
+      "name": "CLS 350 CGI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2010-07",
+      "unitsProduced": "combined * | 7,267"
+    },
+    "cls-500-219-372": {
+      "code": "219.372",
+      "engineType": "273.960",
+      "from": "2006-05",
+      "gearing": "722.904",
+      "name": "CLS 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2010-08",
+      "unitsProduced": "combined * | 26,471"
+    },
+    "cls-500-219-375": {
+      "code": "219.375",
+      "engineType": "113.967",
+      "from": "2004-09",
+      "gearing": "722.901",
+      "name": "CLS 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2006-06",
+      "unitsProduced": "32,064"
+    },
+    "cls-55-amg-219-376": {
+      "code": "219.376",
+      "engineType": "113.990",
+      "from": "2004-11",
+      "gearing": "722.643",
+      "name": "CLS 55 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2006-05",
+      "unitsProduced": "6,586"
+    },
+    "cls-63-amg-219-377": {
+      "code": "219.377",
+      "engineType": "156.983",
+      "from": "2006-06",
+      "gearing": "722.907",
+      "name": "CLS 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c219"
+        }
+      ],
+      "to": "2010-06",
+      "unitsProduced": "combined * | 4,846"
+    }
+  }
 }

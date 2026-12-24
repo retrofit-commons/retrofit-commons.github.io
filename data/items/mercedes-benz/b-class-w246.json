@@ -27,5 +27,148 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "b-160-cdi-246-211": {
+      "code": "246.211",
+      "engineType": "607.951",
+      "from": "2013-09",
+      "gearing": "724.0",
+      "name": "B 160 CDI",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-180-blueefficiency-246-242": {
+      "code": "246.242",
+      "engineType": "270.910",
+      "from": "2011-08",
+      "gearing": "724.0",
+      "name": "B 180 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-180-cdi-b-180-cdi-blueefficiency-edition-246-212": {
+      "code": "246.212",
+      "engineType": "607.951",
+      "from": "2013-06",
+      "gearing": "724.0",
+      "name": "B 180 CDI / B 180 CDI BlueEFFICIENCY Edition",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-180-cdi-blueefficiency-246-200": {
+      "code": "246.200",
+      "engineType": "651.901",
+      "from": "2011-08",
+      "gearing": "724.0",
+      "name": "B 180 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2013-12",
+      "unitsProduced": "95,370"
+    },
+    "b-200-blueefficiency-246-243": {
+      "code": "246.243",
+      "engineType": "270.910",
+      "from": "2011-08",
+      "gearing": "724.0",
+      "name": "B 200 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-200-cdi-blueefficiency-246-201": {
+      "code": "246.201",
+      "engineType": "651.901",
+      "from": "2011-08",
+      "gearing": "711.642 · / 724.0",
+      "name": "B 200 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2015-03",
+      "unitsProduced": "58,018"
+    },
+    "b-200-natural-gas-drive-242-848": {
+      "code": "242.848",
+      "engineType": "270.920",
+      "from": "2013-01",
+      "name": "B 200 Natural Gas Drive",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-220-4matic-246-247": {
+      "code": "246.247",
+      "engineType": "270.920",
+      "from": "2013-09",
+      "gearing": "724.0",
+      "name": "B 220 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-220-cdi-blueefficiency-246-203": {
+      "code": "246.203",
+      "engineType": "651.930",
+      "from": "2012-12",
+      "gearing": "724.0",
+      "name": "B 220 CDI BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    },
+    "b-250-blueefficiency-246-244": {
+      "code": "246.244",
+      "engineType": "270.920",
+      "from": "2012-08",
+      "gearing": "724.0",
+      "name": "B 250 BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w246"
+        }
+      ],
+      "to": "2014-10"
+    }
+  }
 }

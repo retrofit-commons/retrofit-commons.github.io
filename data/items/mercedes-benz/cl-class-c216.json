@@ -27,5 +27,118 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CL-Class_(C216)"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "cl-500-216-371": {
+      "code": "216.371",
+      "engineType": "273.961",
+      "from": "2006-05",
+      "name": "CL 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2010-07",
+      "unitsProduced": "14,550"
+    },
+    "cl-500-4matic-216-386": {
+      "code": "216.386",
+      "engineType": "273.968",
+      "from": "2008-03",
+      "gearing": "722.961",
+      "name": "CL 500 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2010-08",
+      "unitsProduced": "2,932"
+    },
+    "cl-500-4matic-blueefficiency-216-394": {
+      "code": "216.394",
+      "engineType": "278.920",
+      "from": "2010-07",
+      "name": "CL 500 4MATIC BlueEFFICIENCY",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2014-01"
+    },
+    "cl-500-blueefficiency-cl-500-216-373": {
+      "code": "216.373",
+      "engineType": "278.920",
+      "from": "2010-05",
+      "name": "CL 500 BlueEFFICIENCY / CL 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2014-01"
+    },
+    "cl-600-216-376": {
+      "code": "216.376",
+      "engineType": "275.953",
+      "from": "2006-05",
+      "name": "CL 600",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2013-11",
+      "unitsProduced": "2,357"
+    },
+    "cl-63-amg-216-374": {
+      "code": "216.374",
+      "engineType": "157.980",
+      "from": "2010-07",
+      "name": "CL 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2014-01",
+      "unitsProduced": "1,473"
+    },
+    "cl-63-amg-216-377": {
+      "code": "216.377",
+      "engineType": "156.984",
+      "from": "2006-11",
+      "name": "CL 63 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2010-07",
+      "unitsProduced": "5,100"
+    },
+    "cl-65-amg-216-379": {
+      "code": "216.379",
+      "engineType": "275.982",
+      "from": "2007-01",
+      "name": "CL 65 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c216"
+        }
+      ],
+      "to": "2013-11",
+      "unitsProduced": "1,132"
+    }
+  }
 }
