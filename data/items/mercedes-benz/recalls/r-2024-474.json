@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1638,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The software of the engine control unit might not meet specifications regarding misfire detection."
+  ],
+  "code": "R/2024/474",
+  "date": "2024-12-04",
+  "name": "Srpc2419 misfire detection m264 (UK R/2024/474)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLC\" and states a build window, not a body code. Manufacturer reference: SRPC2419 / 5496438.",
+  "remedy": "Mercedes-Benz AG via its Mercedes-Benz service partners will update the software of the engine control unit on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

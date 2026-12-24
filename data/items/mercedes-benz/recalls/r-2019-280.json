@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The curtain airbag might not deploy as intended."
+  ],
+  "code": "R/2019/280",
+  "date": "2019-11-01",
+  "name": "On activation of the curtain air bag the pillar cover may detach (UK R/2019/280)",
+  "notes": "United Kingdom recall. DVSA names the model as \"S-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1939.",
+  "remedy": "Check the installation of the pillar covers and correct if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-06-01",
+      "of": "items/mercedes-benz/s-class-222/built",
+      "to": "2018-09-30"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Vehicles could experience severe corrosion of metal components in the rear area of the roof bed."
+  ],
+  "code": "R/2019/226",
+  "date": "2019-07-29",
+  "name": "Severe corrosion of metal components in the rear area of the roof bed (UK R/2019/226)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO ACTIVITY\" and states a build window, not a body code. Manufacturer reference: SRX1901.",
+  "remedy": "Replace the mattress check for corrosion and if necessary carry out the repair of possibly corroded areas",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-02-15",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2017-02-15"
+    }
+  ]
+}

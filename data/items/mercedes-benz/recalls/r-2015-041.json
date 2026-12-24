@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3863,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A seal between bonnet and engine compartment may when the bonnet is opened temporarily stick to the bonnet. If this happens the seal may detach form its fixing and can fall into the gap between engine and partition wall. It is then possible the seal can make contact with the exhaust and under certain conditions catch fire."
+  ],
+  "code": "R/2015/041",
+  "date": "2015-03-23",
+  "name": "Fire may occur (UK R/2015/041)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CLS\" and states a build window, not a body code. Manufacturer reference: SRPC1501.",
+  "remedy": "On affected vehicles install additional clips to retain the seal.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-07-01",
+      "of": "items/mercedes-benz/cls-c218/built",
+      "to": "2014-12-31"
+    }
+  ]
+}

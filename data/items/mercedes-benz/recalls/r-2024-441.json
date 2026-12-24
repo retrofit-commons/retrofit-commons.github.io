@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 466,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that the surface of the inner side wall of right-side installed tyres on certain GLB (247 platform) vehicles might be damaged."
+  ],
+  "code": "R/2024/441",
+  "date": "2024-11-18",
+  "name": "Srpc2418 – surface inner tyre side wall (UK R/2024/441)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLB\" and states a build window, not a body code. Manufacturer reference: SRPC2418 / 4090102.",
+  "remedy": "As a precautionary measure Mercedes-Benz AG via its Mercedes-Benz service partners will check the tyres on the affected vehicles and replace it if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-06-17",
+      "of": "items/mercedes-benz/glb-x247/built",
+      "to": "2024-07-16"
+    }
+  ]
+}

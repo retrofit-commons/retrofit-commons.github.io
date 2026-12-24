@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2595,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The middle seatbelt buckle could be pushed under the seat cushion in certain circumstances while buckling up"
+  ],
+  "code": "R/2020/325",
+  "date": "2020-11-30",
+  "name": "The middle seatbelt buckle could be pushed under the seat cushion in certain circumstances whilst buckling up (UK R/2020/325)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE\" and states a build window, not a body code. Manufacturer reference: SRPC2040.",
+  "remedy": "Adjust the positioning of the double buckle on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The mounting of an acoustic pad on the B-pillar might not meet specifications."
+  ],
+  "code": "R/2022/296",
+  "date": "2022-10-18",
+  "name": "The wiring harness at the b-pillar might be damaged. (UK R/2022/296)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLC\" and states a build window, not a body code. Manufacturer reference: SRPC2247.",
+  "remedy": "Remove the acoustic pads and check the seat belt retractors and replace if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

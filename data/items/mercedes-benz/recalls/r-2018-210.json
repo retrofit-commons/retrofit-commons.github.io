@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A fault in the welding process could cause a leak"
+  ],
+  "code": "R/2018/210",
+  "date": "2018-12-27",
+  "name": "Hole may appear in the heat shield connection at the diesel particulate filter/catalytic converter housing (UK R/2018/210)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITAN 415\" and states a build window, not a body code. Manufacturer reference: SRV1807.",
+  "remedy": "Replace particulate filter/catalyst converter on affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-12",
+      "of": "items/mercedes-benz/citan-w415/built",
+      "to": "2018-03-21"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 68,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The instrument cluster may display a range that is higher than what actually remains."
+  ],
+  "code": "R/2019/346",
+  "date": "2019-11-01",
+  "name": "Possible error in the control unit software of the electrical drivetrain (UK R/2019/346)",
+  "notes": "United Kingdom recall. DVSA names the model as \"EVITO\" and states a build window, not a body code. Manufacturer reference: SRV1913.",
+  "remedy": "Update the powertrain software and add an insert to the operator's manual.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-11-23",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2019-04-23"
+    }
+  ]
+}

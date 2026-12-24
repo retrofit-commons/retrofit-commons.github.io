@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3330,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The subject vehicle could unexpectedly lose drive and coast to a halt with no motive power due to a software issue in the powertrain control unit. In certain circumstances it is possible that the risk of collision is heightened."
+  ],
+  "code": "R/2016/125",
+  "date": "2016-06-10",
+  "name": "Engine may lose power (UK R/2016/125)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1612.",
+  "remedy": "Recall the vehicles that are likely to be affected and update the software of the power train control unit.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

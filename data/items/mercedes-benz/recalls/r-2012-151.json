@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 604,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "During production monitoring Daimler AG became aware that in isolated cases on the E-Class coupe the air of the right windowbag may be able to escape more quickly than intended in the event that this is activated in an accident. In the event of a collision and in extreme cases the strict internal safety requirements of Daimler AG may not be adhered to."
+  ],
+  "code": "R/2012/151",
+  "date": "2013-01-22",
+  "name": "Airbag may not deploy correctly (UK R/2012/151)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1300.",
+  "remedy": "Replace the right windowbag as a precautionary measure.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-04-01",
+      "of": "items/mercedes-benz/e-class-212/built",
+      "to": "2012-06-30"
+    }
+  ]
+}

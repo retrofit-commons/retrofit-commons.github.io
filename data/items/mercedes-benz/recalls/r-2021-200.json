@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3138,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The brake hose of the front axle could touch and chafe the wheel housing interior lining."
+  ],
+  "code": "R/2021/200",
+  "date": "2021-09-07",
+  "name": "The brake hose of the front axle could touch and chafe the wheel housing interior lining. (UK R/2021/200)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code.",
+  "remedy": "Exchange the brake hoses on the front axle on the affected vehicles with a revised version.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-22",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2020-03-19"
+    }
+  ]
+}

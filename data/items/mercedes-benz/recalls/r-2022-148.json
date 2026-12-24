@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 315,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The bonding of the carbon-fibre driveshaft and the engine-/transmission flange might not meet specifications."
+  ],
+  "code": "R/2022/148",
+  "date": "2022-06-16",
+  "name": "The bonding of the carbon-fibre driveshaft and the engine-/transmission flang might not meet specifications (UK R/2022/148)",
+  "notes": "United Kingdom recall. DVSA names the model as \"AMG GT\" and states a build window, not a body code. Manufacturer reference: SRPC2136.",
+  "remedy": "Check the carbon-fibre shaft on the affected vehicles and replace it if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-06-10",
+      "of": "items/mercedes-benz/amg-gt-c190/built",
+      "to": "2017-03-21"
+    }
+  ]
+}

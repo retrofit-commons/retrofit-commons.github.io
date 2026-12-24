@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 667,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Spot welds on the front side wall that join the door frame with the hinge reinforcements behind it might not have been applied"
+  ],
+  "code": "R/2018/164",
+  "date": "2018-08-04",
+  "name": "Spot welds may not have been correctly applied to door frame (UK R/2018/164)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 906\" and states a build window, not a body code. Manufacturer reference: SRV1802.",
+  "remedy": "On affected vehicles check spotwelds and apply if missing.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-09-15",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2017-10-16"
+    }
+  ]
+}

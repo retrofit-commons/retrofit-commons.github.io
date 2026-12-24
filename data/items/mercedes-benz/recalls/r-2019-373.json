@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 65,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Incorrect operation of automatic gearbox may allow vehicle to roll away."
+  ],
+  "code": "R/2019/373",
+  "date": "2019-11-12",
+  "name": "There is a failure to observe the information in the operator's manual concerning parking the vehicle (UK R/2019/373)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITAN\" and states a build window, not a body code. Manufacturer reference: SRV1916.",
+  "remedy": "Update operator's manuals and apply an information label in the vicinity of the selector lever",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-05-30",
+      "of": "items/mercedes-benz/citan-w415/built",
+      "to": "2019-04-15"
+    }
+  ]
+}

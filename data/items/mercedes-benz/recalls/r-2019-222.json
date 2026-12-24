@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Possible chafing of the brake line against the engine."
+  ],
+  "code": "R/2019/222",
+  "date": "2019-08-12",
+  "name": "An incorrect brake line variant may have been installed (UK R/2019/222)",
+  "notes": "United Kingdom recall. DVSA names the model as \"V CLASS\" and states a build window, not a body code. Manufacturer reference: SRX1902.",
+  "remedy": "If necessary adjust the routing of the brake line and install chafe protection.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-04-24",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2019-04-24"
+    }
+  ]
+}

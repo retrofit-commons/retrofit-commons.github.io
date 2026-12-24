@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Bench seats in the rear may have been installed with the head restraint bars of a different bench seat and/or head restraint variant."
+  ],
+  "code": "R/2020/099",
+  "date": "2020-07-08",
+  "name": "Incorrect restraint bars and/or head restraints may have been installed (UK R/2020/099)",
+  "notes": "United Kingdom recall. DVSA names the model as \"V CLASS\" and states a build window, not a body code. Manufacturer reference: SRX2002.",
+  "remedy": "Check the head restraints in the rear area in the affected vehicles and replace if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-10-09",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2019-10-22"
+    }
+  ]
+}

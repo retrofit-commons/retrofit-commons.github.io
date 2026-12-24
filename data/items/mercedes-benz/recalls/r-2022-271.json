@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 13217,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The rear-view camera could display frozen images due to a defect in a memory chip.�"
+  ],
+  "code": "R/2022/271",
+  "date": "2022-09-28",
+  "name": "The rear view camera could display frozen images due to a defect in a memory chip (UK R/2022/271)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO 447\" and states a build window, not a body code. Manufacturer reference: SRV2216.",
+  "remedy": "Conduct a software update on the potentially affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

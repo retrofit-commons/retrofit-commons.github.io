@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 99,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles the possibility exists  that there may be a software error in the tyre pressure monitoring system of some X-Class vehicles  If the tyre pressure falls below the minimum level required the intended warning message may not be shown in instrument cluster as a result of this error. Driving with tyre pressure that is too low causes increased and/or uneven tyre wear and changes the steering and braking behaviour of the vehicle. This may increase the risk of accident"
+  ],
+  "code": "R/2018/173",
+  "date": "2018-08-04",
+  "name": "Tyre pressure monitoring system software error (UK R/2018/173)",
+  "notes": "United Kingdom recall. DVSA names the model as \"X-CLASS\" and states a build window, not a body code. Manufacturer reference: SRV1805.",
+  "remedy": "As a precautionary measure recall the affected vehicles and perform a software check/update in the tyre pressure monitor control unit.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-09",
+      "of": "items/mercedes-benz/x-class-470/built",
+      "to": "2018-03-13"
+    }
+  ]
+}

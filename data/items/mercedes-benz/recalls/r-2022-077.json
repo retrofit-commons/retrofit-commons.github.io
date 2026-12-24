@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Some Engine and Body ground connections may not be secured to specification."
+  ],
+  "code": "R/2022/077",
+  "date": "2022-04-28",
+  "name": "Some engine and body ground connections may not be secured to specification (UK R/2022/077)",
+  "notes": "United Kingdom recall. DVSA names the model as \"EQS\" and states a build window, not a body code. Manufacturer reference: SRPC2209.",
+  "remedy": "Check the ground connections and if necessary tighten them according to specifications.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-09-10",
+      "of": "items/mercedes-benz/eqs-v297/built",
+      "to": "2021-12-16"
+    }
+  ]
+}

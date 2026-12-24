@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3546,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The maximum permissible roof load is not documented in the operating manual"
+  ],
+  "code": "R/2019/163",
+  "date": "2019-06-14",
+  "name": "The maximum permissible roof load of 150 kg is not documented in the operating manual (UK R/2019/163)",
+  "notes": "United Kingdom recall. DVSA names the model as \"X-CLASS\" and states a build window, not a body code. Manufacturer reference: SRV1905.",
+  "remedy": "The vehicle operating manuals are to be exchanged. For all vehicles with canopies installed the corresponding accessory operating manual will also be exchanged",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-11-06",
+      "of": "items/mercedes-benz/x-class-470/built",
+      "to": "2019-03-19"
+    }
+  ]
+}

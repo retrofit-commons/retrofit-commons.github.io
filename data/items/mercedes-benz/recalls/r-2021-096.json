@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8826,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The rear brake calliper may leak brake fluid into the housing of the electric parking brake."
+  ],
+  "code": "R/2021/096",
+  "date": "2021-03-17",
+  "name": "The rear brake calliper may leak brake fluid into the housing of the electric parking brake (UK R/2021/096)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2105.",
+  "remedy": "Replace the rear brake callipers and update the ESP software.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-04-09",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2020-12-17"
+    }
+  ]
+}

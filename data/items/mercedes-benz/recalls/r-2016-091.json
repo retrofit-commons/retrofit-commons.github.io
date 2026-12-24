@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 146,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On 'B' Class models fitted with 'Easy Vario' rear seat option a bolt securing the seat bench to the body may have been omitted during production. This may allow the seat bench to lift during a frontal collision.  Seat belt effectiveness may also be compromised."
+  ],
+  "code": "R/2016/091",
+  "date": "2016-05-09",
+  "name": "Rear bench seat may lift up from the rear in a collision & attached seat belts may not be anchored correctly (UK R/2016/091)",
+  "notes": "United Kingdom recall. DVSA names the model as \"B CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1609.",
+  "remedy": "On affected vehicles check for presence and tightness of retaining screws. Fit new screws where necessary and tighten all screws to specification.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-12-01",
+      "of": "items/mercedes-benz/b-class-w246/built",
+      "to": "2016-03-01"
+    }
+  ]
+}

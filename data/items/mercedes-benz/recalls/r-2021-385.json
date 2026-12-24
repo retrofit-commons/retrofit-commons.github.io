@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1546,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The return pipe of the oil cooler may chafe on the front axle cross member."
+  ],
+  "code": "R/2021/385",
+  "date": "2021-11-30",
+  "name": "The return pipe of the oil cooler could chafe on the front axle cross member. (UK R/2021/385)",
+  "notes": "United Kingdom recall. DVSA names the model as \"X-CLASS\" and states a build window, not a body code. Manufacturer reference: SRV2121.",
+  "remedy": "Measure the distance between the return line and the front axle cross member on the potentially affected vehicles and check the oil line for leaks and damage. If necessary the oil line will be replaced and the distance ensured with the aid of a new retainer.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-08-20",
+      "of": "items/mercedes-benz/x-class-470/built",
+      "to": "2020-05-15"
+    }
+  ]
+}

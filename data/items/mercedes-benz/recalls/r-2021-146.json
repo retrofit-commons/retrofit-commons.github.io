@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 70,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The screw connection of the power supply on the starter motor might not have been installed according to specifications."
+  ],
+  "code": "R/2021/146",
+  "date": "2021-05-04",
+  "name": "The screw connection of the power supply on the starter might not have been installed according to specifications (UK R/2021/146)",
+  "notes": "United Kingdom recall. DVSA names the model as \"AMG GT COUPE\" and states a build window, not a body code. Manufacturer reference: SRPC2116.",
+  "remedy": "Check the screw connections of the starter motor and the position of the plus wire on the affected vehicles and correct them if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190"
+  ]
+}

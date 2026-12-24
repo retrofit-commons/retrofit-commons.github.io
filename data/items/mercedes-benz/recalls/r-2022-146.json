@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 14,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The level sensor linkage on the rear axle might not have been installed correctly."
+  ],
+  "code": "R/2022/146",
+  "date": "2022-06-09",
+  "name": "The level sensor linkage on the rear axle might not have been installed correctly (UK R/2022/146)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLB\" and states a build window, not a body code. Manufacturer reference: SRPC2224.",
+  "remedy": "Check the level sensor linkage on the affected vehicles and install it correctly if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-04-20",
+      "of": "items/mercedes-benz/glb-x247/built",
+      "to": "2021-04-29"
+    }
+  ]
+}

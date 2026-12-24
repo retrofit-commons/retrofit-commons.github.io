@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4469,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The drivers� airbag may not correctly deploy if activated."
+  ],
+  "code": "R/2022/258",
+  "date": "2022-09-01",
+  "name": "The driver's airbag may not correctly deploy if activated (UK R/2022/258)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO 639\" and states a build window, not a body code. Manufacturer reference: SRX2201.",
+  "remedy": "Replace the drivers air bag assembly.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2006-02-27",
+      "of": "items/mercedes-benz/vito-639/built",
+      "to": "2010-09-24"
+    }
+  ]
+}

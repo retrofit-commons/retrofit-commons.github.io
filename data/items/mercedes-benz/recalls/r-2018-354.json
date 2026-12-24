@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The rear spoiler could detach from the vehicle completely."
+  ],
+  "code": "R/2018/354",
+  "date": "2019-02-22",
+  "name": "Rear spoiler on rear end door may not have been fitted to specification (UK R/2018/354)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1848.",
+  "remedy": "The security of the rear spoiler is checked and made safe if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-10-01",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2018-10-31"
+    }
+  ]
+}

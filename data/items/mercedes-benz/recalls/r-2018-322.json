@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Vehicle exit warning  feature does not function as designed after the ignition is switched off."
+  ],
+  "code": "R/2018/322",
+  "date": "2018-12-21",
+  "name": "The blind spot monitoring exit warning sub feature does not function as designed after the ignition is switched off (UK R/2018/322)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV1815.",
+  "remedy": "Update both front door control units software on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-06-12",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2018-07-10"
+    }
+  ]
+}

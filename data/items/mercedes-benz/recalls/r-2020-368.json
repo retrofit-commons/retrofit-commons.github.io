@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles the flexible fuel return line may come into contact with the edge of the underfloor panelling resulting in a chafe mark or fuel leak."
+  ],
+  "code": "R/2020/368",
+  "date": "2021-12-01",
+  "name": "The fuel return line may come into contact with the edge of the underfloor panelling (UK R/2020/368)",
+  "notes": "United Kingdom recall. DVSA names the model as \"V CLASS\" and states a build window, not a body code. Manufacturer reference: SRX2008.",
+  "remedy": "Check the fuel line and replace if necessary.  Adjust and correct fuel line routing.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-07-17",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2019-07-17"
+    }
+  ]
+}

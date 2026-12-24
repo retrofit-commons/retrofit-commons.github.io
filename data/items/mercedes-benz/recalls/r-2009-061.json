@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 132,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that due to a fault with the previous recall to perform an engine ECU flash upgrade engine damage could occur as a result of piston cracking. As a consequence and in the worst case oil may enter the engine compartment where it could come into contact with hot engine parts which may result in a fire."
+  ],
+  "code": "R/2009/061",
+  "date": "2009-07-03",
+  "name": "Fire may occur (UK R/2009/061)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: C186.",
+  "remedy": "Recalled vehicles will have the subject ECU loaded with modified software.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2006-01-01",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2007-12-31"
+    }
+  ]
+}

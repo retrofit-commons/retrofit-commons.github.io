@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that on certain E-Class 214 platform and GLC 254 platform vehicles the welding of consoles to the rear axle carrier might not meet specifications."
+  ],
+  "code": "R/2024/502",
+  "date": "2024-12-23",
+  "name": "Srpc2421 – welding of rear axle carrier (UK R/2024/502)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2421 / 3594808.",
+  "remedy": "As a remedy a Mercedes-Benz service partner will replace the rear axle carrier of the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-08-14",
+      "of": "items/mercedes-benz/e-class-214/built",
+      "to": "2024-09-04"
+    }
+  ]
+}

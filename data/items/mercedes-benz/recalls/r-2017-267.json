@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 649,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to an error in the engine control unit software the engine may shut down when braking from slow speeds such as pulling up at traffic lights. This may also affect the vehicles ECO start system. It will still be possible to manually restart the vehicle."
+  ],
+  "code": "R/2017/267",
+  "date": "2017-10-20",
+  "name": "Engine ecu has not been corrctly programmed (UK R/2017/267)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE\" and states a build window, not a body code. Manufacturer reference: SRPC1727.",
+  "remedy": "On affected vehicles update engine and transmission control units.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2014-07-01",
+      "of": "items/mercedes-benz/m-class-166/built",
+      "to": "2017-05-31"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles the airbag control unit may not correspond to specifications.  In the event of an accident the active bonnet may not be triggered."
+  ],
+  "code": "R/2024/268",
+  "date": "2024-07-16",
+  "name": "Srpc2411 – parameter data set of airbag control unit (UK R/2024/268)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CLS\" and states a build window, not a body code. Manufacturer reference: SRPC2411 / 5497604.",
+  "remedy": "Update the airbag control unit software.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-01-14",
+      "of": "items/mercedes-benz/cls-c257/built",
+      "to": "2021-04-06"
+    }
+  ]
+}

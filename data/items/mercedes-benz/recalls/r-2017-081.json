@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The ball joint securing the upper arm to the steering knuckle may not have been tightened to the correct torque."
+  ],
+  "code": "R/2017/081",
+  "date": "2017-03-15",
+  "name": "Front suspension arm may not be tightened correctly (UK R/2017/081)",
+  "notes": "United Kingdom recall. DVSA names the model as \"M CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1705.",
+  "remedy": "On affected vehicles check installation of upper arm and replace arm if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-01-06",
+      "of": "items/mercedes-benz/m-class-166/built",
+      "to": "2016-01-06"
+    }
+  ]
+}

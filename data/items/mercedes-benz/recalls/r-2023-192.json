@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 44028,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles the fuse layout of the interior blower might not meet the requirements for permanent operation under the highest blower level."
+  ],
+  "code": "R/2023/192",
+  "date": "2023-07-07",
+  "name": "On affected vehicles the fuse layout of the interior blower might not meet the requirements for permanent operation under the highest blower level. (UK R/2023/192)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. Manufacturer reference: SRV2305.",
+  "remedy": "Replace the fuse and its supply line and relocate the fuse.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-22",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2019-12-02"
+    }
+  ]
+}

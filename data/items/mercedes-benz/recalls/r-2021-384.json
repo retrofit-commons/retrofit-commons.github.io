@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 72,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On vehicles with a fixed�caliper�brake system the mounting screws of the�calipers�on the front axle may not meet specifications."
+  ],
+  "code": "R/2021/384",
+  "date": "2022-01-11",
+  "name": "Mounting screws of front axle brake callipers might not meet specifications (UK R/2021/384)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CLS\" and states a build window, not a body code. Manufacturer reference: SRPC2155.",
+  "remedy": "Replace the screws on the front brake�calipers�on the affected vehicles.�",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-10-18",
+      "of": "items/mercedes-benz/cls-c257/built",
+      "to": "2021-10-26"
+    }
+  ]
+}

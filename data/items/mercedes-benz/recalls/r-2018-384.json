@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 114203,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A failure of the glow plug relay may result in an electrical short circuit and in overheating of the component."
+  ],
+  "code": "R/2018/384",
+  "date": "2019-04-24",
+  "name": "Failure of the glow plug relay (UK R/2018/384)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 906\" and states a build window, not a body code. Manufacturer reference: SRV1900 NC3AKTU537 & 5499755.",
+  "remedy": "Replace the glow plug relay and provide an additional protective relay shield  on the vehicles affected.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2013-07-06",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2018-07-31"
+    }
+  ]
+}

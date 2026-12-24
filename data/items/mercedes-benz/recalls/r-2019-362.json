@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "A deviation in the production process may have led to a blowhole in the area of the front left suspension mounting point"
+  ],
+  "code": "R/2019/362",
+  "date": "2019-11-28",
+  "name": "Rear suspension mounting may not meet specification (UK R/2019/362)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SL CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1952.",
+  "remedy": "Check the front left bolt connection.  If the connection is impaired the defect is irreparable and a buyback of the vehicle is necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-03-26",
+      "of": "items/mercedes-benz/sl-r231/built",
+      "to": "2019-05-02"
+    }
+  ]
+}

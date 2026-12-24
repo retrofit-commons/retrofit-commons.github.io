@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5121,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The connector on the electric power steering control unit may not be properly sealed against water entry. If water enters the control unit the power steering assistance can be lost. The steering assistance not working could increase the risk of collision."
+  ],
+  "code": "R/2017/148",
+  "date": "2017-08-18",
+  "name": "Steering power assist may deactivate (UK R/2017/148)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE\" and states a build window, not a body code. Manufacturer reference: SRPC1712.",
+  "remedy": "Recall the vehicles that are likely to be affected and replace the plug housing of the electric power steering.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-08-01",
+      "of": "items/mercedes-benz/m-class-166/built",
+      "to": "2016-06-30"
+    }
+  ]
+}
