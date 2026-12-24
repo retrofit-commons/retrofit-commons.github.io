@@ -54,11 +54,15 @@ const blockNames = (html: string): Map<string, string> => new Map([...html.match
 export const propertiesOf = (html: string): Property[] => {
   const names = blockNames(html)
 
-  return [...html.matchAll(/<li class="property ([^"]+)"><span class="property-label">([\s\S]*?)<span class="hidden">[^<]*<\/span><\/span><div class="property-value">([\s\S]*?)<\/div><\/li>/gu)].map(([, name = "", label = "", value = ""]) => {
+  const labelled = [...html.matchAll(/<li class="property ([^"]+)"><span class="property-label">([\s\S]*?)<span class="hidden">[^<]*<\/span><\/span><div class="property-value">([\s\S]*?)<\/div><\/li>/gu)].map(([, name = "", label = "", value = ""]) => {
     const [, group = "", number = ""] = /(GROUP\d+)\[(\d+)\]/u.exec(name) ?? []
     const prefix = /^([A-Z]+)_TECH_DATA/u.exec(name)?.[1] ?? ""
     const block = number === "" ? "" : names.get(`${prefix}_${group}${number}`) ?? number
 
     return { code: name.replace(/\[\d+\]/u, ""), block, label: textOf(label), value: textOf(value) }
   })
+  // A list of events writes each fact without a label.
+  const listed = [...html.matchAll(/<li class="property[^"]*">\s*<div class="value property-value (\w+)[^"]*">([\s\S]*?)<\/div>\s*<\/li>/gu)].map(([, code = "", value = ""]) => ({ code, block: "", label: "", value: textOf(value) }))
+
+  return [...labelled, ...listed]
 }
