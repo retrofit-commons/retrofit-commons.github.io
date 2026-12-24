@@ -37,54 +37,672 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz SLS AMG (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+    },
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/197-series-SLS-AMG-Coups-2010---2014.xhtml?oid=6016956"
+    },
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/197-series-SLS-AMG-Roadster-2011---2014.xhtml?oid=6016958"
     }
   ],
   "type": "item",
   "variant": {
     "sls-amg-197-477": {
+      "acceleration": "3.8 s",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
       "code": "197.477",
-      "engineType": "159.980",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "14.1 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "R 197 E 63 A",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r197"
+              }
+            ],
+            "value": "159.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-Roadster-2011---2014.xhtml?oid=192608219"
+              }
+            ],
+            "value": "M 159 E 63 / 159.980"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters with secondary air injection",
+      "finalDriveRatio": "3.67",
+      "forwardGears": "7",
       "from": "2011-08",
-      "gearing": "700.400",
+      "frontAxle": "Aluminium double wishbone",
+      "frontAxleLoad": "920 kg",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "9.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1682 mm",
+      "frontTyres": "265/35 R 19",
+      "fuelConsumption": "19.9 / 9.3 / 13.2 l per 100 km (super plus petrol)",
+      "fuelSystem": "HFM-Motronic",
+      "fuelTankCapacity": "85 / 14.0 l",
+      "gearRatios": "I. 3.40; II. 2.19; III. 1.63; IV. 1.29; V. 1.03; VI. 0.84; VII. 0.72; R. 2.79",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "dual clutch transmission",
+      "gearboxType": "AMG SPEEDSHIFT DCT 7-speed sports transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r197"
+              }
+            ],
+            "value": "700.400"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-Roadster-2011---2014.xhtml?oid=192608219"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "3-phase AC",
+      "grossWeight": "1960 kg",
+      "height": "1261 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1735 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "317 km/h",
       "name": "SLS AMG",
+      "oilChangeQuantity": "9.5 l (dry sump lubrication)",
+      "parkingBrake": "electronic",
+      "payload": "225 kg",
+      "powerKw": 420,
+      "powerPs": 571,
+      "powerRpm": "6800",
+      "prices": "06.2011: EUR 195,160.00 06.2012: EUR 195,160.00 05.2013: EUR 195,160.00",
+      "productionPeriod": "07.2010 / 08.2011 - 05.2014",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "420 kW / 571 DIN/hp at 6800 rpm",
+      "ratedTorque": "650 Nm at 4750 rpm",
+      "rearAxle": "Aluminium double wishbone",
+      "rearAxleLoad": "1125 kg",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "11 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1653 mm",
+      "rearTyres": "295/30 R 20",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r197"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-Roadster-2011---2014.xhtml?oid=192608219"
         }
       ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers, tubular torsion bar / coil springs, twin-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Roadster",
       "to": "2014-05",
-      "unitsProduced": "2,292"
+      "torqueNm": 650,
+      "torqueRpm": "4750",
+      "turningCircle": "11.90 m",
+      "unitsProduced": "2,292",
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2680 mm",
+      "width": "1939 mm"
+    },
+    "sls-amg-coupe-197-377": {
+      "acceleration": "3.8 s",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
+      "code": "197.377",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "14.1 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 197 E 63 A",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": "M 159 E 63 / 159.980",
+      "exhaustTreatment": "2 catalytic converters with secondary air injection",
+      "finalDriveRatio": "3.67",
+      "forwardGears": "7",
+      "from": "2010-01",
+      "frontAxle": "Aluminium double wishbone",
+      "frontAxleLoad": "920 kg",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "9.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1682 mm",
+      "frontTyres": "265/35 R 19",
+      "fuelConsumption": "19.9 / 9.3 / 13.2 l per 100 km (super plus petrol)",
+      "fuelSystem": "HFM-Motronic",
+      "fuelTank": "above gearbox",
+      "fuelTankCapacity": "85 / 14.0 l",
+      "gearRatios": "I. 3.40; II. 2.19; III. 1.63; IV. 1.29; V. 1.03; VI. 0.84; VII. 0.72; R. 2.79",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "dual clutch transmission",
+      "gearboxType": "AMG SPEEDSHIFT DCT 7-speed sports transmission",
+      "gearing": "automatic",
+      "generator": "3-phase AC",
+      "grossWeight": "1935 kg",
+      "height": "1262 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1695 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "317 km/h",
+      "name": "SLS AMG Coupé",
+      "oilChangeQuantity": "9.5 l (dry sump lubrication)",
+      "parkingBrake": "electronic",
+      "payload": "240 kg",
+      "powerKw": 420,
+      "powerPs": 571,
+      "powerRpm": "6800",
+      "prices": "11.2009: EUR 177,310.00 04.2011: EUR 186,830.00 06.2012: EUR 186,830.00 05.2013: EUR 186,830.00",
+      "productionPeriod": "07.2009 / 01.2010 - 08.2014",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "420 kW / 571 DIN/hp at 6800 rpm",
+      "ratedTorque": "650 Nm at 4750 rpm",
+      "rearAxle": "Aluminium double wishbone",
+      "rearAxleLoad": "1125 kg",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "11 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1653 mm",
+      "rearTyres": "295/30 R 20",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-Coup-2010---2014.xhtml?oid=192608215"
+        }
+      ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers, tubular torsion bar / coil springs, twin-tube gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Coupé",
+      "to": "2014-08",
+      "torqueNm": 650,
+      "torqueRpm": "4750",
+      "turningCircle": "11.90 m",
+      "unitsProduced": "8,114",
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2680 mm",
+      "width": "1939 mm"
+    },
+    "sls-amg-coupe-black-series-197-377": {
+      "acceleration": "3.6 s",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
+      "code": "197.377",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "11.1 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 197 E 63 A",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "dragCoefficient": "0.38",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": "M 159 E 63 / 159.980",
+      "exhaustTreatment": "2 catalytic converters with secondary air injection",
+      "finalDriveRatio": "4.44",
+      "forwardGears": "7",
+      "frontAxle": "Aluminium double wishbone",
+      "frontAxleLoad": "890 kg",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "402 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "10 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1702 mm",
+      "frontTyres": "275/35 ZR 19",
+      "fuelConsumption": "19.7 / 10.2 / 13.7 l per 100 km (super plus petrol)",
+      "fuelSystem": "HFM-Motronic",
+      "fuelTank": "above gearbox",
+      "fuelTankCapacity": "85 / 14.0 l",
+      "gearRatios": "I. 3.40; II. 2.19; III. 1.63; IV. 1.29; V. 1.03; VI. 0.84; VII. 0.72; R. 2.79",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "dual clutch transmission",
+      "gearboxType": "AMG SPEEDSHIFT DCT 7-speed sports transmission",
+      "gearing": "automatic",
+      "generator": "3-phase AC",
+      "grossWeight": "1860 kg",
+      "height": "1264 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1625 kg",
+      "length": "4646 mm",
+      "maximumSpeed": "315 km/h",
+      "name": "SLS AMG Coupé Black Series",
+      "oilChangeQuantity": "9.5 l (dry sump lubrication)",
+      "parkingBrake": "electronic",
+      "payload": "235 kg",
+      "powerKw": 464,
+      "powerPs": 631,
+      "powerRpm": "7400",
+      "prices": "02.2013: EUR 249,900.00",
+      "productionPeriod": "2013",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "464 kW / 631 DIN/hp at 7400 rpm",
+      "ratedTorque": "635 Nm at 5500 rpm",
+      "rearAxle": "double wishbone",
+      "rearAxleLoad": "1085 kg",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "12 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1677 mm",
+      "rearTyres": "325/30 ZR 20",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-Coup-Black-Series-2013.xhtml?oid=192608216"
+        }
+      ],
+      "springs": "coil springs, gas pressure shock absorbers with adjustment option, torsion bar / coil springs, twin-tube gas pressure shock absorbers with valve control, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Coupé",
+      "torqueNm": 635,
+      "torqueRpm": "5500",
+      "turningCircle": "12.30 m",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2680 mm",
+      "width": "1977 mm"
+    },
+    "sls-amg-coupe-electric-drive-197-890": {
+      "acceleration": "3.9 s",
+      "batteryNominalCapacity": "60.0 kWh",
+      "batteryOperatingVoltage": "400 v",
+      "batteryType": "Lithium-ion high voltage",
+      "batteryWeight": "548 kg",
+      "chargingPowerAc": "22 kW",
+      "chargingTimeAc": "3 hrs",
+      "code": "197.890",
+      "combustionPrinciple": "4 permanent magnet synchronous electric motors",
+      "designName": "N 197 K",
+      "doors": "2",
+      "drivenWheels": "intelligent permanent all-wheel drive, controlled wheel-selectively via one gearbox per axle (AMG Torque Dynamics)",
+      "electricRange": "250 km",
+      "engineLayout": "2 each at the front and rear",
+      "engineOrientation": "transverse; installed close to the wheel",
+      "forwardGears": "1",
+      "from": "2012-08",
+      "frontAxle": "multi-link suspension",
+      "frontAxleLoad": "1235 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "402 mm",
+      "frontBrakes": "composite discs, internally ventilated and perforated",
+      "frontRims": "9.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1681 mm",
+      "frontTyres": "265/35 R 19",
+      "gearRatios": "fixed gear",
+      "gearboxAvailability": "as standard",
+      "gearing": "automatic",
+      "grossWeight": "2440 kg",
+      "height": "1262 mm",
+      "kerbWeight": "2185 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
+      "name": "SLS AMG Coupé Electric Drive",
+      "payload": "171 kg",
+      "prices": "2013: EUR 416,500.00",
+      "productionPeriod": "08.2012 - 12.2013",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "552 kW / 751 DIN/hp (138 kW / 188 DIN/hp each)",
+      "ratedTorque": "1000 Nm (250 Nm each)",
+      "rearAxle": "double wishbone",
+      "rearAxleLoad": "1310 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "composite discs, internally ventilated and perforated",
+      "rearRims": "11 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1671 mm",
+      "rearTyres": "295/30 R 20",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-Coup-Electric-Drive-2012---2013.xhtml?oid=192608218"
+        }
+      ],
+      "springs": "horizontal pushrod struts, gas pressure shock absorbers, torsion bar / coil springs, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-hydraulically assisted, speed-dependent",
+      "structure": "Coupé",
+      "to": "2013-12",
+      "unitsProduced": "23",
+      "wheelbase": "2680 mm",
+      "width": "1939 mm"
     },
     "sls-amg-gt-197-378": {
+      "acceleration": "3.7 s",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
       "code": "197.378",
-      "engineType": "159.980",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "14.1 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 197 E 63 G A",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c197"
+              }
+            ],
+            "value": "159.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-GT-Coup-2012---2014.xhtml?oid=192608217"
+              }
+            ],
+            "value": "M 159 E 63 / 159.980"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters with secondary air injection",
+      "finalDriveRatio": "3.67",
+      "forwardGears": "7",
       "from": "2012-11",
-      "gearing": "700.400",
+      "frontAxle": "Aluminium double wishbone",
+      "frontAxleLoad": "920 kg",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "9.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1682 mm",
+      "frontTyres": "265/35 R 19",
+      "fuelConsumption": "19.9 / 9.3 / 13.2 l per 100 km (super plus petrol)",
+      "fuelSystem": "HFM-Motronic",
+      "fuelTank": "above gearbox",
+      "fuelTankCapacity": "85 / 14.0 l",
+      "gearRatios": "I. 3.40; II. 2.19; III. 1.63; IV. 1.29; V. 1.03; VI. 0.84; VII. 0.72; R. 2.79",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "dual clutch transmission",
+      "gearboxType": "AMG SPEEDSHIFT DCT 7-speed sports transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c197"
+              }
+            ],
+            "value": "700.400"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-GT-Coup-2012---2014.xhtml?oid=192608217"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "3-phase AC",
+      "grossWeight": "1935 kg",
+      "height": "1262 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1695 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "320 km/h",
       "name": "SLS AMG GT",
+      "oilChangeQuantity": "9.5 l (dry sump lubrication)",
+      "parkingBrake": "electronic",
+      "payload": "240 kg",
+      "powerKw": 435,
+      "powerPs": 591,
+      "powerRpm": "6800",
+      "prices": "06.2012: EUR 204,680.00 05.2013: EUR 204,680.00",
+      "productionPeriod": "06.2012 / 11.2012 - 08.2014",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "435 kW / 591 DIN/hp at 6800 rpm",
+      "ratedTorque": "650 Nm at 4750 rpm",
+      "rearAxle": "Aluminium double wishbone",
+      "rearAxleLoad": "1125 kg",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "11 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1653 mm",
+      "rearTyres": "295/30 R 20",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c197"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-GT-Coup-2012---2014.xhtml?oid=192608217"
         }
       ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers with adjustment option, tubular torsion bar / coil springs, twin-tube gas pressure shock absorbers with valve control, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Coupé",
       "to": "2014-08",
-      "unitsProduced": "537"
+      "torqueNm": 650,
+      "torqueRpm": "4750",
+      "turningCircle": "11.90 m",
+      "unitsProduced": "537",
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2680 mm",
+      "width": "1939 mm"
     },
     "sls-amg-gt-197-478": {
+      "acceleration": "3.7 s",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
       "code": "197.478",
-      "engineType": "159.980",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "14.1 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "R 197 E 63 G A",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "dragCoefficient": "0.36",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r197"
+              }
+            ],
+            "value": "159.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-GT-Roadster-2012---2014.xhtml?oid=192608220"
+              }
+            ],
+            "value": "M 159 E 63 / 159.980"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters with secondary air injection",
+      "finalDriveRatio": "3.67",
+      "forwardGears": "7",
       "from": "2012-11",
-      "gearing": "700.400",
+      "frontAxle": "Aluminium double wishbone",
+      "frontAxleLoad": "920 kg",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "9.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1682 mm",
+      "frontTyres": "265/35 R 19",
+      "fuelConsumption": "19.9 / 9.3 / 13.2 l per 100 km (super plus petrol)",
+      "fuelSystem": "HFM-Motronic",
+      "fuelTankCapacity": "85 / 14.0 l",
+      "gearRatios": "I. 3.40; II. 2.19; III. 1.63; IV. 1.29; V. 1.03; VI. 0.84; VII. 0.72; R. 2.79",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "dual clutch transmission",
+      "gearboxType": "AMG SPEEDSHIFT DCT 7-speed sports transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r197"
+              }
+            ],
+            "value": "700.400"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-GT-Roadster-2012---2014.xhtml?oid=192608220"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "3-phase AC",
+      "grossWeight": "1960 kg",
+      "height": "1261 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1735 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "320 km/h",
       "name": "SLS AMG GT",
+      "oilChangeQuantity": "9.5 l (dry sump lubrication)",
+      "parkingBrake": "electronic",
+      "payload": "225 kg",
+      "powerKw": 435,
+      "powerPs": 591,
+      "powerRpm": "6800",
+      "prices": "06.2012: EUR 213,010.00 05.2013: EUR 213,010.00",
+      "productionPeriod": "06.2012 / 11.2012 - 06.2014",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "435 kW / 591 DIN/hp at 6800 rpm",
+      "ratedTorque": "650 Nm at 4750 rpm",
+      "rearAxle": "Aluminium double wishbone",
+      "rearAxleLoad": "1125 kg",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "11 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1653 mm",
+      "rearTyres": "295/30 R 20",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r197"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLS-AMG-GT-Roadster-2012---2014.xhtml?oid=192608220"
         }
       ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers with adjustment option, tubular torsion bar / coil springs, twin-tube gas pressure shock absorbers with valve control, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Roadster",
       "to": "2014-06",
-      "unitsProduced": "507"
+      "torqueNm": 650,
+      "torqueRpm": "4750",
+      "turningCircle": "11.90 m",
+      "unitsProduced": "507",
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2680 mm",
+      "width": "1939 mm"
     },
     "sls-amg-sls-amg-black-series-197-377": {
       "code": "197.377",

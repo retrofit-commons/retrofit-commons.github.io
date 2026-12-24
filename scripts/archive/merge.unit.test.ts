@@ -46,3 +46,10 @@ void test("a note on where it was sold, or a later name given in German, is no p
   assert.equal(titleName("R 50 4MATIC (ab 03.2013: R 50)"), "R 50 4MATIC")
   assert.equal(matchVariant({ a: { name: "R 50", code: "1" } }, "R 50 Sport (ab 03.2013: R 50)", "1"), "a")
 })
+
+void test("a body word the type code already says is left out, but never to match a name that stands for two cars", () => {
+  const variants = { a: { name: "R 20", code: "1" }, b: { name: "R 30 / R 30 Sport", code: "2" } }
+  assert.equal(matchVariant(variants, "R 20 Roadster, 2011 - 2014", "1"), "a")
+  assert.equal(matchVariant(variants, "R 30 Coupé", "2"), undefined)
+  assert.equal(titleName("R 20 (only as export model for North America)"), "R 20")
+})

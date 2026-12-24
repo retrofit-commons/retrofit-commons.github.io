@@ -414,33 +414,252 @@
       "width": "1934 mm"
     },
     "gl-450-4matic-166-864": {
+      "acceleration": "6.6 s (0 - 60 mph)",
+      "bore": "88,0 mm",
+      "camshaftDrive": "toothed chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "166.864",
-      "engineType": "276.821",
+      "combustionPrinciple": "four-stroke petrol engine with biturbo charging and intercooler",
+      "compressionRatio": "10.7",
+      "cylinderArrangement": "6 / 60° V",
+      "designName": "X 166 E 30 LG 4",
+      "displacement": "2996 cc",
+      "doors": "5",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x166"
+              }
+            ],
+            "value": "276.821"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GL-450-4MATIC-2014---2015-only-as-export-model-for-North-America.xhtml?oid=192715575"
+              }
+            ],
+            "value": "M 276 DEH 30 LA"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters",
+      "finalDriveRatio": "3.46",
+      "forwardGears": "7",
       "from": "2014-07",
-      "gearing": "722.9",
+      "frontAxle": "double wishbone",
+      "frontRims": "8.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1645 mm",
+      "frontTyres": "275/55 R 19",
+      "fuelConsumption": "13.8 / 11.2 / 12.4 l per 100 km (premium petrol)",
+      "fuelSystem": "spray-guided gasoline direct injection with piezo-controlled injectors",
+      "fuelTank": "in front of the rear axle",
+      "fuelTankCapacity": "100 / 12.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x166"
+              }
+            ],
+            "value": "722.9"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GL-450-4MATIC-2014---2015-only-as-export-model-for-North-America.xhtml?oid=192715575"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "height": "1850 mm",
+      "ignitionSystem": "fully electronic",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "2436 kg",
+      "length": "5120 mm",
+      "maximumSpeed": "209 km/h (130 mph - electronically limited)",
       "name": "GL 450 4MATIC",
+      "parkingBrake": "electrical (manually operated)",
+      "productionPeriod": "03.2014 / 07.2014 - 01.2016",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "270 kW / 367 DIN/hp at 5500 - 6000 rpm",
+      "ratedTorque": "500 Nm at 1800 - 4500 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearRims": "8.5 J x 19",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1665 mm",
+      "rearTyres": "275/55 R 19",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x166"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GL-450-4MATIC-2014---2015-only-as-export-model-for-North-America.xhtml?oid=192715575"
         }
       ],
-      "to": "2016-01"
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "82,1 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "to": "2016-01",
+      "torqueDistribution": "50 % front / 50 % rear",
+      "torqueNm": 500,
+      "torqueRpm": "1800 - 4500",
+      "turningCircle": "12,40 m",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "3075 mm",
+      "width": "1934 mm"
     },
     "gl-450-4matic-166-872": {
+      "acceleration": "6.2 s (0 - 60 mph)",
+      "bore": "92.9 mm",
+      "camshaftDrive": "toothed chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "166.872",
-      "engineType": "278.928",
+      "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "X 166 E 46 4 R",
+      "displacement": "4663 cc",
+      "doors": "5",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS",
+      "driveshaft": "from the transfer case (blocked with the main transmission) via cardan shafts to front and rear axle differential",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x166"
+              }
+            ],
+            "value": "278.928"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GL-450-4MATIC-2012---2014-only-as-export-model-for-North-America.xhtml?oid=192715574"
+              }
+            ],
+            "value": "M 278 DE 46 AL red. / 278.928"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters",
+      "finalDriveRatio": "3.46",
+      "forwardGears": "7",
       "from": "2012-06",
-      "gearing": "722.9",
+      "frontAxle": "double wishbone",
+      "frontRims": "8.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1655 mm",
+      "frontTyres": "275/55 R 19",
+      "fuelConsumption": "16.8 / 12.4 / 14.7 l per 100 km (premium petrol)",
+      "fuelSystem": "spray-guided gasoline direct injection with piezo-controlled injectors",
+      "fuelTank": "in front of the rear axle",
+      "fuelTankCapacity": "100 / 12.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC PLUS",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/x166"
+              }
+            ],
+            "value": "722.9"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GL-450-4MATIC-2012---2014-only-as-export-model-for-North-America.xhtml?oid=192715574"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC",
+      "grossWeight": "3250 kg",
+      "height": "1850 mm",
+      "ignitionSystem": "direct coil ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "2450 kg",
+      "length": "5120 mm",
+      "maximumSpeed": "209 km/h (130 mph - electronically limited)",
       "name": "GL 450 4MATIC",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "electrical (manually operated)",
+      "payload": "800 kg",
+      "productionPeriod": "09.2011 / 06.2012 - 09.2014",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "270 kW / 367 DIN/hp at 5000 - 6000 rpm",
+      "ratedTorque": "550 Nm at 1500 - 4000 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearRims": "8.5 J x 19",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1675 mm",
+      "rearTyres": "275/55 R 19",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x166"
+        },
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/GL-450-4MATIC-2012---2014-only-as-export-model-for-North-America.xhtml?oid=192715574"
         }
       ],
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "electro-mechanical, speed-dependent",
+      "stroke": "86.0 mm",
+      "structure": "SUV (Sport Utility Vehicle)",
+      "supplyVoltage": "14 v",
       "to": "2014-09",
-      "unitsProduced": "33,368"
+      "torqueDistribution": "50 % front / 50 % rear",
+      "torqueNm": 550,
+      "torqueRpm": "1500 - 4000",
+      "turningCircle": "12.44 m",
+      "unitsProduced": "33,368",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "3075 mm",
+      "width": "1934 mm"
     },
     "gl-450-4matic-only-as-export-model-for-north-america-166-864": {
       "acceleration": "6.6 s (0 - 60 mph)",

@@ -30,12 +30,15 @@ export const newKey = (name: string, code: string | number | undefined): string 
 /** A later name a title gives the same car, such as "(from approx. 04.2013: R 20)". */
 const renamed = /\s*\((?:from|ab) [^():]*: ([^()]*)\)/u
 /** A note on where a car was sold. */
-const sold = /\s*\(only for export[^()]*\)/u
+const sold = /\s*\(only (?:for|as) export[^()]*\)/u
 /** The years a title ends with, which say when and not what. */
 const years = /,\s*(?:approx\. )?\d{4}(?:\s*-\s*\d{4})?/u
 
 /** The name a page's title gives the car, without its years or later name. */
 export const titleName = (title: string): string => title.replace(renamed, "").replace(sold, "").replace(years, "").trim()
+
+/** A body a title names, which the type code already says. */
+const bodyWord = /\s+(?:Coupé|Roadster)(?![\p{L}])/u
 
 /** The names a title gives, the one it was first sold under before any later one. */
 const titleNames = (title: string): string[] => [titleName(title), ...[renamed.exec(title)?.[1]].flatMap((later) => (later === undefined ? [] : [titleName(later)]))]
@@ -44,15 +47,24 @@ const titleNames = (title: string): string[] => [titleName(title), ...[renamed.e
  * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so a name has to agree too. A recorded name may give two, separated by a slash.
  */
 export const matchVariant = (variants: Readonly<Record<string, Variant>>, title: string, code: string | number | undefined): string | undefined => {
-  for (const name of titleNames(title)) {
+  const coded = Object.entries(variants).filter(([, variant]) => variant.code === code)
+  const found = (name: string, recorded: (variant: Readonly<Variant>) => readonly string[]): string | undefined => {
     const wanted = normalisedName(name)
-    const matches = Object.entries(variants).filter(([, variant]) => variant.code === code && [variant.name, ...variant.name.split(" / ")].some((each) => normalisedName(each) === wanted))
+    const matches = coded.filter(([, variant]) => recorded(variant).some((each) => normalisedName(each) === wanted))
     if (matches.length > 1) throw new Error(`${title} (${String(code)}) matches ${matches.map(([key]) => key).join(" and ")}`)
-    const [only] = matches
-    if (only !== undefined) return only[0]
-  }
 
-  return undefined
+    return matches[0]?.[0]
+  }
+  const names = titleNames(title)
+
+  // Without its body word a name is matched only against a record of one name, so that two cars are never folded into it.
+  const attempts = [
+    ...names.map((name) => () => found(name, (variant) => [variant.name, ...variant.name.split(" / ")])),
+    ...names.map((name) => () => found(name.replace(bodyWord, ""), (variant) => [variant.name])),
+  ]
+
+  // Each is tried only where those before it found nothing.
+  return attempts.reduce<string | undefined>((key, attempt) => key ?? attempt(), undefined)
 }
 
 export type PageSource = Exclude<Source, string>

@@ -65,6 +65,11 @@ const textFields: Readonly<Record<string, string>> = {
 
 /** The archive's newer pages name the same kinds of fact another way: each name after their common prefix, and its field. */
 const newerFields: Readonly<Record<string, string>> = {
+  PT_ENERGIESPEICHER_GPE_BETRIEBSSPANNUNG: "batteryOperatingVoltage",
+  PT_ENERGIESPEICHER_GPE_GEWICHT_NORM: "batteryWeight",
+  PT_ENERGIESPEICHER_GPE_MAX_LADELEISTUNG_WECHSELSTROM: "chargingPowerAc",
+  PT_ENERGIESPEICHER_GPE_LADEZEIT_WECHSELSTROM: "chargingTimeAc",
+  PT_GETRIEBE_FL_GPGF_REICHWEITE_REIN_ELEKTRISCH: "electricRange",
   PT_MOTOR_GPM_ARBEITSVERFAHREN: "combustionPrinciple",
   PT_MOTOR_GPM_ABGASNACHBEHANDLUNG: "exhaustTreatment",
   PT_MOTOR_GPM_ANORDNUNG: "engineLayout",

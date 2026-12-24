@@ -37,10 +37,16 @@
         "batteryNominalCapacity": {
           "type": "text"
         },
+        "batteryOperatingVoltage": {
+          "type": "text"
+        },
         "batteryType": {
           "type": "text"
         },
         "batteryVoltage": {
+          "type": "text"
+        },
+        "batteryWeight": {
           "type": "text"
         },
         "bore": {
@@ -53,6 +59,12 @@
           "type": "text"
         },
         "camshaftDrive": {
+          "type": "text"
+        },
+        "chargingPowerAc": {
+          "type": "text"
+        },
+        "chargingTimeAc": {
           "type": "text"
         },
         "chassisWeight": {
@@ -98,6 +110,9 @@
           "type": "text"
         },
         "drivetrain": {
+          "type": "text"
+        },
+        "electricRange": {
           "type": "text"
         },
         "engineLayout": {
