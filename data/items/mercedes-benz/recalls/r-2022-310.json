@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3645,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain E-Class vehicles the attachment for the 12V battery in the luggage compartment may not withstand the loads in the event of an accident."
+  ],
+  "code": "R/2022/310",
+  "date": "2022-11-10",
+  "name": "The attachment for the 12v battery in the luggage compartment may not withstand the loads in the event of an accident (UK R/2022/310)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2249 / 5490204.",
+  "remedy": "Install an additional fixation of the 12V battery on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-07",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2022-08-23"
+    }
+  ]
+}

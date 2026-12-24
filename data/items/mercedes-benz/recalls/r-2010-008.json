@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8058,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that the fleece filter insert of the engine oil separator may become obstructed with dirt particles. It is therefore possible that an increase in pressure within the crankcase may occur with the result that oil could escape onto hot engine parts. Should this occur a fire may ensue."
+  ],
+  "code": "R/2010/008",
+  "date": "2010-03-11",
+  "name": "Fire may occur (UK R/2010/008)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: C205.",
+  "remedy": "Recalled vehicles will have the original oil filter replaced with one of a cyclone type.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2006-01-01",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2008-12-31"
+    }
+  ]
+}

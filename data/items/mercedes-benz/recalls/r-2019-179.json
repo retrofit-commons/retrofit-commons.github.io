@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 44,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Main beam not deactivating automatically with 'High-Beam Assist'"
+  ],
+  "code": "R/2019/179",
+  "date": "2019-06-21",
+  "name": "The high beam cannot be deactivated by using the high beam lever (UK R/2019/179)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV1906.",
+  "remedy": "Update the software for the signal  acquisition and actuation module on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-11-06",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2019-03-19"
+    }
+  ]
+}

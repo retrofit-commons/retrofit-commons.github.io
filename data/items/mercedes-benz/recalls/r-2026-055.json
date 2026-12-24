@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5747,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that on certain EQA and EQB (243 platform)  vehicles a risk of fire of the high-voltage battery (EB330) cannot be ruled out."
+  ],
+  "code": "R/2026/055",
+  "date": "2026-11-16",
+  "name": "Srpc2600- high voltage battery (UK R/2026/055)",
+  "notes": "United Kingdom recall. DVSA names the model as \"EQA\" and states a build window, not a body code. Manufacturer reference: SRPC2600 / 4794004.",
+  "remedy": "As a remedy Mercedes-Benz AG via its Mercedes-Benz service partners will  replace the high-voltage battery on the affected vehicles. Until this remedy  becomes available customers are asked to charge their vehicle's battery only to a  maximum of 80% and to park their vehicle outside.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-09-22",
+      "of": "items/mercedes-benz/eqa-h243/built",
+      "to": "2025-07-30"
+    }
+  ]
+}

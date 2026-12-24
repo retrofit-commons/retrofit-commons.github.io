@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 25,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Improve the vehicle emissions via software updates."
+  ],
+  "code": "R/2019/077",
+  "date": "2019-05-08",
+  "name": "Software update to improve emissions (UK R/2019/077)",
+  "notes": "United Kingdom recall. DVSA names the model as \"C-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1901 / 5499302.",
+  "remedy": "Update the diesel engine control unit software and add a supplementary booklet for the operator's manual.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

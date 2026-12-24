@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 46,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been determined that on certain C-Class (205) and E-Class (213) Cars with AMG performance seats the laser welding between the backrest rail and the backrest metal fitting of the driver or passenger seat might not meet the specification.  The laser welding between the backrest member and the backrest metal fitting may not withstand the required load values. As a result the fitting may detach from the backrest member. In the case of an accident this could result in a higher occupant load. Due to the delivery scenario the fault can only occur on one side of the seat."
+  ],
+  "code": "R/2018/158",
+  "date": "2018-08-14",
+  "name": "Laser welding between backrest rail and backrest metal fitting of front seats may not meet specification (UK R/2018/158)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1819.",
+  "remedy": "As a precautionary measure  recall the affected vehicles and check the backrest member and replace if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-08-01",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2018-02-28"
+    }
+  ]
+}

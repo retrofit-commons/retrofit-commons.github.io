@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 434,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The material of the turbocharger oil feed pipe may not meet specification leading to leakage."
+  ],
+  "code": "R/2020/048",
+  "date": "2020-08-03",
+  "name": "The elastomeric material of the oil feed line to the turbochargers may not meet specifications (UK R/2020/048)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2008.",
+  "remedy": "Replace the oil feed pipe to the turbocharger on affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-05-09",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2019-05-09"
+    }
+  ]
+}

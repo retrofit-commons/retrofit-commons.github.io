@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 51,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles the software of the engine control unit might not meet specifications."
+  ],
+  "code": "R/2022/019",
+  "date": "2022-02-10",
+  "name": "The software of the engine control unit might not meet specifications (UK R/2022/019)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE/GLS(167)\" and states a build window, not a body code. Manufacturer reference: SRPC2160.",
+  "remedy": "Conduct an update the software of the engine control unit on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167"
+  ]
+}

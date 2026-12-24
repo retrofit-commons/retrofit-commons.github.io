@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The mounting screws of the belt guide brackets at both the left hand and right hand C-Pillars may not have been tightened correctly. Therefore the seat belt/s may not perform as intended increasing the risk of injury during a collision."
+  ],
+  "code": "R/2016/079",
+  "date": "2016-05-09",
+  "name": "Seat belt may fail (UK R/2016/079)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITAN\" and states a build window, not a body code. Manufacturer reference: SRV1604.",
+  "remedy": "Recall the vehicles that are likely to be affected and correct the fixing for the mounting screw of the belt guide brackets.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-11-23",
+      "of": "items/mercedes-benz/citan-w415/built",
+      "to": "2015-12-02"
+    }
+  ]
+}

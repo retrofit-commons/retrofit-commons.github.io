@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5962,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles fitted with an automatic transmission (gearbox) on rare occasions a temporary fault with the automatic transmission internal park pawl mechanism may occur resulting in the park pawl not engaging as intended."
+  ],
+  "code": "R/2022/031",
+  "date": "2022-02-18",
+  "name": "A temporary fault with the automatic transmission internal park pawl mechanism may occur (UK R/2022/031)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV2200.",
+  "remedy": "As a precautionary measure the Mercedes-Benz service organisation will update the ESP control unit software with a revised parameter set on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-05-24",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2020-06-23"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 12633,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The wiring to the front windscreen washers may not have been correctly routed. This may cause a short circuit and render the wipers in operative."
+  ],
+  "code": "R/2017/041",
+  "date": "2017-03-13",
+  "name": "Short circuit may occur (UK R/2017/041)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1703.",
+  "remedy": "On affected vehicles check wiring and rework where necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

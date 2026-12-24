@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3440,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles with a Diesel engine the coolant pump which is controlled by vacuum might have a leakage between the vacuum system and the coolant circuit.�"
+  ],
+  "code": "R/2022/091",
+  "date": "2022-04-04",
+  "name": "Vehicles with an om654 engine might have a leakage between the vacuum system and the coolant circuit (UK R/2022/091)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO\" and states a build window, not a body code. Manufacturer reference: SRX2109.",
+  "remedy": "Update the software of the coolant pump and replace the electrical switch valve on the affected vehicles.�",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2020-11-23",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2021-11-06"
+    }
+  ]
+}

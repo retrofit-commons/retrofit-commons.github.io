@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 11,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Electro-chemical processes might create conductive connections inside the electric busbar."
+  ],
+  "code": "R/2020/226",
+  "date": "2020-09-22",
+  "name": "Electro-chemical processes may create conductive connections inside the electric busbar (UK R/2020/226)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2004.",
+  "remedy": "Modify the busbar and install a separate electric line on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

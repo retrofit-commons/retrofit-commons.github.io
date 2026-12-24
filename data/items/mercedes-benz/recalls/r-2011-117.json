@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1279,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It is possible that due to a faulty electrical connection and high air temperature only the first stage of the air-bag will only ignite and the second stage will not.  This could result in the non-deployment or full deployment of the passenger air-bag.  If the vehicle is involved in a serious collision it is possible that the passenger may receive increased head injuries."
+  ],
+  "code": "R/2011/117",
+  "date": "2011-10-21",
+  "name": "Passenger air bag may not deploy correctly (UK R/2011/117)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CLS\" and states a build window, not a body code. Manufacturer reference: P173.",
+  "remedy": "Recall all the affected vehicles and replace the passenger air-bag.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c219"
+  ]
+}

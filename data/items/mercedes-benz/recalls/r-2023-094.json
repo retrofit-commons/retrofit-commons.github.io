@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 28124,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles an external ingress of fluids into the glow plug output stage may occur under specific conditions potentially resulting in an electrical short circuit and�overheating of the component.�"
+  ],
+  "code": "R/2023/094",
+  "date": "2023-04-13",
+  "name": "On certain vehicles an external ingress of fluids into the glow plug output stage may occur under specific conditions potentially resulting in an electrical short circuit and overheating of the component. (UK R/2023/094)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV2302.",
+  "remedy": "Replace the glow plug relay and install an additional glow plug relay cover on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-03-22",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2019-08-30"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7213,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "There is a possibility that the end part of the exhaust pipe could break off at the welding seam to the rear of the muffler. Hot exhaust gases could in isolated cases cause the risk of substantial consequential heat damage in the rear region of the vehicle."
+  ],
+  "code": "R/2000/102",
+  "date": "2001-04-27",
+  "name": "Exhaust pipe may break (UK R/2000/102)",
+  "notes": "United Kingdom recall. DVSA names the model as \"C CLASS\" and states a build window, not a body code. Manufacturer reference: 1830.",
+  "remedy": "Recall affected vehicles and replace rear exhaust section with a stainless steel version if not already replaced due to regular muffler wear.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "1993-01-01",
+      "of": "items/mercedes-benz/c-class-202/built",
+      "to": "1996-12-31"
+    }
+  ]
+}

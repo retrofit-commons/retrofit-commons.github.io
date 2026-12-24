@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 220,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The wiring harness for the front doors might not be routed appropriately."
+  ],
+  "code": "R/2019/390",
+  "date": "2020-08-03",
+  "name": "The wiring harness for the front doors may not be routed appropriately (UK R/2019/390)",
+  "notes": "United Kingdom recall. DVSA names the model as \"G CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1956.",
+  "remedy": "Modify the route of the harness or replace it in case of damage.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-05-09",
+      "of": "items/mercedes-benz/g-class-463/built",
+      "to": "2018-11-26"
+    }
+  ]
+}

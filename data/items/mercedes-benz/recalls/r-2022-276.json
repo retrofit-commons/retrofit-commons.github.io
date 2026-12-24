@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The support of the window airbag in the B-pillar might not meet specifications."
+  ],
+  "code": "R/2022/276",
+  "date": "2022-10-18",
+  "name": "The support of the windowbag in the area of the b-pillar might not meet specifications. (UK R/2022/276)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLC\" and states a build window, not a body code. Manufacturer reference: SRPC2244.",
+  "remedy": "Check the window airbag support and replace it if necessary",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 723,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified on certain 6 cylinder diesel engine/9 speed automatic transmission vehicles the starter/alternator/transmission wiring harness may be too close to the exhaust system. If it is then there is a risk that the wiring harness may suffer heat damage which can result in the transmission inadvertently selecting neutral whilst driving the Auto P function or the manual P function in the transmission not being available. The manually operated parking brake will still function."
+  ],
+  "code": "R/2016/235",
+  "date": "2016-10-31",
+  "name": "Automatic transmission may malfunction (UK R/2016/235)",
+  "notes": "United Kingdom recall. DVSA names the model as \"S CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1623.",
+  "remedy": "Recall all affected vehicles to check and if required reroute or replace the wiring harness. The type of action is dependant on the amount of damage present.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2014-04-01",
+      "of": "items/mercedes-benz/s-class-222/built",
+      "to": "2016-04-30"
+    }
+  ]
+}

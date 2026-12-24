@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 910,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The embossed lock symbol at the operating lever of the child safety lock at the rear doors might indicate the wrong locking status."
+  ],
+  "code": "R/2020/161",
+  "date": "2020-08-03",
+  "name": "The embossed lock symbol at the operating lever of the child safety lock at the rear doors may indicate wrong locking status (UK R/2020/161)",
+  "notes": "United Kingdom recall. DVSA names the model as \"G CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2018.",
+  "remedy": "Cover the incorrectly embossed lock symbol in the rear doors with the correct labelling.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2018-05-09",
+      "of": "items/mercedes-benz/g-class-463/built",
+      "to": "2019-09-05"
+    }
+  ]
+}

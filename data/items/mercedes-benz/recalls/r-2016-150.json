@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 54,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to a deviation in the manufacturing process the retaining bolt for the right rear seal belt may not have been tightened to the correct specification. In the event of a collision the belt may fail."
+  ],
+  "code": "R/2016/150",
+  "date": "2016-07-18",
+  "name": "Threaded connection of the right rear seat belt end fitting may fail in a collision (UK R/2016/150)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE\" and states a build window, not a body code. Manufacturer reference: SRPC1617.",
+  "remedy": "Where necessary rework threaded connection  tighten securing bolt to correct specification.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-04-01",
+      "of": "items/mercedes-benz/m-class-166/built",
+      "to": "2015-08-31"
+    }
+  ]
+}

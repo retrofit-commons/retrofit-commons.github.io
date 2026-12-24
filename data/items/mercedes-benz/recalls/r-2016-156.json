@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9399,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The brake fluid container may not have been inserted far enough into its mounts or was not secured correctly which can result in it detaching and a loss of brake fluid. The driver could become aware of this by the gradual deterioration of brake performance by having to press the brake pedal further. This can consequently increase the risk of collision."
+  ],
+  "code": "R/2016/156",
+  "date": "2016-08-02",
+  "name": "Braking performance may be reduced (UK R/2016/156)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO\" and states a build window, not a body code. Manufacturer reference: SRX1601.",
+  "remedy": "Recall the vehicles that are likely to be affected and check the brake fluid reservoir on the affected vehicles to ensure it is properly engaged and if necessary fix it in the correct position.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5159,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The airbag control unit may be damaged."
+  ],
+  "code": "R/2018/308",
+  "date": "2019-04-05",
+  "name": "The air conditioner housing may possibly not have been installed according to specification (UK R/2018/308)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1843.",
+  "remedy": "Replace the air bag control unit on affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

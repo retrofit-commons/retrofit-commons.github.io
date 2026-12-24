@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1564,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Moisture may ingress into the signal acquisition module."
+  ],
+  "code": "R/2022/290",
+  "date": "2022-10-24",
+  "name": "Water ingress into the trunk and therefore moisture might enter into the signal acquisition and actuation module (UK R/2022/290)",
+  "notes": "United Kingdom recall. DVSA names the model as \"C-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2238.",
+  "remedy": "Retro fit a cover to the signal acquisition module.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

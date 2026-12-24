@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7494,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that the front passenger seat occupancy weight sensing system control unit may have bee incorrectly installed during assembly. If the passenger seat is placed in the rear/lower position range then it can cause the pressure hose to become kinked which will reclassify the occupant as being a child seat. This will result in the front passenger airbag being deactivated and place the occupant at a higher risk of injury if the vehicle is involved in a frontal collision."
+  ],
+  "code": "R/2017/093",
+  "date": "2017-03-13",
+  "name": "Front airbag may be deactivated (UK R/2017/093)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1707.",
+  "remedy": "Recall all affected vehicles to inspect the pressure pipe. If found to be kinked then the dealer is to contact MB Technical Department to establish the rectification process.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

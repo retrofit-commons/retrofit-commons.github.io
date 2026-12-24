@@ -65,6 +65,7 @@
     "import:archive": "node scripts/archive/import.ts",
     "import:archive-index": "node scripts/archive/resources.ts",
     "import:recalls": "node scripts/recalls/nhtsa.ts",
+    "import:recalls-uk": "node scripts/recalls/dvsa.ts",
     "knip": "turbo run _knip",
     "lint": "turbo run _lint",
     "lint:fix": "turbo run _lint:fix",

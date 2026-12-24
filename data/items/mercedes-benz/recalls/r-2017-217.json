@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 69,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The rear spring seat bases may develop cracks. Therse could case the seat base(s) to fail and the spriing(s) may detach."
+  ],
+  "code": "R/2017/217",
+  "date": "2017-08-09",
+  "name": "Rear spring seat bases may fail (UK R/2017/217)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV1703.",
+  "remedy": "On affected vehicles repalce the rear spring seat bases",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-04-21",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2016-11-29"
+    }
+  ]
+}

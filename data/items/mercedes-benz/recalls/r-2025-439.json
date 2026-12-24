@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that on certain A-Class (177 platform) C-Class (206 platform) EQA (243 platform) GLA (247 platform) GLC (254  platform) EQE (295 platform) V-Class (447 platform) and G-Class (465 platform)  vehicles the circuit board of the front short-range sensor might not meet  specifications."
+  ],
+  "code": "R/2025/439",
+  "date": "2025-11-13",
+  "name": "Srpc2515 - short-range sensor front (UK R/2025/439)",
+  "notes": "United Kingdom recall. DVSA names the model as \"EQA\" and states a build window, not a body code. Manufacturer reference: MBC UK Reference: SRPC2515 / MBAG: Reference: 3091002.",
+  "remedy": "As a remedy Mercedes-Benz AG via its Mercedes-Benz service partners will  replace the short-range sensor on the affected vehicles",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2025-05-08",
+      "of": "items/mercedes-benz/eqa-h243/built",
+      "to": "2025-05-09"
+    }
+  ]
+}

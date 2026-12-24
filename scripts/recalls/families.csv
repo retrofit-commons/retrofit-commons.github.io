@@ -1,0 +1,70 @@
+model,car,from,to
+\bA[- ]CLASS,a-class-w168,1997,2004
+\bA[- ]CLASS,a-class-w169,2004,2012
+\bA[- ]CLASS,a-class-w176,2012,2018
+\bA[- ]CLASS,a-class-w177,2018,2100
+\bB[- ]CLASS,b-class-w245,2005,2011
+\bB[- ]CLASS,b-class-w246,2011,2018
+\bB[- ]CLASS,b-class-w247,2019,2026
+\bC[- ]CLASS,c-class-202,1993,2000
+\bC[- ]CLASS,c-class-203,2000,2007
+\bC[- ]CLASS,c-class-204,2007,2014
+\bC[- ]CLASS,c-class-205,2014,2021
+\bC[- ]CLASS,c-class-206,2021,2100
+\bE[- ]CLASS,e-class-210,1995,2002
+\bE[- ]CLASS,e-class-211,2002,2009
+\bE[- ]CLASS,e-class-212,2009,2016
+\bE[- ]CLASS,e-class-213,2016,2023
+\bE[- ]CLASS,e-class-214,2023,2100
+\bS[- ]CLASS,s-class-220,1998,2005
+\bS[- ]CLASS,s-class-221,2005,2013
+\bS[- ]CLASS,s-class-222,2013,2020
+\bS[- ]CLASS,s-class-223,2020,2100
+\bCLA\b,cla-c117,2013,2019
+\bCLA\b,cla-c118,2019,2025
+\bCLA\b,cla-c178,2025,2100
+\bCLS\b,cls-c219,2004,2010
+\bCLS\b,cls-c218,2011,2018
+\bCLS\b,cls-c257,2018,2023
+\bCLK,clk-208,1997,2002
+\bCLK,clk-209,2002,2010
+\bCL[- ]CLASS,cl-class-c215,1999,2006
+\bCL[- ]CLASS,cl-class-c216,2006,2014
+\bGLA\b,gla-x156,2013,2019
+\bGLA\b,gla-h247,2020,2100
+\bGLB\b,glb-x247,2019,2026
+\bGLC\b,glc-x253,2015,2022
+\bGLC\b,glc-x254,2022,2100
+\bGLK\b,glk-x204,2008,2015
+\bGLE\b|\bML?\b(?![- ]?[0-9])|\bM[- ]CLASS,m-class-163,1997,2005
+\bGLE\b|\bML?\b(?![- ]?[0-9])|\bM[- ]CLASS,m-class-164,2005,2011
+\bGLE\b|\bML?\b(?![- ]?[0-9])|\bM[- ]CLASS,m-class-166,2011,2019
+\bGLE\b|\bML?\b(?![- ]?[0-9])|\bM[- ]CLASS,gle-w167,2019,2100
+\bGLS\b|\bGL\b,gl-class-x164,2006,2012
+\bGLS\b|\bGL\b,gl-class-x166,2012,2019
+\bGLS\b|\bGL\b,gls-x167,2019,2100
+\bG[- ]CLASS,g-class-463,2018,2100
+\bSL\b,sl-r129,1989,2001
+\bSL\b,sl-r230,2001,2011
+\bSL\b,sl-r231,2012,2020
+\bSL\b,sl-r232,2021,2100
+\bSL[KC]\b,slk-r170,1996,2004
+\bSL[KC]\b,slk-r171,2004,2010
+\bSL[KC]\b,slk-r172,2011,2020
+\bR[- ]CLASS,r-class-251,2005,2017
+\bV[- ]CLASS|VITO|VIANO,vito-639,2003,2014
+\bV[- ]CLASS|VITO|VIANO,vito-447,2014,2100
+SPRINTER,sprinter-906,2006,2018
+CITAN\b,citan-w415,2012,2021
+CITAN\b,citan-w420,2021,2026
+\bX[- ]CLASS,x-class-470,2017,2020
+AMG GT,amg-gt-c190,2014,2022
+AMG GT,amg-gt-4-door-coupe-x290,2018,2026
+AMG GT,amg-gt-c192,2023,2100
+EQC,eqc-n293,2019,2023
+EQS,eqs-v297,2021,2100
+EQS,eqs-suv-x296,2022,2100
+EQE,eqe-v295,2022,2100
+EQE,eqe-suv-x294,2022,2100
+EQA,eqa-h243,2021,2100
+EQB,eqb-x243,2021,2026

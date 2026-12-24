@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 572,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz are updating the engine control unit software in diesel vehicles with emissions standard Euro 5 as part of a mandatory recall. This measure was supposedly carried out previously on the vehicles included in this measure but the software update was not properly documented in our systems at that time."
+  ],
+  "code": "R/2025/116",
+  "date": "2025-05-15",
+  "name": "Update software of control units (UK R/2025/116)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO 639\" and states a build window, not a body code. Manufacturer reference: SRX2500.",
+  "remedy": "Mercedes-Benz will perform control unit programming on the vehicles affected using the Service Measure special process as part of a recall. As part of this the software of the affected control units will be updated. The scope of the affected control units may vary depending on the vehicle equipment.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The dashboard might not meet specifications"
+  ],
+  "code": "R/2021/075",
+  "date": "2021-03-24",
+  "name": "The dashboard might not meet the specifications (UK R/2021/075)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE/GLS\" and states a build window, not a body code. Manufacturer reference: SRPC2101.",
+  "remedy": "Replace the dashboard on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

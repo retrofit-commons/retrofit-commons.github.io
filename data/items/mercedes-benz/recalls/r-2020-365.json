@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1797,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles the right-hand side radiator coolant hose may chafe against surrounding component due to an insufficient clearance."
+  ],
+  "code": "R/2020/365",
+  "date": "2020-12-16",
+  "name": "The right hand side radiator coolant hose may chafe against a surrounding component (UK R/2020/365)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO BM447\" and states a build window, not a body code. Manufacturer reference: SRX2007.",
+  "remedy": "Check and replace the coolant hose if necessary.  Fit protective spacer ring if needed.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-01-23",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2020-05-04"
+    }
+  ]
+}

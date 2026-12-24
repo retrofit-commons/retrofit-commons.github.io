@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1364,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It is possible on certain petrol (gasoline) vehicles that the mounting hooks for the jet pump may not have been manufactured to specification. The jet pump is mounted on top of the fuel delivery module in the fuel tank and if the mounting hooks were to fail it will result in the jet pump detaching from the module and a possible fall in fuel pressure. This fall in fuel pressure could either result in the engine not starting or in worst cases causing the engine to cut out or stall. This could affect the drivers ability to control the vehicle."
+  ],
+  "code": "R/2015/081",
+  "date": "2015-05-19",
+  "name": "Engine may stall (UK R/2015/081)",
+  "notes": "United Kingdom recall. DVSA names the model as \"C CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1502.",
+  "remedy": "Recall all likely to be affected vehicles to install an additional clip to the jet pump.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

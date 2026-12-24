@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The manufacturer has determined that certain EQE (295 platform) vehicles might not be equipped with the correct Electronic Stability Program (ESP) software version."
+  ],
+  "code": "R/2022/348",
+  "date": "2023-01-04",
+  "name": "The manufacturer has determined that certain eqe (295 platform) vehicles might not be equipped with the correct electronic stability program (esp) software version. (UK R/2022/348)",
+  "notes": "United Kingdom recall. DVSA names the model as \"EQE\" and states a build window, not a body code. Manufacturer reference: SRPC2252.",
+  "remedy": "As a precautionary measure the manufacturer will update the software of the ESP control unit.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 330,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Incorrect software may have been installed during manufacture. This may cause erratic idling when coming to a halt and the engine may shut down. Consequently the auto start/stop may not operate as intended."
+  ],
+  "code": "R/2015/232",
+  "date": "2016-01-08",
+  "name": "Auto stop/start may shutdown without warning (UK R/2015/232)",
+  "notes": "United Kingdom recall. DVSA names the model as \"S CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC1602.",
+  "remedy": "On affected vehicles update the powertrain control software.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2014-05-08",
+      "of": "items/mercedes-benz/s-class-222/built",
+      "to": "2015-11-10"
+    }
+  ]
+}

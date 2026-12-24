@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that on certain GLE/GLS (167   platform) C-Class (205 platform) E-Class (213 platform) S-Class (223   platform) GLC (253 platform) and CLS (257 platform) vehicles with diesel   engine the vacuum‑controlled coolant pump might exhibit a leakage   between the vacuum system and the coolant circuit."
+  ],
+  "code": "R/2026/201",
+  "date": "2026-06-23",
+  "name": "Coolant pump control software (UK R/2026/201)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2605 / 0797103.",
+  "remedy": "As a remedy Mercedes-Benz AG via its Mercedes-Benz service partners   will update the software of the coolant pump and replace the electrical   switch valve on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-05-30",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2017-05-30"
+    }
+  ]
+}

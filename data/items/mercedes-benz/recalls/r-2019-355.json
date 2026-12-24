@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 150,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The bolt in the front axle differential transmission might not meet durability specifications."
+  ],
+  "code": "R/2019/355",
+  "date": "2020-01-10",
+  "name": "The bolt in the front axle differential transmission might not meet duability specifications (UK R/2019/355)",
+  "notes": "United Kingdom recall. DVSA names the model as \"EQC\" and states a build window, not a body code. Manufacturer reference: SRPC1951.",
+  "remedy": "Replace the electric powertrain of the front axle on the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-02-22",
+      "of": "items/mercedes-benz/eqc-n293/built",
+      "to": "2019-10-06"
+    }
+  ]
+}

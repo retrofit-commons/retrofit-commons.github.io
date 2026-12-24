@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 23179,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mandatory recall requiring the updating of software in the engine control unit with the Euro 5b+ N1 GR.III/N2 emissions standard."
+  ],
+  "code": "R/2021/351",
+  "date": "2021-10-19",
+  "name": "Update the software in the engine control unit (UK R/2021/351)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VITO\" and states a build window, not a body code. Manufacturer reference: SRX2106.",
+  "remedy": "Update the software in multiple control units depending on vehicle specification and options.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

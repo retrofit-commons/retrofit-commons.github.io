@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1673,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Due to a fitment error on the production line the possibility exists that on a limited number of vehicles the brake pipes may not have been installed into their correct ports on the ABS hydraulic unit.  As a result under hard acceleration or emergency braking abnormal handling characteristics of the vehicle may occur.  In extreme conditions this could result in a road wheel locking causing the vehicle to skid unexpectedly."
+  ],
+  "code": "R/2014/097",
+  "date": "2014-10-06",
+  "name": "Braking may be affected (UK R/2014/097)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITAN\" and states a build window, not a body code. Manufacturer reference: SRV1402.",
+  "remedy": "Affected vehicles will be recalled to check brake pipes are fitted correctly to the ABS unit. Where necessary the brake pipes will be replaced.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-09-01",
+      "of": "items/mercedes-benz/citan-w415/built",
+      "to": "2013-05-31"
+    }
+  ]
+}

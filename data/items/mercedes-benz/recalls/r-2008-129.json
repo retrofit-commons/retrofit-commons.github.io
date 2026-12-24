@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 13,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that due to incorrect software transmission the full functionality of the vehicle's electronics cannot be guaranteed."
+  ],
+  "code": "R/2008/129",
+  "date": "2008-10-14",
+  "name": "Full functionality of the vehicle's electronics cannot be guaranteed (UK R/2008/129)",
+  "notes": "United Kingdom recall. DVSA names the model as \"VIANO\" and states a build window, not a body code. Manufacturer reference: C160.",
+  "remedy": "Recalled vehicles will have the SCN coding rewritten.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2005-01-01",
+      "of": "items/mercedes-benz/vito-639/built",
+      "to": "2008-09-01"
+    }
+  ]
+}

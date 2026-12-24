@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1405,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The vehicle body might not be sealed according to specification in the area of the front wheel wells."
+  ],
+  "code": "R/2020/212",
+  "date": "2020-09-10",
+  "name": "The vehicle body may not be sealed in the area of the front wheel wells (UK R/2020/212)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLB\" and states a build window, not a body code. Manufacturer reference: SRPC2015.",
+  "remedy": "Seal the vehicle body in the subject area and check the front foot wells for water intrusion. In case a water intrusion the necessary repair works resulting from this issue would be carried out.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-07-25",
+      "of": "items/mercedes-benz/glb-x247/built",
+      "to": "2019-12-09"
+    }
+  ]
+}

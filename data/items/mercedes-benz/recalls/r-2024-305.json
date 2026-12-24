@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 810,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The manufacturer has determined on affected vehicles the electrical connector of the transmission wiring harness might not have been correctly remedied."
+  ],
+  "code": "R/2024/305",
+  "date": "2024-10-24",
+  "name": "Srpc2409 - tightness of transmission wiring harness connector (UK R/2024/305)",
+  "notes": "United Kingdom recall. DVSA names the model as \"E-CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2409 / 1595003.",
+  "remedy": "Replace the two-part wiring harness including the connector a with a new one-part variant.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-10-25",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2022-04-06"
+    }
+  ]
+}

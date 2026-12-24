@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6961,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles the air conditioning drain hoses might be incorrectly fitted in the vehicle.�"
+  ],
+  "code": "R/2023/091",
+  "date": "2023-04-26",
+  "name": "Mercedes-benz ag has determined that on certain gle and gls vehicles (167 platform) the air conditioning drain hoses might be incorrectly fitted in the vehicle. in this case condensation water from the air conditioning might enter the passenger compartment. (UK R/2023/091)",
+  "notes": "United Kingdom recall. DVSA names the model as \"GLE/GLS(167)\" and states a build window, not a body code. Manufacturer reference: SRPC2304 / 8392005.",
+  "remedy": "Check the air conditioning drain hoses and correct their installation if necessary.�",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167"
+  ]
+}
