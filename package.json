@@ -64,6 +64,7 @@
     "dev": "next dev",
     "import:archive": "node scripts/archive/import.ts",
     "import:archive-index": "node scripts/archive/resources.ts",
+    "import:investigations": "node scripts/recalls/investigations.ts",
     "import:recalls": "node scripts/recalls/nhtsa.ts",
     "import:recalls-uk": "node scripts/recalls/dvsa.ts",
     "knip": "turbo run _knip",

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "ODI initially received 21 reports of rear light assembly failure due to a melted electrical connector or housing.Since opening the initial , ODI has received a total of 114 complaints reflecting an ongoing and increasing trend.In each report, one or both rear light assemblies fail completely (i.e., all lights housed within the assembly extinguish, including the stop, tail, and turn signal functions) when the electrical ground connection is compromised as a result of high resistance and subsequent thermal over-heating.According to Mercedes-Benz, the over-heating of the ground wire is caused by corrosion between the connectors in the ground circuit to the tail light.ODI is aware of a total of 5 reports alleging fire including one injury allegation as a result of this issue.Analysis of subject vehicle complaint data indicates an increased likelihood of failure as the vehicles age.As a result of the evidence presented, this investigation has been upgraded to EA13-008."
+  ],
+  "date": "2013-07",
+  "evidence": "official",
+  "name": "Investigation: loss of rear tail light functionality (US PE13026)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2013-12. NHTSA lists it for C-CLASS, C300, C350, C63, model years 2008, 2009.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2008,
+      "of": "items/mercedes-benz/c-class-204/model-year",
+      "to": 2009
+    }
+  ]
+}

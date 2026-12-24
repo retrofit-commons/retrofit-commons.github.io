@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "On January 8, 2021, after ongoing review with Mercedes Benz, the National Highway Traffic Safety Administration (NHTSA) Office of Defects Investigation (ODI) opened PE21-001 to assess allegations of front roof panel detachments while driving at highway speeds in certain 2015 Mercedes-Benz (Mercedes) C-Class vehicles.The subject front roof panel is a stationary panel composed of polycarbonate and is attached to the vehicle via adhesive at the time of manufacture. The panel is found on subject vehicles equipped with panoramic sunroofs. Over time, the subject panels may exhibit cosmetic degradation leading to replacement of the panel, a procedure which entails: removal of the old panel and adhesive, site preparation, and installation of a replacement panel with new adhesive.The consumer complaints that prompted the opening of PE21-001 all described detachments of front roof panels that had been replaced after the vehicle was put into service.Mercedes' internal investigation identified a broader scope of affected vehicles (2014-2020 CLA, GLA, C, S, GLC, and GLE class) and found the following potential service procedure- related causes of front roof panel detachments:- Improper surface pretreatments such as the use of the wrong primer or cleaner or scoring of the surface; or - Use of the incorrect adhesive.These conditions lead to a front roof panel bond that, even if sound at the time of repair, cannot maintain its strength over time and environmental exposure.Mercedes updated its service and parts ordering systems to reinforce the proper use of specified kits and procedures via webinars, shop foreman meetings, and explicit reference to the risks incurred by diverging from the repair procedures. Mercedes is also furnishing parts ordering assistance, and will hold dealerships accountable for improper repairs.ODI's analysis of the ten complaints it has received from the public (VOQ's) and MBUSA's complaint data submitted in response to the information request letter for PE21-001 identified a total of 57 non-duplicative reports alleging incidents in which the front roof panel detached from the vehicle while in motion. Included within the 57 reports are incidents where consumers state the panel detached ...and flew off into traffic.On March 19, 2021, Mercedes notified NHTSA that it would recall subject vehicles with front roof panels known to have been replaced after the original sale of the vehicle. In total, the recall (designated as Recall 21V197) covers 15,099 vehicles that were ever registered in the United States. Based on Recall 21V197 and the remedy implemented by Mercedes, further investigation does not appear to be warranted at this time.Accordingly, this investigation is closed.The ODI complaints cited above can be viewed at www.nhtsa.gov under the following ODI identification numbers: 11376425, 11352686, 11351629, 11349158, 11341541, 11337594, 11324100, 11311591, 11222127, 11404183"
+  ],
+  "date": "2021-01",
+  "evidence": "official",
+  "name": "Investigation: front roof panel detachment (US PE21001)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2021-10. It names recall 21V197000. NHTSA lists it for AMG CLA45, AMG GLA45, AMG GLC43, AMG GLC63, AMG S63, AMG S65, C300, C350E, C400, C450, CLA250, GLA250, GLC300, GLC350E, S450, S550, S560, S600, model years 2014, 2015, 2016, 2017, 2018, 2019, 2020.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

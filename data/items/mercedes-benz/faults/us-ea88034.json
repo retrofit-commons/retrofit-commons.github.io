@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "THE CENTER FOR AUTO SAFETY PETITIONED NHTSA TO OPEN AN INVESTIGATION INTOSUDDEN ACCELERATION ON VARIOUS MERCEDES-BENZ MODELS.THE PETITION WASGRANTED WITH RESPECT TO THE 1986-1987 300E MODEL AND ENGINEERING ANALYSISEA88-003 WAS OPENED COVERING JUST THE 1986 AND 1987 300 E VEHICLES.SUBSEQUENTLY, CFAS REPETITIONED NHTSA TO EXPAND ITS INVESTIGATION TO COVERALL 1984 THROUGH 1987 MERCEDES GASOLINE POWERED VEHICLES.DEFECT PETITIONNUMBER DP88-013 WAS THEN ASSIGNED.ON JULY 14, 1988, THE CFAS WAS ADVISEDTHAT PETITION DP88-013 HAD BEEN GRANTED AND THAT A NEW ENGINEERING ANALYSIS(EA88-034) HAD BEEN OPENED.THE PRECEDING PETITIONS AND THE ENGINEERING ANALYSIS HAVE BEEN MERGED INTOEA88-034.==="
+  ],
+  "date": "1988-07",
+  "evidence": "official",
+  "name": "Investigation: sudden acceleration (US EA88034)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1990-07. NHTSA lists it for 190, 260E, model years 1984, 1985, 1986, 1987, 1988.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/190-w201",
+    "items/mercedes-benz/e-class-124"
+  ]
+}

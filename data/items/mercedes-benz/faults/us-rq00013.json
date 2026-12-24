@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "There is no summary currently available"
+  ],
+  "date": "2000-06",
+  "evidence": "official",
+  "name": "Investigation: inadvertent side impact airbag deploymen (US RQ00013)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2001-07. It names recall 00V388000. NHTSA lists it for E CLASS, SL CLASS, model years 1997.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-210",
+    "items/mercedes-benz/sl-r129"
+  ]
+}

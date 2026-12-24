@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "THE PETITIONER ALLEGES THAT COFFEE FROM A CUP, PLACED IN THE CUP HOLDER, SPILLED ONTO THE GEAR SHIFTER AND SHUT DOWN THE VEHICLE?S ENTIRE ELECTRICAL SYSTEM. THE CONCERN RAISED BY THE PETITIONER WAS INVESTIGATED (SQ01-010) AND WAS CLOSED AFTER ODI CONCLUDED THAT THE FACTS DID NOT DEMONSTRATE A SAFETY-RELATED DEFECT.ODI HAS SUBSEQUENTLY RECEIVED NINE MORE COMPLAINTS ALLEGING FLUID CONTAMINATION OF THE TRANSMISSION SHIFTER SINCE THE INVESTIGATION WAS CLOSED, NONE OF WHICH REPORT CRASHES OR INJURIES.THESE NINE COMPLAINANTS MAINLY EXPRESSED DISSATISFACTION WITH THE DESIGN OF THE CUP HOLDER AND THE COST OF REPLACING THE CONTAMINATED ELECTRONIC SELECTOR MODULE.SIMILARLY, IN PETITIONER?S CASE SHE WAS ABLE TO OPERATE THE VEHICLE TO A PLACE WHERE IT COULD BE SAFETY STOPPED AFTER THE LIQUID SPILLAGE.THE PETITIONER HAS NOT PROVIDED ANY EVIDENCE OF A SAFETY-RELATED DEFECT.IN VIEW OF THE FOREGOING AND THE NEED TO ALLOCATE AND PRIORITIZE NHTSA'S LIMITED RESOURCES TO BEST ACCOMPLISH THE AGENCY'S SAFETY MISSION, THE PETITION IS DENIED."
+  ],
+  "date": "2005-11",
+  "evidence": "official",
+  "name": "Investigation: transmission malfunction (US DP05007)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2006-03. NHTSA lists it for C CLASS, CLK CLASS, E CLASS, SLK, model years 2000, 2001.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-202",
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/clk-208",
+    "items/mercedes-benz/e-class-210",
+    "items/mercedes-benz/sl-r129",
+    "items/mercedes-benz/slk-r170"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "PARKING BRAKE"
+  ],
+  "date": "1990-05",
+  "evidence": "official",
+  "name": "Investigation: parking brake (US DP90009)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1990-08. NHTSA lists it for 190, model years 1986.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1986,
+      "of": "items/mercedes-benz/190-w201/model-year",
+      "to": 1986
+    }
+  ]
+}

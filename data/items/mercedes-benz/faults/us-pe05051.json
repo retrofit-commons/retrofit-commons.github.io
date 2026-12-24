@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "IN ITS LETTER DATED OCTOBER 28, 2005, MERCEDES-BENZ USA STATED THAT IT WOULD CONDUCT A SAFETY RECALL TO REMEDY DEFECTIVE BRAKE LAMP ASSEMBLIES IN MODEL YEAR 1998 THROUGH 2004 MERCEDES BENZ SLK VEHICLES.THE BASE OF THE BRAKE LAMP SOCKET CAN BE SUBJECT TO THERMAL DEFORMATION OVER TIME.THIS DEFORMATION CAN CAUSE MOVEMENT IN THE SOCKET-TO-BULB CONNECTION, WHICH MAY LEAD TO A LOOSENING OF THE ELECTRICAL CONTACTS IN THE SOCKET, AND FAILURE OF THE BULB TO ILLUMINATE.ALL REAR LAMP MODULES (WHICH CONTAIN BRAKE, TURN SIGNAL, TAIL AND BACKUP LAMPS) WILL BE REPLACED WITH REDESIGNED REAR LAMP MODULES WITH A MORE HEAT RESISTANT MATERIAL AND ENHANCED SOCKET HOLDER DESIGN TO WITHSTAND THE HEAT INSIDE THE REAR LAMP MODULE.SEE NHTSA RECALL NO. 05V505 FOR MORE INFORMATION."
+  ],
+  "date": "2005-09",
+  "evidence": "official",
+  "name": "Investigation: brake lamp failure (US PE05051)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2005-12. It names recall 05V505000. NHTSA lists it for SLK, SLK230, model years 1998, 1999, 2000, 2001, 2002, 2003, 2004.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r129",
+    "items/mercedes-benz/slk-r170"
+  ]
+}

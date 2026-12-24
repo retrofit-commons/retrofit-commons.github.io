@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "The Office of Defects Investigation (ODI) opened an investigation based on consumer allegations of loss of rear lighting in model year (MY) 2008-2011 Mercedes Benz C-Class vehicles.Complainants alleged that one or both rear lighting assemblies fail to illuminate (i.e., all lights housed within the assembly extinguish, including the stop, tail, and turn signal functions) or illuminate dimly.In some reports, complainants also alleged that the failure was accompanied by a burning smell emanating from the trunk of the vehicle.When examined, these vehicles showed evidence of overheating at the lighting assembly harness connector, including damaged (blackened) wiring and plastic.The rear lighting failures typically involved one side of the vehicle however in some cases both assemblies failed (although probably not simultaneously).ODI identified 5 fire and one injury allegations during the course of this investigation.Two fires occurred while the vehicles were parked.One originated in the vicinity of the driver?s side light assembly where the fire and associated damage was confined to the trunk area, and the fire self extinguished due to oxygen starvation.As a result of the fire, the vehicle was repurchased by Mercedes and salvaged.The second fire originated on the passenger's side and required fire department response to extinguish; the fire damaged the tail light and surrounding body panels as well as the trunk area and wiring.The vehicle was repaired and returned to service.Two firesoccurred while the vehicle was being driven.In the first instance, the driver detected an odor and pulled over to observe smoking and a small flame at the lighting assembly wiring in the trunk.The owner was able to extinguish the fire before any significant damage occurred.In the second instance, the driver smelled smoke, pulled over, and opened the trunk to find smoke and sparks emanating from the forward facing side of the tail light.The driver was able to extinguish the sparks and drive the vehicle to the dealer. A fifth fire was reported by a fleet manager who observed a vehicle with fire damage originating near one of the tail light assemblies.The injury incident occurred when a technician burned their hand while diagnosing a failed light.The technician touched the tail light wiring which was hot enough to burn him although the injury did not require medical attention.On April 10th, 2014, Mercedes notified ODI that it would conduct a safety recall to remedy the rear light assemblies in approximately 252,867 MY 2008 - 2011 C-Class vehicles including the C300, C350 and C63 AMG models.Each rear light assembly has separate bulbs that act as brake, tail lamp, backup and turn signal indicators.The bulbs are mounted in a bulb carrier which uses a common electrical ground circuit at the harness connection.According to Mercedes, oxidation due to the use of dissimilar metals on the harness and bulb carrier electrical connectors can result in increased resistance and a subsequent dimming or loss of lighting function.The heat caused by the increased resistance/oxidation can also lead to the melting of the surrounding plastic, or in some cases, present a fire hazard.In conducting recall 14V-171, Mercedes dealers will inspect the left and right bulb carriers and harness connectors for the presence of dissimilar electrical connectors and/or evidence of related thermal damage; affected bulb carriers and/or harness connectors will be replaced free of charge.Mercedes notes that service replacement bulb carriers produced from January 2012 eliminate the dissimilar metal condition and that these bulb carriers will not requ"
+  ],
+  "date": "2013-12",
+  "evidence": "official",
+  "name": "Investigation: loss of rear lighting assembly (US EA13008)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2014-05. It names recall 14V177000. NHTSA lists it for AMG CLS63, C-CLASS, C300, C350, C63, CL550, CL600, CL63, CL65, CLK, CLK320, CLK500, CLK55, CLS500, CLS55, CLS550, model years 2008, 2009, 2010, 2011.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/cl-class-c216",
+    "items/mercedes-benz/clk-209",
+    "items/mercedes-benz/cls-c219"
+  ]
+}

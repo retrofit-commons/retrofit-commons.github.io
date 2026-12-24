@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "date": "2001-09",
+  "evidence": "official",
+  "name": "Investigation: sudden engine shut down (US SQ01010)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 2002-02. NHTSA lists it for C CLASS, CLK CLASS, E CLASS, SLK, model years 2000, 2001.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-202",
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/clk-208",
+    "items/mercedes-benz/e-class-210",
+    "items/mercedes-benz/sl-r129",
+    "items/mercedes-benz/slk-r170"
+  ]
+}
