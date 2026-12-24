@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4654,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "In unusual situations the Active Electronic Braking System (AEBS) can misinterpret freeze frame data and cause the brakes to fully apply when not required. The driver does have time to cancel the braking activity. Brake lamps and warning flashers alert drivers behind. If the truck driver or the driver following are not alert there is an increased risk of collision."
+  ],
+  "code": "R/2017/129",
+  "date": "2017-06-09",
+  "name": "Vehicle safety system may incorrectly diagnose an imminent crash (UK R/2017/129)",
+  "notes": "United Kingdom recall. DVSA names the model as \"ATEGO\" and states a build window, not a body code. Manufacturer reference: SRL1704.",
+  "remedy": "Vehicle Owners are to be contacted informing them of the concern and asking them to observe the notes in the Owner�s Manual regarding potentially initiated random braking procedures. When the new update to the sensor system has been validated the vehicles will be recalled for the Control Units to be updated.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-04-01",
+      "of": "items/mercedes-benz/atego/built",
+      "to": "2017-03-28"
+    }
+  ]
+}

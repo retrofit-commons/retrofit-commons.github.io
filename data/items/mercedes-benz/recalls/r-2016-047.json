@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On certain models with road-railer conversion it is possible that in combination with the tyres MITAS 275/90 R22.5 SRT preliminary damage to the tyres may occur due to intensive rail usage. As a result the road properties of the affected tyres may be restricted to the extent that a sudden loss of air or bursting due to heating up of the tyre during lengthy transport on the road and at high speeds cannot be ruled out. This would constitute or increase a risk of accident."
+  ],
+  "code": "R/2016/047",
+  "date": "2016-04-28",
+  "name": "Tyres may fail during 'road-railer' use (UK R/2016/047)",
+  "notes": "United Kingdom recall. DVSA names the model as \"UNIMOG\" and states a build window, not a body code. Manufacturer reference: SRU1600.",
+  "remedy": "The recall has two elements: 1. the maximum speed of the vehicle will be temporarily restricted by means of a variable parameter to 65km/h and 2. the tyre inflation pressure adapted as per sheet inserted in the operator�s Manual for the vehicle as a remedial action.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2011-11-10",
+      "of": "items/mercedes-benz/unimog/built",
+      "to": "2015-12-05"
+    }
+  ]
+}

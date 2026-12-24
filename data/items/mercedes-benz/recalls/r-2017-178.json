@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The front axle housing could have sustained material damage during the production process leading to a potential to fail without warning. An axle break can lead to wheel loss and the vehicle may no longer be steerable increasing the risk of an incident."
+  ],
+  "code": "R/2017/178",
+  "date": "2017-07-06",
+  "name": "Front axle housing may break (UK R/2017/178)",
+  "notes": "United Kingdom recall. DVSA names the model as \"ACTROS RANGE\" and states a build window, not a body code. Manufacturer reference: SRL1706.",
+  "remedy": "Recall the vehicle that is likely to be affected and replace the front axle with a quality assured unit.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-12-12",
+      "of": "items/mercedes-benz/actros/built",
+      "to": "2016-12-12"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Water can enter in the vehicle interior via the roof mounting point through the connections of the roof module of the air conditioning for the driver's area."
+  ],
+  "code": "R/2019/361",
+  "date": "2020-03-02",
+  "name": "The sealing of the roof driver air conditioning system could be insufficient (UK R/2019/361)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITARO U\" and states a build window, not a body code. Manufacturer reference: 83.30M19064A.",
+  "remedy": "Apply an additional sealing bead as a barrier around the roof mounting point.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2012-12-03",
+      "of": "items/mercedes-benz/citaro/built",
+      "to": "2019-09-09"
+    }
+  ]
+}

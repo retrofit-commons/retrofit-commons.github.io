@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 27,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The power supply lines for the cab electrical system may not be fastened correctly at the electrical connecting point mounted on the cab firewall and as a result may be loose. A loose cable can cause implausible displays and fault messages and a complete detachment from the connecting point can lead to a complete failure of the vehicle electronics including the lights."
+  ],
+  "code": "R/2016/109",
+  "date": "2016-06-20",
+  "name": "Electrical ststems and lights may fail (UK R/2016/109)",
+  "notes": "United Kingdom recall. DVSA names the model as \"UNIMOG\" and states a build window, not a body code. Manufacturer reference: SRU1601.",
+  "remedy": "Recall the vehicles that are likely to be affected to check the fastening for the power supply at the electrical connecting point and if necessary correct the fastening and connections.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2013-12-03",
+      "of": "items/mercedes-benz/unimog/built",
+      "to": "2016-01-05"
+    }
+  ]
+}

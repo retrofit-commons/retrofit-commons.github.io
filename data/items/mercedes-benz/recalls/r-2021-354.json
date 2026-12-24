@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "During the manufacturing of the adapter of the steering shaft fracturing of the forged parts may have occurred"
+  ],
+  "code": "R/2021/354",
+  "date": "2021-12-17",
+  "name": "The adaptor of the steering shaft has fractured during manufacture (UK R/2021/354)",
+  "notes": "United Kingdom recall. DVSA names the model as \"TOURISMO RHD-L\" and states a build window, not a body code. Manufacturer reference: 46.20U21175A.",
+  "remedy": "Replace the steering shaft with a correctly manufactured part",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-03-01",
+      "of": "items/mercedes-benz/tourismo/built",
+      "to": "2021-10-01"
+    }
+  ]
+}

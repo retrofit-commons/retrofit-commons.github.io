@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 37,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Irregularities may have occurred during assembly of the steering shaft.  Water entrapment may have occurred in a few cases. At exceptionally low temperature's and after long idle times (Freezing in the cab) the entrapped water may freeze.  It is possible if the water freezes there could be in extreme cases damage to the bearing shell of the constant velocity joint.  During the first few meters after driving off a damaged bearing shell could lead to the connection from the steering wheel to the front axle being lost in extreme cases."
+  ],
+  "code": "R/2012/023",
+  "date": "2012-03-13",
+  "name": "Steering may fail (UK R/2012/023)",
+  "notes": "United Kingdom recall. DVSA names the model as \"ACTROS RANGE\" and states a build window, not a body code. Manufacturer reference: C284.",
+  "remedy": "Check steering shafts of the affected vehicles and replace them if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2011-01-01",
+      "of": "items/mercedes-benz/actros/built",
+      "to": "2012-02-21"
+    }
+  ]
+}

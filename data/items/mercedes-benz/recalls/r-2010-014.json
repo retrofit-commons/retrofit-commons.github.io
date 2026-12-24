@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 286,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that on some vehicles the weld seams of the transverse control arms for the front and rear axles may be faulty at the transition between the bushing and the tube. Inasmuch as there may be only spot welds present instead of a continuous weld seam. In this condition the transverse control arms cannot fully absorb the forces which might occur which can lead to the weld breaking."
+  ],
+  "code": "R/2010/014",
+  "date": "2010-03-10",
+  "name": "Directional control may be affected (UK R/2010/014)",
+  "notes": "United Kingdom recall. DVSA names the model as \"UNIMOG\" and states a build window, not a body code. Manufacturer reference: U018.",
+  "remedy": "Recalled vehicles will have the subject control arms checked for weld completeness. The arms will be changed if found to be non compliant.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2008-01-01",
+      "of": "items/mercedes-benz/unimog/built",
+      "to": "2008-12-31"
+    }
+  ]
+}

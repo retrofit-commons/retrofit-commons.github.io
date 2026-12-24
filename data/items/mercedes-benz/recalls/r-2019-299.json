@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 23,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Potential for a thermal overload of auxiliary switchboard"
+  ],
+  "code": "R/2019/299",
+  "date": "2019-12-03",
+  "name": "Potential for a thermal overload which can occur at a certain connection point to the power distribution board (UK R/2019/299)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITARO\" and states a build window, not a body code. Manufacturer reference: HRB17316.",
+  "remedy": "Check if an auxiliary switchboard with the batch 35/2015 or 36/2015 has been installed and if necessary replace the panel with an improved version",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-10-01",
+      "of": "items/mercedes-benz/citaro/built",
+      "to": "2019-07-25"
+    }
+  ]
+}

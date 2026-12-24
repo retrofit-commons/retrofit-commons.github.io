@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 78,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Drivers cabin door may not open due to corrosion in the wiring junction."
+  ],
+  "code": "R/2019/075",
+  "date": "2019-09-18",
+  "name": "Possible corrosion of pins in driver's cabin door wiring junction (UK R/2019/075)",
+  "notes": "United Kingdom recall. DVSA names the model as \"CITARO\" and states a build window, not a body code. Manufacturer reference: TI182.00M19032A.",
+  "remedy": "Retrofit a suitable cover above the star wiring junction to prevent liquid ingress.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2016-11-01",
+      "of": "items/mercedes-benz/citaro/built",
+      "to": "2019-01-01"
+    }
+  ]
+}

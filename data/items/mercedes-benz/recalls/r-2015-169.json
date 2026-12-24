@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Damage and leaks at the elastomer stop plug of the return line to the hydraulic valve block may occur due to sudden pressure peaks in the hydraulic system. It could therefore be possible that up to 40 litres of hydraulic fluid to escape in a short time unnoticed by the driver. If this damage occurs the vehicle can still be stopped safely. The hydraulic fluid that escapes will increase the risk of collision for other road users"
+  ],
+  "code": "R/2015/169",
+  "date": "2015-09-15",
+  "name": "Hydraulic fluid may leak (UK R/2015/169)",
+  "notes": "United Kingdom recall. DVSA names the model as \"UNIMOG\" and states a build window, not a body code. Manufacturer reference: SRU1501.",
+  "remedy": "Recall the vehicles that are likely to be affected to replace the elastomer stop plug at the hydraulic valve block with an appropriate screw plug.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-24",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-04-15",
+      "of": "items/mercedes-benz/unimog/built",
+      "to": "2015-05-20"
+    }
+  ]
+}
