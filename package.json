@@ -63,6 +63,7 @@
     "crawl:archive": "node scripts/archive/crawl.ts",
     "dev": "next dev",
     "import:archive": "node scripts/archive/import.ts",
+    "import:archive-index": "node scripts/archive/resources.ts",
     "import:recalls": "node scripts/recalls/nhtsa.ts",
     "knip": "turbo run _knip",
     "lint": "turbo run _lint",

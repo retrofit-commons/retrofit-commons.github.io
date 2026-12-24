@@ -61,7 +61,8 @@ for (const [key, entry] of manifest) {
     continue
   }
   for (const { code, value } of properties) {
-    if (value !== "" && !recorded.some((text) => text.includes(value))) note(`value of ${code} not recorded`)
+    // Prose is linked, never copied: the terms of the archive and of this repository forbid it.
+    if (code !== "EVT_BESCHREIBUNG" && value !== "" && !recorded.some((text) => text.includes(value))) note(`value of ${code} not recorded`)
   }
 }
 
