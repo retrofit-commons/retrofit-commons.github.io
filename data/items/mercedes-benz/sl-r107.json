@@ -1,0 +1,277 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R107",
+    "C107"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C107",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz R107 and C107 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R107_and_C107"
+        }
+      ]
+    },
+    "roadster": {
+      "code": "R107",
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz R107 and C107 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R107_and_C107"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "SL and SLC (R107, C107)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz R107 and C107 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R107_and_C107"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "280-sl-107-042": {
+      "code": "107.042",
+      "engineType": "110.982 | 110.986 | 110.990",
+      "from": "1974-08",
+      "gearing": "722.103 / 722.112",
+      "name": "280 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "25,436 | combined *"
+    },
+    "280-slc-107-022": {
+      "code": "107.022",
+      "engineType": "110.982 | 110.986",
+      "from": "1974-08",
+      "gearing": "722.103 / 722.112",
+      "name": "280 SLC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1981-09",
+      "unitsProduced": "10,666 | combined *"
+    },
+    "300-sl-107-041": {
+      "code": "107.041",
+      "engineType": "103.982",
+      "from": "1985-09",
+      "name": "300 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1989-08",
+      "unitsProduced": "13,742"
+    },
+    "350-sl-107-043": {
+      "code": "107.043",
+      "engineType": "116.982 | 116.984",
+      "from": "1971-04",
+      "gearing": "722.002 / 722.201",
+      "name": "350 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1980-03",
+      "unitsProduced": "15,304 | combined *"
+    },
+    "350-sl-4-5-107-044": {
+      "code": "107.044",
+      "engineType": "117.982",
+      "from": "1971-07",
+      "gearing": "722.001 / 722.004",
+      "name": "350 SL 4.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1972",
+      "unitsProduced": "combined *"
+    },
+    "350-slc-107-023": {
+      "code": "107.023",
+      "engineType": "116.982 | 116.984",
+      "from": "1972-02",
+      "gearing": "722.002 / 722.201",
+      "name": "350 SLC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1980-03",
+      "unitsProduced": "13,925 | combined *"
+    },
+    "350-slc-4-5-107-024": {
+      "code": "107.024",
+      "engineType": "117.982",
+      "from": "1972-07",
+      "gearing": "722.201 / 722.004",
+      "name": "350 SLC 4.5",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1973",
+      "unitsProduced": "combined *"
+    },
+    "380-sl-107-045": {
+      "code": "107.045",
+      "engineType": "116.960 | 116.962",
+      "from": "1980-05",
+      "name": "380 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1985-10",
+      "unitsProduced": "53,200 | combined *"
+    },
+    "380-slc-107-025": {
+      "code": "107.025",
+      "engineType": "116.960",
+      "from": "1980-05",
+      "name": "380 SLC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1981-09",
+      "unitsProduced": "3,789"
+    },
+    "420-sl-107-047": {
+      "code": "107.047",
+      "engineType": "116.964",
+      "from": "1985-11",
+      "name": "420 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1989-08",
+      "unitsProduced": "2,148"
+    },
+    "450-sl-107-044": {
+      "code": "107.044",
+      "engineType": "117.982 | 117.985",
+      "from": "1971-07",
+      "gearing": "722.001 / 722.004",
+      "name": "450 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1980-11",
+      "unitsProduced": "66,298 | combined *"
+    },
+    "450-slc-107-024": {
+      "code": "107.024",
+      "engineType": "117.982 | 117.985",
+      "from": "1972-07",
+      "gearing": "722.201 / 722.004",
+      "name": "450 SLC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1980-10",
+      "unitsProduced": "31,739 | combined *"
+    },
+    "450-slc-5-0-107-026": {
+      "code": "107.026",
+      "engineType": "117.960",
+      "from": "1978-05",
+      "name": "450 SLC 5.0",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1980-03",
+      "unitsProduced": "2,769"
+    },
+    "500-sl-107-046": {
+      "code": "107.046",
+      "engineType": "117.960 | 117.964",
+      "from": "1980-04",
+      "name": "500 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1989-08",
+      "unitsProduced": "11,812 | combined *"
+    },
+    "500-slc-107-026": {
+      "code": "107.026",
+      "engineType": "117.960",
+      "from": "1980-03",
+      "name": "500 SLC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c107"
+        }
+      ],
+      "to": "1981-09",
+      "unitsProduced": "combined *"
+    },
+    "560-sl-107-048": {
+      "code": "107.048",
+      "engineType": "117.967",
+      "from": "1985-09",
+      "name": "560 SL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/r107"
+        }
+      ],
+      "to": "1989-08",
+      "unitsProduced": "49,347"
+    }
+  }
+}

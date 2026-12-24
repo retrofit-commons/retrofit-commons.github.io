@@ -1,0 +1,365 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W126",
+    "V126",
+    "C126"
+  ],
+  "body": {
+    "coupe": {
+      "code": "C126",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W126 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W126",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W126 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
+        }
+      ]
+    },
+    "saloon-long": {
+      "code": "V126",
+      "name": "Long-wheelbase saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W126 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Class (W126)",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W126 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "260-se-126-020": {
+      "code": "126.020",
+      "engineType": "103.941",
+      "from": "1985-10",
+      "name": "260 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-02",
+      "unitsProduced": "20,836"
+    },
+    "280-s-126-021": {
+      "code": "126.021",
+      "engineType": "110.924 | 110.926",
+      "from": "1979-12",
+      "name": "280 S",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "42,996 | combined *"
+    },
+    "280-se-126-022": {
+      "code": "126.022",
+      "engineType": "110.987 | 110.989",
+      "from": "1979-12",
+      "name": "280 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1985-09",
+      "unitsProduced": "133,955 | combined *"
+    },
+    "280-sel-126-023": {
+      "code": "126.023",
+      "engineType": "110.987 | 110.989",
+      "from": "1980-06",
+      "name": "280 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1985-09",
+      "unitsProduced": "20,655 | combined *"
+    },
+    "300-sd-turbodiesel-126-120": {
+      "code": "126.120",
+      "engineType": "617.951",
+      "from": "1980-10",
+      "name": "300 SD Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1985-08",
+      "unitsProduced": "78,725"
+    },
+    "300-sdl-turbodiesel-126-125": {
+      "code": "126.125",
+      "engineType": "603.961",
+      "from": "1985-02",
+      "name": "300 SDL Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1987-09",
+      "unitsProduced": "13,830"
+    },
+    "300-se-126-024": {
+      "code": "126.024",
+      "engineType": "103.981",
+      "from": "1985-09",
+      "name": "300 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-10",
+      "unitsProduced": "105,422"
+    },
+    "300-sel-126-025": {
+      "code": "126.025",
+      "engineType": "103.981",
+      "from": "1985-09",
+      "name": "300 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-08",
+      "unitsProduced": "40,956"
+    },
+    "350-sd-turbodiesel-126-134": {
+      "code": "126.134",
+      "engineType": "603.970",
+      "from": "1990-06",
+      "name": "350 SD Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-08",
+      "unitsProduced": "2,066"
+    },
+    "350-sdl-turbodiesel-126-135": {
+      "code": "126.135",
+      "engineType": "603.970",
+      "from": "1990-04",
+      "name": "350 SDL Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-08",
+      "unitsProduced": "2,925"
+    },
+    "380-se-126-032": {
+      "code": "126.032",
+      "engineType": "116.961 | 116.963",
+      "from": "1980-01",
+      "name": "380 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1985-11",
+      "unitsProduced": "58,239 | combined *"
+    },
+    "380-sec-126-043": {
+      "code": "126.043",
+      "engineType": "116.963",
+      "from": "1981-10",
+      "name": "380 SEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c126"
+        }
+      ],
+      "to": "1985-09",
+      "unitsProduced": "11,267"
+    },
+    "380-sel-126-033": {
+      "code": "126.033",
+      "engineType": "116.961 | 116.963",
+      "from": "1980-06",
+      "name": "380 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1985-09",
+      "unitsProduced": "27,014 | combined *"
+    },
+    "420-se-126-034": {
+      "code": "126.034",
+      "engineType": "116.965",
+      "from": "1985-09",
+      "name": "420 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-12",
+      "unitsProduced": "13,996"
+    },
+    "420-sec-126-046": {
+      "code": "126.046",
+      "engineType": "116.965",
+      "from": "1985-10",
+      "name": "420 SEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c126"
+        }
+      ],
+      "to": "1991-10",
+      "unitsProduced": "3,680"
+    },
+    "420-sel-126-035": {
+      "code": "126.035",
+      "engineType": "116.965",
+      "from": "1985-10",
+      "name": "420 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-10",
+      "unitsProduced": "74,017"
+    },
+    "500-se-126-036": {
+      "code": "126.036",
+      "engineType": "117.961 | 117.963 | 117.965",
+      "from": "1980-01",
+      "name": "500 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-08",
+      "unitsProduced": "33,418 | combined *"
+    },
+    "500-sec-126-044": {
+      "code": "126.044",
+      "engineType": "117.963 | 117.965",
+      "from": "1981-10",
+      "name": "500 SEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c126"
+        }
+      ],
+      "to": "1991-09",
+      "unitsProduced": "30,184 | combined *"
+    },
+    "500-sel-126-037": {
+      "code": "126.037",
+      "engineType": "117.961 | 117.963 | 117.965",
+      "from": "1980-06",
+      "name": "500 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1992-02",
+      "unitsProduced": "72,693 | combined *"
+    },
+    "560-se-126-038": {
+      "code": "126.038",
+      "engineType": "117.968",
+      "from": "1988-04",
+      "name": "560 SE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1991-01",
+      "unitsProduced": "1,252"
+    },
+    "560-sec-126-045": {
+      "code": "126.045",
+      "engineType": "117.968",
+      "from": "1985-10",
+      "name": "560 SEC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c126"
+        }
+      ],
+      "to": "1991-10",
+      "unitsProduced": "28,929"
+    },
+    "560-sel-126-039": {
+      "code": "126.039",
+      "engineType": "117.968",
+      "from": "1985-10",
+      "name": "560 SEL",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w126"
+        }
+      ],
+      "to": "1992-04",
+      "unitsProduced": "75,071"
+    }
+  }
+}

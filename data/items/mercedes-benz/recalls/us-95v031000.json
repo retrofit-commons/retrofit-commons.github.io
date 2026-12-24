@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "THE FRONT PASSENGER METAL FOOT REST CAN, OVER TIME, ABRADE THROUGH THE WIRING HARNESS UNDER THE FOOT REST CAUSING THE WIRING HARNESS TO SHORT CIRCUIT."
+  ],
+  "code": "95V031000",
+  "consequence": "A SHORT CIRCUIT CAN CAUSE THE WIRES TO OVERHEAT, STALL THE ENGINE, OR INADVERTENTLY DEPLOY AN AIRBAG, ANY OF THESE INCREASES THE POTENTIAL FOR A VEHICLE CRASH.",
+  "date": "1995-02",
+  "evidence": "official",
+  "name": "electrical system: wiring (US 95V031000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for E CLASS, model years 1992, 1993, 1994, 1995. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL INSTALL ADDITIONAL WIRING HARNESS CABLE FASTENER TIES AND EDGE PROTECTIVE COVERING FOR SHARP EDGES OF THE METAL FOOT REST.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=95V031000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1992,
+      "of": "items/mercedes-benz/e-class-124/model-year",
+      "to": 1995
+    }
+  ]
+}

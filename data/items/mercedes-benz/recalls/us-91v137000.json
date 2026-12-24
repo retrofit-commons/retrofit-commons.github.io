@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "THE DESIGN OF THE PARKING BRAKE GRIP MAKES IT POSSIBLE TO DISTORT THE GRIP AND PINCH THE BRAKE RELEASE KNOB. IF THE RELEASE KNOB STICKS IN A PARTIAL ENGAGE/RELEASE POSITION BECAUSE OF THE PINCHED GRIP, IT IS POSSIBLE FOR THE LEVER TO RELEASE UNINTENTIONALLY WITH A CORRESPONDING REDUCTION IN PARKING BRAKE FORCE."
+  ],
+  "code": "91V137000",
+  "consequence": "IF THE VEHICLE IS NOT PROPERLY PARKED WITH THETRANSMISSION IN THE CORRECT POSITION, AND IF THE VEHICLE IS PARKED ON A GRADE,REDUCTION IN PARKING BRAKE FORCE COULD LEAD TO UNINTENTIONAL ROLLAWAY AND ANACCIDENT.",
+  "date": "1991-08",
+  "evidence": "official",
+  "name": "parking brake: conventional (US 91V137000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for 190, model years 1984, 1985, 1986, 1987, 1988. NHTSA names models and model years, not body codes.",
+  "remedy": "REPLACE THE PARKING BRAKE GRIP WITH A NEW GRIP TYPE.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=91V137000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1984,
+      "of": "items/mercedes-benz/190-w201/model-year",
+      "to": 1988
+    }
+  ]
+}

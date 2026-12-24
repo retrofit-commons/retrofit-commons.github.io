@@ -1,0 +1,1190 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W124",
+    "S124",
+    "C124",
+    "A124"
+  ],
+  "body": {
+    "cabriolet": {
+      "code": "A124",
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W124 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+        }
+      ]
+    },
+    "coupe": {
+      "code": "C124",
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W124 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+        }
+      ]
+    },
+    "estate": {
+      "code": "S124",
+      "name": "Estate",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W124 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+        }
+      ]
+    },
+    "saloon": {
+      "code": "W124",
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "title": "Mercedes-Benz W124 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "W124 series",
+  "sources": [
+    {
+      "retrieved": "2026-12-23",
+      "title": "Mercedes-Benz W124 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "200-124-020": {
+      "code": "124.020",
+      "engineType": "102.922",
+      "from": "1985-01",
+      "name": "200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1990-06",
+      "unitsProduced": "110,354 | combined *"
+    },
+    "200-ce-124-040": {
+      "code": "124.040",
+      "engineType": "102.963 | 111.940",
+      "from": "1990",
+      "name": "200 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "5,912 | 7,848"
+    },
+    "200-d-124-120": {
+      "code": "124.120",
+      "engineType": "601.912",
+      "from": "1985-01",
+      "name": "200 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "236,926"
+    },
+    "200-e-124-019": {
+      "code": "124.019",
+      "engineType": "111.940",
+      "from": "1992-09",
+      "name": "200 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "82,588"
+    },
+    "200-e-124-021": {
+      "code": "124.021",
+      "engineType": "102.963",
+      "from": "1985-07",
+      "name": "200 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1992-10",
+      "unitsProduced": "176,660"
+    },
+    "200-t-124-080": {
+      "code": "124.080",
+      "engineType": "102.922",
+      "from": "1985",
+      "name": "200 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1990",
+      "unitsProduced": "7,476"
+    },
+    "200-td-124-180": {
+      "code": "124.180",
+      "engineType": "601.912",
+      "from": "1985",
+      "name": "200 TD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1991",
+      "unitsProduced": "7,373"
+    },
+    "200-te-124-079": {
+      "code": "124.079",
+      "engineType": "111.940",
+      "from": "1992",
+      "name": "200 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "15,279"
+    },
+    "200-te-124-081": {
+      "code": "124.081",
+      "engineType": "102.963",
+      "from": "1988",
+      "name": "200 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1992",
+      "unitsProduced": "20,555"
+    },
+    "220-ce-124-042": {
+      "code": "124.042",
+      "engineType": "111.960",
+      "from": "1992",
+      "name": "220 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "12,337"
+    },
+    "220-e-124-022": {
+      "code": "124.022",
+      "engineType": "111.960",
+      "from": "1992-09",
+      "name": "220 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "105,346"
+    },
+    "220-te-124-082": {
+      "code": "124.082",
+      "engineType": "111.960",
+      "from": "1992",
+      "name": "220 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "22,057"
+    },
+    "230-ce-124-043": {
+      "code": "124.043",
+      "engineType": "102.982",
+      "from": "1987-04",
+      "name": "230 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1992-10",
+      "unitsProduced": "33,675"
+    },
+    "230-e-124-023": {
+      "code": "124.023",
+      "engineType": "102.982",
+      "from": "1985-01",
+      "name": "230 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1992-10",
+      "unitsProduced": "374,422"
+    },
+    "230-te-124-083": {
+      "code": "124.083",
+      "engineType": "102.982",
+      "from": "1985",
+      "name": "230 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1992",
+      "unitsProduced": "64,945"
+    },
+    "250-d-124-125": {
+      "code": "124.125",
+      "engineType": "602.912",
+      "from": "1985-05",
+      "name": "250 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "236,811 | combined *"
+    },
+    "250-d-lwb-124-127": {
+      "code": "124.127",
+      "engineType": "602.912",
+      "from": "1990-05",
+      "name": "250 D LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "776"
+    },
+    "250-d-turbo-124-128": {
+      "code": "124.128",
+      "engineType": "602.962",
+      "from": "1988-08",
+      "name": "250 D Turbo",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "48,876"
+    },
+    "250-td-124-185": {
+      "code": "124.185",
+      "engineType": "602.912",
+      "from": "1985",
+      "name": "250 TD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "43,628"
+    },
+    "250-td-turbodiesel-124-188": {
+      "code": "124.188",
+      "engineType": "602.962",
+      "from": "1990",
+      "name": "250 TD Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "4,745"
+    },
+    "260-e-124-026": {
+      "code": "124.026",
+      "engineType": "103.940",
+      "from": "1985-09",
+      "name": "260 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1992-10",
+      "unitsProduced": "154,391"
+    },
+    "260-e-4matic-124-226": {
+      "code": "124.226",
+      "engineType": "103.943",
+      "from": "1987-04",
+      "name": "260 E 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1991-06",
+      "unitsProduced": "1,943"
+    },
+    "260-e-lwb-124-027": {
+      "code": "124.027",
+      "engineType": "103.940",
+      "from": "1990-05",
+      "name": "260 E LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1992-09",
+      "unitsProduced": "1,006"
+    },
+    "280-e-124-028": {
+      "code": "124.028",
+      "engineType": "104.942",
+      "from": "1992-09",
+      "name": "280 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "57,302"
+    },
+    "280-e-lwb-124-029": {
+      "code": "124.029",
+      "engineType": "104.942",
+      "from": "1992-11",
+      "name": "280 E LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "379"
+    },
+    "280-te-124-088": {
+      "code": "124.088",
+      "engineType": "104.942",
+      "from": "1992",
+      "name": "280 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "12,177"
+    },
+    "300-ce-124-050": {
+      "code": "124.050",
+      "engineType": "103.983",
+      "from": "1986",
+      "name": "300 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1992",
+      "unitsProduced": "43,486"
+    },
+    "300-ce-24-124-051": {
+      "code": "124.051",
+      "engineType": "104.980",
+      "from": "1988",
+      "name": "300 CE-24",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1992",
+      "unitsProduced": "24,463"
+    },
+    "300-ce-24-124-061": {
+      "code": "124.061",
+      "engineType": "104.980",
+      "from": "1992-03",
+      "name": "300 CE-24",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "6,343"
+    },
+    "300-d-124-130": {
+      "code": "124.130",
+      "engineType": "603.912",
+      "from": "1985-01",
+      "name": "300 D",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "131,647"
+    },
+    "300-d-4matic-124-330": {
+      "code": "124.330",
+      "engineType": "603.913",
+      "from": "1987-03",
+      "name": "300 D 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1991-06",
+      "unitsProduced": "1,485"
+    },
+    "300-d-turbo-124-133": {
+      "code": "124.133",
+      "engineType": "603.960",
+      "from": "1986-04",
+      "name": "300 D Turbo",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "38,908"
+    },
+    "300-e-124-030": {
+      "code": "124.030",
+      "engineType": "103.980 | 103.983",
+      "from": "1985-04",
+      "gearing": "722.320",
+      "name": "300 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1992-11",
+      "unitsProduced": "258,063 | combined *"
+    },
+    "300-e-24-124-031": {
+      "code": "124.031",
+      "engineType": "104.980",
+      "from": "1989-08",
+      "name": "300 E-24",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1992-10",
+      "unitsProduced": "19,300"
+    },
+    "300-e-4matic-124-230": {
+      "code": "124.230",
+      "engineType": "103.985",
+      "from": "1987-04",
+      "name": "300 E 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-04",
+      "unitsProduced": "14,202"
+    },
+    "300-td-124-190": {
+      "code": "124.190",
+      "engineType": "603.912",
+      "from": "1986",
+      "name": "300 TD",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "21,901"
+    },
+    "300-td-turbodiesel-124-193": {
+      "code": "124.193",
+      "engineType": "603.960",
+      "from": "1985",
+      "name": "300 TD Turbodiesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1995",
+      "unitsProduced": "14,844"
+    },
+    "300-td-turbodiesel-4matic-124-393": {
+      "code": "124.393",
+      "engineType": "603.963",
+      "from": "1986",
+      "name": "300 TD Turbodiesel 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "2,317"
+    },
+    "300-te-124-090": {
+      "code": "124.090",
+      "engineType": "103.983",
+      "from": "1985",
+      "name": "300 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1992",
+      "unitsProduced": "41,775"
+    },
+    "300-te-24-124-091": {
+      "code": "124.091",
+      "engineType": "104.980",
+      "from": "1989",
+      "name": "300 TE-24",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1992",
+      "unitsProduced": "6,282"
+    },
+    "300-te-4matic-124-290": {
+      "code": "124.290",
+      "engineType": "103.985",
+      "from": "1986",
+      "name": "300 TE 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "12,094"
+    },
+    "300d-turbo-4matic-124-333": {
+      "code": "124.333",
+      "engineType": "603.963",
+      "from": "1988-03",
+      "name": "300D Turbo 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-03",
+      "unitsProduced": "2,136"
+    },
+    "320-ce-124-052": {
+      "code": "124.052",
+      "engineType": "104.992",
+      "from": "1992",
+      "name": "320 CE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "13,768"
+    },
+    "320-e-124-032": {
+      "code": "124.032",
+      "engineType": "104.992",
+      "from": "1992-09",
+      "name": "320 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993-07",
+      "unitsProduced": "63,950"
+    },
+    "320-te-124-092": {
+      "code": "124.092",
+      "engineType": "104.992",
+      "from": "1992",
+      "name": "320 TE",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "18,368"
+    },
+    "400-e-124-034": {
+      "code": "124.034",
+      "engineType": "119.975",
+      "from": "1991",
+      "name": "400 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "22,802"
+    },
+    "500-e-124-036": {
+      "code": "124.036",
+      "engineType": "119.974",
+      "from": "1990",
+      "name": "500 E",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1993",
+      "unitsProduced": "10,479"
+    },
+    "e-200-124-019": {
+      "code": "124.019",
+      "engineType": "111.940",
+      "from": "1993-07",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "combined *"
+    },
+    "e-200-124-040": {
+      "code": "124.040",
+      "engineType": "111.940",
+      "from": "1994",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-200-124-060": {
+      "code": "124.060",
+      "engineType": "111.940",
+      "from": "1993-07",
+      "name": "E 200",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a124"
+        }
+      ],
+      "to": "1997-07",
+      "unitsProduced": "6,922"
+    },
+    "e-200-diesel-124-120": {
+      "code": "124.120",
+      "engineType": "601.912",
+      "from": "1993-07",
+      "name": "E 200 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "combined *"
+    },
+    "e-200-t-124-079": {
+      "code": "124.079",
+      "engineType": "111.940",
+      "from": "1994",
+      "name": "E 200 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-220-124-022": {
+      "code": "124.022",
+      "engineType": "111.960",
+      "from": "1993-07",
+      "name": "E 220",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1996-06",
+      "unitsProduced": "combined *"
+    },
+    "e-220-124-042": {
+      "code": "124.042",
+      "engineType": "111.960",
+      "from": "1994",
+      "name": "E 220",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-220-124-062": {
+      "code": "124.062",
+      "engineType": "111.960",
+      "from": "1993",
+      "name": "E 220",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a124"
+        }
+      ],
+      "to": "1997",
+      "unitsProduced": "8,458"
+    },
+    "e-220-t-124-082": {
+      "code": "124.082",
+      "engineType": "111.960",
+      "from": "1994",
+      "name": "E 220 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-250-diesel-124-126": {
+      "code": "124.126",
+      "engineType": "605.911",
+      "from": "1993-07",
+      "name": "E 250 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1996-06",
+      "unitsProduced": "41,411"
+    },
+    "e-250-diesel-lwb-124-129": {
+      "code": "124.129",
+      "engineType": "605.911",
+      "from": "1993-08",
+      "name": "E 250 Diesel LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1994-07",
+      "unitsProduced": "181"
+    },
+    "e-250-diesel-t-124-186": {
+      "code": "124.186",
+      "engineType": "605.911",
+      "from": "1992",
+      "name": "E 250 Diesel T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "15,625"
+    },
+    "e-250-turbo-124-128": {
+      "code": "124.128",
+      "engineType": "602.962",
+      "from": "1993-07",
+      "name": "E 250 Turbo",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-06",
+      "unitsProduced": "combined *"
+    },
+    "e-250-turbodiesel-t-124-188": {
+      "code": "124.188",
+      "engineType": "602.962",
+      "from": "1994",
+      "name": "E 250 Turbodiesel T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-280-124-028": {
+      "code": "124.028",
+      "engineType": "104.942",
+      "from": "1993-07",
+      "name": "E 280",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "combined *"
+    },
+    "e-280-lwb-124-029": {
+      "code": "124.029",
+      "engineType": "104.942",
+      "from": "1993-07",
+      "name": "E 280 LWB",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1994-07",
+      "unitsProduced": "combined *"
+    },
+    "e-280-t-124-088": {
+      "code": "124.088",
+      "engineType": "104.942",
+      "from": "1994",
+      "name": "E 280 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-300-4matic-124-230": {
+      "code": "124.230",
+      "engineType": "103.985",
+      "from": "1994",
+      "name": "E 300 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995",
+      "unitsProduced": "combined *"
+    },
+    "e-300-diesel-124-131": {
+      "code": "124.131",
+      "engineType": "606.910",
+      "from": "1993-07",
+      "name": "E 300 Diesel",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "23,166"
+    },
+    "e-300-diesel-t-124-191": {
+      "code": "124.191",
+      "engineType": "606.910",
+      "from": "1992",
+      "name": "E 300 Diesel T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "9,071"
+    },
+    "e-300-t-4matic-124-290": {
+      "code": "124.290",
+      "engineType": "103.985",
+      "from": "1994",
+      "name": "E 300 T 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1995",
+      "unitsProduced": "combined *"
+    },
+    "e-300-turbo-124-133": {
+      "code": "124.133",
+      "engineType": "603.960",
+      "from": "1993-07",
+      "name": "E 300 Turbo",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-06",
+      "unitsProduced": "combined *"
+    },
+    "e-300-turbodiesel-4matic-124-393": {
+      "code": "124.393",
+      "engineType": "603.963",
+      "from": "1994",
+      "name": "E 300 Turbodiesel 4MATIC",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1995",
+      "unitsProduced": "combined *"
+    },
+    "e-320-124-032": {
+      "code": "124.032",
+      "engineType": "104.992",
+      "from": "1993-07",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995-08",
+      "unitsProduced": "combined *"
+    },
+    "e-320-124-052": {
+      "code": "124.052",
+      "engineType": "104.992",
+      "from": "1994",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-320-124-066": {
+      "code": "124.066",
+      "engineType": "104.992",
+      "from": "1992-09",
+      "name": "E 320",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a124"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "12,229"
+    },
+    "e-320-t-124-092": {
+      "code": "124.092",
+      "engineType": "104.992",
+      "from": "1994",
+      "name": "E 320 T",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e-36-amg-124-066": {
+      "code": "124.066",
+      "engineType": "104.993",
+      "from": "1993-09",
+      "name": "E 36 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/a124"
+        }
+      ],
+      "to": "1997-06",
+      "unitsProduced": "combined *"
+    },
+    "e-420-124-034": {
+      "code": "124.034",
+      "engineType": "119.975",
+      "from": "1994",
+      "name": "E 420",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995",
+      "unitsProduced": "combined *"
+    },
+    "e-500-124-036": {
+      "code": "124.036",
+      "engineType": "119.974",
+      "from": "1994",
+      "name": "E 500",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1995",
+      "unitsProduced": "combined *"
+    },
+    "e-60-amg-124-036": {
+      "code": "124.036",
+      "engineType": "119.E60",
+      "from": "1993",
+      "name": "E 60 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        }
+      ],
+      "to": "1994",
+      "unitsProduced": "combined *"
+    },
+    "e36-amg-124-052": {
+      "code": "124.052",
+      "engineType": "104.993",
+      "from": "1993",
+      "name": "E36 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/c124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    },
+    "e36-amg-124-092": {
+      "code": "124.092",
+      "engineType": "104.993",
+      "from": "1994",
+      "name": "E36 AMG",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        }
+      ],
+      "to": "1996",
+      "unitsProduced": "combined *"
+    }
+  }
+}

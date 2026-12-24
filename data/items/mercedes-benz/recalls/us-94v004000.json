@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "HIGH AMBIENT ENGINE COMPARTMENT TEMPERATURES ARE EXPERIENCED AFTER THE VEHICLE IS OPERATED AND THEN PARKED. IF THE VEHICLE IS RESTARTED A SHORT TIME LATER AND THE CHARCOAL CANISTER IS SATURATED WITH FUEL, IT IS POSSIBLE THAT FUEL VAPOR MAY BE EXPELLED THROUGH THE INLET VENT LINE OF THE CANISTER ONTO THE ELECTRIC AUXILIARY RADIATOR FAN PRERESISTOR."
+  ],
+  "code": "94V004000",
+  "consequence": "UNDER CERTAIN OPERATING CONDITIONS THE ELECTRIC AUXILIARY RADIATOR FAN PRERESISTOR BECOMES HOT ENOUGH TO IGNITE THE FUEL EXPELLED FROM THE CHARCOAL CANNISTER AND RESULT IN AN UNDERHOOD FIRE.",
+  "date": "1994-01",
+  "evidence": "official",
+  "name": "engine and engine cooling: exhaust system (US 94V004000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for 400E, model years 1992, 1993. NHTSA names models and model years, not body codes.",
+  "remedy": "DEALERS WILL REPOSITION THE FUEL VAPOR CANISTER VENT LINE AWAY FROM THE ELECTRIC FAN PRERESISTOR. IN ADDITION, THE PRERESISTOR WILL HAVE A LARGER HEAT SHIELD AND A FUSED WIRING HARNESS WILL BE INSTALLED.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=94V004000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1992,
+      "of": "items/mercedes-benz/e-class-124/model-year",
+      "to": 1993
+    }
+  ]
+}

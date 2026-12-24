@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "THE PLASTIC BRAKE HYDRAULIC HOSE FROM THE AUTOMATIC SLIP CONTROL UNIT WAS MISROUTED TOO CLOSE TO THE PRE-RESISTOR FOR THE ELECTRIC AUXILIARY ENGINE COOLING FAN WHICH BECOMES HOT UNDER CERTAIN CONDITIONS. THIS COULD CAUSE THE HOSE TO MELT AND LEAK BRAKE FLUID ONTO THE HOT PRE-RESISTOR."
+  ],
+  "code": "92V083000",
+  "consequence": "BRAKE FLUID CAN CATCH ON FIRE WHEN IT CONTACTS THE HOTPRE-RESISTOR, POSING THE RISK OF INJURY TO ANYONE IN OR NEAR THE VEHICLE.",
+  "date": "1992-06",
+  "evidence": "official",
+  "name": "service brakes, hydraulic: foundation components (US 92V083000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for 400E, model years 1992. NHTSA names models and model years, not body codes.",
+  "remedy": "REPLACE AND REROUTE ANY HOSE THAT MAY HAVE BEEN MISROUTED.",
+  "sources": [
+    {
+      "retrieved": "2026-12-24",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=92V083000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1992,
+      "of": "items/mercedes-benz/e-class-124/model-year",
+      "to": 1992
+    }
+  ]
+}
