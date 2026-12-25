@@ -60,6 +60,7 @@ const textFields: Readonly<Record<string, string>> = {
   [`${technical}GROUP4_PKW_LEERGEWBEM`]: "weightBasis",
   [`${technical}GROUP4_PKW_ZULAESSIG1`]: "grossWeight",
   [`${technical}GROUP5_PKW_PRODTOTAL`]: "unitsProduced",
+  [`${technical}GROUP5_PKW_PRODDETAIL`]: "productionDetails",
   [`${technical}GROUP5_PKW_PREISE`]: "prices",
 }
 
