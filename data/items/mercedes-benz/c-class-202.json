@@ -37,107 +37,1141 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz C-Class (W202) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202)"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/202-series-C-Class-Estates-1997---2001.xhtml?oid=5552"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/202-series-C-Class-Saloons-1997---2000.xhtml?oid=5485"
     }
   ],
   "type": "item",
   "variant": {
     "c-180-202-018": {
+      "acceleration": "5-speed automatic transmission: 13.0 s | 5-speed manual transmission: 12.0 s",
+      "boreAndStroke": "85.3 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 5-speed manual transmission: dry single-disc clutch",
       "code": "202.018",
-      "engineType": "111.920 | 111.921",
-      "from": "1993-03",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 E 18",
+      "displacement": "1799 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "111.920 | 111.921"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180--W-202-E-18-1997---2000.xhtml?oid=5498"
+              }
+            ],
+            "value": "M 111 E 18 / 111.921"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed automatic transmission: 3.64 | 5-speed manual transmission: 3.91",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1993-03"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180--W-202-E-18-1997---2000.xhtml?oid=5498"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed automatic transmission: 6,3 / 8,0 / 10,6 l | 5-speed manual transmission: 6.2 / 7.9 / 10.8 l",
+      "fuelConsumptionBasis": "5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27",
+      "gearShift": "5-speed automatic transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed automatic transmission: optional | 5-speed manual transmission: as standard",
+      "gearboxDesign": "5-speed automatic transmission: planetary gear system | 5-speed manual transmission: change-speed gear",
+      "gearing": "5-speed automatic transmission: 5-speed automatic transmission | 5-speed manual transmission: 5-speed manual transmission",
+      "grossWeight": "1830 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1350 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed automatic transmission: 190 km/h | 5-speed manual transmission: 193 km/h",
       "name": "C 180",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 90,
+      "powerPs": 122,
+      "powerRpm": "5500",
+      "prices": "06.1997: DM 45,540.00 04.1998: DM 46,864.00 02.1999: DM 47,444.00 08.1999: DM 48,024.00 01.2000: DM 48,720.00",
+      "productionPeriod": "06.1997 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "90 kW / 122 hp at 5500 rpm",
+      "ratedTorque": "170 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180--W-202-E-18-1997---2000.xhtml?oid=5498"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "583,514 | combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180--W-202-E-18-1997---2000.xhtml?oid=5498"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "torqueNm": 170,
+      "torqueRpm": "3700 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "583,514 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180--W-202-E-18-1997---2000.xhtml?oid=5498"
+              }
+            ],
+            "value": "a total of 583,514 (since 09.1992)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-180-202-078": {
+      "acceleration": "5-speed manual transmission: 12.5 s | 5-speed automatic transmission: 13.3 s",
+      "boreAndStroke": "85.3 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.078",
-      "engineType": "111.920 / 111.921",
-      "from": "1996-06",
-      "gearing": "717.416 / 717.417 / 717.418 / 722.602 / 722.603",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 18",
+      "displacement": "1799 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.920 / 111.921"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon--S-202-E-18-1997---2000.xhtml?oid=5561"
+              }
+            ],
+            "value": "M 111 E 18 / 111.921"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon--S-202-E-18-1997---2000.xhtml?oid=5561"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.2 / 7.9 / 10.8 l | 5-speed automatic transmission: 6,3 / 8,0 / 10,6 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.416 / 717.417 / 717.418 / 722.602 / 722.603"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon--S-202-E-18-1997---2000.xhtml?oid=5561"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1920 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1410 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 190 km/h | 5-speed automatic transmission: 187 km/h",
       "name": "C 180",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 90,
+      "powerPs": 122,
+      "powerRpm": "5500",
+      "prices": "06.1997: DM 48,760.00 04.1998: DM 50,112.00 02.1999: DM 50,692.00 08.1999: DM 51,272.00 01.2000: DM 51,968.00",
+      "productionPeriod": "06.1997 - 06.2000",
+      "ratedOutput": "90 kW / 122 hp at 5500 rpm",
+      "ratedTorque": "170 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon--S-202-E-18-1997---2000.xhtml?oid=5561"
         }
       ],
-      "to": "2000-09"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon--S-202-E-18-1997---2000.xhtml?oid=5561"
+              }
+            ],
+            "value": "2000-06"
+          }
+        ]
+      },
+      "torqueNm": 170,
+      "torqueRpm": "3700 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 69,242 (since 06.1995)",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-180-202-081": {
+      "acceleration": "6-speed manual transmission: 11.2 s | 5-speed automatic transmission: 12.3 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.081",
-      "engineType": "111.952",
-      "from": "2000-09",
-      "gearing": "716.624 / 722.615",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 20 EVO",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.952"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon-20-liter-engine--S-202-E-20-EVO-2000---2001.xhtml?oid=5567"
+              }
+            ],
+            "value": "M 111 E 20 EVO / 111.952"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.67",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon-20-liter-engine--S-202-E-20-EVO-2000---2001.xhtml?oid=5567"
+              }
+            ],
+            "value": "2000-08"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.5 / 7.0 / 9.4 l | 5-speed automatic transmission: 13.2 / 7.2 / 9.4 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (Siemens SIM 4 LE engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "716.624 / 722.615"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon-20-liter-engine--S-202-E-20-EVO-2000---2001.xhtml?oid=5567"
+              }
+            ],
+            "value": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1950 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1440 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "6-speed manual transmission: 203 km/h | 5-speed automatic transmission: 198 km/h",
       "name": "C 180",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 95,
+      "powerPs": 129,
+      "powerRpm": "5300",
+      "prices": "04.2000: DM 51,968.00",
+      "productionPeriod": "06.2000 / 08.2000 - 01.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "95 kW / 129 hp at 5300 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-180-station-wagon-20-liter-engine--S-202-E-20-EVO-2000---2001.xhtml?oid=5567"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": "2001-01",
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "2295",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-202-020": {
+      "acceleration": "5-speed manual transmission: 10.1 s | 5-speed automatic transmission: 11.5 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.020",
-      "engineType": "111.941 | 111.945",
-      "from": "1994-01",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 E 20",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "111.941 | 111.945"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200--W-202-E-20-1997---2000.xhtml?oid=5489"
+              }
+            ],
+            "value": "M 111 E 20 / 111.945"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.92 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1994-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200--W-202-E-20-1997---2000.xhtml?oid=5489"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.3 / 7.9 / 11.1 l | 5-speed automatic transmission: 6.4 / 8.0 / 11.0 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1845 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1365 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 203 km/h | 5-speed automatic transmission: 200 km/h",
       "name": "C 200",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 100,
+      "powerPs": 136,
+      "powerRpm": "5500",
+      "prices": "06.1997: DM 50,255.00 04.1998: DM 51,272.00 02.1999: DM 51,504.00 08.1999: DM 52,084.00",
+      "productionPeriod": "06.1997 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "100 kW / 136 hp at 5500 rpm",
+      "ratedTorque": "190 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200--W-202-E-20-1997---2000.xhtml?oid=5489"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "193,514 | combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200--W-202-E-20-1997---2000.xhtml?oid=5489"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "torqueNm": 190,
+      "torqueRpm": "3700 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "193,514 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200--W-202-E-20-1997---2000.xhtml?oid=5489"
+              }
+            ],
+            "value": "a total of 193,514 (since 03.1993)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-202-080": {
+      "acceleration": "5-speed manual transmission: 11.3 s | 5-speed automatic transmission: 12.1 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.080",
-      "engineType": "111.941 / 111.945",
-      "from": "1996-06",
-      "gearing": "717.417 / 717.418 / 722.602",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 20",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.941 / 111.945"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-station-wagon--S-202-E-20-1997---2000.xhtml?oid=5562"
+              }
+            ],
+            "value": "M 111 E 20 / 111.945"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.92 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-station-wagon--S-202-E-20-1997---2000.xhtml?oid=5562"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.3 / 7.9 / 11.1 l | 5-speed automatic transmission: 6.4 / 8.0 / 11.0 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.417 / 717.418 / 722.602"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-station-wagon--S-202-E-20-1997---2000.xhtml?oid=5562"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1930 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1420 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 5-speed automatic transmission: 197 km/h",
       "name": "C 200",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 100,
+      "powerPs": 136,
+      "powerRpm": "5500",
+      "prices": "06.1997: DM 53,475.00 04.1998: DM 54,520.00 02.1999: DM 54,752.00 08.1999: DM 55,332.00",
+      "productionPeriod": "06.1997 - 06.2000",
+      "ratedOutput": "100 kW / 136 hp at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-station-wagon--S-202-E-20-1997---2000.xhtml?oid=5562"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2001-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-station-wagon--S-202-E-20-1997---2000.xhtml?oid=5562"
+              }
+            ],
+            "value": "2000-06"
+          }
+        ]
+      },
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "a total of 24,634 (since 03.1995)",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
+    },
+    "c-200-cdi-202-134": {
+      "acceleration": "5-speed manual transmission: 13.1 s | 5-speed automatic transmission: 13.4 s",
+      "boreAndStroke": "88.0 x 88.4 mm; since 08.1999: 88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.134",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "19.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 DE 22 LA LR",
+      "displacement": "2151 cc; since 08.1999: 2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 611 DE 22 LA LR / 611.960",
+      "finalDriveRatio": "5-speed manual transmission: 3.07 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1998-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 8.2 / 5.0 / 6.1 l | 5-speed automatic transmission: 9.2 / 5.3 / 6.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 4.10; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.46 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1890 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1410 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 185 km/h | 5-speed automatic transmission: 181 km/h",
+      "name": "C 200 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 75,
+      "powerPs": 102,
+      "powerRpm": "4200",
+      "prices": "04.1998: DM 48,024.00 02.1999: DM 48,604.00 08.1999: DM 49,184.00 01.2000: DM 49,996.00",
+      "productionPeriod": "05.1998 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "75 kW / 102 hp at 4200 rpm",
+      "ratedTorque": "235 Nm at 1500 - 2600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-CDI--W-202-DE-22-LA-LR-1998---2000.xhtml?oid=5494"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2000-05",
+      "torqueNm": 235,
+      "torqueRpm": "1500 - 2600",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "29,811",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-cdi-202-194": {
+      "acceleration": "5-speed manual transmission: 13.6 s | 5-speed automatic transmission: 13.9 s",
+      "boreAndStroke": "88.0 x 88.4 mm; since 08.1999: 88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.194",
-      "engineType": "611.960",
-      "from": "1998-03",
-      "gearing": "717.466 / 722.614 / 722.699",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "19.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 DE 22 LA LR",
+      "displacement": "2151 cc; since 08.1999: 2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "611.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-CDI-station-wagon--S-202-DE-22-LA-LR-1998---2001.xhtml?oid=5559"
+              }
+            ],
+            "value": "OM 611 DE 22 LA LR / 611.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.07 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1998-03"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-CDI-station-wagon--S-202-DE-22-LA-LR-1998---2001.xhtml?oid=5559"
+              }
+            ],
+            "value": "1998-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 8.2 / 5.1 / 6.2 l | 5-speed automatic transmission: 9.4 / 5.3 / 6.8 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 4.10; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.46 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.466 / 722.614 / 722.699"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-CDI-station-wagon--S-202-DE-22-LA-LR-1998---2001.xhtml?oid=5559"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1970 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1460 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 182 km/h | 5-speed automatic transmission: 179 km/h",
       "name": "C 200 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 75,
+      "powerPs": 102,
+      "powerRpm": "4200",
+      "prices": "04.1998: DM 51,272.00 02.1999: DM 51,852.00 08.1999: DM 52,432.00 01.2000: DM 53,244.00",
+      "productionPeriod": "06.1998 - 01.2001",
+      "ratedOutput": "75 kW / 102 hp at 4200 rpm",
+      "ratedTorque": "235 Nm at 1500 - 2600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-CDI-station-wagon--S-202-DE-22-LA-LR-1998---2001.xhtml?oid=5559"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": "2001-01",
+      "torqueNm": 235,
+      "torqueRpm": "1500 - 2600",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "18,117",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-compressor-202-025": {
+      "acceleration": "5-speed manual transmission: 8.4 s | 5-speed automatic transmission: 8.4 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.025",
-      "engineType": "111.944",
-      "from": "1995-09",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 E 20 ML",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "111.944"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Compressor--W-202-E-20-ML-1997---2000.xhtml?oid=5499"
+              }
+            ],
+            "value": "M 111 E 20 ML / 111.944"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1995-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Compressor--W-202-E-20-ML-1997---2000.xhtml?oid=5499"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.6 / 7.5 / 9.8 l | 5-speed automatic transmission: 7.4 / 9.8 / 13.9 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection device with hot-film air mass sensor (HFM) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1890 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1410 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 230 km/h | 5-speed automatic transmission: 227 km/h",
       "name": "C 200 Compressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 141,
+      "powerPs": 192,
+      "powerRpm": "5300",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1997 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "141 kW / 192 hp at 5300 rpm",
+      "ratedTorque": "270 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Compressor--W-202-E-20-ML-1997---2000.xhtml?oid=5499"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "12,344"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Compressor--W-202-E-20-ML-1997---2000.xhtml?oid=5499"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "torqueNm": 270,
+      "torqueRpm": "2500 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "12,344"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Compressor--W-202-E-20-ML-1997---2000.xhtml?oid=5499"
+              }
+            ],
+            "value": "a total of 12,344 (since 09.1995)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-d-202-180": {
       "code": "202.180",
@@ -168,46 +1202,522 @@
       "unitsProduced": "39,207"
     },
     "c-200-diesel-202-122": {
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.122",
-      "engineType": "604.915",
-      "from": "1996-04",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 D 20/2",
+      "displacement": "1997 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "604.915"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel--W-202-D-202-1997---1998.xhtml?oid=5496"
+              }
+            ],
+            "value": "OM 604 D 20 / 604.915"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1996-04"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel--W-202-D-202-1997---1998.xhtml?oid=5496"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 10.2 / 5.8 / 7.4 l | 5-speed automatic transmission: 10.6 / 6.0 / 7.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1870 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1390 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 172 km/h | 5-speed automatic transmission: 168 km/h",
       "name": "C 200 Diesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 65,
+      "powerPs": 88,
+      "powerRpm": "5000",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1997 - 07.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "65 kW / 88 hp at 5000 rpm",
+      "ratedTorque": "135 Nm at 2000 - 4650 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel--W-202-D-202-1997---1998.xhtml?oid=5496"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "1,063"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel--W-202-D-202-1997---1998.xhtml?oid=5496"
+              }
+            ],
+            "value": "1998-07"
+          }
+        ]
+      },
+      "torqueNm": 135,
+      "torqueRpm": "2000 - 4650",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "export model for Portugal",
+      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1,063"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel--W-202-D-202-1997---1998.xhtml?oid=5496"
+              }
+            ],
+            "value": "a total of 1063 (from 04.1996)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
+    },
+    "c-200-diesel-station-wagon-202-182": {
+      "boreAndStroke": "84.0 x 87.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.182",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 D 20/2",
+      "displacement": "1997 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 604 D 20 / 604.915",
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1997-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 10.2 / 5.8 / 7.4 l | 5-speed automatic transmission: 10.6 / 6.0 / 7.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1950 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1440 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 170 km/h | 5-speed automatic transmission: 166 km/h",
+      "name": "C 200 Diesel station wagon",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 65,
+      "powerPs": 88,
+      "powerRpm": "5000",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1997 - 06.1998",
+      "ratedOutput": "65 kW / 88 hp at 5000 rpm",
+      "ratedTorque": "135 Nm at 2000 - 4650 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1997---1998.xhtml?oid=5558"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1998-06",
+      "torqueNm": 135,
+      "torqueRpm": "2000 - 4650",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "export model for Portugal",
+      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 174 (from 06.1996)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-kompressor-202-082": {
+      "acceleration": "5-speed manual transmission: 8.4 s | 5-speed automatic transmission: 8.5 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.082",
-      "engineType": "111.944",
-      "from": "1996-11",
-      "gearing": "717.460 / 722.605",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 20 ML",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.944"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-1997---2000.xhtml?oid=5563"
+              }
+            ],
+            "value": "M 111 E 20 ML / 111.944"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-11"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-1997---2000.xhtml?oid=5563"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.6 / 7.5 / 9.8 l | 5-speed automatic transmission: 13.9 / 7.4 / 9.8 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection device with hot-film air mass sensor (HFM) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.460 / 722.605"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-1997---2000.xhtml?oid=5563"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1945 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1465 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 226 km/h | 5-speed automatic transmission: 223 km/h",
       "name": "C 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 141,
+      "powerPs": 192,
+      "powerRpm": "5300",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1997 - 06.2000",
+      "ratedOutput": "141 kW / 192 hp at 5300 rpm",
+      "ratedTorque": "270 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-1997---2000.xhtml?oid=5563"
         }
       ],
-      "to": "2000-08"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-08"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-1997---2000.xhtml?oid=5563"
+              }
+            ],
+            "value": "2000-06"
+          }
+        ]
+      },
+      "torqueNm": 270,
+      "torqueRpm": "2500 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "a total of 4,636 (since 09.1996)",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-200-kompressor-202-087": {
+      "acceleration": "6-speed manual transmission: 9.3 s | 5-speed automatic transmission: 9.8 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.087",
-      "engineType": "111.956",
-      "from": "2000-09",
-      "gearing": "716.627 / 722.616",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 20 ML EVO",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.956"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-EVO-2000---2001.xhtml?oid=5568"
+              }
+            ],
+            "value": "M 111 E 20 ML EVO / 111.956"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-EVO-2000---2001.xhtml?oid=5568"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.2 / 7.2 / 9.4 l | 5-speed automatic transmission: 13.7 / 7.2 / 9.5 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "716.627 / 722.616"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-EVO-2000---2001.xhtml?oid=5568"
+              }
+            ],
+            "value": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1955 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1475 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "6-speed manual transmission: 215 km/h | 5-speed automatic transmission: 212 km/h",
       "name": "C 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 120,
+      "powerPs": 163,
+      "powerRpm": "5300",
+      "prices": "04.2000: DM 55,332.00",
+      "productionPeriod": "03.2000 / 05.2000 - 01.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "120 kW / 163 hp at 5300 rpm",
+      "ratedTorque": "230 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Kompressor-station-wagon--S-202-E-20-ML-EVO-2000---2001.xhtml?oid=5568"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": "2001-01",
+      "torqueNm": 230,
+      "torqueRpm": "2500 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "4,605",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-220-202-022": {
       "code": "202.022",
@@ -223,19 +1733,210 @@
       "to": "1996-08",
       "unitsProduced": "140,915"
     },
-    "c-220-cdi-202-193": {
-      "code": "202.193",
-      "engineType": "611.960",
-      "from": "1997-09",
-      "gearing": "717.460 / 717.466 / 722.612 / 722.614",
+    "c-220-cdi-202-133": {
+      "acceleration": "5-speed manual transmission: 10.5 s | 5-speed automatic transmission: 10.8 s",
+      "boreAndStroke": "88.0 x 88.4 mm; since 08.1999: 88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.133",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "19.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 DE 22 LA",
+      "displacement": "2151 cc; since 08.1999: 2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 611 DE 22 LA / 611.960",
+      "finalDriveRatio": "5-speed manual transmission: 3.07 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1998-01",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 8.2 / 5.0 / 6.1 l | 5-speed automatic transmission: 9.2 / 5.3 / 6.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 4.10; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.46 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1890 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1410 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 198 km/h | 5-speed automatic transmission: 194 km/h",
       "name": "C 220 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 92,
+      "powerPs": 125,
+      "powerRpm": "4200",
+      "prices": "09.1997: DM 51,175.00 04.1998: DM 51,620.00 02.1999: DM 52,200.00 08.1999: DM 52,780.00 01.2000: DM 53,592.00",
+      "productionPeriod": "03.1997 / 01.1998 - 05.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "92 kW / 125 hp at 4200 rpm",
+      "ratedTorque": "300 Nm at 1800 - 2600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-CDI--W-202-DE-22-LA-1997---2000.xhtml?oid=5490"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2000-05",
+      "torqueNm": 300,
+      "torqueRpm": "1800 - 2600",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "58,951",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
+    },
+    "c-220-cdi-202-193": {
+      "acceleration": "5-speed manual transmission: 10.1 s | 5-speed automatic transmission: 11.3 s",
+      "boreAndStroke": "88.0 x 88.4 mm; since 08.1999: 88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.193",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "19.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 DE 22 LA",
+      "displacement": "2151 cc; since 08.1999: 2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "611.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-CDI-station-wagon--S-202-DE-22-LA-1998---2001.xhtml?oid=5554"
+              }
+            ],
+            "value": "OM 611 DE 22 LA / 611.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.07 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1997-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-CDI-station-wagon--S-202-DE-22-LA-1998---2001.xhtml?oid=5554"
+              }
+            ],
+            "value": "1998-01"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 8.2 / 5.1 / 6.2 l | 5-speed automatic transmission: 9.4 / 5.3 / 6.8 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 4.10; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.46 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.460 / 717.466 / 722.612 / 722.614"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-CDI-station-wagon--S-202-DE-22-LA-1998---2001.xhtml?oid=5554"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1970 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1460 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 195 km/h | 5-speed automatic transmission: 192 km/h",
+      "name": "C 220 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 92,
+      "powerPs": 125,
+      "powerRpm": "4200",
+      "prices": "09.1997: DM 54,395.00 04.1998: DM 54,868.00 02.1999: DM 55,448.00 08.1999: DM 56,028.00 01.2000: DM 56,840.00",
+      "productionPeriod": "05.1997 / 01.1998 - 01.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "92 kW / 125 hp at 4200 rpm",
+      "ratedTorque": "300 Nm at 1800 - 2600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-CDI-station-wagon--S-202-DE-22-LA-1998---2001.xhtml?oid=5554"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": "2001-01",
+      "torqueNm": 300,
+      "torqueRpm": "1800 - 2600",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "50,104",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-220-d-202-182": {
       "code": "202.182",
@@ -252,102 +1953,1176 @@
       "to": "2001-01"
     },
     "c-220-diesel-202-121": {
+      "acceleration": "5-speed manual transmission: 16.3 s | 5-speed automatic transmission: 17.4 s",
+      "boreAndStroke": "89.0 x 86.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.121",
-      "engineType": "604.910",
-      "from": "1993-08",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 D 22",
+      "displacement": "2155 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "604.910"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel--W-202-D-22-1997---1999.xhtml?oid=5486"
+              }
+            ],
+            "value": "OM 604 D 22 / 604.910"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1993-08"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel--W-202-D-22-1997---1999.xhtml?oid=5486"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 5.3 / 6.9 / 8.5 l | 5-speed automatic transmission: 5.4 / 7.1 / 8.2 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1880 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1400 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 175 km/h | 5-speed automatic transmission: 172 km/h",
       "name": "C 220 Diesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 70,
+      "powerPs": 95,
+      "powerRpm": "5000",
+      "prices": "06.1997: DM 47,265.00",
+      "productionPeriod": "06.1997 - 05.1999",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "70 kW / 95 hp at 5000 rpm",
+      "ratedTorque": "150 Nm at 3100 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel--W-202-D-22-1997---1999.xhtml?oid=5486"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "146,193"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel--W-202-D-22-1997---1999.xhtml?oid=5486"
+              }
+            ],
+            "value": "1999-05"
+          }
+        ]
+      },
+      "torqueNm": 150,
+      "torqueRpm": "3100 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "from 06.1998 only available as a reduced-performance taxi variant with a 55 kW (75 hp) vegetable oil methylester engine",
+      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "146,193"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel--W-202-D-22-1997---1999.xhtml?oid=5486"
+              }
+            ],
+            "value": "a total of 146,193 (from 06.1997)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
+    },
+    "c-220-diesel-station-wagon-202-182": {
+      "acceleration": "5-speed manual transmission: 16.6 s | 5-speed automatic transmission: 17.0 s",
+      "boreAndStroke": "89.0 x 86.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.182",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 D 22",
+      "displacement": "2155 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 604 D 22 / 604.910",
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1997-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 5.3 / 6.9 / 8.8 l | 5-speed automatic transmission: 5.5 / 7.1 / 8.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1960 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1450 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 173 km/h | 5-speed automatic transmission: 170 km/h",
+      "name": "C 220 Diesel station wagon",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 70,
+      "powerPs": 95,
+      "powerRpm": "5000",
+      "prices": "06.1997: DM 50,485.00",
+      "productionPeriod": "06.1997 - 05.1999",
+      "ratedOutput": "70 kW / 95 hp at 5000 rpm",
+      "ratedTorque": "150 Nm at 3100 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1999-05",
+      "torqueNm": 150,
+      "torqueRpm": "3100 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "from 06.1998 only available as a reduced-performance taxi variant with a 55 kW (75 hp) vegetable oil methylester engine",
+      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 17,988 (from 06.1997)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-230-202-023": {
+      "acceleration": "5-speed manual transmission: 10.5 s | 5-speed automatic transmission: 10.6 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.023",
-      "engineType": "111.974",
-      "from": "1996-05",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 E 23",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "111.974"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230--W-202-E-23-1997---1998.xhtml?oid=5495"
+              }
+            ],
+            "value": "M 111 E 23 / 111.974"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1996-05"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230--W-202-E-23-1997---1998.xhtml?oid=5495"
+              }
+            ],
+            "value": "1997-07"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.5 / 8.1 / 11.5 l | 5-speed automatic transmission: 6.4 / 8.0 / 11.0 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1890 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1410 kg",
+      "length": "4487 mm",
+      "maximumSpeed": "5-speed manual transmission: 210 km/h | 5-speed automatic transmission: 207 km/h",
       "name": "C 230",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 110,
+      "powerPs": 150,
+      "powerRpm": "5400",
+      "prices": "from 07.1997 no longer available in Germany",
+      "productionPeriod": "07.1997 - 06.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "110 kW / 150 hp at 5400 rpm",
+      "ratedTorque": "210 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230--W-202-E-23-1997---1998.xhtml?oid=5495"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "59,706"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230--W-202-E-23-1997---1998.xhtml?oid=5495"
+              }
+            ],
+            "value": "1998-06"
+          }
+        ]
+      },
+      "torqueNm": 210,
+      "torqueRpm": "3700 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "from 07.1997 only available for export or for production as CKD parts kit",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "59,706"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230--W-202-E-23-1997---1998.xhtml?oid=5495"
+              }
+            ],
+            "value": "a total of 59,706 (from 10.1995)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1720 mm"
     },
     "c-230-202-083": {
+      "acceleration": "5-speed manual transmission: 10.7 s | 5-speed automatic transmission: 11.3 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.083",
-      "engineType": "111.974",
-      "from": "1996-06",
-      "gearing": "717.417 / 722.600",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 23",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.974"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-station-wagon--S-202-E-23-1997---1998.xhtml?oid=5557"
+              }
+            ],
+            "value": "M 111 E 23 / 111.974"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-station-wagon--S-202-E-23-1997---1998.xhtml?oid=5557"
+              }
+            ],
+            "value": "1997-07"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.5 / 8.1 / 11.5 l | 5-speed automatic transmission: 6.4 / 8.0 / 11.0 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.417 / 722.600"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-station-wagon--S-202-E-23-1997---1998.xhtml?oid=5557"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1950 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1450 kg",
+      "length": "4487 mm",
+      "maximumSpeed": "5-speed manual transmission: 207 km/h | 5-speed automatic transmission: 204 km/h",
       "name": "C 230",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 110,
+      "powerPs": 150,
+      "powerRpm": "5400",
+      "prices": "from 07.1997 no longer available in Germany",
+      "productionPeriod": "07.1997 - 02.1998",
+      "ratedOutput": "110 kW / 150 hp at 5400 rpm",
+      "ratedTorque": "210 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-station-wagon--S-202-E-23-1997---1998.xhtml?oid=5557"
         }
       ],
-      "to": "1998-06"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1998-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-station-wagon--S-202-E-23-1997---1998.xhtml?oid=5557"
+              }
+            ],
+            "value": "1998-02"
+          }
+        ]
+      },
+      "torqueNm": 210,
+      "torqueRpm": "3700 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "from 07.1997 only available for export or for production as CKD parts kit",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "a total of 6299 (from 10.1995)",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1720 mm"
     },
     "c-230-compressor-202-024": {
+      "acceleration": "5-speed manual transmission: 8.4 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.024",
-      "engineType": "111.975",
-      "from": "1995-09",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 202 E 23 ML",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "111.975"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Compressor--W-202-E-23-ML-1997---2000.xhtml?oid=5487"
+              }
+            ],
+            "value": "M 111 E 23 ML / 111.975"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1995-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Compressor--W-202-E-23-ML-1997---2000.xhtml?oid=5487"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.1 / 7.8 / 10.9 l | 5-speed automatic transmission: 6.2 / 8.0 / 10.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection device with hot-film air mass sensor (HFM) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1890 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1420 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 230 km/h | 5-speed automatic transmission: 227 km/h",
       "name": "C 230 Compressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 142,
+      "powerPs": 193,
+      "powerRpm": "5300",
+      "prices": "06.1997: DM 56,580.00 04.1998: DM 57,072.00 08.1999: DM 57,536.00",
+      "productionPeriod": "06.1997 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "142 kW / 193 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Compressor--W-202-E-23-ML-1997---2000.xhtml?oid=5487"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "63,595"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Compressor--W-202-E-23-ML-1997---2000.xhtml?oid=5487"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "63,595"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Compressor--W-202-E-23-ML-1997---2000.xhtml?oid=5487"
+              }
+            ],
+            "value": "a total of 63,595 (since 06.1995)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-230-kompressor-202-085": {
+      "acceleration": "5-speed manual transmission: 8.5 s | 5-speed automatic transmission: 8.5 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.085",
-      "engineType": "111.975",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 E 23 ML",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "111.975"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Kompressor-station-wagon--S-202-E-23-ML-1997---2000.xhtml?oid=5564"
+              }
+            ],
+            "value": "M 111 E 23 ML / 111.973"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-06",
-      "gearing": "717.460 / 722.605",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.1 / 8.0 / 11.2 l | 5-speed automatic transmission: 6.2 / 8.2 / 11.0 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection device with hot-film air mass sensor (HFM) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.460 / 722.605"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Kompressor-station-wagon--S-202-E-23-ML-1997---2000.xhtml?oid=5564"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1980 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1500 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 226 km/h | 5-speed automatic transmission: 223 km/h",
       "name": "C 230 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 142,
+      "powerPs": 193,
+      "powerRpm": "5300",
+      "prices": "06.1997: DM 59,800.00 04.1998: DM 60,320.00 08.1999: DM 60,784.00",
+      "productionPeriod": "06.1997 - 06.2000",
+      "ratedOutput": "142 kW / 193 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Kompressor-station-wagon--S-202-E-23-ML-1997---2000.xhtml?oid=5564"
         }
       ],
-      "to": "2000-09"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-230-Kompressor-station-wagon--S-202-E-23-ML-1997---2000.xhtml?oid=5564"
+              }
+            ],
+            "value": "2000-06"
+          }
+        ]
+      },
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "2,483",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
+    },
+    "c-240-202-026": {
+      "acceleration": "5-speed manual transmission: 9.3 s | 5-speed automatic transmission: 9.9 s",
+      "boreAndStroke": "83.2 x 73.5 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.026",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "W 202 E 24",
+      "displacement": "2398 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 112 E 24 / 112.910",
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27; since 08.1999: 3.67",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1997-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.9 / 8.6 / 12.1 l | 5-speed automatic transmission: 6.8 / 8.4 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1900 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1420 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 218 km/h | 5-speed automatic transmission: 214 km/h",
+      "name": "C 240",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 125,
+      "powerPs": 170,
+      "powerRpm": "5900",
+      "prices": "06.1997: DM 55,085.00 04.1998: DM 58,812.00 02.1999: DM 59,392.00 08.1999: DM 59,972.00 01.2000: DM 60,668.00",
+      "productionPeriod": "01.1997 / 06.1997 - 05.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 5900 rpm",
+      "ratedTorque": "225 Nm at 3000 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240--W-202-E-24-1997---2000.xhtml?oid=5488"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2000-05",
+      "torqueNm": 225,
+      "torqueRpm": "3000 - 5000",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "40,878",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-240-202-086": {
+      "acceleration": "5-speed manual transmission: 9.5 s | 5-speed automatic transmission: 10.1 s",
+      "boreAndStroke": "83.2 x 73.5 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.086",
-      "engineType": "112.910",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 202 E 24",
+      "displacement": "2398 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "112.910"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon--S-202-E-24-1997---2000.xhtml?oid=5555"
+              }
+            ],
+            "value": "M 112 E 24 / 112.910"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27; since 08.1999: 3.67",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-06",
-      "gearing": "717.464 / 722.609",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.9 / 8.6 / 12.1 l | 5-speed automatic transmission: 6.8 / 8.4 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.464 / 722.609"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon--S-202-E-24-1997---2000.xhtml?oid=5555"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1970 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1470 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 216 km/h | 5-speed automatic transmission: 212 km/h",
       "name": "C 240",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 125,
+      "powerPs": 170,
+      "powerRpm": "5900",
+      "prices": "06.1997: DM 58,305.00 04.1998: DM 62,060.00 02.1999: DM 62,640.00 08.1999: DM 63,220.00 01.2000: DM 63,916.00",
+      "productionPeriod": "11.1996 / 06.1997 - 06.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 5900 rpm",
+      "ratedTorque": "225 Nm at 3000 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon--S-202-E-24-1997---2000.xhtml?oid=5555"
         }
       ],
-      "to": "2000-09"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon--S-202-E-24-1997---2000.xhtml?oid=5555"
+              }
+            ],
+            "value": "2000-06"
+          }
+        ]
+      },
+      "torqueNm": 225,
+      "torqueRpm": "3000 - 5000",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "14,803",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-240-202-088": {
+      "acceleration": "6-speed manual transmission: 9.0 s | 5-speed automatic transmission: 9.6 s",
+      "boreAndStroke": "89.9 x 68.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.088",
-      "engineType": "112.915",
-      "from": "2000-09",
-      "gearing": "716.626 / 722.698",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 202 E 26",
+      "displacement": "2597 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "112.915"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon-26-liter-engine--S-202-E-26-2000---2001.xhtml?oid=5569"
+              }
+            ],
+            "value": "M 112 E 26 / 112.950"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon-26-liter-engine--S-202-E-26-2000---2001.xhtml?oid=5569"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 15.8 / 8.1 / 10.9 l | 5-speed automatic transmission: 14.4 / 7.8 / 10.2 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "716.626 / 722.698"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon-26-liter-engine--S-202-E-26-2000---2001.xhtml?oid=5569"
+              }
+            ],
+            "value": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1980 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1480 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "6-speed manual transmission: 218 km/h | 5-speed automatic transmission: 215 km/h",
       "name": "C 240",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "04.2000: DM 63,916.00",
+      "productionPeriod": "03.2000 / 05.2000 - 01.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 5500 /min",
+      "ratedTorque": "240 Nm at 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-240-station-wagon-26-liter-engine--S-202-E-26-2000---2001.xhtml?oid=5569"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": "2001-01",
+      "torqueNm": 240,
+      "torqueRpm": "4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "1651",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-250-diesel-202-125": {
       "code": "202.125",
@@ -364,32 +3139,316 @@
       "unitsProduced": "44,801"
     },
     "c-250-turbodiesel-202-128": {
+      "acceleration": "5-speed manual transmission: 10.2 s | 5-speed automatic transmission: 9.9 s",
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.128",
-      "engineType": "605.960",
-      "from": "1995-09",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection, exhaust TC with charge-air cooling and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "W 202 D 25 LA",
+      "displacement": "2497 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "605.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel--W-202-D-25-LA-1997---2000.xhtml?oid=5497"
+              }
+            ],
+            "value": "OM 605 D 25 LA / 605.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1995-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel--W-202-D-25-LA-1997---2000.xhtml?oid=5497"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 5.3 / 7.2 / 9.4 l | 5-speed automatic transmission: 5.2 / 6.9 / 8.8 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically-electronically controlled; Bosch 5-plunger injection pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1960 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1480 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 203 km/h | 5-speed automatic transmission: 200 km/h",
       "name": "C 250 Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 110,
+      "powerPs": 150,
+      "powerRpm": "4400",
+      "prices": "06.1997: DM 54,625.00 04.1998: DM 55,100.00 02.1999: DM 55,680.00 08.1999: DM 56,260.00 01.2000: DM 56,956.00",
+      "productionPeriod": "06.1997 - 05.2000",
+      "ratedOutput": "110 kW / 150 hp at 4400 rpm",
+      "ratedTorque": "280 Nm at 1800 - 3600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel--W-202-D-25-LA-1997---2000.xhtml?oid=5497"
         }
       ],
-      "to": "1997-06",
-      "unitsProduced": "59,772"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "1997-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel--W-202-D-25-LA-1997---2000.xhtml?oid=5497"
+              }
+            ],
+            "value": "2000-05"
+          }
+        ]
+      },
+      "torqueNm": 280,
+      "torqueRpm": "1800 - 3600",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w202"
+              }
+            ],
+            "value": "59,772"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel--W-202-D-25-LA-1997---2000.xhtml?oid=5497"
+              }
+            ],
+            "value": "a total of 59,772 (from 09.1995)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-250-turbodiesel-202-188": {
+      "acceleration": "5-speed manual transmission: 10.5 s | 5-speed automatic transmission: 10.5 s",
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.188",
-      "engineType": "605.960",
-      "from": "1996-06",
-      "gearing": "717.460 / 722.604 / 722.612",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection, exhaust TC with charge-air cooling and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "S 202 D 25 LA",
+      "displacement": "2497 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "605.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel-station-wagon--S-202-D-25-LA-1997---2000.xhtml?oid=5556"
+              }
+            ],
+            "value": "OM 605 D 25 LA / 605.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 2.87",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel-station-wagon--S-202-D-25-LA-1997---2000.xhtml?oid=5556"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 5.3 / 7.2 / 9.4 l | 5-speed automatic transmission: 5.2 / 6.9 / 8.8 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically-electronically controlled; Bosch 5-plunger injection pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.460 / 722.604 / 722.612"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel-station-wagon--S-202-D-25-LA-1997---2000.xhtml?oid=5556"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2000 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1520 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 5-speed automatic transmission: 200 km/h",
       "name": "C 250 Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 110,
+      "powerPs": 150,
+      "powerRpm": "4400",
+      "prices": "06.1997: DM 57,845.00 04.1998: DM 58,348.00 02.1999: DM 58,928.00 08.1999: DM 59,508.00 01.2000: DM 60,204.00",
+      "productionPeriod": "06.1997 - 11.2000",
+      "ratedOutput": "110 kW / 150 hp at 4400 rpm",
+      "ratedTorque": "280 Nm at 1800 - 3600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel-station-wagon--S-202-D-25-LA-1997---2000.xhtml?oid=5556"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2001-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-250-Turbodiesel-station-wagon--S-202-D-25-LA-1997---2000.xhtml?oid=5556"
+              }
+            ],
+            "value": "2000-11"
+          }
+        ]
+      },
+      "torqueNm": 280,
+      "torqueRpm": "1800 - 3600",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "a total of 23,245 (since 06.1995)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-280-202-028": {
       "code": "202.028",
@@ -406,18 +3465,209 @@
       "unitsProduced": "103,374"
     },
     "c-280-202-089": {
+      "acceleration": "5-speed manual transmission: 8.5 s | 6-speed manual transmission: 8.2 s | 5-speed automatic transmission: 8.7 s",
+      "boreAndStroke": "89.9 x 73.5 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.089",
-      "engineType": "112.920",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 202 E 28",
+      "displacement": "2799 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "112.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-280-station-wagon--S-202-E-28-1997---2000.xhtml?oid=5553"
+              }
+            ],
+            "value": "M 112 E 28 / 112.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-06",
-      "gearing": "717.465 / 716.626 / 722.606 / 722.617",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.9 / 8.6 / 12.5 l | 6-speed manual transmission: 15.9 / 8.0 / 11.0 l | 5-speed automatic transmission: 6.7 / 8.3 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard (until 06.2000) | 6-speed manual transmission: as standard (from 06.2000) | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.465 / 716.626 / 722.606 / 722.617"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-280-station-wagon--S-202-E-28-1997---2000.xhtml?oid=5553"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1970 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1480 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 230 km/h | 6-speed manual transmission: 228 km/h | 5-speed automatic transmission: 226 km/h",
       "name": "C 280",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 145,
+      "powerPs": 197,
+      "powerRpm": "5800",
+      "prices": "06.1997: DM 62,790.00 04.1998: DM 66,584.00 02.1999: DM 67,164.00 08.1999: DM 67,744.00 01.2000: DM 68,440.00",
+      "productionPeriod": "11.1996 / 06.1997 - 11.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "145 kW / 197 hp at 5800 rpm",
+      "ratedTorque": "265 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-280-station-wagon--S-202-E-28-1997---2000.xhtml?oid=5553"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2001-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-280-station-wagon--S-202-E-28-1997---2000.xhtml?oid=5553"
+              }
+            ],
+            "value": "2000-11"
+          }
+        ]
+      },
+      "torqueNm": 265,
+      "torqueRpm": "3000 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "2823",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
+    },
+    "c-280-v6-engine-202-029": {
+      "acceleration": "5-speed manual transmission: 8.3 s | 5-speed automatic transmission: 8.5 s",
+      "boreAndStroke": "89.9 x 73.5 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.029",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "W 202 E 28",
+      "displacement": "2799 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 112 E 28 / 112.920",
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1997-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 6.9 / 8.6 / 12.5 l | 5-speed automatic transmission: 6.7 / 8.3 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1910 kg",
+      "height": "1427 mm (\"Esprit\", \"Sport\": 1395 mm)",
+      "kerbWeight": "1430 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 232 km/h | 5-speed automatic transmission: 228 km/h",
+      "name": "C 280 (V6 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 145,
+      "powerPs": 197,
+      "powerRpm": "5800",
+      "prices": "06.1997: DM 59,570.00 04.1998: DM 63,336.00 02.1999: DM 63,916.00 08.1999: DM 64,696.00 01.2000: DM 65,192.00",
+      "productionPeriod": "11.1996 / 05.1997 - 05.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "145 kW / 197 hp at 5800 rpm",
+      "ratedTorque": "265 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-280-V6-engine--W-202-E-28-1997---2000.xhtml?oid=5492"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2000-05",
+      "torqueNm": 265,
+      "torqueRpm": "3000 - 4800",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 R 15 91 V",
+      "unitsProduced": "40,146",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1723 mm"
     },
     "c-36-amg-202-028": {
       "code": "202.028",
@@ -433,19 +3683,365 @@
       "to": "1997-06",
       "unitsProduced": "5,221"
     },
-    "c-43-amg-202-093": {
-      "code": "202.093",
-      "engineType": "113.944",
-      "from": "1997-08",
-      "gearing": "722.621 / 722.631",
+    "c-43-amg-202-033": {
+      "acceleration": "1: 6.5 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.033",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 202 E 43",
+      "displacement": "4266 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 43 / 113.944",
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1997-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 7.6 / 9.2 / 13.1 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1970 kg",
+      "height": "1387 mm",
+      "kerbWeight": "1570 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "C 43 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 225,
+      "powerPs": 306,
+      "powerRpm": "5850",
+      "prices": "09.1997: DM 114,425.00 04.1998: DM 115,420.00",
+      "productionPeriod": "10.1997 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "225 kW / 306 hp at 5850 rpm",
+      "ratedTorque": "410 Nm at 3250 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-43-AMG--W-202-E-43-1997---2000.xhtml?oid=5493"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2000-05",
+      "torqueNm": 410,
+      "torqueRpm": "3250 - 5000",
+      "track": "1509 / 1483 mm",
+      "tyres": "front: 225/45 ZR 17; rear: 245/40 ZR 17",
+      "unitsProduced": "3085",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1723 mm"
+    },
+    "c-43-amg-202-093": {
+      "acceleration": "1: 6.7 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.093",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "S 202 E 43",
+      "displacement": "4266 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "113.944"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-43-AMG-station-wagon--S-202-E-43-1997---2000.xhtml?oid=5565"
+              }
+            ],
+            "value": "M 113 E 43 / 113.944"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1997-08"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-43-AMG-station-wagon--S-202-E-43-1997---2000.xhtml?oid=5565"
+              }
+            ],
+            "value": "1997-09"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 7.7 / 9.4 / 13.1 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "722.621 / 722.631"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-43-AMG-station-wagon--S-202-E-43-1997---2000.xhtml?oid=5565"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2010 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1610 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "C 43 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 225,
+      "powerPs": 306,
+      "powerRpm": "5850",
+      "prices": "09.1997: DM 117,127.50 04.1998: DM 118,146.00",
+      "productionPeriod": "09.1997 - 07.2000",
+      "ratedOutput": "225 kW / 306 hp at 5850 rpm",
+      "ratedTorque": "410 Nm at 3250 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-43-AMG-station-wagon--S-202-E-43-1997---2000.xhtml?oid=5565"
         }
       ],
-      "to": "2000-05"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2000-05"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-43-AMG-station-wagon--S-202-E-43-1997---2000.xhtml?oid=5565"
+              }
+            ],
+            "value": "2000-07"
+          }
+        ]
+      },
+      "torqueNm": 410,
+      "torqueRpm": "3250 - 5000",
+      "track": "1509 / 1483 mm",
+      "tyres": "front: 225/45 ZR 17; rear: 245/40 ZR 17",
+      "unitsProduced": "772",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1723 mm"
+    },
+    "c-55-amg-202-033": {
+      "acceleration": "1: 5.5 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.033",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 202 E 55",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 55 / 113.983",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1998-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.1 / 8.5 / 11.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1970 kg",
+      "height": "1387 mm",
+      "kerbWeight": "1570 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "C 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 255,
+      "powerPs": 347,
+      "powerRpm": "5500",
+      "prices": "Conversion price, based on C 43 AMG: 04.1999: DM 57,420.00",
+      "productionPeriod": "07.1998 - 05.2000",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "255 kW / 347 hp at 5500 rpm",
+      "ratedTorque": "510 Nm at 3000 - 4300 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-55-AMG--W-202-E-55-1998---2000.xhtml?oid=5500"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2000-05",
+      "torqueNm": 510,
+      "torqueRpm": "3000 - 4300",
+      "track": "1509 / 1483 mm",
+      "tyres": "front: 225/45 ZR 17; rear: 245/40 ZR 17",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1723 mm"
+    },
+    "c-55-amg-station-wagon-202-093": {
+      "acceleration": "1: 5.7 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "202.093",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "S 202 E 55",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 55 / 113.983",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.1 / 8.5 / 11.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2010 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1610 kg",
+      "length": "4516 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "C 55 AMG station wagon",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 255,
+      "powerPs": 347,
+      "powerRpm": "5500",
+      "prices": "conversion price, based on C 43 AMG Estate: 04.1999: DM 57,420.00",
+      "productionPeriod": "07.1998 - 2000",
+      "ratedOutput": "255 kW / 347 hp at 5500 rpm",
+      "ratedTorque": "510 Nm at 3000 - 4300 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-55-AMG-station-wagon--S-202-E-55-1998---2000.xhtml?oid=5566"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "torqueNm": 510,
+      "torqueRpm": "3000 - 4300",
+      "track": "1509 / 1483 mm",
+      "tyres": "front: 225/45 ZR 17; rear: 245/40 ZR 17",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1723 mm"
     }
   }
 }

@@ -89,3 +89,12 @@ void test("two levels of special protection are two cars, though a name without 
   assert.equal(matchVariant({ b: variants.b }, "R 20 (special protection model B6)", "1"), undefined)
   assert.equal(matchVariant(variants, "R 30 Guard (special protection model B4)", "2"), "c")
 })
+
+void test("an engine's size, the 1993 renaming, an AMG supercharger and German protection wording do not make another car", () => {
+  const variants = { a: { name: "R 20", code: "1" }, b: { name: "600 SL", code: "2" }, c: { name: "S 55 AMG Kompressor", code: "3" }, d: { name: "R 30 Guard (special protection model B6/B7)", code: "4" } }
+  assert.equal(matchVariant(variants, "R 20 station wagon (2.0-liter engine)", "1"), "a")
+  assert.equal(matchVariant(variants, "SL 600", "2"), "b")
+  assert.equal(matchVariant(variants, "S 55 AMG", "3"), "c")
+  assert.equal(matchVariant(variants, "R 30 Guard (Sonderschutz-Ausführung B6/B7)", "4"), "d")
+  assert.equal(matchVariant(variants, "R 20 (3.4-liter engine)", "1"), undefined)
+})

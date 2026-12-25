@@ -25,121 +25,890 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz M-Class (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_M-Class"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/163-series-M-Class-sport-utility-vehicles-2001---2004.xhtml?oid=4813"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/163-series-M-Class-1997---2001.xhtml?oid=4806"
     }
   ],
   "type": "item",
   "variant": {
     "ml-230-163-136": {
+      "acceleration": "1: 12.7 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: dry single-disc clutch",
       "code": "163.136",
-      "engineType": "111.977",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 163 E 23",
+      "displacement": "2295 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "111.977"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-230--W-163-E-23-1998---2000.xhtml?oid=4811"
+              }
+            ],
+            "value": "M 111 E 23 / 111.977"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: 4.78; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "1998-04",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.1 / 10.0 / 12.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 70 l",
+      "gearRatios": "1: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 5-speed manual transmission",
+      "grossWeight": "2650 kg; since .1999: 2750 kg",
+      "height": "1807 mm",
+      "kerbWeight": "1930 kg; since .1999: 2050 kg",
+      "length": "4587 mm",
+      "maximumSpeed": "1: 177 km/h",
       "name": "ML 230",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 110,
+      "powerPs": 150,
+      "powerRpm": "5400",
+      "prices": "09.1997: DM 60,950.00 04.1998: DM 61,480.00 02.1999: DM 62,118.00 09.1999: DM 62,698.00",
+      "productionPeriod": "03.1998 / 04.1998 - 03.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "110 kW / 150 hp at 5400 rpm",
+      "ratedTorque": "220 Nm at 3700 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-230--W-163-E-23-1998---2000.xhtml?oid=4811"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2000-03",
-      "unitsProduced": "8,640"
+      "torqueNm": 220,
+      "torqueRpm": "3700 - 4800",
+      "track": "1565 / 1565 mm",
+      "tyres": "225/75 R 16 104 T",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "8,640"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-230--W-163-E-23-1998---2000.xhtml?oid=4811"
+              }
+            ],
+            "value": "8640"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 16 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1833 mm"
     },
     "ml-270-cdi-163-113": {
+      "acceleration": "1997-2001: 6-speed manual transmission: 11.7 s | 5-speed automatic transmission: 11.6 s | 2001-2004: 6-speed manual transmission: 11.9 s | 5-speed automatic transmission: 11.4 s",
+      "boreAndStroke": "88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.113",
-      "engineType": "612.963",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "18.0",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "W 163 DE 27 LA",
+      "displacement": "2685 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "612.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-270-CDI--W-163-DE-27-LA-1999---2001.xhtml?oid=4810"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-270-CDI--W-163-DE-27-LA-2001---2004.xhtml?oid=4814"
+              }
+            ],
+            "value": "OM 612 DE 27 LA / 612.963"
+          }
+        ]
+      },
+      "finalDriveRatio": "1997-2001: 6-speed manual transmission: front/rear: 3.46; transfer case: road 1.0 / off-road 2.64 | 5-speed automatic transmission: front/rear: ; transfer case: road 1.0 / off-road 2.64 | 2001-2004: 6-speed manual transmission: front/rear: 3.46; transfer case: road 1.0 / off-road 2.64 | 5-speed automatic transmission: front/rear: 3.46; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "1999-12",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1997-2001: 6-speed manual transmission: 12.4 / 7.7 / 9.4 l | 5-speed automatic transmission: 12.2 / 8.0 / 9.3 l | 2001-2004: 6-speed manual transmission: 12.4 / 7.7 / 9.4 l | 5-speed automatic transmission: 12.4 / 8.0 / 9.5 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "1997-2001: in front of the rear axle / 70 l | 2001-2004: in front of the rear axle / 83 l",
+      "gearRatios": "6-speed manual transmission: I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.0; VI. 0.82; R. 4.57 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1997-2001: 2810 kg | 2001-2004: 2870 kg",
+      "height": "1820 mm",
+      "kerbWeight": "1997-2001: 2115 kg | 2001-2004: 2175 kg",
+      "length": "1997-2001: 4587 mm | 2001-2004: 4638 mm",
+      "maximumSpeed": "6-speed manual transmission: 185 km/h | 5-speed automatic transmission: 183 km/h",
       "name": "ML 270 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 120,
+      "powerPs": 163,
+      "powerRpm": "4200",
+      "prices": "1997-2001: 09.1999: DM 69,948.00 01.2000: DM 71,688.00 01.2001: EUR 37,584.00 (DM 73,507.91) | 2001-2004: 06.2001: EUR 38,396.00 (DM 75,096.05) 01.2002: EUR 39,324.00 02.2003: EUR 40,426.00 02.2004: EUR 41,180.00",
+      "productionPeriod": "1997-2001: 06.1999 / 12.1999 - 07.2001 | 2001-2004: 08.2001 - 12.2004",
+      "productionPeriodNote": "1997-2001: production start-up pre-production series / standard production - end of production | 2001-2004: production standard production - end of production",
+      "ratedOutput": "120 kW / 163 hp at 4200 rpm",
+      "ratedTorque": "370 Nm at 1600 - 2800 rpm (manual transmission) or 400 Nm at 1800 - 2600 rpm (automatic transmission)",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-270-CDI--W-163-DE-27-LA-1999---2001.xhtml?oid=4810"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-270-CDI--W-163-DE-27-LA-2001---2004.xhtml?oid=4814"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2004-12",
-      "unitsProduced": "173,247 | combined *"
+      "track": "1997-2001: 1565 / 1565 mm | 2001-2004: 1555 / 1555 mm",
+      "tyres": "1997-2001: 225/75 R 16 104 T | 2001-2004: 255/60 R 17 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "173,247 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-270-CDI--W-163-DE-27-LA-1999---2001.xhtml?oid=4810"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-270-CDI--W-163-DE-27-LA-2001---2004.xhtml?oid=4814"
+              }
+            ],
+            "value": "1997-2001: a total of 173,247 (until 12.2004) | 2001-2004: a total of 173,247 (since 06.1999)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "1997-2001: 6 1/2 J x 16 H 2 | 2001-2004: 8 J x 17 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1997-2001: 1833 mm | 2001-2004: 1840 mm"
     },
     "ml-320-163-154": {
+      "acceleration": "1: 9.5 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.154",
-      "engineType": "112.942",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "W 163 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "112.942"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-320--W-163-E-32-1997---2001.xhtml?oid=4807"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-320--W-163-E-32-2001---2002.xhtml?oid=4816"
+              }
+            ],
+            "value": "M 112 E 32 / 112.942"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: 3.69; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "1997-2001: hydraulic dual-circuit brake system with vacuum booster and antilock system, from 09.1998 with Brake Assist; disc brakes front (internally ventilated) and rear | 2001-2004: hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "1997-07",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1997-2001: 1: 18.2 / 11.2 / 13.8 l | 2001-2004: 1: 18.6 / 10.7 / 13.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "1997-2001: in front of the rear axle / 70 l | 2001-2004: in front of the rear axle / 83 l",
+      "gearRatios": "1: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1997-2001: 2650 kg; since .1999: 2750 kg | 2001-2004: 2870 kg",
+      "height": "1997-2001: 1807 mm | 2001-2004: 1820 mm",
+      "kerbWeight": "1997-2001: 1990 kg; from 09.1998: 2010 kg; since .1999: 2120 kg | 2001-2004: 2170 kg",
+      "length": "1997-2001: 4587 mm | 2001-2004: 4638 mm",
+      "maximumSpeed": "1997-2001: 1: 180 km/h (electronically controlled); from 02.1999: 195 km/h | 2001-2004: 1: 195 km/h",
       "name": "ML 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 160,
+      "powerPs": 218,
+      "powerRpm": "5700",
+      "prices": "1997-2001: 09.1997: DM 75,900.00 04.1998: DM 76,560.00 09.1998: DM 77,836.00 02.1999: DM 78,880.00 09.1999: DM 79,576.00 01.2000: DM 80,852.00 01.2001: EUR 41,876.00 (DM 81,902.33) | 2001-2004: 06.2001: EUR 42,688.00 (DM 83,490.47) 01.2002: EUR 43,500.00",
+      "productionPeriod": "1997-2001: 05.1997 / 07.1997 - 07.2001 | 2001-2004: 08.2001 - 11.2002",
+      "productionPeriodNote": "1997-2001: production start-up pre-production series / standard production - end of production | 2001-2004: production standard production - end of production",
+      "ratedOutput": "1997-2001: 160 kW / 218 hp at 5700 /min | 2001-2004: 160 kW / 218 hp at 5700 rpm",
+      "ratedTorque": "310 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-320--W-163-E-32-1997---2001.xhtml?oid=4807"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-320--W-163-E-32-2001---2002.xhtml?oid=4816"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2002-11",
-      "unitsProduced": "282,614 | combined *"
+      "torqueNm": 310,
+      "torqueRpm": "3000 - 4800",
+      "track": "1997-2001: 1565 / 1565 mm | 2001-2004: 1555 / 1555 mm",
+      "tyres": "1997-2001: 225/75 R 16 104 T; from 02.1999: 225/75 R 16 104 H | 2001-2004: 255/60 R 17 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "282,614 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-320--W-163-E-32-1997---2001.xhtml?oid=4807"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-320--W-163-E-32-2001---2002.xhtml?oid=4816"
+              }
+            ],
+            "value": "1997-2001: a total of 282,614 (until 11.2002) | 2001-2004: a total of 282,614 (since 05.1997)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "1997-2001: 6 1/2 J x 16 H 2 | 2001-2004: 8 J x 17 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1997-2001: 1833 mm | 2001-2004: 1840 mm"
     },
     "ml-350-163-157": {
+      "acceleration": "1: 9.1 s",
+      "boreAndStroke": "97.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.157",
-      "engineType": "112.970",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "W 163 E 37",
+      "displacement": "3724 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "112.970"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-350--W-163-E-37-2002---2004.xhtml?oid=4819"
+              }
+            ],
+            "value": "M 112 E 37 / 112.970"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: ; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "2002-11",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.7 / 9.8 / 12.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 83 l",
+      "gearRatios": "1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2870 kg",
+      "height": "1820 mm",
+      "kerbWeight": "2185 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 205 km/h",
       "name": "ML 350",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 173,
+      "powerPs": 235,
+      "powerRpm": "5750",
+      "prices": "08.2002: EUR 44,428.00 02.2004: EUR 45,298.00",
+      "productionPeriod": "08.2001 / 11.2002 - 12.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "173 kW / 235 hp at 5750 rpm",
+      "ratedTorque": "345 Nm at 3000 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-350--W-163-E-37-2002---2004.xhtml?oid=4819"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2004-12",
-      "unitsProduced": "69,201"
+      "torqueNm": 345,
+      "torqueRpm": "3000 - 4500",
+      "track": "1555 / 1555 mm",
+      "tyres": "255/60 R 17 106 H",
+      "unitsProduced": "69,201",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 J x 17 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1840 mm"
     },
     "ml-400-cdi-163-128": {
+      "acceleration": "1: 8.1 s",
+      "boreAndStroke": "86.0 x 86.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.128",
-      "engineType": "628.963",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "18.5",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "W 163 DE 40 LA",
+      "displacement": "3996 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "628.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-400-CDI--W-163-DE-40-LA-2001---2004.xhtml?oid=4815"
+              }
+            ],
+            "value": "OM 628 DE 40 LA / 628.963"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: 3.09; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "2001-09",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 14.9 / 8.8 / 10.8 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 83 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2870 kg",
+      "height": "1820 mm",
+      "kerbWeight": "2335 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 213 km/h",
       "name": "ML 400 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "06.2001: EUR 58,000.00 (DM 113,438.14) 01.2002: EUR 59,160.00 02.2003: EUR 60,204.00 02.2004: EUR 61,306.00",
+      "productionPeriod": "04.2001 / 09.2001 - 12.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "184 kW / 250 PS at 4000 /min",
+      "ratedTorque": "560 Nm at 1800 - 2600 /min",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-400-CDI--W-163-DE-40-LA-2001---2004.xhtml?oid=4815"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2004-12",
-      "unitsProduced": "19,900"
+      "track": "1555 / 1555 mm",
+      "tyres": "275/55 R 17 109 H",
+      "unitsProduced": "19,900",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1840 mm"
     },
     "ml-430-163-172": {
+      "acceleration": "1: 7.9 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.172",
-      "engineType": "113.942",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 163 E 43",
+      "displacement": "4266 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "113.942"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-430--W-163-E-43-1998---2001.xhtml?oid=4809"
+              }
+            ],
+            "value": "M 113 E 43 / 113.942"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: 3.46; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "1998-07",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 18.8 / 11.0 / 13.9 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 70 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2650 kg; since .1999: 2800 kg",
+      "height": "1802 mm",
+      "kerbWeight": "2090 kg; since .1999: 2175 kg",
+      "length": "4587 mm",
+      "maximumSpeed": "1: 210 km/h",
       "name": "ML 430",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 200,
+      "powerPs": 272,
+      "powerRpm": "5750",
+      "prices": "09.1998: DM 106,720.00 01.2000: DM 107,996.00 01.2001: EUR 55,680.00 (DM 108,900.61)",
+      "productionPeriod": "04.1998 / 07.1998 - 06.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 kW / 272 hp at 5750 rpm",
+      "ratedTorque": "390 Nm at 3000 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-430--W-163-E-43-1998---2001.xhtml?oid=4809"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2001-06",
-      "unitsProduced": "50,354"
+      "torqueNm": 390,
+      "torqueRpm": "3000 - 4500",
+      "track": "1555 / 1555 mm",
+      "tyres": "275/55 R 17 109 H",
+      "unitsProduced": "50,354",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1833 mm"
     },
     "ml-500-163-175": {
+      "acceleration": "1: 7.7 s",
+      "boreAndStroke": "97.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.175",
-      "engineType": "113.964",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 163 E 50",
+      "displacement": "4966 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "113.964"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-500--W-163-E-50-2001---2004.xhtml?oid=4817"
+              }
+            ],
+            "value": "M 113 E 50 / 113.964"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: 3.46; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "2001-08",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 20.5 / 11.2 / 14.6 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 83 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2870 kg",
+      "height": "1820 mm",
+      "kerbWeight": "2210 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 222 km/h",
       "name": "ML 500",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 215,
+      "powerPs": 292,
+      "powerRpm": "5600",
+      "prices": "06.2001: EUR 58,000.00 (DM 113,438.14) 01.2002: EUR 59,160.00 02.2003: EUR 60,204.00 02.2004: EUR 61,306.00",
+      "productionPeriod": "03.2001 / 08.2001 - 12.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "215 kW / 292 hp at 5600 rpm",
+      "ratedTorque": "440 Nm at 2700 - 4250 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-500--W-163-E-50-2001---2004.xhtml?oid=4817"
         }
       ],
+      "steering": "rack-and-pinion power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2004-12",
-      "unitsProduced": "32,720"
+      "torqueNm": 440,
+      "torqueRpm": "2700 - 4250",
+      "track": "1555 / 1555 mm",
+      "tyres": "275/55 R 17 109 V",
+      "unitsProduced": "32,720",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1840 mm"
     },
     "ml-55-amg-163-174": {
+      "acceleration": "1997-2001: 1: 6.0 s | 2001-2004: 1: 6.8 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "163.174",
-      "engineType": "113.981",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 163 E 55",
+      "displacement": "5439 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 48% front, 52% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "113.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-55-AMG--W-163-E-55-1999---2001.xhtml?oid=4812"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-55-AMG--W-163-E-55-2001---2004.xhtml?oid=4818"
+              }
+            ],
+            "value": "M 113 E 55 / 113.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: ; transfer case: road 1.0 / off-road 2.64",
+      "footBrake": "1997-2001: hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear | 2001-2004: hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "box-section ladder-type frame / steel unit body",
       "from": "1999-12",
+      "frontSprings": "torsion bar springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1997-2001: 1: 19.7 / 11.4 / 14.4 l | 2001-2004: 1: 20.6 / 11.4 / 14.8 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 93 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1997-2001: 2750 kg | 2001-2004: 2870 kg",
+      "height": "1804 mm",
+      "kerbWeight": "1997-2001: 2230 kg | 2001-2004: 2300 kg",
+      "length": "4635 mm",
+      "maximumSpeed": "1: 235 km/h",
       "name": "ML 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 255,
+      "powerPs": 347,
+      "powerRpm": "5500",
+      "prices": "1997-2001: 09.1999: DM 139,872.80 01.2001: EUR 72,268.00 (DM 141,343.91) | 2001-2004: 06.2001: EUR 72,732.00 (DM 142,251.42) 01.2002: EUR 74,240.00 02.2003: EUR 75,632.00",
+      "productionPeriod": "1997-2001: 05.1999 / 12.1999 - 07.2001 | 2001-2004: 08.2001 - 01.2004",
+      "productionPeriodNote": "1997-2001: production start-up pre-production series / standard production - end of production | 2001-2004: production standard production - end of production",
+      "ratedOutput": "255 kW / 347 hp at 5500 rpm",
+      "ratedTorque": "510 Nm at 2800 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w163"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-55-AMG--W-163-E-55-1999---2001.xhtml?oid=4812"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-55-AMG--W-163-E-55-2001---2004.xhtml?oid=4818"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
+      "structure": "SUV (Sport Utility Vehicle)",
       "to": "2004-01",
-      "unitsProduced": "11,089 | combined *"
+      "torqueNm": 510,
+      "torqueRpm": "2800 - 4500",
+      "track": "1555 / 1555 mm",
+      "tyres": "285/50 R 18 109 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w163"
+              }
+            ],
+            "value": "11,089 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-55-AMG--W-163-E-55-1999---2001.xhtml?oid=4812"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ML-55-AMG--W-163-E-55-2001---2004.xhtml?oid=4818"
+              }
+            ],
+            "value": "1997-2001: a total of 11,058 (until 01.2004) | 2001-2004: a total of 11,089 (since 05.1999)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "9 J x 18 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1997-2001: 1833 mm | 2001-2004: 1840 mm"
     }
   }
 }

@@ -13,14 +13,21 @@ export type Variant = z.infer<typeof variantRecord>
 
 const urlOf = (entry: Source): string => typeof entry === "string" ? entry : entry.url
 
+/** A name with what the archive's German pages leave untranslated put as its English pages say it. */
+const english = (name: string): string => name.replaceAll("Sonderschutz-Ausführung", "special protection model")
+
 /** The level of special protection a name states, such as "B6", when it states one. */
-const protection = (name: string): string | undefined => /\(special protection models? ([^)]*)\)/u.exec(name)?.[1]
+const protection = (name: string): string | undefined => /\(special protection models? ([^)]*)\)/u.exec(english(name))?.[1]
 
 /** Whether two names can be the same car's as far as protection goes: they differ only where both state a level. */
 const protectedAlike = (first: string, second: string): boolean => [protection(first), protection(second)].includes(undefined) || protection(first) === protection(second)
 
 /** Names that differ only in spelling or in how the special protection models are described are one name. */
-const normalisedName = (name: string): string => name.toLowerCase()
+const normalisedName = (name: string): string => english(name).toLowerCase()
+  // The saloons and roadsters renamed in 1993, from "600 SL" to "SL 600".
+  .replace(/^(\d{3}) (sl|sel|sec|se)\b/u, "$2 $1")
+  // AMG models sold both with and without the word for their supercharger.
+  .replace(/\b(\d\d amg) (?:kompressor|compressor)\b/u, "$1")
   .replace(/\(special protection models?[^)]*\)/u, "")
   .replaceAll("compressor", "kompressor")
   .replace(/\b(?:long wheelbase|lang)\b/u, "lwb")
@@ -50,6 +57,9 @@ const bodyWord = /\s+(?:Coupé|Roadster|Cabriolet|station wagon|Wagon|Estate|[35
 /** The names a title gives, the one it was first sold under before any later one. */
 const titleNames = (title: string): string[] => [titleName(title), ...[renamed.exec(title)?.[1]].flatMap((later) => (later === undefined ? [] : [titleName(later)]))]
 
+/** A name without the body word it gives, nor then the engine's size, which the car's own facts say. Without a body word the size stays, since it may be all that tells two cars apart. */
+const bare = (name: string): string => bodyWord.test(name) ? name.replace(bodyWord, "").replace(/\s*\(\d\.\d-liter engine\)/u, "") : name
+
 /**
  * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so a name has to agree too. A recorded name may give two, separated by a slash.
  */
@@ -68,7 +78,7 @@ export const matchVariant = (variants: Readonly<Record<string, Variant>>, title:
   const attempts = [
     ...names.map((name) => () => found(name, (variant) => [variant.name])),
     ...names.map((name) => () => found(name, (variant) => [variant.name, ...variant.name.split(" / ")])),
-    ...names.map((name) => () => found(name.replace(bodyWord, ""), (variant) => (variant.name.includes(" / ") ? [] : [variant.name.replace(bodyWord, "")]))),
+    ...names.map((name) => () => found(bare(name), (variant) => (variant.name.includes(" / ") ? [] : [bare(variant.name)]))),
   ]
 
   // Each is tried only where those before it found nothing.

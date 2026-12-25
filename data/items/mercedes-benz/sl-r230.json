@@ -25,203 +25,2201 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz SL-Class (R230) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R230)"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-series-SL-Roadsters-2008---2011.xhtml?oid=6016935"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-series-SL-Roadsters-2006---2008.xhtml?oid=4735"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-series-SL-Roadsters-2001---2006.xhtml?oid=453366"
     }
   ],
   "type": "item",
   "variant": {
     "sl-280-230-454": {
+      "acceleration": "7.8 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "88.0 mm",
+      "camshaftDrive": "intake camshafts via duplex roller chain, exhaust camshafts via gear engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.454",
-      "engineType": "272.949",
-      "from": "2008-02",
-      "gearing": "722.999",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.1",
+      "coolantCapacity": "10.8 l",
+      "cylinderArrangement": "6 / 90° V",
+      "designName": "R 230 KE 30",
+      "displacement": "2996 cc",
+      "doors": "2",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "in front",
+      "engineOrientation": "longitudinally; above the axis",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "272.949"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-280-2008---2009.xhtml?oid=188078625"
+              }
+            ],
+            "value": "M 272 KE 30 / 272.949"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.07",
+      "forwardGears": "7",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "2008-02"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-280-2008---2009.xhtml?oid=188078625"
+              }
+            ],
+            "value": "2008-03"
+          }
+        ]
+      },
+      "frontAxle": "4-link front suspension",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1555 mm",
+      "frontTyres": "255/45 R17 98W",
+      "fuelConsumption": "13.5 / 6.8 / 9.3 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above rear axle",
+      "fuelTankCapacity": "80 / 10 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electronical",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.999"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-280-2008---2009.xhtml?oid=188078625"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2110 kg",
+      "height": "1317 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1825 kg",
+      "length": "4562 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "SL 280",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanically, foot-operated parking brake",
+      "payload": "285 kg",
+      "powerKw": 170,
+      "powerPs": 231,
+      "powerRpm": "6000",
+      "prices": "08.2008: EUR 79,968.00 01.2009: EUR 80,920.00",
+      "productionPeriod": "07.2007 / 03.2008 - 04.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "170 kW / 231 DIN/hp at 6000 rpm",
+      "ratedTorque": "300 Nm at 2500 - 5000 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearBrakeCaliper": "floating caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1541 mm",
+      "rearTyres": "255/45 R17 98W",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-280-2008---2009.xhtml?oid=188078625"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber, torsion bar / coil spring, twin-tube gas pressure shock absorber, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "82.1 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
       "to": "2009-04",
-      "unitsProduced": "708"
+      "torqueNm": 300,
+      "torqueRpm": "2500 - 5000",
+      "turningCircle": "11.04 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "708"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-280-2008---2009.xhtml?oid=188078625"
+              }
+            ],
+            "value": "not separately documented"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2560 mm",
+      "width": "1820 mm"
     },
     "sl-300-230-454": {
+      "acceleration": "7.8 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "88.0 mm",
+      "camshaftDrive": "intake camshafts via duplex roller chain, exhaust camshafts via gear engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.454",
-      "engineType": "272.949",
-      "from": "2009-04",
-      "gearing": "722.999",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.1",
+      "coolantCapacity": "10.8 l",
+      "cylinderArrangement": "6 / 90° V",
+      "designName": "R 230 KE 30",
+      "displacement": "2996 cc",
+      "doors": "2",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "in front",
+      "engineOrientation": "longitudinally; above the axis",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "272.949"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-300-2009---2011.xhtml?oid=188078626"
+              }
+            ],
+            "value": "M 272 KE 30 / 272.949"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.07",
+      "forwardGears": "7",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "2009-04"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-300-2009---2011.xhtml?oid=188078626"
+              }
+            ],
+            "value": "2009-05"
+          }
+        ]
+      },
+      "frontAxle": "4-link front suspension",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1555 mm",
+      "frontTyres": "255/45 R17 98W",
+      "fuelConsumption": "13.5 / 6.8 / 9.3 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above rear axle",
+      "fuelTankCapacity": "80 / 10 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electronical",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.999"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-300-2009---2011.xhtml?oid=188078626"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2110 kg",
+      "height": "1317 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1825 kg",
+      "length": "4562 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "SL 300",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanically, foot operated parking brake",
+      "payload": "285 kg",
+      "powerKw": 170,
+      "powerPs": 231,
+      "powerRpm": "6000",
+      "prices": "04.2009: EUR 80,920.00 01.2010: EUR 81,812.50 02.2011: EUR 82,645.50",
+      "productionPeriod": "05.2009 - 11.2011",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "170 kW / 231 DIN/hp at 6000 rpm",
+      "ratedTorque": "300 Nm at 2500 - 5000 rpm",
+      "rearAxle": "multi-link independent suspension",
+      "rearBrakeCaliper": "floating caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, solid",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1541 mm",
+      "rearTyres": "255/45 R17 98W",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-300-2009---2011.xhtml?oid=188078626"
         }
       ],
+      "springs": "coil spring, twin-tube gas pressure shock absorber, torsion bar / coil spring, twin-tube gas pressure shock absorber, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "82.1 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
       "to": "2011-11",
-      "unitsProduced": "1,206"
+      "torqueNm": 300,
+      "torqueRpm": "2500 - 5000",
+      "turningCircle": "11.04 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "1,206"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-300-2009---2011.xhtml?oid=188078626"
+              }
+            ],
+            "value": "1,914"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2560 mm",
+      "width": "1820 mm"
     },
     "sl-350-230-456": {
+      "acceleration": "1: 6.6 s",
+      "boreAndStroke": "92.9 x 86.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.456",
-      "engineType": "272.966",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.7",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "R 230 E 35",
+      "displacement": "3498 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "272.966"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-35-2006---2008.xhtml?oid=2461794"
+              }
+            ],
+            "value": "M 272 E 35 / 272.966"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; disc brakes front (internally ventilated and perforated) and rear",
+      "frame": "steel unit body",
       "from": "2006-02",
-      "gearing": "722.906",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "four-link suspension, with Active Body Control (ABC) as an option",
+      "fuelConsumption": "1: 14.8 / 7.7 / 10.3 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.906"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-35-2006---2008.xhtml?oid=2461794"
+              }
+            ],
+            "value": "1: 7-speed automatic transmission (electronically controlled)"
+          }
+        ]
+      },
+      "grossWeight": "2120 kg",
+      "height": "1317 mm (with vario top closed)",
+      "kerbWeight": "1825 kg",
+      "length": "4532 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SL 350",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 200,
+      "powerPs": 272,
+      "powerRpm": "6000",
+      "prices": "01.2006: EUR 81,548.00 08.2006: EUR 82,244.00 01.2007: EUR 84,371.00 07.2007: EUR 85,144.50",
+      "productionPeriod": "06.2005 / 02.2006 - 02.2008",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 kW / 272 hp at 6000 rpm",
+      "ratedTorque": "350 Nm at 2400 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension, with Active Body Control (ABC) as an option",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-35-2006---2008.xhtml?oid=2461794"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2008-02",
-      "unitsProduced": "12,834"
+      "torqueNm": 350,
+      "torqueRpm": "2400 - 5000",
+      "track": "1555 / 1541 mm",
+      "tyres": "255/45 R 17 98 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "12,834"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-35-2006---2008.xhtml?oid=2461794"
+              }
+            ],
+            "value": "6,136"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1827 mm"
     },
     "sl-350-230-458": {
+      "acceleration": "6.2 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "92.9 mm",
+      "camshaftDrive": "intake camshafts via duplex roller chain, exhaust camshafts via gear engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.458",
-      "engineType": "272.968",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.7",
+      "coolantCapacity": "10.8 l",
+      "cylinderArrangement": "6 / 90° V",
+      "designName": "R 230 E 35",
+      "displacement": "3498 cc",
+      "doors": "2",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "in front",
+      "engineOrientation": "longitudinally; above the axis",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "272.968"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350-2008---2011.xhtml?oid=188078627"
+              }
+            ],
+            "value": "M 272 KE 35 Sport / 272.968"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.27",
+      "forwardGears": "7",
       "from": "2008-02",
-      "gearing": "722.904",
+      "frontAxle": "4-link front suspenstion, optionally with Active Body Control (ABC)",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1555 mm",
+      "frontTyres": "255/45 R17 98W",
+      "fuelConsumption": "13.8-14.3 / 7.2-7.7 / 9.7-9.9 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above rear axle",
+      "fuelTankCapacity": "80 / 10 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electronical",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.904"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350-2008---2011.xhtml?oid=188078627"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2120 kg",
+      "height": "1317 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1825 kg",
+      "length": "4562 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "SL 350",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanically, foot operated parking brake",
+      "payload": "295 kg",
+      "powerKw": 232,
+      "powerPs": 316,
+      "powerRpm": "6500",
+      "prices": "08.2008: EUR 86,572.50 01.2009: EUR 87,524.50 01.2010: EUR 88,417.00",
+      "productionPeriod": "07.2007 / 02.2008 - 11.2011",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "232 kW / 316 DIN/hp at 6500 rpm",
+      "ratedTorque": "360 Nm at 4900 rpm",
+      "rearAxle": "multi-link independent suspension, optional with actively controlled AMG sports suspension based on Active Body Control (ABC)",
+      "rearBrakeCaliper": "floating caliper",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, solid",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1541 mm",
+      "rearTyres": "255/45 R17 98W",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350-2008---2011.xhtml?oid=188078627"
         }
       ],
-      "to": "2011-11"
+      "springs": "coil spring, twin-tube gas pressure shock absorber, torsion bar stabilizer / coil spring, twin-tube gas pressure shock absorber, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "86.0 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
+      "to": "2011-11",
+      "torqueNm": 360,
+      "torqueRpm": "4900",
+      "turningCircle": "11.04 m",
+      "unitsProduced": "6,698",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2560 mm",
+      "width": "1820 mm"
     },
     "sl-350-230-467": {
+      "acceleration": "6-speed manual transmission with sequential gear shift mechanism: 7.2 s | 5-speed automatic transmission: 7.2 s",
+      "boreAndStroke": "97.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control) | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.467",
-      "engineType": "112.973",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "R 230 E 37",
+      "displacement": "3724 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "112.973"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-37-2002---2006.xhtml?oid=2461793"
+              }
+            ],
+            "value": "M 112 E 37 / 112.973"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission with sequential gear shift mechanism: 3.27 | 5-speed automatic transmission: 3.27",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "2002-10",
-      "gearing": "716.670 / 722.644",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "four-link suspension, with Active Body Control (ABC) as an option",
+      "fuelConsumption": "6-speed manual transmission with sequential gear shift mechanism: 17.2 / 8.3 / 11.5 l | 5-speed automatic transmission: 17.5 / 8.3 / 11.7 l",
+      "fuelConsumptionBasis": "6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.71; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission with sequential gear shift mechanism: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "716.670 / 722.644"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-37-2002---2006.xhtml?oid=2461793"
+              }
+            ],
+            "value": "6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2050 kg",
+      "height": "1317 mm (with vario top closed)",
+      "kerbWeight": "1755 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "6-speed manual transmission with sequential gear shift mechanism: 250 km/h (electronically governed) | 5-speed automatic transmission: 250 km/h (electronically governed)",
       "name": "SL 350",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 180,
+      "powerPs": 245,
+      "powerRpm": "5750",
+      "prices": "08.2002: EUR 76,734.00 02.2004: EUR 78,242.00 04.2004: EUR 78,822.00 01.2005: EUR 79,982.00",
+      "productionPeriod": "11.2001 / 10.2002 - 02.2006",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "180 kW / 245 hp at 5750 rpm",
+      "ratedTorque": "350 Nm at 3000 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension, with Active Body Control (ABC) as an option",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-350--R-230-E-37-2002---2006.xhtml?oid=2461793"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2006-02",
-      "unitsProduced": "21,520"
+      "torqueNm": 350,
+      "torqueRpm": "3000 - 4500",
+      "track": "1559 / 1547 mm",
+      "tyres": "255/45 R 17 98 W",
+      "unitsProduced": "21,520",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1827 mm"
     },
     "sl-500-230-471": {
+      "acceleration": "2006-2008: 1: 5.4 s | 2008-2011: 5.4 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "98.0 mm",
+      "boreAndStroke": "98.0 x 90.5 mm",
+      "camshaftDrive": "2006-2008: intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts | 2008-2011: intake camshafts via duplex roller chain, exhaust camshafts via gear engagement with intake camshafts",
+      "clutch": "2006-2008: 1: hydraulic torque converter with lock-up clutch (governed) | 2008-2011: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.471",
-      "engineType": "273.965",
+      "combustionPrinciple": "2006-2008: four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst) | 2008-2011: four-stroke petrol engine",
+      "compressionRatio": "10.7",
+      "coolantCapacity": "11.6 l",
+      "cylinderArrangement": "2006-2008: 8 / 90° V; light-alloy block | 2008-2011: 8 / 90° V",
+      "designName": "R 230 E 55",
+      "displacement": "5461 cc",
+      "doors": "2",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "2006-2008: rear wheels | 2008-2011: rear wheel drive",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "2006-2008: front, longitudinal; vertical | 2008-2011: in front",
+      "engineOrientation": "longitudinally; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "273.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-55-2006---2008.xhtml?oid=2461797"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2008---2011.xhtml?oid=188078628"
+              }
+            ],
+            "value": "2006-2008: M 273 E 55 / 273.961 | 2008-2011: M 273 KE 55 / 273.965"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2006-2008: 1: 2.65 | 2008-2011: 2.65",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes (perforated)",
+      "forwardGears": "7",
+      "frame": "steel unit body",
       "from": "2006-01",
-      "gearing": "722.904",
+      "frontAxle": "4-link front suspension with Active Body Control (ABC)",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "350 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 17",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "2006-2008: four-link suspension with speed-sensitive level control | 2008-2011: independent suspension",
+      "frontTrack": "1559 mm",
+      "frontTyres": "255/40 R18 98W",
+      "fuelConsumption": "2006-2008: 1: 18.2 / 8.8 / 12.2 l | 2008-2011: 17.3-18.1 / 8.3-8.4 / 11.6- 11.9 l per 100 km (premium petrol)",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "2006-2008: microprocessor-controlled injection system with hot-film air-mass sensor | 2008-2011: microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "2006-2008: above the rear axle / 80 l | 2008-2011: above rear axle",
+      "fuelTankCapacity": "80 / 10 l",
+      "gearRatios": "2006-2008: 1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42 | 2008-2011: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "2006-2008: 1: steering-column selector | 2008-2011: electronical",
+      "gearboxAvailability": "2006-2008: 1: as standard | 2008-2011: as standard",
+      "gearboxDesign": "2006-2008: 1: planetary gear system | 2008-2011: epicyclic gear system",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.904"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-55-2006---2008.xhtml?oid=2461797"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2008---2011.xhtml?oid=188078628"
+              }
+            ],
+            "value": "2006-2008: 1: 7-speed automatic transmission (electronically controlled) | 2008-2011: automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2205 kg",
+      "height": "2006-2008: 1298 mm (with vario top closed) | 2008-2011: 1298 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1910 kg",
+      "length": "2006-2008: 4532 mm | 2008-2011: 4562 mm",
+      "maximumSpeed": "2006-2008: 1: 250 km/h (electronically governed) | 2008-2011: 250 km/h (electronically limited)",
       "name": "SL 500",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "2006-2008: mechanical (foot-operated), acting on rear wheels | 2008-2011: mechanically, foot operated parking brake",
+      "payload": "295 kg",
+      "powerKw": 285,
+      "powerPs": 388,
+      "powerRpm": "6000",
+      "prices": "2006-2008: 01.2006: EUR 102,544.00 08.2006: EUR 103,240.00 01.2007: EUR 105,910.00 07.2007: EUR 106,683.50 | 2008-2011: 08.2008: EUR 108,706.50 01.2009: EUR 111,086.50 01.2010: EUR 111,979.00 02.2011: EUR 112,812.00",
+      "productionPeriod": "2006-2008: 06.2005 / 01.2006 - 02.2008 | 2008-2011: 02.2008 - 11.2011",
+      "productionPeriodNote": "2006-2008: production start-up pre-production series / standard production - end of production | 2008-2011: production start-up standard production - end of production",
+      "ratedOutput": "2006-2008: 285 kW / 388 hp at 6000 rpm | 2008-2011: 285 kW / 388 DIN/hp at 6000 rpm",
+      "ratedTorque": "530 Nm at 2800 - 4800 rpm",
+      "rearAxle": "multi-link independent suspension with Active Body Control (ABC)",
+      "rearBrakeCaliper": "floating caliper",
+      "rearBrakeDiameter": "320 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 17",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "2006-2008: multilink suspension with Active Body Control (ABC) | 2008-2011: independent suspension",
+      "rearTrack": "1547 mm",
+      "rearTyres": "255/40 R18 98W",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-55-2006---2008.xhtml?oid=2461797"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2008---2011.xhtml?oid=188078628"
         }
       ],
+      "springs": "active suspension via struts with coil spring and twin-tube gas pressure shock absorbers / active suspension via struts with coil spring and twin-tube gas pressure shock absorbers",
+      "steering": "2006-2008: rack-and-pinion parameter power steering | 2008-2011: rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "90.5 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
       "to": "2011-11",
-      "unitsProduced": "26,778 | combined *"
+      "torqueNm": 530,
+      "torqueRpm": "2800 - 4800",
+      "track": "1559 / 1547 mm",
+      "turningCircle": "11.04 m",
+      "tyres": "255/45 R 17 98 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "26,778 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-55-2006---2008.xhtml?oid=2461797"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-2008---2011.xhtml?oid=188078628"
+              }
+            ],
+            "value": "2006-2008: not separately documented | 2008-2011: 26,778"
+          }
+        ]
+      },
+      "valveOperation": "2006-2008: 2 overhead camshafts per cylinder bank (variable adjustment) | 2008-2011: 2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "valvesPerCylinder": "4",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "2006-2008: 1827 mm | 2008-2011: 1820 mm"
     },
     "sl-500-230-475": {
+      "acceleration": "5-speed automatic transmission: 6.3 s | 7-speed automatic transmission (electronically controlled): 6.2 s",
+      "boreAndStroke": "97.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.475",
-      "engineType": "113.963",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 230 E 50",
+      "displacement": "4966 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "113.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-50-2001---2006.xhtml?oid=4736"
+              }
+            ],
+            "value": "M 113 E 50 / 113.963"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed automatic transmission: 2.82 | 7-speed automatic transmission (electronically controlled): 2.82",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "2001-07",
-      "gearing": "722.633 / 722.901",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "5-speed automatic transmission: 19.1 / 9.2 / 12.7 l | 7-speed automatic transmission (electronically controlled): 18.3 / 8.6 / 12.1 l",
+      "fuelConsumptionBasis": "5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16 | 7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "5-speed automatic transmission: central floor gear shift lever | 7-speed automatic transmission (electronically controlled): central floor gear shift lever",
+      "gearboxAvailability": "5-speed automatic transmission: as standard (until 08.2003) | 7-speed automatic transmission (electronically controlled): as standard (from 09.2003)",
+      "gearboxDesign": "5-speed automatic transmission: planetary gear system | 7-speed automatic transmission (electronically controlled): planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.633 / 722.901"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-50-2001---2006.xhtml?oid=4736"
+              }
+            ],
+            "value": "5-speed automatic transmission: 5-speed automatic transmission | 7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled)"
+          }
+        ]
+      },
+      "grossWeight": "2140 kg",
+      "height": "1298 mm (with vario top closed)",
+      "kerbWeight": "1845 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "5-speed automatic transmission: 250 km/h (electronically governed) | 7-speed automatic transmission (electronically controlled): 250 km/h (electronically governed)",
       "name": "SL 500",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "08.2001: EUR 94,308.00 (DM 184,450.41) 02.2003: EUR 96,396.00 02.2004: EUR 98,368.00 04.2004: EUR 98,948.00 01.2005: EUR 100,398.00",
+      "productionPeriod": "09.2000 / 07.2001 - 03.2006",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 kW / 306 hp at 5600 /min",
+      "ratedTorque": "460 Nm at 2700 - 4250 /min",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500--R-230-E-50-2001---2006.xhtml?oid=4736"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2006-03",
-      "unitsProduced": "72,778"
+      "track": "1559 / 1547 mm",
+      "tyres": "255/45 R 17 98 W",
+      "unitsProduced": "72,778",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/2 J x 17 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1815 mm"
     },
     "sl-55-amg-230-472": {
+      "acceleration": "1: 4.5 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.472",
-      "engineType": "113.995",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 230 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "113.995"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2006---2008.xhtml?oid=2461801"
+              }
+            ],
+            "value": "M 113 E 55 ML AMG / 113.992"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated and perforated four-wheel disc brakes (compound brake discs)",
+      "frame": "steel unit body",
       "from": "2006-02",
-      "gearing": "722.643",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 20.3 / 9.6 / 13.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.643"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2006---2008.xhtml?oid=2461801"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2205 kg",
+      "height": "1295 mm (with vario top closed)",
+      "kerbWeight": "1960 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SL 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 380,
+      "powerPs": 517,
+      "powerRpm": "6100",
+      "prices": "01.2006: EUR 133,980.00 08.2006: EUR 134,676.00 01.2007: EUR 138,159.00 07.2007: EUR 138,932.50",
+      "productionPeriod": "09.2005 / 02.2006 - 02.2008",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "380 kW / 517 hp at 6100 rpm",
+      "ratedTorque": "720 Nm at 2600 - 4000 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2006---2008.xhtml?oid=2461801"
         }
       ],
-      "to": "2008-01",
-      "unitsProduced": "2,553"
+      "steering": "rack-and-pinion parameter power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "2008-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2006---2008.xhtml?oid=2461801"
+              }
+            ],
+            "value": "2008-02"
+          }
+        ]
+      },
+      "torqueNm": 720,
+      "torqueRpm": "2600 - 4000",
+      "track": "1569 / 1551 mm",
+      "tyres": "front: 255/40 R 18 95 Y, rear: 285/35 R 18 97 Y",
+      "unitsProduced": "2,553",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1827 mm"
     },
     "sl-55-amg-230-474": {
+      "acceleration": "1: 4.7 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.474",
-      "engineType": "113.992",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 230 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "113.992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2001---2006.xhtml?oid=2461800"
+              }
+            ],
+            "value": "M 113 E 55 ML AMG / 113.992"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated and perforated four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "2001-12",
-      "gearing": "722.643",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 20.9 / 10.6 / 14.2 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.643"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2001---2006.xhtml?oid=2461800"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2200 kg",
+      "height": "1295 mm (with vario top closed)",
+      "kerbWeight": "1955 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SL 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "08.2001: EUR 124,236.00 (DM 242,984.49) 02.2003: EUR 126,556.00 02.2004: EUR 129,101.00 04.2004: EUR 129,688.00 01.2005: EUR 131,660.00",
+      "productionPeriod": "06.2001 / 12.2001 - 01.2006",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "350 kW / 476 hp, from 06.2002: 350 kW / 476 hp at 6100 rpm",
+      "ratedTorque": "700 Nm at 2650 - 4500 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-230-E-55-ML-2001---2006.xhtml?oid=2461800"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2006-01",
-      "unitsProduced": "19,022"
+      "torqueNm": 700,
+      "torqueRpm": "2650 - 4500",
+      "track": "1569 / 1551 mm",
+      "tyres": "front: 255/40 R 18 95 Y, rear: 285/35 R 18 97 Y",
+      "unitsProduced": "19,022",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1815 mm"
+    },
+    "sl-55-amg-with-performance-package-230-472": {
+      "acceleration": "1: 4.5 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "230.472",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 230 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 55 ML AMG / 113.992",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated and perforated four-wheel disc brakes (compound brake discs)",
+      "frame": "steel unit body",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 20.3 / 9.6 / 13.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2205 kg",
+      "height": "1295 mm (with vario top closed)",
+      "kerbWeight": "1960 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "SL 55 AMG with performance package",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 380,
+      "powerPs": 517,
+      "powerRpm": "6100",
+      "prices": "08.2006: EUR 146,624.00 01.2007: EUR 150,416.00 07.2007: EUR 151,189.50",
+      "productionPeriod": "2006 - 2008",
+      "ratedOutput": "380 kW / 517 hp at 6100 rpm",
+      "ratedTorque": "720 Nm at 2600 - 4000 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG-with-performance-package--R-230-E-55-ML-2006---2008.xhtml?oid=2461806"
+        }
+      ],
+      "steering": "rack-and-pinion parameter power steering",
+      "torqueNm": 720,
+      "torqueRpm": "2600 - 4000",
+      "track": "1569 / 1551 mm",
+      "tyres": "front: 255/40 R 18; rear: 285/35 R 18",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1827 mm"
+    },
+    "sl-55-amg-with-performance-package-230-474": {
+      "acceleration": "1: 4.7 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "230.474",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 230 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 55 ML AMG / 113.992",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 20.9 / 10.6 / 14.2 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2200 kg",
+      "height": "1295 mm (with vario top closed)",
+      "kerbWeight": "1955 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "SL 55 AMG with performance package",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 350,
+      "powerPs": 476,
+      "powerRpm": "6100",
+      "prices": "08.2001: EUR 124,236.00 (DM 242,984.49)",
+      "productionPeriod": "2003 - 2006",
+      "ratedOutput": "350 kW / 476 hp at 6100 rpm",
+      "ratedTorque": "700 Nm at 2650 - 4500 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG-with-performance-package--R-230-E-55-ML-2003---2006.xhtml?oid=4738"
+        }
+      ],
+      "steering": "rack-and-pinion parameter power steering",
+      "torqueNm": 700,
+      "torqueRpm": "2650 - 4500",
+      "track": "1569 / 1551 mm",
+      "tyres": "front: 255/40 R 18; rear: 285/35 R 18",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1815 mm"
     },
     "sl-600-230-476": {
+      "acceleration": "1: 4.7 s",
+      "boreAndStroke": "82.0 x 87.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.476",
-      "engineType": "275.951",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and 2 exhaust gas turbochargers with charge-air cooling; emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "R 230 E 55 LA",
+      "displacement": "5513 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "275.951"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2003---2006.xhtml?oid=2461798"
+              }
+            ],
+            "value": "M 275 E 55 LA / 275.951"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "2003-04",
-      "gearing": "722.649",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 22.3 / 9.9 / 14.4 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / biturbo charger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.649"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2003---2006.xhtml?oid=2461798"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2300 kg",
+      "height": "1298 mm (with vario top closed)",
+      "kerbWeight": "2025 kg",
+      "length": "4535 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SL 600",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 368,
+      "powerPs": 500,
+      "powerRpm": "5000",
+      "prices": "02.2003: EUR 128,180.00 02.2004: EUR 130,732.00 04.2004: EUR 131,312.00 01.2005: EUR 133,168.00",
+      "productionPeriod": "07.2002 / 04.2003 - 01.2006",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "368 kW / 500 hp at 5000 rpm",
+      "ratedTorque": "800 Nm at 1800 - 3600 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2003---2006.xhtml?oid=2461798"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2006-01",
-      "unitsProduced": "3,086"
+      "torqueNm": 800,
+      "torqueRpm": "1800 - 3600",
+      "track": "1559 / 1537 mm",
+      "tyres": "front: 255/40 R 18 95 Y, rear: 285/35 R 18 97 Y",
+      "unitsProduced": "3,086",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1827 mm"
     },
     "sl-600-230-477": {
+      "acceleration": "2006-2008: 1: 4.5 s | 2008-2011: 4.5 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "82.0 mm",
+      "boreAndStroke": "82.0 x 87.0 mm",
+      "camshaftDrive": "2006-2008: double roller chain | 2008-2011: duplex roller chain",
+      "clutch": "2006-2008: 1: hydraulic torque converter with lock-up clutch (governed) | 2008-2011: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.477",
-      "engineType": "275.954",
+      "combustionPrinciple": "2006-2008: four-stroke petrol (with manifold injection and 2 exhaust gas turbochargers with charge-air cooling; emission control system with closed-loop 3-way catalyst) | 2008-2011: four-stroke petrol engine with two turbochargers and intercooler",
+      "compressionRatio": "9.0",
+      "coolantCapacity": "15.0 l",
+      "cylinderArrangement": "2006-2008: 12 / 60° V; light-alloy block | 2008-2011: 12 / 60° V",
+      "designName": "R 230 E 55 LA",
+      "displacement": "5513 cc",
+      "doors": "2",
+      "dragCoefficient": "0.31",
+      "drivenWheels": "2006-2008: rear wheels | 2008-2011: rear wheel drive",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "2006-2008: front, longitudinal; vertical | 2008-2011: in front",
+      "engineOrientation": "longitudinally; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "275.954"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2006---2008.xhtml?oid=2461799"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600-2008---2011.xhtml?oid=188078629"
+              }
+            ],
+            "value": "2006-2008: M 275 E 55 LA / 275.951 | 2008-2011: M 275 KE 55 / 275.954"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2006-2008: 1: 2.65 | 2008-2011: 2.65",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes (perforated)",
+      "forwardGears": "5",
+      "frame": "steel unit body",
       "from": "2006-02",
-      "gearing": "722.649",
+      "frontAxle": "4-link front suspension with Active Body Control (ABC)",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "360 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 18",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "2006-2008: four-link suspension with speed-sensitive level control | 2008-2011: independent suspension",
+      "frontTrack": "1559 mm",
+      "frontTyres": "255/40 R18 95Y",
+      "fuelConsumption": "2006-2008: 1: 22.0 / 9.9 / 14.3 l | 2008-2011: 21.1-21.3 / 9.5-9.6 / 13.9 l per 100 km (Super Plus)",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "2006-2008: microprocessor-controlled injection system with HFM (Bosch ME engine management) / biturbo charger with intercooling | 2008-2011: microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "2006-2008: above the rear axle / 80 l | 2008-2011: above rear axle",
+      "fuelTankCapacity": "80 / 10 l",
+      "gearRatios": "2006-2008: 1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2008-2011: I. 3.59; II. 2.19; III.1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "2006-2008: 1: central floor gear shift lever | 2008-2011: electronical",
+      "gearboxAvailability": "2006-2008: 1: as standard | 2008-2011: as standard",
+      "gearboxDesign": "2006-2008: 1: planetary gear system | 2008-2011: epicyclic gear system",
+      "gearboxType": "5-speed automatic with electronic control",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.649"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2006---2008.xhtml?oid=2461799"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600-2008---2011.xhtml?oid=188078629"
+              }
+            ],
+            "value": "2006-2008: 1: 5-speed automatic transmission | 2008-2011: automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2320 kg",
+      "height": "2006-2008: 1298 mm (with vario top closed) | 2008-2011: 1298 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition; dual ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "2045 kg",
+      "length": "2006-2008: 4532 mm | 2008-2011: 4562 mm",
+      "maximumSpeed": "2006-2008: 1: 250 km/h (electronically governed) | 2008-2011: 250 km/h (electronically limited)",
       "name": "SL 600",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "2006-2008: mechanical (foot-operated), acting on rear wheels | 2008-2011: mechanically, foot operated parking brake",
+      "payload": "275 kg",
+      "powerKw": 380,
+      "powerPs": 517,
+      "powerRpm": "5000",
+      "prices": "2006-2008: 01.2006: EUR 134,096.00 08.2006: EUR 134,792.00 01.2007: EUR 138,278.00 07.2007: EUR 139,051.50 | 2008-2011: 08.2008: EUR 146,846.00 01.2009: EUR 149,226.00 01.2010: EUR 150,118.50 02.2011: EUR 150,951.50",
+      "productionPeriod": "2006-2008: 06.2005 / 02.2006 - 02.2008 | 2008-2011: 02.2008 - 06.2011",
+      "productionPeriodNote": "2006-2008: production start-up pre-production series / standard production - end of production | 2008-2011: Produktionsbeginn Hauptserie - Produktionsende",
+      "ratedOutput": "2006-2008: 380 kW / 517 hp at 5000 rpm | 2008-2011: 380 kW / 517 PS at 5000 rpm",
+      "ratedTorque": "830 Nm at 1900 - 3500 rpm",
+      "rearAxle": "multi-link independent suspension with Active Body Control (ABC)",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "330 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "9.5 J x 18",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "2006-2008: multilink suspension with Active Body Control (ABC) | 2008-2011: independent suspension",
+      "rearTrack": "1537 mm",
+      "rearTyres": "285/35 R18 97Y",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2006---2008.xhtml?oid=2461799"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600-2008---2011.xhtml?oid=188078629"
         }
       ],
+      "springs": "active suspension via struts with coil spring and twin-tube gas pressure shock absorbers / active suspension via struts with coil spring and twin-tube gas pressure shock absorbers",
+      "steering": "2006-2008: rack-and-pinion parameter power steering | 2008-2011: rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "87.0 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
       "to": "2011-06",
-      "unitsProduced": "930 | combined *"
+      "torqueNm": 830,
+      "torqueRpm": "1900 - 3500",
+      "track": "1559 / 1537 mm",
+      "turningCircle": "11.04 m",
+      "tyres": "front: 255/40 R 18 95 Y, rear: 285/35 R 18 97 Y",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "930 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-230-E-55-LA-2006---2008.xhtml?oid=2461799"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600-2008---2011.xhtml?oid=188078629"
+              }
+            ],
+            "value": "2006-2008: not separately documented | 2008-2011: 930"
+          }
+        ]
+      },
+      "valveOperation": "2006-2008: 1 overhead camshaft per cylinder bank (adjustable) | 2008-2011: 1 overhead camshaft per cylinder bank (variably adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "valvesPerCylinder": "3 (2 intake, 1 exhaust)",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "2006-2008: 1827 mm | 2008-2011: 1820 mm"
     },
     "sl-63-amg-230-470": {
+      "acceleration": "4.6 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "Multi-Clutch Technology with wet start-up clutch",
       "code": "230.470",
-      "engineType": "156.981",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "R 230 E 63 AMG",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "dragCoefficient": "0.29",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "in front",
+      "engineOrientation": "longitudinally; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "156.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2008---2011.xhtml?oid=188078630"
+              }
+            ],
+            "value": "M 156 E 63 / 156.981"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.06",
+      "forwardGears": "7",
       "from": "2008-02",
-      "gearing": "722.930",
+      "frontAxle": "4-link front suspension with Active Body Control (ABC)",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "360 mm",
+      "frontBrakes": "composite brake discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1569 mm",
+      "frontTyres": "255/35 R19",
+      "fuelConsumption": "21.4-21.7 / 9.5-9.7 / 13.9-14.1 l per 100 km (Super Plus)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above rear axle",
+      "fuelTankCapacity": "80 / 14 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electronical",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "AMG SPEEDSHIFT MCT 7-speed sports transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.930"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2008---2011.xhtml?oid=188078630"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2225 kg",
+      "height": "1298 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1970 kg",
+      "length": "4605 mm",
+      "maximumSpeed": "250 km/h (electronically limited); with optional equipment AMG Driver's Package (from 01.2010): 300 km/h (electronically limited)",
       "name": "SL 63 AMG",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanically, foot operated parking brake",
+      "payload": "255 kg",
+      "prices": "08.2008: EUR 145,239.50 01.2009: EUR 148,155.00 01.2010: EUR 149,047.50 02.2011: EUR 149,880.50",
+      "productionPeriod": "07.2007 / 02.2008 - 06.2011",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "386 kW / 525 PS at 6800 rpm",
+      "ratedTorque": "630 Nm at 5200 rpm",
+      "rearAxle": "multi-link independent suspension with Active Body Control (ABC)",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "330 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "9.5 J x 19",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1551 mm",
+      "rearTyres": "285/30 R19",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2008---2011.xhtml?oid=188078630"
         }
       ],
-      "to": "2011-11",
-      "unitsProduced": "4,940"
+      "springs": "active suspension via struts with coil spring and twin-tube gas pressure shock absorbers / active suspension via struts with coil spring and twin-tube gas pressure shock absorbers",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "2011-11"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-63-AMG-2008---2011.xhtml?oid=188078630"
+              }
+            ],
+            "value": "2011-06"
+          }
+        ]
+      },
+      "torqueNm": 630,
+      "torqueRpm": "5200",
+      "turningCircle": "11.04 m",
+      "unitsProduced": "4,940",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2560 mm",
+      "width": "1820 mm"
     },
     "sl-65-amg-230-479": {
+      "acceleration": "2001-2006: 1: 4.2 s | 2006-2008: 1: 4.2 s | 2008-2011: 4.2 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "82.6 mm",
+      "boreAndStroke": "82.6 x 93.0 mm",
+      "camshaftDrive": "2001-2006: double roller chain | 2006-2008: double roller chain | 2008-2011: duplex roller chain",
+      "clutch": "2001-2006: 1: hydraulic torque converter with lock-up clutch (governed) | 2006-2008: 1: hydraulic torque converter with lock-up clutch (governed) | 2008-2011: hydraulic torque converter with lock-up clutch (governed)",
       "code": "230.479",
-      "engineType": "275.981 | 275.983",
+      "combustionPrinciple": "2001-2006: four-stroke petrol (with manifold injection and 2 exhaust gas turbochargers with charge-air cooling; emission control system with closed-loop 3-way catalyst) | 2006-2008: four-stroke petrol (with manifold injection and 2 exhaust gas turbochargers with charge-air cooling; emission control system with closed-loop 3-way catalyst) | 2008-2011: four-stroke petrol engine with two turbochargers and intercooler",
+      "compressionRatio": "9.0",
+      "coolantCapacity": "15.5 l",
+      "cylinderArrangement": "2001-2006: 12 / 60° V; light-alloy block | 2006-2008: 12 / 60° V; light-alloy block | 2008-2011: 12 / 60° V",
+      "designName": "R 230 E 60 LA",
+      "displacement": "5980 cc",
+      "doors": "2",
+      "dragCoefficient": "0.29",
+      "drivenWheels": "2001-2006: rear wheels | 2006-2008: rear wheels | 2008-2011: rear wheel drive",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "2001-2006: front, longitudinal; vertical | 2006-2008: front, longitudinal; vertical | 2008-2011: in front",
+      "engineOrientation": "longitudinally; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "275.981 | 275.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2004---2006.xhtml?oid=2461807"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2006---2008.xhtml?oid=2461808"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2008---2010.xhtml?oid=188078631"
+              }
+            ],
+            "value": "2001-2006: M 275 E 60 LA AMG / 275.981 | 2006-2008: M 275 E 60 LA AMG / 275.981 | 2008-2011: M 275 E 60 / 275.981"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2001-2006: 1: 2.65 | 2006-2008: 1: 2.65 | 2008-2011: 2.65",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated and perforated four-wheel compound disc brakes",
+      "forwardGears": "5",
+      "frame": "steel unit body",
       "from": "2004-06",
-      "gearing": "722.649",
+      "frontAxle": "4-link front suspension with Active Body Control (ABC)",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "composite brake discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 19",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "2001-2006: four-link suspension with speed-sensitive level control | 2006-2008: four-link suspension with speed-sensitive level control | 2008-2011: independent suspension",
+      "frontTrack": "1569 mm",
+      "frontTyres": "255/35 R19",
+      "fuelConsumption": "2001-2006: 1: 23.4 / 10.4 / 15.1 l | 2006-2008: 1: 23.4 / 10.4 / 15.1 l | 2008-2011: 21.5-23.4 / 9.6-10.4 / 14.0-15.1 l per 100 km (Super Plus)",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "2001-2006: microprocessor-controlled injection system with HFM (Bosch ME engine management) / biturbo charger with intercooling | 2006-2008: microprocessor-controlled injection system with HFM (Bosch ME engine management) / biturbo charger with intercooling | 2008-2011: microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "2001-2006: above the rear axle / 80 l | 2006-2008: above the rear axle / 80 l | 2008-2011: above rear axle",
+      "fuelTankCapacity": "80 / 14 l",
+      "gearRatios": "2001-2006: 1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2006-2008: 1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2008-2011: I. 3.59; II. 2.19; III.1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "2001-2006: 1: central floor gear shift lever | 2006-2008: 1: central floor gear shift lever | 2008-2011: electronical",
+      "gearboxAvailability": "2001-2006: 1: as standard | 2006-2008: 1: as standard | 2008-2011: as standard",
+      "gearboxDesign": "2001-2006: 1: planetary gear system | 2006-2008: 1: planetary gear system | 2008-2011: epicyclic gear system",
+      "gearboxType": "AMG SPEEDSHIFT 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "722.649"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2004---2006.xhtml?oid=2461807"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2006---2008.xhtml?oid=2461808"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2008---2010.xhtml?oid=188078631"
+              }
+            ],
+            "value": "2001-2006: 1: 5-speed automatic transmission | 2006-2008: 1: 5-speed automatic transmission | 2008-2011: automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2385 kg",
+      "height": "2001-2006: 1298 mm (with vario top closed) | 2006-2008: 1295 mm (with vario top closed) | 2008-2011: 1298 mm (with closed roof)",
+      "ignitionSystem": "electronic mapped ignition; dual ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "2001-2006: 2110 kg | 2006-2008: 2120 kg | 2008-2011: 2120 kg",
+      "length": "2001-2006: 4535 mm | 2006-2008: 4535 mm | 2008-2011: 4605 mm",
+      "maximumSpeed": "2001-2006: 1: 250 km/h (electronically governed) | 2006-2008: 1: 250 km/h (electronically governed) | 2008-2011: 250 km/h (electronically limited); with optional equipment AMG Driver's Package (from 01.2010): 300 km/h (electronically limited)",
       "name": "SL 65 AMG",
+      "oilChangeQuantity": "9.5 l",
+      "parkingBrake": "2001-2006: mechanical (foot-operated), acting on rear wheels | 2006-2008: mechanical (foot-operated), acting on rear wheels | 2008-2011: mechanically, foot operated parking brake",
+      "payload": "265 kg",
+      "powerKw": 450,
+      "powerPs": 612,
+      "powerRpm": "4800",
+      "prices": "2001-2006: 06.2004: EUR 201,840.00 01.2005: EUR 204,624.00 | 2006-2008: 01.2006: EUR 206,132.00 08.2006: EUR 206,828.00 01.2007: EUR 212,177.00 07.2007: EUR 212,950.00 | 2008-2011: 08.2008: EUR 221,518.50 01.2009: EUR 224,672.00 01.2010: EUR 225,564.50",
+      "productionPeriod": "2001-2006: 01.2004 / 06.2004 - 01.2006 | 2006-2008: 01.2006 - 02.2008 | 2008-2011: 03.2008 - 11.2010",
+      "productionPeriodNote": "2001-2006: production start-up pre-production series / standard production | 2006-2008: production standard production - end of production | 2008-2011: production start-up standard production - end of production",
+      "ratedOutput": "2001-2006: 450 kW / 612 hp at 4800 - 5100 rpm | 2006-2008: 450 kW / 612 hp at 4800 - 5100 rpm | 2008-2011: 450 kW / 612 DIN/hp at 4800 rpm",
+      "ratedTorque": "2001-2006: 1000 Nm at 2000 - 4000 rpm | 2006-2008: 1000 Nm at 2000 - 4000 rpm | 2008-2011: 1000 Nm at 2000 - 4000 rpm (electronically limited)",
+      "rearAxle": "multi-link independent suspension with Active Body Control (ABC)",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "composite brake discs, internally ventilated and perforated",
+      "rearRims": "9.5 J x 19",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "2001-2006: multilink suspension with Active Body Control (ABC) | 2006-2008: multilink suspension with Active Body Control (ABC) | 2008-2011: independent suspension",
+      "rearTrack": "1554 mm",
+      "rearTyres": "285/30 R19",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r230"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2004---2006.xhtml?oid=2461807"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2006---2008.xhtml?oid=2461808"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2008---2010.xhtml?oid=188078631"
         }
       ],
+      "springs": "active suspension via struts with coil spring and twin-tube gas pressure shock absorbers / active suspension via struts with coil spring and twin-tube gas pressure shock absorbers",
+      "steering": "2001-2006: rack-and-pinion parameter power steering | 2006-2008: rack-and-pinion parameter power steering | 2008-2011: rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "93.0 mm",
+      "structure": "Roadster with vario-roof",
+      "supplyVoltage": "12 v",
       "to": "2010-11",
-      "unitsProduced": "1,892 | 1,163 | combined *"
+      "torqueNm": 1000,
+      "torqueRpm": "2000 - 4000",
+      "track": "2001-2006: 1569 / 1557 mm | 2006-2008: 1569 / 1551 mm",
+      "turningCircle": "11.04 m",
+      "tyres": "front: 255/40 R 18; rear: 285/35 R 18",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r230"
+              }
+            ],
+            "value": "1,892 | 1,163 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2004---2006.xhtml?oid=2461807"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG--R-230-E-60-LA-2006---2008.xhtml?oid=2461808"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-2008---2010.xhtml?oid=188078631"
+              }
+            ],
+            "value": "2001-2006: not separately documented | 2006-2008: not separately documented | 2008-2011: 3,055"
+          }
+        ]
+      },
+      "valveOperation": "2001-2006: 1 overhead camshaft per cylinder bank (adjustable) | 2006-2008: 1 overhead camshaft per cylinder bank (adjustable) | 2008-2011: 1 overhead camshaft per cylinder bank (variably adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "valvesPerCylinder": "3 (2 intake, 1 exhaust)",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 19 H 2; rear: 9 1/2 J x 19 H 2",
+      "wheelbase": "2560 mm",
+      "wheels": "light-alloy wheels",
+      "width": "2001-2006: 1815 mm | 2006-2008: 1827 mm | 2008-2011: 1820 mm"
+    },
+    "sl-65-amg-black-series-230-479": {
+      "acceleration": "3.8 s",
+      "batteryCapacity": "35 + 74 Ah",
+      "bore": "82.6 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
+      "code": "230.479",
+      "combustionPrinciple": "four-stroke petrol engine with two turbochargers and intercooler",
+      "compressionRatio": "9.0",
+      "coolantCapacity": "17.0 l",
+      "cylinderArrangement": "12 / 60° V",
+      "designName": "R 230 E 60 LA",
+      "displacement": "5980 cc",
+      "doors": "2",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "in front",
+      "engineOrientation": "longitudinally; vertical",
+      "engineType": "M 275 E 60 / 275.983",
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2.65",
+      "forwardGears": "5",
+      "from": "2008-09",
+      "frontAxle": "4-link front suspension",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "composite brake discs, internally ventilated and perforated",
+      "frontRims": "9.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1666 mm",
+      "frontTyres": "265/35 R19",
+      "fuelConsumption": "22.0 / 10.0 / 14.4 l per 100 km (Super Plus)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above rear axle",
+      "fuelTankCapacity": "80 / 14 l",
+      "gearRatios": "I. 3.59; II. 2.19; III.1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "electronical",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "epicyclic gear system",
+      "gearboxType": "AMG SPEEDSHIFT PLUS 5-speed automatic transmission",
+      "gearing": "automatic",
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2100 kg",
+      "height": "1286 mm",
+      "ignitionSystem": "electronic mapped ignition; dual ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1870 kg",
+      "length": "4589 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
+      "name": "SL 65 AMG Black Series",
+      "oilChangeQuantity": "9.5 l",
+      "parkingBrake": "mechanically, foot operated parking brake",
+      "payload": "230 kg",
+      "powerKw": 493,
+      "powerPs": 670,
+      "powerRpm": "5400",
+      "productionPeriod": "09.2008 - 08.2009",
+      "productionPeriodNote": "production start-up standard production - end of production",
+      "ratedOutput": "493 kW / 670 DIN/hp at 5400 rpm",
+      "ratedTorque": "1000 Nm at 2200 - 4200 rpm (electronically limited)",
+      "rearAxle": "multi-link independent suspension",
+      "rearBrakeCaliper": "fixed caliper",
+      "rearBrakeDiameter": "360 mm",
+      "rearBrakes": "composite brake discs, internally ventilated and perforated",
+      "rearRims": "11.5 J x 20",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1639 mm",
+      "rearTyres": "325/30 R20",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-65-AMG-Black-Series-2008---2009.xhtml?oid=188078632"
+        }
+      ],
+      "springs": "AMG coilover suspension with manually modulable damping characteristics and adjustable axle level f/r",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically, speed-dependent",
+      "stroke": "93.0 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
+      "to": "2009-08",
+      "turningCircle": "13.55 m",
+      "unitsProduced": "350",
+      "valveOperation": "1 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "3 (2 intake, 1 exhaust)",
+      "wheelbase": "2560 mm",
+      "width": "1960 mm"
     }
   }
 }
