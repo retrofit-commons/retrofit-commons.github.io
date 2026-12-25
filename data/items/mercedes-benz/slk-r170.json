@@ -25,114 +25,862 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz SLK-Class (R170) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R170)"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/170-series-SLK-Roadsters-2000---2004.xhtml?oid=5019"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/170-series-SLK-Roadsters-1996---2000.xhtml?oid=5011"
     }
   ],
   "type": "item",
   "variant": {
     "slk-200-170-435": {
+      "acceleration": "5-speed manual transmission: 9.3 s | 5-speed automatic transmission: 9.7 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "170.435",
-      "engineType": "111.946",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "R 170 E 20",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "111.946"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200--R-170-E-20-1996---2000.xhtml?oid=5014"
+              }
+            ],
+            "value": "M 111 E 20 / 111.946"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.91",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 06.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1996-07",
-      "gearing": "717.417 / 717.418 / 722.602",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 12.9 / 6.9 / 9.1 l | 5-speed automatic transmission: 13.2 / 7.1 / 9.3 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (engine management VDO MSE)",
+      "fuelTank": "above the rear axle / 53 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "717.417 / 717.418 / 722.602"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200--R-170-E-20-1996---2000.xhtml?oid=5014"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1530 kg",
+      "height": "1284 mm",
+      "kerbWeight": "1270 kg",
+      "length": "3995 mm",
+      "maximumSpeed": "5-speed manual transmission: 208 km/h | 5-speed automatic transmission: 203 km/h",
       "name": "SLK 200",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "powerKw": 100,
+      "powerPs": 136,
+      "powerRpm": "5500",
+      "prices": "04.1996: DM 52,900.00 03.1997: DM 54,510.00 04.1998: DM 56,260.00 02.1999: DM 56,956.00",
+      "productionPeriod": "10.1995 / 07.1996 - 02.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "100 kW / 136 hp at 5500 rpm",
+      "ratedTorque": "190 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200--R-170-E-20-1996---2000.xhtml?oid=5014"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-02",
-      "unitsProduced": "44,846"
+      "torqueNm": 190,
+      "torqueRpm": "3700 - 4500",
+      "track": "1488 / 1471 mm",
+      "tyres": "205/60 R 15 91 H",
+      "unitsProduced": "44,846",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     },
     "slk-200-compressor-170-444": {
+      "acceleration": "6-speed manual transmission: 8.2 s | 5-speed automatic transmission: 8.5 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "170.444",
-      "engineType": "111.958",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "R 170 E 20 ML EVO",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "111.958"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-EVO-2000---2004.xhtml?oid=5020"
+              }
+            ],
+            "value": "M 111 E 20 ML EVO / 111.958"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-02",
-      "gearing": "716.622 / 716.630 / 722.616",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.8 / 7.2 / 9.6 l | 5-speed automatic transmission: 13.3 / 6.9 / 9.2 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 60 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "716.622 / 716.630 / 722.616"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-EVO-2000---2004.xhtml?oid=5020"
+              }
+            ],
+            "value": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1625 kg",
+      "height": "1274 mm",
+      "kerbWeight": "1365 kg",
+      "length": "4010 mm",
+      "maximumSpeed": "6-speed manual transmission: 223 km/h | 5-speed automatic transmission: 220 km/h",
       "name": "SLK 200 Compressor",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "powerKw": 120,
+      "powerPs": 163,
+      "powerRpm": "5300",
+      "prices": "01.2000: DM 60,088.00 01.2001: EUR 31,204.00 (DM 61,029.72) 01.2002: EUR 31,726.00 02.2003: EUR 32,248.00",
+      "productionPeriod": "07.1999 / 02.2000 - 04.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "120 kW / 163 hp at 5300 rpm",
+      "ratedTorque": "230 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-EVO-2000---2004.xhtml?oid=5020"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2004-04",
-      "unitsProduced": "113,520"
+      "torqueNm": 230,
+      "torqueRpm": "2500 - 4800",
+      "track": "1488 / 1471 mm",
+      "tyres": "205/60 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "113,520"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-EVO-2000---2004.xhtml?oid=5020"
+              }
+            ],
+            "value": "55,449"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     },
     "slk-200-compressor-170-445": {
+      "acceleration": "1: 7.7 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: dry single-disc clutch",
       "code": "170.445",
-      "engineType": "111.943",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "R 170 E 20 ML",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "111.943"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-1996---2000.xhtml?oid=5012"
+              }
+            ],
+            "value": "M 111 E 20 ML / 111.943"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 06.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1996-08",
-      "gearing": "717.460",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 13.2 / 6.9 / 9.2 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 53 l",
+      "gearRatios": "1: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "717.460"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-1996---2000.xhtml?oid=5012"
+              }
+            ],
+            "value": "1: 5-speed manual transmission"
+          }
+        ]
+      },
+      "grossWeight": "1585 kg",
+      "height": "1284 mm",
+      "kerbWeight": "1325 kg",
+      "length": "3995 mm",
+      "maximumSpeed": "1: 231 km/h",
       "name": "SLK 200 Compressor",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "powerKw": 141,
+      "powerPs": 192,
+      "powerRpm": "5300",
+      "prices": "not available in Germany",
+      "productionPeriod": "11.1995 / 08.1996 - 02.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "141 kW / 192 hp at 5300 rpm",
+      "ratedTorque": "270 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-200-Compressor--R-170-E-20-ML-1996---2000.xhtml?oid=5012"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-02",
-      "unitsProduced": "12,353"
+      "torqueNm": 270,
+      "torqueRpm": "2500 - 4800",
+      "track": "1488 / 1485 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 91 V",
+      "unitsProduced": "12,353",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     },
     "slk-230-compressor-170-447": {
+      "acceleration": "5-speed manual transmission: 7.4 s | 5-speed automatic transmission: 7.3 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "170.447",
-      "engineType": "111.973",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "R 170 E 23 ML",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "111.973"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-1996---2000.xhtml?oid=5013"
+              }
+            ],
+            "value": "M 111 E 23 ML / 111.973"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 06.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1996-07",
-      "gearing": "717.460 / 722.605",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.3 / 7.0 / 9.3 l | 5-speed automatic transmission: 13.6 / 7.0 / 9.5 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 53 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "717.460 / 722.605"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-1996---2000.xhtml?oid=5013"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1585 kg",
+      "height": "1284 mm",
+      "kerbWeight": "1325 kg",
+      "length": "3995 mm",
+      "maximumSpeed": "5-speed manual transmission: 231 km/h | 5-speed automatic transmission: 227 km/h",
       "name": "SLK 230 Compressor",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "powerKw": 142,
+      "powerPs": 193,
+      "powerRpm": "5300",
+      "prices": "04.1996: DM 60,950.00 03.1997: DM 62,560.00 04.1998: DM 64,032.00 02.1999: DM 64,728.00",
+      "productionPeriod": "10.1995 / 07.1996 - 02.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "142 kW / 193 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-1996---2000.xhtml?oid=5013"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-02",
-      "unitsProduced": "55,449"
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 4800",
+      "track": "1488 / 1485 mm",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "55,449"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-1996---2000.xhtml?oid=5013"
+              }
+            ],
+            "value": "113,52"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     },
     "slk-230-compressor-170-449": {
+      "acceleration": "5-speed automatic transmission: 7.3 s | 6-speed manual transmission: 7.2 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission: dry single-disc clutch",
       "code": "170.449",
-      "engineType": "111.983",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "R 170 E 23 ML EVO",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "111.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-EVO-2000---2004.xhtml?oid=5021"
+              }
+            ],
+            "value": "M 111 E 23 ML EVO / 111.983"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed automatic transmission: 3.27 | 6-speed manual transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-02",
-      "gearing": "716.622 / 716.630 / 716.662 / 722.616",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed automatic transmission: 13.5 / 7.0 / 9.4 l | 6-speed manual transmission: 14.1 / 7.3 / 9.8 l",
+      "fuelConsumptionBasis": "5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 60 l",
+      "gearRatios": "5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed automatic transmission: optional | 6-speed manual transmission: as standard",
+      "gearboxDesign": "5-speed automatic transmission: planetary gear system | 6-speed manual transmission: change-speed gear",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "716.622 / 716.630 / 716.662 / 722.616"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-EVO-2000---2004.xhtml?oid=5021"
+              }
+            ],
+            "value": "5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission: 6-speed manual transmission"
+          }
+        ]
+      },
+      "grossWeight": "1645 kg",
+      "height": "1279 mm",
+      "kerbWeight": "1385 kg",
+      "length": "4010 mm",
+      "maximumSpeed": "5-speed automatic transmission: 237 km/h | 6-speed manual transmission: 240 km/h",
       "name": "SLK 230 Compressor",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "powerKw": 145,
+      "powerPs": 197,
+      "powerRpm": "5300",
+      "prices": "01.2000: DM 66,004.00 01.2001: EUR 34,104.00 (DM 66,701.62) 01.2002: EUR 34,626.00 02.2003: EUR 35,148.00",
+      "productionPeriod": "06.1999 / 02.2000 - 04.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "145 kW / 197 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-230-Compressor--R-170-E-23-ML-EVO-2000---2004.xhtml?oid=5021"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2004-04",
-      "unitsProduced": "47,305"
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 5000",
+      "track": "1488 / 1485 mm",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": "47,305",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     },
     "slk-32-amg-170-466": {
+      "acceleration": "1: 5.2 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "170.466",
-      "engineType": "112.960",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "R 170 E 32 ML",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "112.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-32-AMG--R-170-E-32-ML-2001---2004.xhtml?oid=5023"
+              }
+            ],
+            "value": "M 112 E 32 ML AMG / 112.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2001-01",
-      "gearing": "722.641",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 16.2 / 8.4 / 11.2 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 60 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "722.641"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-32-AMG--R-170-E-32-ML-2001---2004.xhtml?oid=5023"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1755 kg",
+      "height": "1269 mm",
+      "kerbWeight": "1495 kg",
+      "length": "4010 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SLK 32 AMG",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "powerKw": 260,
+      "powerPs": 354,
+      "powerRpm": "6100",
+      "prices": "01.2001: EUR 56,840.00 (DM 111,169.37) 01.2002: EUR 57,362.00 02.2003: EUR 58,116.00",
+      "productionPeriod": "08.2000 / 01.2001 - 03.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "260 kW / 354 hp at 6100 rpm",
+      "ratedTorque": "450 Nm at 4400 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-32-AMG--R-170-E-32-ML-2001---2004.xhtml?oid=5023"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2004-03",
-      "unitsProduced": "4,333"
+      "torqueNm": 450,
+      "torqueRpm": "4400",
+      "track": "1488 / 1477 mm",
+      "tyres": "front: 225/45 ZR 17; rear: 245/40 ZR 17",
+      "unitsProduced": "4,333",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     },
     "slk-320-170-465": {
+      "acceleration": "6-speed manual transmission: 6.9 s | 5-speed automatic transmission: 6.9 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "170.465",
-      "engineType": "112.947",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "R 170 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "112.947"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-320--R-170-E-32-2000---2004.xhtml?oid=5022"
+              }
+            ],
+            "value": "M 112 E 32 / 112.947"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.27 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-02",
-      "gearing": "716.660 / 716.667 / 722.618",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 16.4 / 8.0 / 11.1 l | 5-speed automatic transmission: 15.1 / 7.7 / 10.4 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 60 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r170"
+              }
+            ],
+            "value": "716.660 / 716.667 / 722.618"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-320--R-170-E-32-2000---2004.xhtml?oid=5022"
+              }
+            ],
+            "value": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1665 kg",
+      "height": "1279 mm",
+      "kerbWeight": "1405 kg",
+      "length": "4010 mm",
+      "maximumSpeed": "6-speed manual transmission: 245 km/h | 5-speed automatic transmission: 242 km/h",
       "name": "SLK 320",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "01.2000: DM 77,604.00 01.2001: EUR 40,252.00 (DM 78,726.07) 01.2002: EUR 40,774.00 02.2003: EUR 41,296.00",
+      "productionPeriod": "06.1999 / 02.2000 - 04.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 kW / 218 hp at 5700 /min",
+      "ratedTorque": "308 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r170"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLK-320--R-170-E-32-2000---2004.xhtml?oid=5022"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2004-04",
-      "unitsProduced": "33,416"
+      "torqueNm": 308,
+      "torqueRpm": "3000 - 4800",
+      "track": "1488 / 1485 mm",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": "33,416",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2400 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1715 mm"
     }
   }
 }

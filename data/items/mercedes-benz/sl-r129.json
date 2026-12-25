@@ -25,6 +25,10 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz SL-Class (R129) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R129)"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/129-series-SL-Roadsters-1998---2001.xhtml?oid=4728"
     }
   ],
   "type": "item",
@@ -75,19 +79,182 @@
       "unitsProduced": "79,827"
     },
     "600-sl-129-076": {
+      "acceleration": "1: 6.1 s",
+      "boreAndStroke": "89.0 x 80.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "129.076",
-      "engineType": "120.981",
-      "from": "1992-07",
-      "gearing": "722.362",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "R 129 E 60",
+      "displacement": "5987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "120.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-129-E-60-1998---2001.xhtml?oid=4730"
+              }
+            ],
+            "value": "M 120 E 60 / 120.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "1992-07"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-129-E-60-1998---2001.xhtml?oid=4730"
+              }
+            ],
+            "value": "1998-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "frontSuspension": "A-arm / spring strut with hydropneumatic level control",
+      "fuelConsumption": "1: 23.3 / 10.9/ 15.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "722.362"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-129-E-60-1998---2001.xhtml?oid=4730"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2320 kg",
+      "height": "1296 mm (with cabriolet top closed)",
+      "kerbWeight": "2050 kg",
+      "length": "4499 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "600 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 290,
+      "powerPs": 394,
+      "powerRpm": "5200",
+      "prices": "06.1998: DM 225,272.00 02.1999: DM 226,432.00",
+      "productionPeriod": "06.1998 - 05.2001",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "290 kW / 394 hp at 5200 rpm",
+      "ratedTorque": "570 Nm at 3800 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "hydropneumatic spring struts with variable damping",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r129"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-129-E-60-1998---2001.xhtml?oid=4730"
         }
       ],
-      "to": "1993",
-      "unitsProduced": "10,854"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "1993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-129-E-60-1998---2001.xhtml?oid=4730"
+              }
+            ],
+            "value": "2001-05"
+          }
+        ]
+      },
+      "torqueNm": 570,
+      "torqueRpm": "3800",
+      "track": "1532 / 1523 mm",
+      "tyres": "245/45 R 17 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "10,854"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-600--R-129-E-60-1998---2001.xhtml?oid=4730"
+              }
+            ],
+            "value": "a total of 11,089 (since 08.1991)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/4 J x 17 H 2",
+      "wheelbase": "2515 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1812 mm"
     },
     "sl-280-129-058": {
       "code": "129.058",
@@ -119,6 +286,75 @@
       "to": "2001-06",
       "unitsProduced": "1,704"
     },
+    "sl-280-v6-engine-129-059": {
+      "acceleration": "5-speed manual transmission: 9.5 s | 5-speed automatic transmission: 9.5 s",
+      "boreAndStroke": "89.9 x 73.5 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "129.059",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "R 129 E 28",
+      "displacement": "2799 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 112 E 28 / 112.923",
+      "finalDriveRatio": "5-speed manual transmission: 3.89 | 5-speed automatic transmission: 3.67",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1998-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut (level control optional)",
+      "fuelConsumption": "5-speed manual transmission: 16.2 / 8.7 / 11.4 l | 5-speed automatic transmission: 16.0 / 8.6 / 11.3 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2130 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1810 kg",
+      "length": "4499 mm",
+      "maximumSpeed": "5-speed manual transmission: 232 km/h | 5-speed automatic transmission: 228 km/h",
+      "name": "SL 280 (V6 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 150,
+      "powerPs": 204,
+      "powerRpm": "5700",
+      "prices": "06.1998: DM 127,020.00 02.1999: DM 128,180.00 08.1999: DM 128,760.00 01.2000: DM 129,920.00 01.2001: EUR 67,048.00 (DM 131,134.48)",
+      "productionPeriod": "10.1997 / 06.1998 - 06.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 kW / 204 hp at 5700 rpm",
+      "ratedTorque": "270 Nm at 3000 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-280-V6-engine--R-129-E-28-1998---2001.xhtml?oid=4731"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2001-06",
+      "torqueNm": 270,
+      "torqueRpm": "3000 - 5000",
+      "track": "1535 / 1525 mm",
+      "tyres": "245/45 R 17 W",
+      "unitsProduced": "1704",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/4 J x 17 H 2",
+      "wheelbase": "2515 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1812 mm"
+    },
     "sl-320-129-063": {
       "code": "129.063",
       "engineType": "104.991",
@@ -149,6 +385,75 @@
       "to": "2001-07",
       "unitsProduced": "7,070"
     },
+    "sl-320-v6-engine-129-064": {
+      "acceleration": "1: 8.4 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "129.064",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "R 129 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 112 E 32 / 112.943",
+      "finalDriveRatio": "1: 3.45",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1998-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut (level control optional)",
+      "fuelConsumption": "1: 16.3 / 8.8 / 11.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2130 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1830 kg",
+      "length": "4499 mm",
+      "maximumSpeed": "1: 238 km/h",
+      "name": "SL 320 (V6 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 165,
+      "powerPs": 224,
+      "powerRpm": "5600",
+      "prices": "06.1998: DM 138,504.00 02.1999: DM 139,664.00 08.1999: DM 140,244.00 01.2000: DM 141,404.00 01.2001: EUR 72,964.00 (DM 142,705.17)",
+      "productionPeriod": "10.1997 / 06.1998 - 07.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "165 kW / 224 hp at 5600 rpm",
+      "ratedTorque": "315 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-320-V6-engine--R-129-E-32-1998---2001.xhtml?oid=4729"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2001-07",
+      "torqueNm": 315,
+      "torqueRpm": "3000 - 4800",
+      "track": "1535 / 1525 mm",
+      "tyres": "245/45 R 17 W",
+      "unitsProduced": "7070",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/4 J x 17 H 2",
+      "wheelbase": "2515 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1812 mm"
+    },
     "sl-500-129-068": {
       "code": "129.068",
       "engineType": "113.961",
@@ -164,20 +469,247 @@
       "to": "2001-07",
       "unitsProduced": "23,639"
     },
-    "sl-55-amg-129-068": {
+    "sl-500-m-113-engine-129-068": {
+      "acceleration": "1: 6.5 s",
+      "boreAndStroke": "97.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "129.068",
-      "engineType": "113.985",
-      "from": "1999",
-      "gearing": "722.624",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 129 E 50",
+      "displacement": "4966 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 50 / 113.961",
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1998-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut (level control optional)",
+      "fuelConsumption": "1: 17.9 / 9.6 / 12.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2210 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1890 kg",
+      "length": "4499 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "SL 500 (M 113 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "06.1998: DM 173,420.00 02.1999: DM 174,580.00 01.2000: DM 175,740.00 01.2001: EUR 90,480,00 (DM 176,963.49)",
+      "productionPeriod": "10.1997 / 06.1998 - 07.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 kW / 306 hp at 5600 /min",
+      "ratedTorque": "460 Nm at 2700 - 4250 /min",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-500-M-113-engine--R-129-E-50-1998---2001.xhtml?oid=4732"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "2001-07",
+      "track": "1535 / 1525 mm",
+      "tyres": "245/45 R 17 W",
+      "unitsProduced": "23,704",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 1/4 J x 17 H 2",
+      "wheelbase": "2515 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1812 mm"
+    },
+    "sl-55-amg-129-068": {
+      "acceleration": "1: 5.9 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "129.068",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 129 E 55",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "113.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-129-E-55-1999---2001.xhtml?oid=4733"
+              }
+            ],
+            "value": "M 113 E 55 / 113.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "1999"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-129-E-55-1999---2001.xhtml?oid=4733"
+              }
+            ],
+            "value": "1999-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut (level control optional)",
+      "fuelConsumption": "1: 18.5 / 9.6 / 12.8 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "722.624"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-129-E-55-1999---2001.xhtml?oid=4733"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2210 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1890 kg",
+      "length": "4499 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SL 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 260,
+      "powerPs": 354,
+      "powerRpm": "5500",
+      "prices": "conversion price, based on SL 500, equipped with AMG light-alloy wheels and AMG bodystyling: 04.1999: DM 37,120.00",
+      "productionPeriod": "05.1999 - 07.2001",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "260 kW / 354 hp at 5500 rpm",
+      "ratedTorque": "530 Nm at 3000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r129"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-129-E-55-1999---2001.xhtml?oid=4733"
         }
       ],
-      "to": "2001",
-      "unitsProduced": "65"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "2001"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-129-E-55-1999---2001.xhtml?oid=4733"
+              }
+            ],
+            "value": "2001-07"
+          }
+        ]
+      },
+      "torqueNm": 530,
+      "torqueRpm": "3000",
+      "track": "1553 / 1545 mm",
+      "tyres": "front: 245/40 ZR 18; rear: 275/35 ZR 18",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "65"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-55-AMG--R-129-E-55-1999---2001.xhtml?oid=4733"
+              }
+            ],
+            "value": "not separately documented"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2515 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1812 mm"
     },
     "sl-60-amg-129-067": {
       "code": "129.067",
@@ -210,19 +742,182 @@
       "unitsProduced": "150"
     },
     "sl-73-amg-129-076": {
+      "acceleration": "1: 4.8 s",
+      "boreAndStroke": "91.5 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "129.076",
-      "engineType": "120.E73 | 120.990",
-      "from": "1996",
-      "gearing": "722.621",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "R 129 E 73",
+      "displacement": "7291 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "120.E73 | 120.990"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-73-AMG--R-129-E-73-1999---2001.xhtml?oid=4734"
+              }
+            ],
+            "value": "M 120 E 73 / 120.990"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-73-AMG--R-129-E-73-1999---2001.xhtml?oid=4734"
+              }
+            ],
+            "value": "1999-04"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "frontSuspension": "A-arm / spring strut with hydropneumatic level control",
+      "fuelConsumption": "1: 24.5 / 11.4 / 15.9 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "722.621"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-73-AMG--R-129-E-73-1999---2001.xhtml?oid=4734"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2320 kg",
+      "height": "1296 mm (with cabriolet top closed)",
+      "kerbWeight": "2050 kg",
+      "length": "4499 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "SL 73 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 386,
+      "powerPs": 525,
+      "powerRpm": "5500",
+      "prices": "conversion price, based on SL 600, equipped with AMG light-alloy wheels and AMG bodystyling: 04.1999: DM 99,180.00",
+      "productionPeriod": "04.1999 - 05.2001",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "386 kW / 525 hp at 5500 rpm",
+      "ratedTorque": "750 Nm at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "hydropneumatic spring struts with variable damping",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r129"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-73-AMG--R-129-E-73-1999---2001.xhtml?oid=4734"
         }
       ],
-      "to": "2001",
-      "unitsProduced": "43 | 42"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "2001"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-73-AMG--R-129-E-73-1999---2001.xhtml?oid=4734"
+              }
+            ],
+            "value": "2001-05"
+          }
+        ]
+      },
+      "torqueNm": 750,
+      "torqueRpm": "4000",
+      "track": "1553 / 1541 mm",
+      "tyres": "front: 245/40 ZR 18; rear: 275/35 ZR 18",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r129"
+              }
+            ],
+            "value": "43 | 42"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SL-73-AMG--R-129-E-73-1999---2001.xhtml?oid=4734"
+              }
+            ],
+            "value": "not separately documented"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2515 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1812 mm"
     }
   }
 }

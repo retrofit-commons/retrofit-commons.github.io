@@ -45,37 +45,193 @@
     {
       "retrieved": "2026-12-25",
       "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/209-series-CLK-Coups-2005---2008.xhtml?oid=4605"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/209-series-CLK-Convertibles-2003---2005.xhtml?oid=453308"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/209-series-CLK-Coups-2002---2005.xhtml?oid=453368"
     }
   ],
   "type": "item",
   "variant": {
     "clk-200-cgi-209-343": {
+      "acceleration": "1: 9.2 s",
+      "boreAndStroke": "82.0 x 85.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "1: dry single-disc clutch",
       "code": "209.343",
-      "engineType": "271.942",
+      "combustionPrinciple": "four-stroke petrol (with direct injection and supercharger with charge-air cooling; emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 209 E 18 DE ML",
+      "displacement": "1796 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "271.942"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-CGI--C-209-E-18-DE-ML-2003---2005.xhtml?oid=4608"
+              }
+            ],
+            "value": "M 271 DE 18 ML / 271.942"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2003-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "1: 11,1 / 5,8 / 7,8 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 6-speed manual transmission",
+      "grossWeight": "2020 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1550 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 231 km/h",
       "name": "CLK 200 CGI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.2002: EUR 36,424.00 02.2003: EUR 37,120.00 02.2004: EUR 37,700.00 01.2005: EUR 38,280.00",
+      "productionPeriod": "05.2001 / 07.2003 - 04.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 5500 /min",
+      "ratedTorque": "250 Nm at 3500 /min",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-CGI--C-209-E-18-DE-ML-2003---2005.xhtml?oid=4608"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2005-04",
-      "unitsProduced": "482"
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": "482",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-200-cgi-209-443": {
+      "acceleration": "1: 9.2 s",
+      "boreAndStroke": "82.0 x 85.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "1: dry single-disc clutch",
       "code": "209.443",
-      "engineType": "271.942",
+      "combustionPrinciple": "four-stroke petrol (with direct injection and supercharger with charge-air cooling; emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "A 209 E 18 DE ML",
+      "displacement": "1796 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "271.942"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-CGI-Cabriolet--A-209-E-18-DE-ML-2002---2003.xhtml?oid=2461907"
+              }
+            ],
+            "value": "M 271 DE 18 ML / 271.942"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2002-02",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "1: 11,1 / 5,8 / 7,8 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 6-speed manual transmission",
+      "grossWeight": "2020 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1550 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 231 km/h",
       "name": "CLK 200 CGI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "productionPeriod": "02.2002 - 02.2003",
+      "ratedOutput": "125 kW / 170 hp at 5500 /min",
+      "ratedTorque": "250 Nm at 3500 /min",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-CGI-Cabriolet--A-209-E-18-DE-ML-2002---2003.xhtml?oid=2461907"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2003-02",
-      "unitsProduced": "35"
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": "35",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-200-kompressor-209-341": {
       "acceleration": "6-speed manual transmission: 8.8 s | 5-speed automatic transmission: 9.1 s",
@@ -193,10 +349,60 @@
       "width": "1740 mm"
     },
     "clk-200-kompressor-209-342": {
-      "acceleration": "5-speed automatic transmission: 9.9 s | 6-speed manual transmission: 9.3 s",
+      "acceleration": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: 9.9 s | 6-speed manual transmission: 9.3 s"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: 9.3 s | 6-speed manual transmission with sequential gear shift mechanism: 9.3 s | 5-speed automatic transmission: 9.9 s | 2005-2008: 5-speed automatic transmission: 9.9 s | 6-speed manual transmission: 9.3 s"
+          }
+        ]
+      },
       "boreAndStroke": "82.0 x 85.0 mm",
       "camshaftDrive": "single roller chain",
-      "clutch": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission: dry single-disc clutch",
+      "clutch": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission: dry single-disc clutch"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: dry single-disc clutch | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control) | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 2005-2008: 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission: dry single-disc clutch"
+          }
+        ]
+      },
       "code": "209.342",
       "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
       "compressionRatio": "9.5",
@@ -221,6 +427,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
               }
             ],
@@ -228,10 +438,7 @@
           }
         ]
       },
-      "finalDriveRatio": "5-speed automatic transmission: 3.27 | 6-speed manual transmission: 3.27",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": {
+      "finalDriveRatio": {
         "disputed": [
           {
             "sources": [
@@ -240,40 +447,347 @@
                 "url": "https://sportlichleicht.com/models/c209"
               }
             ],
-            "value": "2002-07"
+            "value": "5-speed automatic transmission: 3.27 | 6-speed manual transmission: 3.27"
           },
           {
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
               }
             ],
-            "value": "2005-05"
+            "value": "2002-2005: 6-speed manual transmission: 3.27 | 6-speed manual transmission with sequential gear shift mechanism: 3.27 | 5-speed automatic transmission: 3.27 | 2005-2008: 5-speed automatic transmission: 3.27 | 6-speed manual transmission: 3.27"
           }
         ]
       },
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "2002-07",
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "three-link suspension / McPherson strut",
-      "fuelConsumption": "5-speed automatic transmission: 12.1-12.6 / 6.2-6.5 / 8.4-8.7 l | 6-speed manual transmission: 11.9-12.2 / 6.2-6.7 / 8.3-8.7 l",
-      "fuelConsumptionBasis": "5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: 12.1-12.6 / 6.2-6.5 / 8.4-8.7 l | 6-speed manual transmission: 11.9-12.2 / 6.2-6.7 / 8.3-8.7 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: 12.2 / 6.3 / 8.5 l | 6-speed manual transmission with sequential gear shift mechanism: 12.2 / 6.3 / 8.5 l | 5-speed automatic transmission: 12.5 / 6.1 / 8.6 l | 2005-2008: 5-speed automatic transmission: 12.1-12.6 / 6.2-6.5 / 8.4-8.7 l | 6-speed manual transmission: 11.9-12.2 / 6.2-6.7 / 8.3-8.7 l"
+          }
+        ]
+      },
+      "fuelConsumptionBasis": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 2005-2008: 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)"
+          }
+        ]
+      },
       "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
       "fuelTank": "in front of the rear axle / 62 l",
-      "gearRatios": "5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15 | 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06",
-      "gearShift": "5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed automatic transmission: optional | 6-speed manual transmission: as standard",
-      "gearboxDesign": "5-speed automatic transmission: planetary gear system | 6-speed manual transmission: change-speed gear",
-      "gearing": "5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission: 6-speed manual transmission",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15 | 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06 | 6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15 | 2005-2008: 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15 | 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.84; R. 4.06"
+          }
+        ]
+      },
+      "gearShift": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission: central floor gear shift lever"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 2005-2008: 5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission: central floor gear shift lever"
+          }
+        ]
+      },
+      "gearboxAvailability": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: optional | 6-speed manual transmission: as standard"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: as standard | 6-speed manual transmission with sequential gear shift mechanism: optional (from 08.2002 to 08.2003) | 5-speed automatic transmission: optional | 2005-2008: 5-speed automatic transmission: optional | 6-speed manual transmission: as standard"
+          }
+        ]
+      },
+      "gearboxDesign": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: planetary gear system | 6-speed manual transmission: change-speed gear"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: change-speed gear | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode | 5-speed automatic transmission: planetary gear system | 2005-2008: 5-speed automatic transmission: planetary gear system | 6-speed manual transmission: change-speed gear"
+          }
+        ]
+      },
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission: 6-speed manual transmission"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: 6-speed manual transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism | 5-speed automatic transmission: 5-speed automatic transmission | 2005-2008: 5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission: 6-speed manual transmission"
+          }
+        ]
+      },
       "grossWeight": "2010 kg",
       "height": "1413 mm (with sports suspension: 1400 mm)",
       "kerbWeight": "1540 kg",
-      "length": "4652 mm",
-      "maximumSpeed": "5-speed automatic transmission: 228 km/h | 6-speed manual transmission: 230 km/h",
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "4652 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 4638 mm | 2005-2008: 4652 mm"
+          }
+        ]
+      },
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "5-speed automatic transmission: 228 km/h | 6-speed manual transmission: 230 km/h"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 6-speed manual transmission: 230 km/h | 6-speed manual transmission with sequential gear shift mechanism: 230 km/h | 5-speed automatic transmission: 228 km/h | 2005-2008: 5-speed automatic transmission: 228 km/h | 6-speed manual transmission: 230 km/h"
+          }
+        ]
+      },
       "name": "CLK 200 Kompressor",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "04.2005: EUR 37,468.00 08.2006: EUR 37,816.00",
-      "productionPeriod": "05.2005 - 12.2006",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "04.2005: EUR 37,468.00 08.2006: EUR 37,816.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 03.2002: EUR 35,264.00 02.2003: EUR 35,960.00 02.2004: EUR 36,540.00 01.2005: EUR 37,120.00 | 2005-2008: 04.2005: EUR 37,468.00 08.2006: EUR 37,816.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "05.2005 - 12.2006"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 04.2001 / 07.2002 - 05.2005 | 2005-2008: 05.2005 - 12.2006"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: production start-up pre-production series / standard production - end of production | 2005-2008: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "120 kW / 163 hp at 5500 /min",
       "ratedTorque": "240 Nm at 3000 rpm",
       "rearSprings": "coil springs, torsion bar stabiliser",
@@ -286,6 +800,10 @@
         },
         {
           "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+        },
+        {
+          "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
         }
       ],
@@ -293,8 +811,58 @@
       "to": "2006-12",
       "torqueNm": 240,
       "torqueRpm": "3000",
-      "track": "1493 / 1474 mm (Avantgarde: 1497 / 1478 mm)",
-      "tyres": "front: 205/55 R 16 91 V, rear: 225/50 R 16 92 V; Avantgarde: front: 225/45 R 17; rear: 245/40 R 17",
+      "track": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1493 / 1474 mm (Avantgarde: 1497 / 1478 mm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: 1493 / 1474 mm (for sports suspension: 1497 / 1482 mm) | 2005-2008: 1493 / 1474 mm (Avantgarde: 1497 / 1478 mm)"
+          }
+        ]
+      },
+      "tyres": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "front: 205/55 R 16 91 V, rear: 225/50 R 16 92 V; Avantgarde: front: 225/45 R 17; rear: 245/40 R 17"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V | 2005-2008: front: 205/55 R 16 91 V, rear: 225/50 R 16 92 V; Avantgarde: front: 225/45 R 17; rear: 245/40 R 17"
+          }
+        ]
+      },
       "unitsProduced": {
         "disputed": [
           {
@@ -310,17 +878,46 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
               }
             ],
-            "value": "a total of 45,848 (since 04.2001)"
+            "value": "2002-2005: a total of 45,848 (until 12.2006) | 2005-2008: a total of 45,848 (since 04.2001)"
           }
         ]
       },
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
-      "wheelRims": "front: 7 J x 16 H 2, rear: 8 J x 16 H 2; Avantgarde: front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelRims": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "front: 7 J x 16 H 2, rear: 8 J x 16 H 2; Avantgarde: front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2002---2005.xhtml?oid=4607"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-209-E-18-ML-2005---2006.xhtml?oid=2461864"
+              }
+            ],
+            "value": "2002-2005: front: 7 J x 16 H 2; rear: 8 J x 16 H 2 | 2005-2008: front: 7 J x 16 H 2, rear: 8 J x 16 H 2; Avantgarde: front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2"
+          }
+        ]
+      },
       "wheelbase": "2715 mm",
       "wheels": "light-alloy wheels",
       "width": "1740 mm"
@@ -469,6 +1066,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
               }
             ],
@@ -479,7 +1080,10 @@
       "finalDriveRatio": "6-speed manual transmission: 3.27 | 5-speed automatic transmission: 3.27",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": {
+      "from": "2003-02",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": {
         "disputed": [
           {
             "sources": [
@@ -488,22 +1092,23 @@
                 "url": "https://sportlichleicht.com/models/a209"
               }
             ],
-            "value": "2003-02"
+            "value": "6-speed manual transmission: 12.2-12.4 / 6.5-6.8 / 8.6-8.9 l | 5-speed automatic transmission: 12.6-12.8 / 6.5-6.8 / 8.7-9.0 l"
           },
           {
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
               }
             ],
-            "value": "2005-05"
+            "value": "2003-2005: 6-speed manual transmission: 12.5 / 6.6 / 8.8 l | 5-speed automatic transmission: 12.8 / 6.7 / 8.9 l | 2005-2009: 6-speed manual transmission: 12.2-12.4 / 6.5-6.8 / 8.6-8.9 l | 5-speed automatic transmission: 12.6-12.8 / 6.5-6.8 / 8.7-9.0 l"
           }
         ]
       },
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "three-link suspension / McPherson strut",
-      "fuelConsumption": "6-speed manual transmission: 12.2-12.4 / 6.5-6.8 / 8.6-8.9 l | 5-speed automatic transmission: 12.6-12.8 / 6.5-6.8 / 8.7-9.0 l",
       "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
       "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
       "fuelTank": "in front of the rear axle / 62 l",
@@ -526,6 +1131,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
               }
             ],
@@ -536,13 +1145,113 @@
       "grossWeight": "2135 kg",
       "height": "1413 mm (with sports suspension: 1400 mm)",
       "kerbWeight": "1665 kg",
-      "length": "4652 mm",
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "4652 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: 4638 mm | 2005-2009: 4652 mm"
+          }
+        ]
+      },
       "maximumSpeed": "6-speed manual transmission: 225 km/h | 5-speed automatic transmission: 223 km/h",
       "name": "CLK 200 Kompressor",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "04.2005: EUR 43,152.00 08.2006: EUR 43,500.00",
-      "productionPeriod": "05.2005 - 04.2007",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "04.2005: EUR 43,152.00 08.2006: EUR 43,500.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: 02.2003: EUR 41,644.00 02.2004: EUR 42,224.00 01.2005: EUR 42,804.00 | 2005-2009: 04.2005: EUR 43,152.00 08.2006: EUR 43,500.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "05.2005 - 04.2007"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: 04.2002 / 02.2003 - 05.2005 | 2005-2009: 05.2005 - 04.2007"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: production start-up pre-production series / standard production - end of production | 2005-2009: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "120 kW / 163 hp at 5500 /min",
       "ratedTorque": "240 Nm at 3000 rpm",
       "rearSprings": "coil springs, torsion bar stabiliser",
@@ -555,6 +1264,10 @@
         },
         {
           "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+        },
+        {
+          "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
         }
       ],
@@ -562,8 +1275,58 @@
       "to": "2007-04",
       "torqueNm": 240,
       "torqueRpm": "3000",
-      "track": "1493 / 1474 mm (Avantgarde: 1497 / 1478 mm)",
-      "tyres": "front: 205/55 R 16 91 V, rear: 225/50 R 16 92 V; Avantgarde: front: 225/45 R 17; rear: 245/40 R 17",
+      "track": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1493 / 1474 mm (Avantgarde: 1497 / 1478 mm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: 1493 / 1474 mm (for sports suspension: 1497 / 1482 mm) | 2005-2009: 1493 / 1474 mm (Avantgarde: 1497 / 1478 mm)"
+          }
+        ]
+      },
+      "tyres": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "front: 205/55 R 16 91 V, rear: 225/50 R 16 92 V; Avantgarde: front: 225/45 R 17; rear: 245/40 R 17"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V | 2005-2009: front: 205/55 R 16 91 V, rear: 225/50 R 16 92 V; Avantgarde: front: 225/45 R 17; rear: 245/40 R 17"
+          }
+        ]
+      },
       "unitsProduced": {
         "disputed": [
           {
@@ -579,17 +1342,46 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
               }
             ],
-            "value": "a total of 28,951 (since 04.2002)"
+            "value": "2003-2005: a total of 28,951 (until 04.2007) | 2005-2009: a total of 28,951 (since 04.2002)"
           }
         ]
       },
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
-      "wheelRims": "front: 7 J x 16 H 2, rear: 8 J x 16 H 2; Avantgarde: front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelRims": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "front: 7 J x 16 H 2, rear: 8 J x 16 H 2; Avantgarde: front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2003---2005.xhtml?oid=2461904"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-209-E-18-ML-2005---2007.xhtml?oid=2461905"
+              }
+            ],
+            "value": "2003-2005: front: 7 J x 16 H 2; rear: 8 J x 16 H 2 | 2005-2009: front: 7 J x 16 H 2, rear: 8 J x 16 H 2; Avantgarde: front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2"
+          }
+        ]
+      },
       "wheelbase": "2715 mm",
       "wheels": "light-alloy wheels",
       "width": "1740 mm"
@@ -710,46 +1502,298 @@
       "width": "1740 mm"
     },
     "clk-240-209-361": {
+      "acceleration": "6-speed manual transmission: 9.2 s | 6-speed manual transmission with sequential gear shift mechanism: 9.2 s | 5-speed automatic transmission: 9.5 s",
+      "boreAndStroke": "89.9 x 68.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control) | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "209.361",
-      "engineType": "112.912",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "C 209 E 26",
+      "displacement": "2597 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "112.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-240--C-209-E-26-2002---2005.xhtml?oid=4609"
+              }
+            ],
+            "value": "M 112 E 26 / 112.912"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 6-speed manual transmission with sequential gear shift mechanism: 3.46 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2002-02",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 15.9 / 7.5 / 10.6 l | 6-speed manual transmission with sequential gear shift mechanism: 15.9 / 7.5 / 10.6 l | 5-speed automatic transmission: 14.5 / 7.4 / 9.9 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.83; R. 4.06 | 6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.72; IV. 1.24; V. 1.0; VI. 0.83; R. 4.06 | 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 6-speed manual transmission with sequential gear shift mechanism: optional (from 06.2002 to 08.2003) | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2030 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1575 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "6-speed manual transmission: 236 km/h | 6-speed manual transmission with sequential gear shift mechanism: 236 km/h | 5-speed automatic transmission: 234 km/h",
       "name": "CLK 240",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.2002: EUR 38,222.00 02.2003: EUR 38,918.00 02.2004: EUR 39,498.00 01.2005: EUR 40,136.00",
+      "productionPeriod": "03.2001 / 02.2002 - 05.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 5500 /min",
+      "ratedTorque": "240 Nm at 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-240--C-209-E-26-2002---2005.xhtml?oid=4609"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2005-05",
-      "unitsProduced": "23,345"
+      "torqueNm": 240,
+      "torqueRpm": "4500",
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": "23,345",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-240-209-461": {
+      "acceleration": "6-speed manual transmission: 9.7 s | 5-speed automatic transmission: 10.2 s",
+      "boreAndStroke": "89.9 x 68.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "209.461",
-      "engineType": "112.912",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "A 209 E 26",
+      "displacement": "2597 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "112.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-240-Cabriolet--A-209-E-26-2003---2005.xhtml?oid=2461908"
+              }
+            ],
+            "value": "M 112 E 26 / 112.912"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2003-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 16.1 / 7.9 / 10.9 l | 5-speed automatic transmission: 15.0 / 7.5 / 10.1 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2155 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1700 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "6-speed manual transmission: 232 km/h | 5-speed automatic transmission: 230 km/h",
       "name": "CLK 240",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "02.2003: EUR 44,602.00 02.2004: EUR 45,182.00 01.2005: EUR 45,820.00",
+      "productionPeriod": "03.2002 / 03.2003 - 05.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 5500 /min",
+      "ratedTorque": "240 Nm at 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-240-Cabriolet--A-209-E-26-2003---2005.xhtml?oid=2461908"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2005-05",
-      "unitsProduced": "6,209"
+      "torqueNm": 240,
+      "torqueRpm": "4500",
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "6,209"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-240-Cabriolet--A-209-E-26-2003---2005.xhtml?oid=2461908"
+              }
+            ],
+            "value": "6209"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-270-cdi-209-316": {
+      "acceleration": "6-speed manual transmission: 9.2 s | 6-speed manual transmission with sequential gear shift mechanism: 9.2 s | 5-speed automatic transmission: 9.4 s",
+      "boreAndStroke": "88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control) | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "209.316",
-      "engineType": "646",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "18.0",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "C 209 DE 27 LA",
+      "displacement": "2685 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "646"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-270-CDI--C-209-DE-27-LA-2002---2005.xhtml?oid=4606"
+              }
+            ],
+            "value": "OM 646 DE 27 LA / 646.9"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 2.47 | 6-speed manual transmission with sequential gear shift mechanism: 2.47 | 5-speed automatic transmission: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2002-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 8.9 / 5.0 / 6.6 l | 6-speed manual transmission with sequential gear shift mechanism: 8.9 / 5.0 / 6.6 l | 5-speed automatic transmission: 9.2 / 5.3 / 6.9 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.0; VI. 0.83; R. 4.57 | 6-speed manual transmission with sequential gear shift mechanism: I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.0; VI. 0.83; R. 4.57 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.40; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 6-speed manual transmission with sequential gear shift mechanism: optional (from 01.2003 to 08.2003) | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2100 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1645 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "6-speed manual transmission: 230 km/h | 6-speed manual transmission with sequential gear shift mechanism: 230 km/h | 5-speed automatic transmission: 228 km/h",
       "name": "CLK 270 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.2002: EUR 38,918.00 02.2003: EUR 39,614.00 02.2004: EUR 40,194.00 01.2005: EUR 40,948.00",
+      "productionPeriod": "04.2001 / 09.2002 - 05.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 4200 /min",
+      "ratedTorque": "400 Nm at 1800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-270-CDI--C-209-DE-27-LA-2002---2005.xhtml?oid=4606"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2005-05",
-      "unitsProduced": "38,393"
+      "torqueNm": 400,
+      "torqueRpm": "1800",
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 V; rear: 225/50 R 16 92 V",
+      "unitsProduced": "38,393",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-280-209-354": {
       "acceleration": "6-speed manual transmission: 7.4 s | 7-speed automatic transmission (electronically controlled): 7.4 s",
@@ -982,33 +2026,207 @@
       "width": "1740 mm"
     },
     "clk-320-209-365": {
+      "acceleration": "1: 7.9 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "209.365",
-      "engineType": "112.955",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "C 209 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "112.955"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-209-E-32-2002---2005.xhtml?oid=4610"
+              }
+            ],
+            "value": "M 112 E 32 / 112.955"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2002-02",
-      "gearing": "722.618",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "1: 15.6 / 7.5 / 10.4 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "722.618"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-209-E-32-2002---2005.xhtml?oid=4610"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2060 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1605 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 244 km/h",
       "name": "CLK 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.2002: EUR 44,834.00 02.2003: EUR 45,530.00 02.2004: EUR 46,110.00 01.2005: EUR 46,806.00",
+      "productionPeriod": "02.2001 / 02.2002 - 05.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 kW / 218 hp at 5700 /min",
+      "ratedTorque": "308 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-209-E-32-2002---2005.xhtml?oid=4610"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2005-05",
-      "unitsProduced": "39,897"
+      "torqueNm": 308,
+      "torqueRpm": "3000 - 4800",
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 W; rear: 225/50 R 16 92 W",
+      "unitsProduced": "39,897",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-320-209-465": {
+      "acceleration": "1: 8.2 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "209.465",
-      "engineType": "112.955",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "A 209 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "112.955"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-209-E-32-2003---2005.xhtml?oid=2461910"
+              }
+            ],
+            "value": "M 112 E 32 / 112.955"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.45",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2003-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "three-link suspension / McPherson strut",
+      "fuelConsumption": "1: 15.7 / 7.7 / 10.4 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2185 kg",
+      "height": "1413 mm (with sports suspension: 1400 mm)",
+      "kerbWeight": "1730 kg",
+      "length": "4638 mm",
+      "maximumSpeed": "1: 241 km/h",
       "name": "CLK 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "02.2003: EUR 51,214.00 02.2004: EUR 51,794.00 01.2005: EUR 52,490.00",
+      "productionPeriod": "02.2002 / 03.2003 - 05.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 kW / 218 hp at 5700 /min",
+      "ratedTorque": "308 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-209-E-32-2003---2005.xhtml?oid=2461910"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2005-05",
-      "unitsProduced": "24,068"
+      "torqueNm": 308,
+      "torqueRpm": "3000 - 4800",
+      "track": "1493 / 1474 mm (for sports suspension: 1497 / 1482 mm)",
+      "tyres": "front: 205/55 R 16 91 W; rear: 225/50 R 16 92 W",
+      "unitsProduced": "24,068",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 J x 16 H 2; rear: 8 J x 16 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "clk-320-cdi-209-320": {
       "acceleration": "6-speed manual transmission: 8.2 s | 7-speed automatic transmission (electronically controlled): 6.9 s",
@@ -1561,10 +2779,60 @@
       "width": "1740 mm"
     },
     "clk-500-209-375": {
-      "acceleration": "1: 5.9 s",
+      "acceleration": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: 5.9 s"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): 5.9 s | 5-speed automatic transmission: 6.0 s | 2005-2008: 1: 5.9 s"
+          }
+        ]
+      },
       "boreAndStroke": "97.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "clutch": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: hydraulic torque converter with lock-up clutch (governed)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed) | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 2005-2008: 1: hydraulic torque converter with lock-up clutch (governed)"
+          }
+        ]
+      },
       "code": "209.375",
       "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
       "compressionRatio": "10.0",
@@ -1589,6 +2857,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
               }
             ],
@@ -1596,10 +2868,7 @@
           }
         ]
       },
-      "finalDriveRatio": "1: 2.65",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": {
+      "finalDriveRatio": {
         "disputed": [
           {
             "sources": [
@@ -1608,40 +2877,347 @@
                 "url": "https://sportlichleicht.com/models/c209"
               }
             ],
-            "value": "2002-02"
+            "value": "1: 2.65"
           },
           {
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
               }
             ],
-            "value": "2005-05"
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): 2.65 | 5-speed automatic transmission: 2.82 | 2005-2008: 1: 2.65"
           }
         ]
       },
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "2002-02",
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "three-link suspension / McPherson strut",
-      "fuelConsumption": "1: 16.0-16.8 / 8.0-8.2 / 10.9-11.4 l",
-      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: 16.0-16.8 / 8.0-8.2 / 10.9-11.4 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): 16.9 / 8.4 / 11.5 l | 5-speed automatic transmission: 16.9 / 8.4 / 11.5 l | 2005-2008: 1: 16.0-16.8 / 8.0-8.2 / 10.9-11.4 l"
+          }
+        ]
+      },
+      "fuelConsumptionBasis": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 2005-2008: 1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)"
+          }
+        ]
+      },
       "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
       "fuelTank": "in front of the rear axle / 62 l",
-      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.40; IV. 1.0; V. 0.83; R. 3.17 | 2005-2008: 1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42"
+          }
+        ]
+      },
+      "gearShift": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: central floor gear shift lever"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 2005-2008: 1: central floor gear shift lever"
+          }
+        ]
+      },
+      "gearboxAvailability": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: as standard"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): as standard (from 06.2000) | 5-speed automatic transmission: as standard (until 05.2004) | 2005-2008: 1: as standard"
+          }
+        ]
+      },
+      "gearboxDesign": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: planetary gear system"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): planetary gear system | 5-speed automatic transmission: planetary gear system | 2005-2008: 1: planetary gear system"
+          }
+        ]
+      },
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: 7-speed automatic transmission (electronically controlled)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled) | 5-speed automatic transmission: 5-speed automatic transmission | 2005-2008: 1: 7-speed automatic transmission (electronically controlled)"
+          }
+        ]
+      },
       "grossWeight": "2115 kg",
       "height": "1415 mm (with sports suspension: 1400 mm)",
       "kerbWeight": "1660 kg",
-      "length": "4652 mm",
-      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "4652 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 4643 mm | 2005-2008: 4652 mm"
+          }
+        ]
+      },
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: 250 km/h (electronically governed)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 7-speed automatic transmission (electronically controlled): 250 km/h (electronically governed) | 5-speed automatic transmission: 250 km/h (electronically governed) | 2005-2008: 1: 250 km/h (electronically governed)"
+          }
+        ]
+      },
       "name": "CLK 500",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "04.2005: EUR 58,696.00",
-      "productionPeriod": "05.2005 - 06.2006",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "04.2005: EUR 58,696.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 03.2002: EUR 56,028.00 02.2003: EUR 56,724.00 02.2004: EUR 57,478.00 01.2005: EUR 58,348.00 | 2005-2008: 04.2005: EUR 58,696.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "05.2005 - 06.2006"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 06.2001 / 02.2002 - 05.2005 | 2005-2008: 05.2005 - 06.2006"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: production start-up pre-production series / standard production - end of production | 2005-2008: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "225 kW / 306 hp at 5600 /min",
       "ratedTorque": "460 Nm at 2700 - 4250 /min",
       "rearSprings": "coil springs, torsion bar stabiliser",
@@ -1651,6 +3227,10 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
         },
         {
           "retrieved": "2026-12-25",
@@ -1676,15 +3256,44 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
               }
             ],
-            "value": "a total of 16,941 (since 06.2001)"
+            "value": "2002-2005: a total of 16.941 (until 06.2006) | 2005-2008: a total of 16,941 (since 06.2001)"
           }
         ]
       },
       "valveOperation": "1 overhead camshaft per cylinder bank",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "valves": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "2 intake, 2 exhaust / V-shaped overhead"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2002---2005.xhtml?oid=4611"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500--C-209-E-50-2005---2006.xhtml?oid=2461868"
+              }
+            ],
+            "value": "2002-2005: 2 intake, 1 exhaust / V-shaped overhead | 2005-2008: 2 intake, 2 exhaust / V-shaped overhead"
+          }
+        ]
+      },
       "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
       "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
       "wheelbase": "2715 mm",
@@ -1807,10 +3416,60 @@
       "width": "1740 mm"
     },
     "clk-500-209-475": {
-      "acceleration": "1: 6.1 s",
+      "acceleration": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: 6.1 s"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: 6.2 s | 7-speed automatic transmission (electronically controlled): 6.1 s | 2005-2009: 1: 6.1 s"
+          }
+        ]
+      },
       "boreAndStroke": "97.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "clutch": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: hydraulic torque converter with lock-up clutch (governed)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed) | 2005-2009: 1: hydraulic torque converter with lock-up clutch (governed)"
+          }
+        ]
+      },
       "code": "209.475",
       "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
       "compressionRatio": "10.0",
@@ -1835,6 +3494,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
               }
             ],
@@ -1842,10 +3505,7 @@
           }
         ]
       },
-      "finalDriveRatio": "1: 2.65",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": {
+      "finalDriveRatio": {
         "disputed": [
           {
             "sources": [
@@ -1854,40 +3514,347 @@
                 "url": "https://sportlichleicht.com/models/a209"
               }
             ],
-            "value": "2003-04"
+            "value": "1: 2.65"
           },
           {
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
               }
             ],
-            "value": "2005-05"
+            "value": "2003-2005: 5-speed automatic transmission: 2.82 | 7-speed automatic transmission (electronically controlled): 2.65 | 2005-2009: 1: 2.65"
           }
         ]
       },
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "2003-04",
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "three-link suspension / McPherson strut",
-      "fuelConsumption": "1: 16.9-17.2 / 8.2-8.3 / 11.1-11.6 l",
-      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: 16.9-17.2 / 8.2-8.3 / 11.1-11.6 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: 17.2 / 8.6 / 11.6 l | 7-speed automatic transmission (electronically controlled): 16.9 / 8.2 / 11.1 l | 2005-2009: 1: 16.9-17.2 / 8.2-8.3 / 11.1-11.6 l"
+          }
+        ]
+      },
+      "fuelConsumptionBasis": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 2005-2009: 1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)"
+          }
+        ]
+      },
       "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
       "fuelTank": "in front of the rear axle / 62 l",
-      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: I. 3.60; II. 2.17; III. 1.40; IV. 1.0; V. 0.83; R. 3.17 | 7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42 | 2005-2009: 1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42"
+          }
+        ]
+      },
+      "gearShift": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: central floor gear shift lever"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: central floor gear shift lever | 7-speed automatic transmission (electronically controlled): central floor gear shift lever | 2005-2009: 1: central floor gear shift lever"
+          }
+        ]
+      },
+      "gearboxAvailability": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: as standard"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: as standard (until 05.2004) | 7-speed automatic transmission (electronically controlled): as standard (from 06.2004) | 2005-2009: 1: as standard"
+          }
+        ]
+      },
+      "gearboxDesign": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: planetary gear system"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: planetary gear system | 7-speed automatic transmission (electronically controlled): planetary gear system | 2005-2009: 1: planetary gear system"
+          }
+        ]
+      },
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: 7-speed automatic transmission (electronically controlled)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: 5-speed automatic transmission | 7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled) | 2005-2009: 1: 7-speed automatic transmission (electronically controlled)"
+          }
+        ]
+      },
       "grossWeight": "2225 kg",
       "height": "1415 mm (with sports suspension: 1400 mm)",
       "kerbWeight": "1785 kg",
-      "length": "4652 mm",
-      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "4652 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 4638 mm | 2005-2009: 4652 mm"
+          }
+        ]
+      },
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: 250 km/h (electronically governed)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 5-speed automatic transmission: 250 km/h (electronically governed) | 7-speed automatic transmission (electronically controlled): 250 km/h (electronically governed) | 2005-2009: 1: 250 km/h (electronically governed)"
+          }
+        ]
+      },
       "name": "CLK 500",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "04.2005: EUR 64,380.00",
-      "productionPeriod": "05.2005 - 06.2006",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "04.2005: EUR 64,380.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 02.2003: EUR 62,408.00 02.2004: EUR 63,162.00 01.2005: EUR 64,032.00 | 2005-2009: 04.2005: EUR 64,380.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "05.2005 - 06.2006"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: 02.2002 / 04.2003 - 05.2005 | 2005-2009: 05.2005 - 06.2006"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
+              }
+            ],
+            "value": "2003-2005: production start-up pre-production series / standard production - end of production | 2005-2009: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "225 kW / 306 hp at 5600 /min",
       "ratedTorque": "460 Nm at 2700 - 4250 /min",
       "rearSprings": "coil springs, torsion bar stabiliser",
@@ -1897,6 +3864,10 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
         },
         {
           "retrieved": "2026-12-25",
@@ -1922,10 +3893,14 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2003---2005.xhtml?oid=2461912"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-500-Cabriolet--A-209-E-50-2005---2006.xhtml?oid=2461913"
               }
             ],
-            "value": "a total of 15,912 (since 02.2002)"
+            "value": "2003-2005: a total of 15,912 (until 06.2006) | 2005-2009: a total of 15,912 (since 02.2002)"
           }
         ]
       },
@@ -1980,6 +3955,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
               }
             ],
@@ -1988,9 +3967,7 @@
         ]
       },
       "finalDriveRatio": "1: 3.06",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear",
-      "frame": "steel unit body",
-      "from": {
+      "footBrake": {
         "disputed": [
           {
             "sources": [
@@ -1999,22 +3976,53 @@
                 "url": "https://sportlichleicht.com/models/c209"
               }
             ],
-            "value": "2002-09"
+            "value": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear"
           },
           {
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
               }
             ],
-            "value": "2005-05"
+            "value": "2002-2005: hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front (perforated) and rear | 2005-2008: hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear"
           }
         ]
       },
+      "frame": "steel unit body",
+      "from": "2002-09",
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "three-link suspension / McPherson strut",
-      "fuelConsumption": "1: 17.4 / 8.7 / 12.0 l",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "1: 17.4 / 8.7 / 12.0 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
+              }
+            ],
+            "value": "2002-2005: 1: 18.1 / 8.7 / 12.1 l | 2005-2008: 1: 17.4 / 8.7 / 12.0 l"
+          }
+        ]
+      },
       "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
       "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
       "fuelTank": "in front of the rear axle / 62 l",
@@ -2030,9 +4038,84 @@
       "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CLK 55 AMG",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "04.2005: EUR 79,692.00",
-      "productionPeriod": "05.2005 - 05.2006",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "04.2005: EUR 79,692.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
+              }
+            ],
+            "value": "2002-2005: 03.2002: EUR 77,256.00 02.2003: EUR 78,184.00 01.2005: EUR 79,344.00 | 2005-2008: 04.2005: EUR 79,692.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "05.2005 - 05.2006"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
+              }
+            ],
+            "value": "2002-2005: 05.2002 / 09.2002 - 05.2005 | 2005-2008: 05.2005 - 05.2006"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c209"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
+              }
+            ],
+            "value": "2002-2005: production start-up pre-production series / standard production - end of production | 2005-2008: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "270 kW / 367 hp at 5750 /min",
       "ratedTorque": "510 Nm at 4000 /min",
       "rearSprings": "coil springs, torsion bar stabiliser",
@@ -2042,6 +4125,10 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
         },
         {
           "retrieved": "2026-12-25",
@@ -2067,10 +4154,14 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2002---2005.xhtml?oid=4612"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-209-E-55-AMG-2005---2006.xhtml?oid=2461872"
               }
             ],
-            "value": "a total of 2893 (since 05.2002)"
+            "value": "2002-2005: a total of 2893 (until 05.2006) | 2005-2008: a total of 2893 (since 05.2002)"
           }
         ]
       },
@@ -2111,6 +4202,10 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
               }
             ],
@@ -2119,9 +4214,7 @@
         ]
       },
       "finalDriveRatio": "1: 3.06",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear",
-      "frame": "steel unit body",
-      "from": {
+      "footBrake": {
         "disputed": [
           {
             "sources": [
@@ -2130,22 +4223,53 @@
                 "url": "https://sportlichleicht.com/models/a209"
               }
             ],
-            "value": "2003-04"
+            "value": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear"
           },
           {
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
               }
             ],
-            "value": "2005-05"
+            "value": "2003-2005: hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front (perforated) and rear | 2005-2009: hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear"
           }
         ]
       },
+      "frame": "steel unit body",
+      "from": "2003-04",
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "three-link suspension / McPherson strut",
-      "fuelConsumption": "1: 17.5 / 8.9 / 12.1 l",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "1: 17.5 / 8.9 / 12.1 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
+              }
+            ],
+            "value": "2003-2005: 1: 18.2 / 8.9 / 12.3 l | 2005-2009: 1: 17.5 / 8.9 / 12.1 l"
+          }
+        ]
+      },
       "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
       "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
       "fuelTank": "in front of the rear axle / 62 l",
@@ -2157,13 +4281,113 @@
       "grossWeight": "2225 kg",
       "height": "1405 mm",
       "kerbWeight": "1820 kg",
-      "length": "4652 mm",
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "4652 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
+              }
+            ],
+            "value": "2003-2005: 4638 mm | 2005-2009: 4652 mm"
+          }
+        ]
+      },
       "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CLK 55 AMG",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "04.2005: EUR 85,376.00",
-      "productionPeriod": "05.2005 - 05.2006",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "04.2005: EUR 85,376.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
+              }
+            ],
+            "value": "2003-2005: 02.2003: EUR 83,868.00 01.2005: EUR 85,028.00 | 2005-2009: 04.2005: EUR 85,376.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "05.2005 - 05.2006"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
+              }
+            ],
+            "value": "2003-2005: 04.2002 / 04.2003 - 05.2005 | 2005-2009: 05.2005 - 05.2006"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a209"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
+              }
+            ],
+            "value": "2003-2005: production start-up pre-production series / standard production - end of production | 2005-2009: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "270 kW / 367 hp at 5750 /min",
       "ratedTorque": "510 Nm at 4000 /min",
       "rearSprings": "coil springs, torsion bar stabiliser",
@@ -2173,6 +4397,10 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a209"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
         },
         {
           "retrieved": "2026-12-25",
@@ -2198,10 +4426,14 @@
             "sources": [
               {
                 "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2003---2005.xhtml?oid=2461918"
+              },
+              {
+                "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-209-E-55-AMG-2005---2006.xhtml?oid=2461919"
               }
             ],
-            "value": "a total of 2,711 (since 04.2002)"
+            "value": "2003-2005: a total of 2711 (until 05.2006) | 2005-2009: a total of 2,711 (since 04.2002)"
           }
         ]
       },

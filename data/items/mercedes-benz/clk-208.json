@@ -37,219 +37,1749 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz CLK-Class (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK-Class"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/208-series-CLK-Convertibles-1999---2003.xhtml?oid=4614"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/208-series-CLK-Coups-1999---2002.xhtml?oid=4567"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/208-series-CLK-Coups-1997---1999.xhtml?oid=4561"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/208-series-CLK-Convertibles-1998---1999.xhtml?oid=4647"
     }
   ],
   "type": "item",
   "variant": {
     "clk-200-208-335": {
+      "acceleration": "5-speed manual transmission: 10.1 s | 5-speed automatic transmission: 11.5 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.335",
-      "engineType": "111.945",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 208 E 20",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "111.945"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200--C-208-E-20-1997---1999.xhtml?oid=4562"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200--C-208-E-20-1999---2000.xhtml?oid=4568"
+              }
+            ],
+            "value": "M 111 E 20 / 111.945"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.92 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-04",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.4 / 7.1 / 9.4 l | 5-speed automatic transmission: 13.5 / 7.2 / 9.5 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1800 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1375 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "5-speed manual transmission: 208 km/h | 5-speed automatic transmission: 205 km/h",
       "name": "CLK 200",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 100,
+      "powerPs": 136,
+      "powerRpm": "5500",
+      "prices": "1997-1999: 03.1997: DM 55,890.00 04.1998: DM 57,188.00 02.1999: DM 57,884.00 | 1999-2002: 08.1999: DM 60,436.00 01.2000: DM 61,480.00",
+      "productionPeriod": "1997-1999: 08.1996 / 04.1997 - 08.1999 | 1999-2002: 08.1999 - 06.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "100 kW / 136 hp at 5500 rpm",
+      "ratedTorque": "190 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200--C-208-E-20-1997---1999.xhtml?oid=4562"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200--C-208-E-20-1999---2000.xhtml?oid=4568"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-06",
-      "unitsProduced": "45,890 | combined *"
+      "torqueNm": 190,
+      "torqueRpm": "3700 - 4500",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "45,890 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200--C-208-E-20-1997---1999.xhtml?oid=4562"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200--C-208-E-20-1999---2000.xhtml?oid=4568"
+              }
+            ],
+            "value": "1997-1999: a total of 45,890 (until 06.2000) | 1999-2002: a total of 45,890 (since 08.1996)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-200-208-435": {
+      "acceleration": "5-speed manual transmission: 12.0 s | 5-speed automatic transmission: 12.5 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.435",
-      "engineType": "111.945",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10,4",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "A 208 E 20",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "111.945"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Cabriolet--A-208-E-20-1998---1999.xhtml?oid=4652"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Cabriolet--A-208-E-20-1999---2000.xhtml?oid=4615"
+              }
+            ],
+            "value": "M 111 E 20 / 111.945"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.92 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1998-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.1 / 7.3 / 9.4 l | 5-speed automatic transmission: 13.6 / 7.3 / 9.6 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1980 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1575 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "5-speed manual transmission: 204 km/h | 5-speed automatic transmission: 201 km/h",
       "name": "CLK 200",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 100,
+      "powerPs": 136,
+      "powerRpm": "5500",
+      "prices": "1998-1999: 04.1998: DM 68,208.00 02.1999: DM 68,904.00 | 1999-2003: 08.1999: DM 71,456.00 01.2000: DM 72,500.00",
+      "productionPeriod": "1998-1999: 11.1997 / 05.1998 - 08.1999 | 1999-2003: 08.1999 - 06.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "100 kW / 136 hp at 5500 rpm",
+      "ratedTorque": "190 Nm at 3700 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Cabriolet--A-208-E-20-1998---1999.xhtml?oid=4652"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Cabriolet--A-208-E-20-1999---2000.xhtml?oid=4615"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-06",
-      "unitsProduced": "9,077 | combined *"
+      "torqueNm": 190,
+      "torqueRpm": "3700 - 4500",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "9,077 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Cabriolet--A-208-E-20-1998---1999.xhtml?oid=4652"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Cabriolet--A-208-E-20-1999---2000.xhtml?oid=4615"
+              }
+            ],
+            "value": "1998-1999: a total of 9077 (until 06.2000) | 1999-2003: a total of 9077 (since 11.1997)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-200-kompressor-208-344": {
+      "acceleration": "6-speed manual transmission: 9.1 s | 5-speed automatic transmission: 9.5 s | 6-speed manual transmission with sequential gear shift mechanism: 9.1 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control)",
       "code": "208.344",
-      "engineType": "111.956",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 208 E 20 ML EVO",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "111.956"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-EVO-2000---2002.xhtml?oid=4574"
+              }
+            ],
+            "value": "M 111 E 20 ML EVO / 111.956"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27 | 6-speed manual transmission with sequential gear shift mechanism: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.6 / 7.0 / 9.4 l | 5-speed automatic transmission: 13.4 / 7.0 / 9.3 l | 6-speed manual transmission with sequential gear shift mechanism: 13.6 / 7.0 / 9.4 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional | 6-speed manual transmission with sequential gear shift mechanism: optional (from 12.2000)",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism",
+      "grossWeight": "1840 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1415 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "6-speed manual transmission: 223 km/h | 5-speed automatic transmission: 220 km/h | 6-speed manual transmission with sequential gear shift mechanism: 223 km/h",
       "name": "CLK 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 120,
+      "powerPs": 163,
+      "powerRpm": "5300",
+      "prices": "04.2000: DM 63,336.00 01.2001: EUR 32,828.00 (DM 64,205.99) 01.2002: EUR 33,524.00",
+      "productionPeriod": "03.2000 / 05.2000 - 05.2002",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "120 kW / 163 hp at 5300 rpm",
+      "ratedTorque": "230 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-EVO-2000---2002.xhtml?oid=4574"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2002-05",
-      "unitsProduced": "24,639"
+      "torqueNm": 230,
+      "torqueRpm": "2500 - 4800",
+      "track": "1505 / 1474 mm",
+      "typeRemark": "Exportmodell für Italien, Griechenland und Portugal",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": "24,639",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-200-kompressor-208-345": {
+      "acceleration": "5-speed manual transmission: 8.4 s | 5-speed automatic transmission: 8.4 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.345",
-      "engineType": "111.944",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 208 E 20 ML",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "111.944"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-1997---1999.xhtml?oid=4566"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-1999---2000.xhtml?oid=4571"
+              }
+            ],
+            "value": "M 111 E 20 ML / 111.944"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.6 / 7.2 / 9.5 l | 5-speed automatic transmission: 14.0 / 7.4 / 9.8 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1820 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1395 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "5-speed manual transmission: 233 km/h | 5-speed automatic transmission: 230 km/h",
       "name": "CLK 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 141,
+      "powerPs": 192,
+      "powerRpm": "5300",
+      "prices": "not available in Germany",
+      "productionPeriod": "1997-1999: 03.1997 - 08.1999 | 1999-2002: 08.1999 - 06.2000",
+      "ratedOutput": "141 kW / 192 hp at 5300 rpm",
+      "ratedTorque": "270 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-1997---1999.xhtml?oid=4566"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-1999---2000.xhtml?oid=4571"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-06",
-      "unitsProduced": "15,985 | combined *"
+      "torqueNm": 270,
+      "torqueRpm": "2500 - 4800",
+      "track": "1505 / 1474 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "15,985 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-1997---1999.xhtml?oid=4566"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor--C-208-E-20-ML-1999---2000.xhtml?oid=4571"
+              }
+            ],
+            "value": "1997-1999: a total of 15,985 (until 06.2000) | 1999-2002: a total of 15,985 (since 03.1997)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-200-kompressor-208-444": {
+      "acceleration": "6-speed manual transmission: 9.9 s | 5-speed automatic transmission: 10.5 s | 6-speed manual transmission with sequential gear shift mechanism: 9.9 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control)",
       "code": "208.444",
-      "engineType": "111.956",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "A 208 E 20 ML EVO",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "111.956"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-EVO-since-2000.xhtml?oid=4622"
+              }
+            ],
+            "value": "M 111 E 20 ML EVO / 111.956"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27 | 6-speed manual transmission with sequential gear shift mechanism: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.7 / 7.2 / 9.5 l | 5-speed automatic transmission: 13.6 / 7.0 / 9.4 l | 6-speed manual transmission with sequential gear shift mechanism: 13.7 / 7.2 / 9.5 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional | 6-speed manual transmission with sequential gear shift mechanism: optional (from 12.2000)",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism",
+      "grossWeight": "2020 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1615 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "6-speed manual transmission: 218 km/h | 5-speed automatic transmission: 215 km/h | 6-speed manual transmission with sequential gear shift mechanism: 218 km/h",
       "name": "CLK 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 120,
+      "powerPs": 163,
+      "powerRpm": "5300",
+      "prices": "04.2000: DM 74,356.00 01.2001: EUR 38,512.00 (DM 75,322.93) 01.2002: EUR 39,208.00",
+      "productionPeriod": "03.2000 / 05.2000 - 03.2003",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "120 kW / 163 hp at 5300 rpm",
+      "ratedTorque": "230 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-EVO-since-2000.xhtml?oid=4622"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2003-03",
-      "unitsProduced": "12,906"
+      "torqueNm": 230,
+      "torqueRpm": "2500 - 4800",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": "12,906",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-200-kompressor-208-445": {
+      "acceleration": "5-speed manual transmission: 9.1 s | 5-speed automatic transmission: 9.2 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.445",
-      "engineType": "111.944",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "A 208 E 20 ML",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "111.944"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-1998---1999.xhtml?oid=4648"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-1999---2000.xhtml?oid=4618"
+              }
+            ],
+            "value": "M 111 E 20 ML / 111.944"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1998-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 13.9 / 7.6 / 9.9 l | 5-speed automatic transmission: 14.6 / 7.8 / 10.3 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2000 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1595 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "5-speed manual transmission: 230 km/h | 5-speed automatic transmission: 225 km/h",
       "name": "CLK 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 141,
+      "powerPs": 192,
+      "powerRpm": "5300",
+      "prices": "not available in Germany",
+      "productionPeriod": "1998-1999: 03.1998 / 05.1998 - 08.1999 | 1999-2003: 08.1999 - 06.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "141 kW / 192 hp at 5300 rpm",
+      "ratedTorque": "270 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-1998---1999.xhtml?oid=4648"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-1999---2000.xhtml?oid=4618"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-06",
-      "unitsProduced": "2,654 | combined *"
+      "torqueNm": 270,
+      "torqueRpm": "2500 - 4800",
+      "track": "1505 / 1474 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "2,654 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-1998---1999.xhtml?oid=4648"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-200-Compressor-Cabriolet--A-208-E-20-ML-1999---2000.xhtml?oid=4618"
+              }
+            ],
+            "value": "1998-1999: a total of 2,654 (until 06.2000) | 1999-2003: a total of 2,654 (since 03.1998)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-230-kompressor-208-347": {
+      "acceleration": "5-speed manual transmission: 8.4 s | 5-speed automatic transmission: 8.4 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.347",
-      "engineType": "111.975",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 208 E 23 ML",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "111.975"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-1997---1999.xhtml?oid=4563"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-1999---2000.xhtml?oid=4572"
+              }
+            ],
+            "value": "M 111 E 23 ML / 111.975"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-04",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 14.1 / 7.3 / 9.8 l | 5-speed automatic transmission: 14.2 / 7.4 / 9.9 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "1850 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1425 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "5-speed manual transmission: 234 km/h | 5-speed automatic transmission: 231 km/h",
       "name": "CLK 230 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 142,
+      "powerPs": 193,
+      "powerRpm": "5300",
+      "prices": "1997-1999: 03.1997: DM 63,480.00 04.1998: DM 64,844.00 02.1999: DM 65,540.00 | 1999-2002: 08.1999: DM 68,092.00 01.2000: DM 68,440.00",
+      "productionPeriod": "1997-1999: 09.1996 / 04.1997 - 08.1999 | 1999-2002: 08.1999 - 06.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "142 kW / 193 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-1997---1999.xhtml?oid=4563"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-1999---2000.xhtml?oid=4572"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-06",
-      "unitsProduced": "37,479 | combined *"
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 4800",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "37,479 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-1997---1999.xhtml?oid=4563"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-1999---2000.xhtml?oid=4572"
+              }
+            ],
+            "value": "1997-1999: a total of 37,479 (until 06.2000) | 1999-2002: a total of 37,479 (since 09.1996)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-230-kompressor-208-348": {
+      "acceleration": "6-speed manual transmission: 7.9 s | 5-speed automatic transmission: 7.9 s | 6-speed manual transmission with sequential gear shift mechanism: 7.9 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control)",
       "code": "208.348",
-      "engineType": "111.982",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 208 E 23 ML EVO",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "111.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-EVO-2000---2002.xhtml?oid=4575"
+              }
+            ],
+            "value": "M 111 E 23 ML EVO / 111.982"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.07 | 5-speed automatic transmission: 3.27 | 6-speed manual transmission with sequential gear shift mechanism: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.7 / 7.2 / 9.6 l | 5-speed automatic transmission: 13.7 / 7.1 / 9.5 l | 6-speed manual transmission with sequential gear shift mechanism: 13.7 / 7.2 / 9.6 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional | 6-speed manual transmission with sequential gear shift mechanism: optional (from 12.2000)",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism",
+      "grossWeight": "1870 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1445 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "6-speed manual transmission: 236 km/h | 5-speed automatic transmission: 236 km/h | 6-speed manual transmission with sequential gear shift mechanism: 236 km/h",
       "name": "CLK 230 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 145,
+      "powerPs": 197,
+      "powerRpm": "5300",
+      "prices": "04.2000: DM 68,440.00 01.2001: EUR 35,496.00 (DM 69,424.14) 01.2002: EUR 36,192.00",
+      "productionPeriod": "03.2000 / 05.2000 - 05.2002",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "145 kW / 197 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor--C-208-E-23-ML-EVO-2000---2002.xhtml?oid=4575"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2002-05",
-      "unitsProduced": "14,555"
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 5000",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": "14,555",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-230-kompressor-208-447": {
+      "acceleration": "5-speed manual transmission: 8.8 s | 5-speed automatic transmission: 9.1 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.447",
-      "engineType": "111.975",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "A 208 E 23 ML",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "111.975"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-1998---1999.xhtml?oid=4653"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-1999---2000.xhtml?oid=4619"
+              }
+            ],
+            "value": "M 111 E 23 ML / 111.975"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 5-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1998-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 14.9 / 7.3 / 10.1 l | 5-speed automatic transmission: 15.1 / 7.6 / 10.3 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2030 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1625 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "5-speed manual transmission: 230 km/h | 5-speed automatic transmission: 227 km/h",
       "name": "CLK 230 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 142,
+      "powerPs": 193,
+      "powerRpm": "5300",
+      "prices": "1998-1999: 04.1998: DM 75,864.00 02.1999: DM 76,560.00 | 1999-2003: 08.1999: DM 79,112.00 01.2000: DM 79,460.00",
+      "productionPeriod": "1998-1999: 11.1997 / 05.1998 - 08.1999 | 1999-2003: 08.1999 - 06.2000",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "142 kW / 193 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-1998---1999.xhtml?oid=4653"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-1999---2000.xhtml?oid=4619"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2000-06",
-      "unitsProduced": "13,527 | combined *"
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 4800",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "13,527 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-1998---1999.xhtml?oid=4653"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-1999---2000.xhtml?oid=4619"
+              }
+            ],
+            "value": "1998-1999: a total of 13,527 (until 05.2000) | 1999-2003: a total of 13,527 (since 11.1997)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-230-kompressor-208-448": {
+      "acceleration": "6-speed manual transmission: 8.7 s | 5-speed automatic transmission: 8.6 s | 6-speed manual transmission with sequential gear shift mechanism: 8.7 s",
+      "boreAndStroke": "90.9 x 88.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission with sequential gear shift mechanism: dry single-disc clutch (automatic clutch control)",
       "code": "208.448",
-      "engineType": "111.982",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "A 208 E 23 ML EVO",
+      "displacement": "2295 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "111.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-EVO-since-2000.xhtml?oid=4621"
+              }
+            ],
+            "value": "M 111 E 23 ML EVO / 111.982"
+          }
+        ]
+      },
+      "finalDriveRatio": "6-speed manual transmission: 3.07 | 5-speed automatic transmission: 3.27 | 6-speed manual transmission with sequential gear shift mechanism: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2000-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "6-speed manual transmission: 13.8 / 7.2 / 9.6 l | 5-speed automatic transmission: 13.9 / 7.2 / 9.6 l | 6-speed manual transmission with sequential gear shift mechanism: 13.8 / 7.2 / 9.6 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission with sequential gear shift mechanism: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 6-speed manual transmission with sequential gear shift mechanism: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 6-speed manual transmission with sequential gear shift mechanism: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional | 6-speed manual transmission with sequential gear shift mechanism: optional (from 12.2000)",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system | 6-speed manual transmission with sequential gear shift mechanism: change-speed gear with automatic shifting mode",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission | 6-speed manual transmission with sequential gear shift mechanism: 6-speed manual transmission with sequential gear shift mechanism",
+      "grossWeight": "2050 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1645 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "6-speed manual transmission: 230 km/h | 5-speed automatic transmission: 230 km/h | 6-speed manual transmission with sequential gear shift mechanism: 230 km/h",
       "name": "CLK 230 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 145,
+      "powerPs": 197,
+      "powerRpm": "5300",
+      "prices": "04.2000: DM 79,460.00 01.2001: EUR 41,180.00 (DM 80,541.09) 01.2002: EUR 41,876.00",
+      "productionPeriod": "03.2000 / 05.2000 - 03.2003",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "145 kW / 197 hp at 5300 rpm",
+      "ratedTorque": "280 Nm at 2500 - 5000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-230-Compressor-Cabriolet--A-208-E-23-ML-EVO-since-2000.xhtml?oid=4621"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2003-03",
-      "unitsProduced": "10,317"
+      "torqueNm": 280,
+      "torqueRpm": "2500 - 5000",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 V",
+      "unitsProduced": "10,317",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-320-208-365": {
+      "acceleration": "1: 7.4 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.365",
-      "engineType": "112.940",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "C 208 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "112.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-208-E-32-1997---1999.xhtml?oid=4564"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-208-E-32-1999---2002.xhtml?oid=4569"
+              }
+            ],
+            "value": "M 112 E 32 / 112.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1997-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1997-1999: 1: 15.0 / 7.2 / 10.1 l | 1999-2002: 1: 15.1 / 7.4 / 10.1 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1920 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1495 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "1: 240 km/h",
       "name": "CLK 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "1997-1999: 03.1997: DM 78,085.00 04.1998: DM 79,576.00 02.1999: DM 80,272.00 | 1999-2002: 08.1999: DM 82,824.00 01.2000: DM 83,868.00 01.2001: EUR 43,384.00 (DM 84,851.73) 01.2002: EUR 44,080.00",
+      "productionPeriod": "1997-1999: 12.1996 / 05.1997 - 08.1999 | 1999-2002: 08.1999 - 05.2002",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 kW / 218 hp at 5700 /min",
+      "ratedTorque": "308 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-208-E-32-1997---1999.xhtml?oid=4564"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-208-E-32-1999---2002.xhtml?oid=4569"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2002-05",
-      "unitsProduced": "68,778 | combined *"
+      "torqueNm": 308,
+      "torqueRpm": "3000 - 4800",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "68,778 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-208-E-32-1997---1999.xhtml?oid=4564"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320--C-208-E-32-1999---2002.xhtml?oid=4569"
+              }
+            ],
+            "value": "1997-1999: a total of 68,778 (until 05.2002) | 1999-2002: a total of 68,778 (since 12.1996)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-320-208-465": {
+      "acceleration": "1: 8.3 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.465",
-      "engineType": "112.940",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "A 208 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "112.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-208-E-32-1998---1999.xhtml?oid=4649"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-208-E-32-since-1999.xhtml?oid=4617"
+              }
+            ],
+            "value": "M 112 E 32 / 112.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1998-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 15.7 / 8.2 / 10.9 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2070 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1695 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "1: 236 km/h",
       "name": "CLK 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "1998-1999: 04.1998: DM 90,596.00 02.1999: DM 91,292.00 | 1999-2003: 08.1999: DM 93,844.00 01.2000: DM 94,888.00 01.2001: EUR 49,068.00 (DM 95,968.67) 01.2002: EUR 49,764.00",
+      "productionPeriod": "1998-1999: 11.1997 / 05.1998 - 08.1999 | 1999-2003: 08.1999 - 03.2003",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 kW / 218 hp at 5700 /min",
+      "ratedTorque": "308 Nm at 3000 - 4800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-208-E-32-1998---1999.xhtml?oid=4649"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-208-E-32-since-1999.xhtml?oid=4617"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2003-03",
-      "unitsProduced": "44,781 | combined *"
+      "torqueNm": 308,
+      "torqueRpm": "3000 - 4800",
+      "track": "1505 / 1474 mm",
+      "tyres": "205/55 R 16 91 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "44,781 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-208-E-32-1998---1999.xhtml?oid=4649"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-320-Cabriolet--A-208-E-32-since-1999.xhtml?oid=4617"
+              }
+            ],
+            "value": "1998-1999: a total of 44,781 (until 03.2003) | 1999-2003: a total of 44.781 (since 11.1997)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 J x 16 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-430-208-370": {
+      "acceleration": "1: 6.4 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.370",
-      "engineType": "113.943",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 208 E 43",
+      "displacement": "4266 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "113.943"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430--C-208-E-43-1998---1999.xhtml?oid=4565"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430--C-208-E-43-1999---2002.xhtml?oid=4573"
+              }
+            ],
+            "value": "M 113 E 43 / 113.943"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.87",
+      "footBrake": "1997-1999: hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear | 1999-2002: hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1998-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 16.5 / 8.5 / 11.4 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1960 kg",
+      "height": "1997-1999: 1380 mm | 1999-2002: 1376 mm",
+      "kerbWeight": "1555 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CLK 430",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 205,
+      "powerPs": 279,
+      "powerRpm": "5750",
+      "prices": "1997-1999: 04.1998: DM 99,992.00 | 1999-2002: 08.1999: DM 101,152.00 01.2000: DM 102,312.00 01.2001: EUR 52,896.00 (DM 103,455.58) 01.2002: EUR 53,592.00",
+      "productionPeriod": "1997-1999: 02.1998 / 06.1998 - 08.1999 | 1999-2002: 08.1999 - 05.2002",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "205 kW / 279 hp at 5750 rpm",
+      "ratedTorque": "400 Nm at 3000 - 4400 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430--C-208-E-43-1998---1999.xhtml?oid=4565"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430--C-208-E-43-1999---2002.xhtml?oid=4573"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2002-05",
-      "unitsProduced": "22,660 | combined *"
+      "torqueNm": 400,
+      "torqueRpm": "3000 - 4400",
+      "track": "1505 / 1474 mm",
+      "tyres": "1997-1999: front: 205/55 R 16 91 W; rear: 225/50 R 16 91 W | 1999-2002: 225/45 R 17 91 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "22,660 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430--C-208-E-43-1998---1999.xhtml?oid=4565"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430--C-208-E-43-1999---2002.xhtml?oid=4573"
+              }
+            ],
+            "value": "1997-1999: a total of 22,660 (until 05.2002) | 1999-2002: a total of 22,660 (since 02.1998)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "1997-1999: front: 7 J x 16 H 2; rear: 8 J x 16 H 2 | 1999-2002: 7 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-430-208-470": {
+      "acceleration": "1: 7.4 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.470",
-      "engineType": "113.943",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "A 208 E 43",
+      "displacement": "4266 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/a208"
+              }
+            ],
+            "value": "113.943"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430-Cabriolet--A-208-E-43-since-1999.xhtml?oid=4616"
+              }
+            ],
+            "value": "M 113 E 43 / 113.943"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.87",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1999-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.7 / 9.0 / 12.2 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2080 kg",
+      "height": "1382 mm",
+      "kerbWeight": "1755 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CLK 430",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 205,
+      "powerPs": 279,
+      "powerRpm": "5750",
+      "prices": "08.1999: DM 112,172.00 01.2000: DM 113,332.00 01.2001: EUR 58,580.00 (DM 114,572.52) 01.2002: EUR 59,276.00",
+      "productionPeriod": "11.1997 / 07.1999 - 03.2003",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "205 kW / 279 hp at 5750 rpm",
+      "ratedTorque": "400 Nm at 3000 - 4400 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/a208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-430-Cabriolet--A-208-E-43-since-1999.xhtml?oid=4616"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2003-03",
-      "unitsProduced": "20,467"
+      "torqueNm": 400,
+      "torqueRpm": "3000 - 4400",
+      "track": "1505 / 1474 mm",
+      "tyres": "225/45 R 17 91 W",
+      "unitsProduced": "20,467",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-55-amg-208-374": {
+      "acceleration": "1: 5.4 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "208.374",
-      "engineType": "113.984",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 208 E 55",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "113.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-208-E-55-1999---2002.xhtml?oid=4570"
+              }
+            ],
+            "value": "M 113 E 55 / 113.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1999-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.1 / 8.5 / 11.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1960 kg",
+      "height": "1371 mm",
+      "kerbWeight": "1620 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CLK 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 255,
+      "powerPs": 347,
+      "powerRpm": "5500",
+      "prices": "08.1999: DM 149,640.00 01.2000: DM 151,264.00 01.2001: EUR 77,836.00 (DM 152.233,98) 01.2002: EUR 78,532.00",
+      "productionPeriod": "06.1999 / 10.1999 - 05.2002",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "255 kW / 347 hp at 5500 rpm",
+      "ratedTorque": "510 Nm at 3000 - 4300 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c208"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-208-E-55-1999---2002.xhtml?oid=4570"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "2002-05",
-      "unitsProduced": "3,381"
+      "torqueNm": 510,
+      "torqueRpm": "3000 - 4300",
+      "track": "1505 / 1488 mm",
+      "tyres": "front: 225/45 R 17 90 Z; rear: 245/40 R 17 91 Z",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c208"
+              }
+            ],
+            "value": "3,381"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG--C-208-E-55-1999---2002.xhtml?oid=4570"
+              }
+            ],
+            "value": "3381"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     },
     "clk-55-amg-208-470": {
       "code": "208.470",
@@ -277,6 +1807,72 @@
         }
       ],
       "to": "2002-06"
+    },
+    "clk-55-amg-cabriolet-208-470-usa-version-since-05-2001-208-474": {
+      "acceleration": "1: 6.2 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "208.470 (USA version since 05.2001: 208.474)",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "A 208 E 55",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 113 E 55 / 113.984",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 17.1 / 8.5 / 11.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2080 kg",
+      "height": "1380 mm",
+      "kerbWeight": "1755 kg",
+      "length": "4567 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
+      "name": "CLK 55 AMG Cabriolet",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 255,
+      "powerPs": 347,
+      "powerRpm": "5500",
+      "prices": "conversion price, based on CLK 430 Cabriolet, including installation of AMG light-alloy wheels and AMG bodystyling: 04.1999: DM 69,020.00",
+      "productionPeriod": ".1999 - 06.2002",
+      "ratedOutput": "255 kW / 347 hp at 5500 rpm",
+      "ratedTorque": "510 Nm at 3000 - 4300 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLK-55-AMG-Cabriolet--A-208-E-55-since-1999.xhtml?oid=4620"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "torqueNm": 510,
+      "torqueRpm": "3000 - 4300",
+      "track": "1505 / 1488 mm",
+      "tyres": "front: 225/45 R 17 90 Z; rear: 245/40 R 17 91 Z",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 7 1/2 J x 17 H 2; rear: 8 1/2 J x 17 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1722 mm"
     }
   }
 }
