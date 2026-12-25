@@ -25,23 +25,144 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz CL-Class (C215) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CL-Class_(C215)"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/215-series-CL-Coups-2002---2006.xhtml?oid=4508"
     }
   ],
   "type": "item",
   "variant": {
     "cl-500-215-375": {
+      "acceleration": "5-speed automatic transmission: 6.5 s | 7-speed automatic transmission (electronically controlled): 6.3 s",
+      "boreAndStroke": "97.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed)",
       "code": "215.375",
-      "engineType": "113.960",
-      "from": "1999-08",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and emission control device with closed-loop 3-way catalyst, until 04.2003 with automatic cylinder shutoff as an option)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 215 E 50",
+      "displacement": "4966 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c215"
+              }
+            ],
+            "value": "113.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500--C-215-E-50-2002---2006.xhtml?oid=2461779"
+              }
+            ],
+            "value": "M 113 E 50 / 113.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed automatic transmission: 2.82 | 7-speed automatic transmission (electronically controlled): 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front (perforated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c215"
+              }
+            ],
+            "value": "1999-08"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500--C-215-E-50-2002---2006.xhtml?oid=2461779"
+              }
+            ],
+            "value": "2002-09"
+          }
+        ]
+      },
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "5-speed automatic transmission: 18.0 / 8.7 / 11.9 l | 7-speed automatic transmission (electronically controlled): 17.3 / 8.0 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 88 l",
+      "gearRatios": "5-speed automatic transmission: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "5-speed automatic transmission: central floor gear shift lever | 7-speed automatic transmission (electronically controlled): central floor gear shift lever",
+      "gearboxAvailability": "5-speed automatic transmission: as standard (until 08.2003) | 7-speed automatic transmission (electronically controlled): as standard (from 09.2003)",
+      "gearboxDesign": "5-speed automatic transmission: planetary gear system | 7-speed automatic transmission (electronically controlled): planetary gear system",
+      "gearing": "5-speed automatic transmission: 5-speed automatic transmission | 7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2340 kg",
+      "height": "1398 mm",
+      "kerbWeight": "1885 kg",
+      "length": "4993 mm",
+      "maximumSpeed": "5-speed automatic transmission: 250 km/h (electronically governed) | 7-speed automatic transmission (electronically controlled): 250 km/h (electronically governed)",
       "name": "CL 500",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "08.2002: EUR 95,700.00 02.2003: EUR 97,788.00 02.2004: EUR 99,296.,00 01.2005: EUR 100,804.00 02.2006: EUR 101,964.00",
+      "productionPeriod": "09.2002 - 02.2006",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "225 kW / 306 hp (with automatic cylinder shutoff CSO: 220 kW / 299 hp) at 5600 rpm",
+      "ratedTorque": "460 Nm at 2700 - 4250 /min",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c215"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500--C-215-E-50-2002---2006.xhtml?oid=2461779"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2006-02",
-      "unitsProduced": "32,224 | combined *"
+      "track": "1577 / 1578 mm",
+      "tyres": "225/55 R 17 W",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c215"
+              }
+            ],
+            "value": "32,224 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500--C-215-E-50-2002---2006.xhtml?oid=2461779"
+              }
+            ],
+            "value": "a total of 32,224 (since 06.1998)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank (until 04.2003 as an option with automatic cylinder shutoff CSO)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 17 H 2",
+      "wheelbase": "2885 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1857 mm"
     },
     "cl-55-amg-215-373": {
       "code": "215.373",
@@ -58,18 +179,98 @@
       "unitsProduced": "combined *"
     },
     "cl-55-amg-215-374": {
+      "acceleration": "1: 4.8 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "215.374",
-      "engineType": "113.991",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 215 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c215"
+              }
+            ],
+            "value": "113.991"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-55-AMG--C-215-E-55-ML-2002---2005.xhtml?oid=2461782"
+              }
+            ],
+            "value": "M 113 E 55 ML AMG / 113.991"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front (perforated) and rear",
+      "frame": "steel unit body",
       "from": "2002-09",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 19.7 / 9.5 / 13.2 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 88 l",
+      "gearRatios": "1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2420 kg",
+      "height": "1398 mm",
+      "kerbWeight": "1995 kg",
+      "length": "4993 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CL 55 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 368,
+      "powerPs": 500,
+      "powerRpm": "6100",
+      "prices": "08.2002: EUR 128,296.00 02.2003: EUR 130,384.00 02.2004: EUR 132,356.00 01.2005: EUR 134,328.00 02.2006: EUR 135,952.00",
+      "productionPeriod": "03.2002 / 09.2002 - 12.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production",
+      "ratedOutput": "368 kW / 500 hp at 6100 rpm",
+      "ratedTorque": "700 Nm at 2750 - 4000 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c215"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-55-AMG--C-215-E-55-ML-2002---2005.xhtml?oid=2461782"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2005-12",
-      "unitsProduced": "4,163"
+      "torqueNm": 700,
+      "torqueRpm": "2750 - 4000",
+      "track": "1577 / 1578 mm",
+      "tyres": "front: 245/45 R 18; rear: 265/40 R 18",
+      "unitsProduced": "4,163",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 J x 18 H 2",
+      "wheelbase": "2885 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1857 mm"
     },
     "cl-55-amg-215-375": {
       "code": "215.375",
@@ -100,18 +301,98 @@
       "unitsProduced": "55"
     },
     "cl-600-215-376": {
+      "acceleration": "1: 4.8 s",
+      "boreAndStroke": "82.0 x 87.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "215.376",
-      "engineType": "275.950",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and 2 exhaust gas turbochargers with charge-air cooling; emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "C 215 E 55 LA",
+      "displacement": "5513 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c215"
+              }
+            ],
+            "value": "275.950"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600--C-215-E-55-LA-2002---2005.xhtml?oid=2461780"
+              }
+            ],
+            "value": "M 275 E 55 LA / 275.950"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front (perforated) and rear",
+      "frame": "steel unit body",
       "from": "2002-09",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 23.0 / 10.7 / 14.7 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / biturbo charger with intercooling",
+      "fuelTank": "above the rear axle / 88 l",
+      "gearRatios": "1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2500 kg",
+      "height": "1398 mm",
+      "kerbWeight": "2075 kg",
+      "length": "4993 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CL 600",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 368,
+      "powerPs": 500,
+      "powerRpm": "5000",
+      "prices": "08.2002: EUR 131,428.00 02.2003: EUR 133,516.00 02.2004: EUR 135,488.00 01.2005: EUR 137,344.00 02.2006: EUR 138,504.00",
+      "productionPeriod": "01.2002 / 09.2002 - 12.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "368 kW / 500 hp at 5000 rpm",
+      "ratedTorque": "800 Nm at 1800 - 3500 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c215"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600--C-215-E-55-LA-2002---2005.xhtml?oid=2461780"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2005-12",
-      "unitsProduced": "2,255"
+      "torqueNm": 800,
+      "torqueRpm": "1800 - 3500",
+      "track": "1577 / 1578 mm",
+      "tyres": "front: 245/45 R 18 Y; rear: 265/40 R 18 Y",
+      "unitsProduced": "2,255",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 J x 18 H 2; rear: 9 J x 18 H 2",
+      "wheelbase": "2885 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1857 mm"
     },
     "cl-600-215-378": {
       "code": "215.378",
@@ -142,18 +423,95 @@
       "unitsProduced": "combined *"
     },
     "cl-65-amg-215-379": {
+      "acceleration": "1: 4.4 s",
+      "boreAndStroke": "82.6 x 93.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "215.379",
-      "engineType": "275.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and 2 exhaust gas turbochargers with charge-air cooling; emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "C 215 E 60 LA",
+      "displacement": "5980 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c215"
+              }
+            ],
+            "value": "275.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG--C-215-E-60-LA-2004---2005.xhtml?oid=2461783"
+              }
+            ],
+            "value": "M 275 E 60 LA AMG / 275.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front (perforated) and rear",
+      "frame": "steel unit body",
       "from": "2004-03",
+      "frontSprings": "spring struts with coil spring and plunger cylinder",
+      "frontSuspension": "four-link suspension with speed-sensitive level control",
+      "fuelConsumption": "1: 23.2 / 10.2 / 14.9 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / biturbo charger with intercooling",
+      "fuelTank": "above the rear axle / 88 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2350 kg",
+      "height": "1398 mm",
+      "kerbWeight": "2155 kg",
+      "length": "4993 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "CL 65 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "04.2004: EUR 201,260.00 01.2005: EUR 204,044.00",
+      "productionPeriod": "06.2003 / 03.2004 - 12.2005",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "450 kW / 612 hp at 4800 - 5100 rpm",
+      "ratedTorque": "1000 Nm at 2000 - 4000 rpm",
+      "rearSprings": "spring struts with coil spring and plunger cylinder",
+      "rearSuspension": "multilink suspension with Active Body Control (ABC)",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c215"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG--C-215-E-60-LA-2004---2005.xhtml?oid=2461783"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2005-12",
-      "unitsProduced": "777"
+      "torqueNm": 1000,
+      "torqueRpm": "2000 - 4000",
+      "track": "1581 / 1583 mm",
+      "tyres": "front: 245/40 ZR 19; rear: 275/35 ZR 19",
+      "unitsProduced": "777",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 1/2 J x 18 H 2",
+      "wheelbase": "2885 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1857 mm"
     }
   }
 }
