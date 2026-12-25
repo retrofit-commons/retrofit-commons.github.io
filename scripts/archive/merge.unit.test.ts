@@ -75,3 +75,10 @@ void test("the number of doors, or an estate's body word on either side, does no
   assert.equal(matchVariant(variants, "R 30 CDI", "2"), "b")
   assert.equal(matchVariant(variants, "R 30 CDI Estate", "2"), "b")
 })
+
+void test("a cabriolet, a station wagon and a partner's name are also already said by the type code", () => {
+  const variants = { a: { name: "CLK 200 Kompressor", code: "1" }, b: { name: "E 200", code: "2" }, c: { name: "SLR", code: "3" } }
+  assert.equal(matchVariant(variants, "CLK 200 Compressor Cabriolet", "1"), "a")
+  assert.equal(matchVariant(variants, "E 200 station wagon", "2"), "b")
+  assert.equal(matchVariant(variants, "SLR McLaren", "3"), "c")
+})

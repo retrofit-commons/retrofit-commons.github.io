@@ -38,3 +38,8 @@ void test("the newer pages' names go to the same fields, and an unknown one is a
   assert.equal(`${String(fields.ratedOutput)}, ${String(fields.powerPs)}`, "100 kW / 136 DIN/hp at 4000 rpm, 136")
   assert.throws(() => variantFields([fact(`${newer}NEW`, "x")]), /no field for/u)
 })
+
+void test("a production period with an impossible month, as the archive sometimes prints, gives no dates", () => {
+  const fields = variantFields([fact("PKW_PRODJAHRE", "04.2007 / 20.2007 - 05.2009")])
+  assert.deepEqual(Object.keys(fields), ["productionPeriod"])
+})

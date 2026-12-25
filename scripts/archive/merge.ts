@@ -38,8 +38,8 @@ const years = /,\s*(?:approx\. )?\d{4}(?:\s*-\s*\d{4})?/u
 /** The name a page's title gives the car, without its years or later name. */
 export const titleName = (title: string): string => title.replace(renamed, "").replace(sold, "").replace(years, "").trim()
 
-/** A body a title names, which the type code already says. */
-const bodyWord = /\s+(?:Coupé|Roadster|Wagon|Estate|[35]-door)(?![\p{L}])/u
+/** A body or partner a title names, which the type code already says. */
+const bodyWord = /\s+(?:Coupé|Roadster|Cabriolet|station wagon|Wagon|Estate|[35]-door|McLaren)(?![\p{L}])/u
 
 /** The names a title gives, the one it was first sold under before any later one. */
 const titleNames = (title: string): string[] => [titleName(title), ...[renamed.exec(title)?.[1]].flatMap((later) => (later === undefined ? [] : [titleName(later)]))]

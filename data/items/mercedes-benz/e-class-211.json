@@ -1443,6 +1443,10 @@
     {
       "retrieved": "2026-12-23",
       "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/211-series-E-Class-Saloons-2006---2009.xhtml?oid=5367"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/211-series-E-Class-Estates-2006---2009.xhtml?oid=453307"
     }
   ],
   "type": "item",
@@ -1596,21 +1600,79 @@
       "width": "1822 mm"
     },
     "e-200-cdi-211-207": {
+      "acceleration": "6-speed manual transmission: 10.5 s | 5-speed automatic transmission: 10.7 s",
+      "boreAndStroke": "88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.207",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter and diesel particulate filter)",
+      "compressionRatio": "17.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 211 DE 22 LA LR",
+      "displacement": "2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 646 DE 22 LA / 646.952",
+      "finalDriveRatio": "6-speed manual transmission: 2.82 | 5-speed automatic transmission: 2.82",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2007-08",
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 9.3-9.6 / 5.6-5.9 / 7.1-7.2 l | 5-speed automatic transmission: 9.5-10.1 / 5.7-6.1 / 7.1-7.5 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "6-speed manual transmission: I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.0; VI. 0.83; R. 4.57 | 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2360 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1785 kg",
+      "length": "4838 mm",
+      "maximumSpeed": "6-speed manual transmission: 202 km/h | 5-speed automatic transmission: 200 km/h",
       "name": "E 200 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 134,
       "powerKw": 100,
       "powerPs": 136,
+      "powerRpm": "3800",
+      "prices": "07.2007: EUR 40,698.00",
+      "productionPeriod": "02.2007 / 08.2007 - 05.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "100 kW / 136 hp at 3800 rpm",
+      "ratedTorque": "340 Nm at 1800 - 2600 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-CDI-station-wagon--S-211-DE-22-LA-LR-2007---2009.xhtml?oid=2461874"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2009-05",
-      "torqueNm": 340
+      "torqueNm": 340,
+      "torqueRpm": "1800 - 2600",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "5,423",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-200-kompressor-211-041": {
       "acceleration": "6-speed manual transmission: 9.1 s | 5-speed automatic transmission: 9.4 s",
@@ -1781,21 +1843,100 @@
       "width": "1822 mm"
     },
     "e-200-kompressor-211-241": {
+      "acceleration": "6-speed manual transmission: 9.5 s | 5-speed automatic transmission: 9.7 s",
+      "boreAndStroke": "82.0 x 85.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.241",
+      "combustionPrinciple": "four-stroke Otto (with manifold-injection and supercharger with charge-air cooling; emission control device with 3-way catalyst)",
+      "compressionRatio": "8.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 211 E 18 ML",
+      "displacement": "1796 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 271 E 18 ML / 271.956",
+      "finalDriveRatio": "6-speed manual transmission: 3.27 | 5-speed automatic transmission: 3.46",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2006-05",
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 12.4-12.6 / 6.8-7.0 / 8.9-9.1 l | 5-speed automatic transmission: 12.9-13.0 / 6.9-7.4 / 9.2-9.4 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Siemens SIM 4 LE engine management) / supercharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2260 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1720 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "6-speed manual transmission: 225 km/h | 5-speed automatic transmission: 222 km/h",
       "name": "E 200 Kompressor",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 181,
       "powerKw": 135,
-      "powerPs": 184,
+      "powerPs": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": 184
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Compressor-station-wagon--S-211-E-18-ML-2006---2009.xhtml?oid=2461882"
+              }
+            ],
+            "value": 183
+          }
+        ]
+      },
+      "powerRpm": "5500",
+      "prices": "04.2006: EUR 40,020.00 01.2007: EUR 41,055.00 07.2007: EUR 41,471.50",
+      "productionPeriod": "10.2005 / 05.2006 - 05.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "135 kW / 183 hp at 5500 rpm",
+      "ratedTorque": "250 Nm at 2800 - 5000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Compressor-station-wagon--S-211-E-18-ML-2006---2009.xhtml?oid=2461882"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2009-05",
-      "torqueNm": 250
+      "torqueNm": 250,
+      "torqueRpm": "2800 - 5000",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "8,832",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-200-kompressor-211-242": {
       "code": "211.242",
@@ -2052,21 +2193,79 @@
       "torqueNm": 340
     },
     "e-220-cdi-211-208": {
+      "acceleration": "6-speed manual transmission: 9.1 s | 5-speed automatic transmission: 9.1 s",
+      "boreAndStroke": "88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.208",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter and diesel particulate filter)",
+      "compressionRatio": "17.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 211 DE 22 LA",
+      "displacement": "2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 646 DE 22 LA / 646.953",
+      "finalDriveRatio": "6-speed manual transmission: 2.82 | 5-speed automatic transmission: 2.82",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "2006-05",
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 9.6 / 5.6 / 7.1 l | 5-speed automatic transmission: 9.8 / 5.9 / 7.3 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "6-speed manual transmission: I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.0; VI. 0.83; R. 4.57 | 5-speed automatic transmission: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2360 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1785 kg",
+      "length": "4838 mm",
+      "maximumSpeed": "6-speed manual transmission: 218 km/h | 5-speed automatic transmission: 218 km/h",
       "name": "E 220 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 168,
       "powerKw": 125,
       "powerPs": 170,
+      "powerRpm": "3800",
+      "prices": "04.2006: EUR 41,934.00 01.2007: EUR 43,018.50 07.2007: EUR 43,435.00",
+      "productionPeriod": "11.2005 / 05.2006 - 06.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 kW / 170 hp at 3800 rpm",
+      "ratedTorque": "400 Nm at 2000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-station-wagon--S-211-DE-22-LA-2006---2009.xhtml?oid=2461875"
         }
       ],
+      "steering": "rack-and-pinion power steering",
       "to": "2009-06",
-      "torqueNm": 400
+      "torqueNm": 400,
+      "torqueRpm": "2000",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "30,234",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-220-cdi-211-606": {
       "code": "211.606",
@@ -2101,6 +2300,69 @@
       ],
       "to": "2009-05",
       "torqueNm": 400
+    },
+    "e-220-cdi-long-wheelbase-chassis-211-608": {
+      "boreAndStroke": "88.0 x 88.3 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "211.608",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "17.5",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "VF 211 DE 22 LA",
+      "displacement": "2148 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 646 DE 22 LA / 646.953",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "2006-04",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "four-link suspension",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "1: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2720 kg (2830 kg optional)",
+      "kerbWeight": "1595 kg",
+      "length": "5634 mm",
+      "name": "E 220 CDI long-wheelbase chassis",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 125,
+      "powerPs": 170,
+      "powerRpm": "3800",
+      "prices": "04.2006: EUR 40,194.00 01.2007: EUR 42,423.50 07.2007: EUR 43,613.50",
+      "productionPeriod": "04.2006 - 05.2009",
+      "ratedOutput": "125 kW / 170 hp at 3800 rpm",
+      "ratedTorque": "400 Nm at 2000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-211-DE-22-LA-2006---2009.xhtml?oid=2461899"
+        }
+      ],
+      "steering": "rack-and-pinion power steering",
+      "to": "2009-05",
+      "torqueNm": 400,
+      "torqueRpm": "2000",
+      "track": "1552 / 1546 mm",
+      "tyres": "225/55 R 16 reinforced",
+      "unitsProduced": "585",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "chassis with partial body, tank 90 % full, not including spare wheel, including tool kit",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3600 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-230-211-052": {
       "acceleration": "6-speed manual transmission: 8.9 s | 7-speed automatic transmission (electronically controlled): 9.1 s",
@@ -2177,21 +2439,79 @@
       "width": "1822 mm"
     },
     "e-230-211-252": {
+      "acceleration": "6-speed manual transmission: 9.9 s | 7-speed automatic transmission (electronically controlled): 9.9 s",
+      "boreAndStroke": "88.0 x 68.4 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.252",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 211 E 25",
+      "displacement": "2496 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 272 E 25 / 272.922",
+      "finalDriveRatio": "6-speed manual transmission: 3.27 | 7-speed automatic transmission (electronically controlled): 3.67",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
       "from": "2007",
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 13.8-13.9 / 7.1-7.4 / 9.6-9.8 l | 7-speed automatic transmission (electronically controlled): 13.9-14.1 / 7.4-7.6 / 9.7-9.9 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06 | 7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 7-speed automatic transmission (electronically controlled): central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 7-speed automatic transmission (electronically controlled): optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 7-speed automatic transmission (electronically controlled): planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2350 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1775 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "6-speed manual transmission: 233 km/h | 7-speed automatic transmission (electronically controlled): 228 km/h",
       "name": "E 230",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 201,
       "powerKw": 150,
       "powerPs": 204,
+      "powerRpm": "6100",
+      "prices": "07.2007: EUR 44,030.00",
+      "productionPeriod": "04.2007 / 20.2007 - 05.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 kW / 204 hp at 6100 rpm",
+      "ratedTorque": "245 Nm at 2900 - 5500 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-230-station-wagon--S-211-E-25-2007---2009.xhtml?oid=2461883"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 245
+      "torqueNm": 245,
+      "torqueRpm": "2900 - 5500",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 Y",
+      "unitsProduced": "865",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-240-211-061": {
       "acceleration": "6-speed manual transmission: 8.9 s | 6-speed manual transmission with sequential gear shift mechanism: 8.9 s | 5-speed automatic transmission: 9.1 s",
@@ -2649,21 +2969,100 @@
       "width": "1822 mm"
     },
     "e-280-211-254": {
+      "acceleration": "7-speed automatic transmission (electronically controlled): 7.9 s | 6-speed manual transmission: 8.1 s",
+      "boreAndStroke": "88.0 x 82.1 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed) | 6-speed manual transmission: dry single-disc clutch",
       "code": "211.254",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "11.3",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 211 E 30",
+      "displacement": "2996 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
-      "from": "2005-06",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 272 E 30 / 272.943",
+      "finalDriveRatio": "7-speed automatic transmission (electronically controlled): 3.27 | 6-speed manual transmission: 2.87",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-211-E-30-2006---2009.xhtml?oid=2461885"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "7-speed automatic transmission (electronically controlled): 13.8-14.1 / 7.3-7.6 / 9.7-10.0 l | 6-speed manual transmission: 13.7-13.9 / 7.2-7.4 / 9.6-9.8 l",
+      "fuelConsumptionBasis": "7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42 | 6-speed manual transmission: I. 4.46; II. 2.61; III. 1.72; IV. 1.25; V. 1.0; VI. 0.84; R. 4.06",
+      "gearShift": "7-speed automatic transmission (electronically controlled): central floor gear shift lever | 6-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "7-speed automatic transmission (electronically controlled): optional | 6-speed manual transmission: as standard",
+      "gearboxDesign": "7-speed automatic transmission (electronically controlled): planetary gear system | 6-speed manual transmission: change-speed gear",
+      "gearing": "7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled) | 6-speed manual transmission: 6-speed manual transmission",
+      "grossWeight": "2360 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1785 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "7-speed automatic transmission (electronically controlled): 238 km/h | 6-speed manual transmission: 246 km/h",
       "name": "E 280",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 228,
       "powerKw": 170,
       "powerPs": 231,
+      "powerRpm": "6000",
+      "prices": "04.2006: EUR 43,558.00 08.2006: EUR 43,848.00 01.2007: EUR 44,982.00 07.2007: EUR 45,339.00",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "170 kW / 231 hp at 6000 rpm",
+      "ratedTorque": "300 Nm at 2500 - 5000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-211-E-30-2006---2009.xhtml?oid=2461885"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 300
+      "torqueNm": 300,
+      "torqueRpm": "2500 - 5000",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 Y",
+      "unitsProduced": "6,698",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-280-4matic-211-092": {
       "acceleration": "1: 7.8 s",
@@ -2744,21 +3143,100 @@
       "width": "1822 mm"
     },
     "e-280-4matic-211-292": {
+      "acceleration": "1: 8.3 s",
+      "boreAndStroke": "88.0 x 82.1 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.292",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "11.3",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 211 E 30 4-M",
+      "displacement": "2996 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 40% front, 60% rear)",
       "drivetrain": "AWD (4MATIC)",
-      "from": "2005-07",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 272 E 30 / 272.944",
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-07"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-4MATIC-station-wagon--S-211-E-30-4-M-2006---2009.xhtml?oid=2461887"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with air suspension and level control system as an option",
+      "fuelConsumption": "1: 14.3-14.6 / 8.0-8.3 / 10.3-10.6 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "1: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2480 kg",
+      "height": "1509 mm",
+      "kerbWeight": "1905 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 232 km/h",
       "name": "E 280 4MATIC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 228,
       "powerKw": 170,
       "powerPs": 231,
+      "powerRpm": "6000",
+      "prices": "04.2006: EUR 48,314.00 08.2006: EUR 48,604.00 01.2007: EUR 49,861.00 07.2007: EUR 50,218.00",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "170 kW / 231 hp at 6000 rpm",
+      "ratedTorque": "300 Nm at 2500 - 5000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-4MATIC-station-wagon--S-211-E-30-4-M-2006---2009.xhtml?oid=2461887"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 300
+      "torqueNm": 300,
+      "torqueRpm": "2500 - 5000",
+      "track": "1557 / 1552 mm",
+      "tyres": "225/55 R 16 95 Y",
+      "unitsProduced": "782",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-280-cdi-211-020": {
       "acceleration": "6-speed manual transmission: 8.6 s | 7-speed automatic transmission (electronically controlled): 7.6 s",
@@ -2912,21 +3390,99 @@
       "width": "1822 mm"
     },
     "e-280-cdi-211-220": {
+      "acceleration": "6-speed manual transmission: 9.1 s | 7-speed automatic transmission (electronically controlled): 8.2 s",
+      "boreAndStroke": "83.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "6-speed manual transmission: dry single-disc clutch | 7-speed automatic transmission (electronically controlled): hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.220",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter and diesel particulate filter)",
+      "compressionRatio": "17.7",
+      "cylinderArrangement": "6 / 72° V; light-alloy block",
+      "designName": "S 211 DE 30 LA LR",
+      "displacement": "2987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
-      "from": "2005-06",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 642 DE 30 LA LR / 642.920",
+      "finalDriveRatio": "6-speed manual transmission: 2.65 | 7-speed automatic transmission (electronically controlled): 2.65",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-CDI-station-wagon--S-211-DE-30-LA-LR-2006---2009.xhtml?oid=2461876"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "6-speed manual transmission: 10.0-10.2 / 5.6-5.8 / 7.2-7.4 l | 7-speed automatic transmission (electronically controlled): 10.6-11.0 / 5.9-6.4 / 7.6-8.1 l",
+      "fuelConsumptionBasis": "6-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 7-speed automatic transmission (electronically controlled): 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "6-speed manual transmission: I. 5.01; II. 2.83; III. 1.79; IV. 1.26; V. 1.0; VI. 0.83; R. 4.57 | 7-speed automatic transmission (electronically controlled): I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "6-speed manual transmission: central floor gear shift lever | 7-speed automatic transmission (electronically controlled): central floor gear shift lever",
+      "gearboxAvailability": "6-speed manual transmission: as standard | 7-speed automatic transmission (electronically controlled): optional",
+      "gearboxDesign": "6-speed manual transmission: change-speed gear | 7-speed automatic transmission (electronically controlled): planetary gear system",
+      "gearing": "6-speed manual transmission: 6-speed manual transmission | 7-speed automatic transmission (electronically controlled): 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2420 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1845 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "6-speed manual transmission: 231 km/h | 7-speed automatic transmission (electronically controlled): 230 km/h",
       "name": "E 280 CDI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 188,
       "powerKw": 140,
       "powerPs": 190,
+      "powerRpm": "4000",
+      "prices": "04.2006: EUR 44,776.00 08.2006: EUR 45,066.00 01.2007: EUR 46,231.50 07.2007: EUR 46,707.50",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "140 kW / 190 hp at 4000 rpm",
+      "ratedTorque": "400 Nm at 1400 - 3200 rpm (manual transmission) resp. 440 Nm at 1400 - 2800 rpm (automatic transmission)",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-CDI-station-wagon--S-211-DE-30-LA-LR-2006---2009.xhtml?oid=2461876"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 440
+      "torqueNm": 440,
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "19,534",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-280-cdi-211-223": {
       "code": "211.223",
@@ -3042,21 +3598,162 @@
       "width": "1822 mm"
     },
     "e-280-cdi-4matic-211-284": {
+      "acceleration": "1: 9.0 s",
+      "boreAndStroke": "83.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.284",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter and diesel particulate filter)",
+      "compressionRatio": "17.7",
+      "cylinderArrangement": "6 / 72° V; light-alloy block",
+      "designName": "S 211 DE 30 LA LR 4-M",
+      "displacement": "2987 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 40% front, 60% rear)",
       "drivetrain": "AWD (4MATIC)",
-      "from": "2005-08",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 642 DE 30 LA LR / 642.921",
+      "finalDriveRatio": "1: 2.47",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-08"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-CDI-4MATIC-station-wagon--S-211-DE-30-LA-LR-4-M-2006---2009.xhtml?oid=2461878"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with air suspension and level control system as an option",
+      "fuelConsumption": "1: 10.9-11.5 / 6.7-6.8 / 8.2-8.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "1: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2540 kg",
+      "height": "1509 mm",
+      "kerbWeight": "1965 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 226 km/h",
       "name": "E 280 CDI 4MATIC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 188,
       "powerKw": 140,
       "powerPs": 190,
+      "powerRpm": "4000",
+      "prices": "04.2006: EUR 49,532.00 08.2006: EUR 49,822.00 01.2007: EUR 51,110.50 07.2007: EUR 51,586.50",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "140 kW / 190 hp at 4000 rpm",
+      "ratedTorque": "440 Nm at 1400 - 2800 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-CDI-4MATIC-station-wagon--S-211-DE-30-LA-LR-4-M-2006---2009.xhtml?oid=2461878"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 440
+      "torqueNm": 440,
+      "torqueRpm": "1400 - 2800",
+      "track": "1557 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "2,384",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
+    },
+    "e-280-cdi-long-wheelbase-chassis-211-620": {
+      "boreAndStroke": "83.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "211.620",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter)",
+      "compressionRatio": "17.7",
+      "cylinderArrangement": "6 / 72° V; light-alloy block",
+      "designName": "VF 211 DE 30 LA LR",
+      "displacement": "2987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 642 DE 30 LA LR / 642.920",
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": "2006-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "four-link suspension",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "in front of the rear axle / 70 l, optional: 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2720 kg (2830 kg optional)",
+      "kerbWeight": "1620 kg",
+      "length": "5634 mm",
+      "name": "E 280 CDI long-wheelbase chassis",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 140,
+      "powerPs": 190,
+      "powerRpm": "4000",
+      "prices": "04.2006: EUR 43,036.00 08.2006: EUR 43,326.00 01.2007: EUR 45,635.50 07.2007: EUR 46,826.50",
+      "productionPeriod": "05.2006 - 05.2009",
+      "ratedOutput": "140 kW / 190 hp at 4000 rpm",
+      "ratedTorque": "400 Nm at 1400 - 3200 rpm (manual transmission) resp. 440 Nm at 1400 - 2800 rpm (automatic transmission)",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-CDI-Fahrgestell-with-verlaengertem-Radstand--VF-211-DE-30-LA-LR-2006---2009.xhtml?oid=2461902"
+        }
+      ],
+      "steering": "rack-and-pinion parameter power steering",
+      "to": "2009-05",
+      "track": "1552 / 1546 mm",
+      "tyres": "225/55 R 16 reinforced",
+      "unitsProduced": "1,802",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "chassis with partial body, tank 90 % full, not including spare wheel, including tool kit",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3600 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-300-bluetec-211-024": {
       "acceleration": "1: 7.2 s",
@@ -3540,21 +4237,101 @@
       "width": "1822 mm"
     },
     "e-320-cdi-211-222": {
+      "acceleration": "1: 7.3 s",
+      "boreAndStroke": "83.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.222",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter and diesel particulate filter)",
+      "compressionRatio": "17.7",
+      "cylinderArrangement": "6 / 72° V; light-alloy block",
+      "designName": "S 211 DE 30 LA",
+      "displacement": "2987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
-      "from": "2005-06",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 642 DE 30 LA / 642.920",
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-CDI-station-wagon--S-211-DE-30-LA-2006---2009.xhtml?oid=2461879"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "1: 10.6-11.0 / 5.9-6.4 / 7.6-8.1 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2460 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1885 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 240 km/h",
       "name": "E 320 CDI",
       "notes": "The source gives this engine different torque figures: 510 N m, 540 N m.",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 221,
       "powerKw": 165,
       "powerPs": 224,
+      "powerRpm": "4000",
+      "prices": "04.2006: EUR 50,054.00 08.2006: EUR 50,344.00 01.2007: EUR 51,646.00 07.2007: EUR 52,122.00",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "165 kW / 224 hp at 4000 rpm",
+      "ratedTorque": "540 Nm at 1600 - 2400 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-CDI-station-wagon--S-211-DE-30-LA-2006---2009.xhtml?oid=2461879"
         }
       ],
-      "to": "2009-05"
+      "steering": "rack-and-pinion parameter power steering",
+      "to": "2009-05",
+      "torqueNm": 540,
+      "torqueRpm": "1600 - 2400",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "18,704",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-320-cdi-211-226": {
       "code": "211.226",
@@ -3653,21 +4430,100 @@
       "width": "1822 mm"
     },
     "e-320-cdi-4matic-211-289": {
+      "acceleration": "1: 8.1 s",
+      "boreAndStroke": "83.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.289",
+      "combustionPrinciple": "four-stroke diesel (with direct injection, exhaust gas TC with charge-air cooling and emission control dev. with oxidation catalytic converter and diesel particulate filter)",
+      "compressionRatio": "17.7",
+      "cylinderArrangement": "6 / 72° V; light-alloy block",
+      "designName": "S 211 DE 30 LA 4-M",
+      "displacement": "2987 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 40% front, 60% rear)",
       "drivetrain": "AWD (4MATIC)",
-      "from": "2005-09",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 642 DE 30 LA / 642.921",
+      "finalDriveRatio": "1: 2.47",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-CDI-4MATIC-station-wagon--S-211-DE-30-LA-4-M-2006---2009.xhtml?oid=2461881"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with air suspension and level control system as an option",
+      "fuelConsumption": "1: 11.0-11.6 / 6.8-6.9 / 8.3-8.6 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "common-rail direct injection, electronically controlled; Bosch 3-plunger high-pressure pump / turbocharger with intercooling",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.95; II. 2.42; III. 1.49; IV. 1.0; V. 0.83; R. 3.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2555 kg",
+      "height": "1509 mm",
+      "kerbWeight": "1980 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 236 km/h",
       "name": "E 320 CDI 4MATIC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 221,
       "powerKw": 165,
       "powerPs": 224,
+      "powerRpm": "3800",
+      "prices": "04.2006: EUR 52,374.00 08.2006: EUR 52,664.00 01.2007: EUR 54,026.00 07.2007: EUR 54,502.00",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "165 kW / 224 hp at 3800 rpm",
+      "ratedTorque": "510 Nm at 1600 - 2800 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-CDI-4MATIC-station-wagon--S-211-DE-30-LA-4-M-2006---2009.xhtml?oid=2461881"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 510
+      "torqueNm": 510,
+      "torqueRpm": "1600 - 2800",
+      "track": "1557 / 1552 mm",
+      "tyres": "225/55 R 16 95 V",
+      "unitsProduced": "4,607",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-320-cdi-guard-211-022": {
       "boreAndStroke": "83.0 x 92.0 mm",
@@ -3892,21 +4748,100 @@
       "width": "1822 mm"
     },
     "e-350-211-256": {
+      "acceleration": "1: 7.1 s",
+      "boreAndStroke": "92.9 x 86.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.256",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.7",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 211 E 35",
+      "displacement": "3498 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
-      "from": "2004-11",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 272 E 35 / 272.964",
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2004-11"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-350-station-wagon--S-211-E-35-2006---2009.xhtml?oid=2461890"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "1: 14.1-14.6 / 7.5-8.0 / 9.9-10.4 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2385 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1810 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "E 350",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 268,
       "powerKw": 200,
       "powerPs": 272,
+      "powerRpm": "6000",
+      "prices": "04.2006: EUR 50,460.00 08.2006: EUR 50,750.00 01.2007: EUR 52,062.50 07.2007: EUR 52,419.50",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "200 kW / 272 hp at 6000 rpm",
+      "ratedTorque": "350 Nm at 2400 - 5000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-350-station-wagon--S-211-E-35-2006---2009.xhtml?oid=2461890"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 350
+      "torqueNm": 350,
+      "torqueRpm": "2400 - 5000",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16 95 Y",
+      "unitsProduced": "6,977",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-350-4matic-211-087": {
       "acceleration": "1: 7.1 s",
@@ -3988,21 +4923,100 @@
       "width": "1822 mm"
     },
     "e-350-4matic-211-287": {
+      "acceleration": "1: 7.4 s",
+      "boreAndStroke": "92.9 x 86.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.287",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.7",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 211 E 35 4-M",
+      "displacement": "3498 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 40% front, 60% rear)",
       "drivetrain": "AWD (4MATIC)",
-      "from": "2005-01",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 272 E 35 / 272.972",
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-22",
+                "url": "https://sportlichleicht.com/models/s211"
+              }
+            ],
+            "value": "2005-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-350-4MATIC-station-wagon--S-211-E-35-4-M-2006---2009.xhtml?oid=2461894"
+              }
+            ],
+            "value": "2006-05"
+          }
+        ]
+      },
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with air suspension and level control system as an option",
+      "fuelConsumption": "1: 14.7-15.3 / 8.3-8.5 / 10.6-11.0 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "2485 kg",
+      "height": "1509 mm",
+      "kerbWeight": "1910 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 245 km/h",
       "name": "E 350 4MATIC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 268,
       "powerKw": 200,
       "powerPs": 272,
+      "powerRpm": "6000",
+      "prices": "04.2006: EUR 52,780.00 08.2006: EUR 53,070.00 01.2007: EUR 54,442.00 07.2007: EUR 54,799.50",
+      "productionPeriod": "05.2006 - 05.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "200 kW / 272 hp at 6000 rpm",
+      "ratedTorque": "350 Nm at 2400 - 5000 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-350-4MATIC-station-wagon--S-211-E-35-4-M-2006---2009.xhtml?oid=2461894"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 350
+      "torqueNm": 350,
+      "torqueRpm": "2400 - 5000",
+      "track": "1557 / 1552 mm",
+      "tyres": "225/55 R 16 95 Y",
+      "unitsProduced": "7,328",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-350-cgi-211-057": {
       "acceleration": "1: 6.8 s",
@@ -4079,21 +5093,79 @@
       "width": "1822 mm"
     },
     "e-350-cgi-211-257": {
+      "acceleration": "1: 7.0 s",
+      "boreAndStroke": "92.9 x 86.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.257",
+      "combustionPrinciple": "four-stroke petrol (with spray-guided direct injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "12.2",
+      "cylinderArrangement": "6 / 90° V; light-alloy block",
+      "designName": "S 211 E 35 DE",
+      "displacement": "3498 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 272 E 35 / 272.985",
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
       "from": "2007-10",
+      "frontSprings": "coil springs (air suspension optional), torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / McPherson strut",
+      "fuelConsumption": "1: 13.1-13.6 / 6.5-7.0 / 8.9-9.4 l (provisional figures)",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with spray-guided direct injection and hot-film air-mass sensor",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2385 kg",
+      "height": "1506 mm",
+      "kerbWeight": "1810 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "E 350 CGI",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 288,
       "powerKw": 215,
       "powerPs": 292,
+      "powerRpm": "6400",
+      "prices": "10.2007: EUR 55,513.50",
+      "productionPeriod": "10.2007 - 04.2009",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "215 kW / 292 hp at 6400 rpm",
+      "ratedTorque": "365 Nm at 3000 - 5100 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-350-CGI-station-wagon--S-211-E-35-DE-2007---2009.xhtml?oid=2461891"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-04",
-      "torqueNm": 365
+      "torqueNm": 365,
+      "torqueRpm": "3000 - 5100",
+      "track": "1559 / 1552 mm",
+      "tyres": "225/55 R 16",
+      "unitsProduced": "360",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-350-guard-211-056": {
       "boreAndStroke": "92.9 x 86.0 mm",
@@ -4486,21 +5558,79 @@
       "torqueNm": 460
     },
     "e-500-211-272": {
+      "acceleration": "1: 5.4 s",
+      "boreAndStroke": "92.9 x 86.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.272",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.7",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "S 211 E 55",
+      "displacement": "5461 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 273 E 55 / 273.960",
+      "finalDriveRatio": "1: 2.47",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
       "from": "2006-05",
+      "frontSprings": "air suspension struts, torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / air suspension strut with level control",
+      "fuelConsumption": "1: 17.3 / 8.5 / 11.8 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2460 kg",
+      "height": "1500 mm",
+      "kerbWeight": "1895 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "E 500",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 383,
       "powerKw": 285,
       "powerPs": 388,
+      "powerRpm": "6000",
+      "prices": "04.2006: EUR 64,844.00 08.2006: EUR 65,134.00 01.2007: EUR 66,818.00 07.2007: EUR 67,235.00",
+      "productionPeriod": "10.2005 / 05.2006 - 05.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "285 kW / 388 hp at 6000 rpm",
+      "ratedTorque": "530 Nm at 2800 - 4800 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-500-station-wagon--S-211-E-55-2006---2009.xhtml?oid=2461895"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 530
+      "torqueNm": 530,
+      "torqueRpm": "2800 - 4800",
+      "track": "1559 / 1552 mm",
+      "tyres": "245/45 R 17 95 Y",
+      "unitsProduced": "893",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 J x 17 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-500-4matic-211-083": {
       "acceleration": "1: 6.3 s",
@@ -4668,21 +5798,79 @@
       "torqueNm": 460
     },
     "e-500-4matic-211-290": {
+      "acceleration": "1: 5.7 s",
+      "boreAndStroke": "92.9 x 86.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.290",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.7",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "S 211 E 55 4-M",
+      "displacement": "5461 cc",
+      "drivenWheels": "permanent four-wheel drive on front and rear wheels, controlled via electronic traction system ETS",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 40% front, 60% rear)",
       "drivetrain": "AWD (4MATIC)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 273 E 55 / 273.960",
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated disc brakes front and rear",
+      "frame": "steel unit body",
       "from": "2006-07",
+      "frontSprings": "air suspension struts, torsion bar stabiliser",
+      "frontSuspension": "double-wishbone axle / air suspension strut with level control system",
+      "fuelConsumption": "1: 18.2 / 9.5 / 12.6 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2535 kg",
+      "height": "1513 mm",
+      "kerbWeight": "1990 kg",
+      "length": "4888 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "E 500 4MATIC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerHp": 383,
       "powerKw": 285,
       "powerPs": 388,
+      "powerRpm": "6000",
+      "prices": "04.2006: EUR 67,164.00 08.2006: EUR 67,454.00 01.2007: EUR 69,198.50 07.2007: EUR 69,615.00",
+      "productionPeriod": "12.2005 / 07.2006 - 04.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production",
+      "ratedOutput": "285 kW / 388 hp at 6000 rpm",
+      "ratedTorque": "530 Nm at 2800 - 4800 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-500-4MATIC-station-wagon--S-211-E-55-4-M-2006---2009.xhtml?oid=2461896"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-04",
-      "torqueNm": 530
+      "torqueNm": 530,
+      "torqueRpm": "2800 - 4800",
+      "track": "1559 / 1552 mm",
+      "tyres": "245/45 R 17 95 Y",
+      "unitsProduced": "591",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "8 J x 17 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-500-guard-211-070": {
       "boreAndStroke": "97.0 x 84.0 mm",
@@ -4988,18 +6176,78 @@
       "width": "1822 mm"
     },
     "e-63-amg-211-277": {
+      "acceleration": "1: 4.6 s",
+      "boreAndStroke": "102.2 x 94.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "211.277",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "11.3",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "S 211 E 62 AMG",
+      "displacement": "6208 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
       "drivetrain": "RWD",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 156 E 62 / 156.982",
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "ADAPTIVE BRAKE electronically controlled hydraulic dual-circuit brake system with vacuum booster, antilock system and Brake Assist; internally ventilated and perforated disc brakes front (compound brake discs) and rear",
+      "frame": "steel unit body",
       "from": "2006-06",
+      "frontSprings": "air suspension struts, torsion bar stabiliser",
+      "frontSuspension": "four-link suspension / air suspension strut with level control",
+      "fuelConsumption": "1: 22.6 / 9.9 / 14.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 80 l",
+      "gearRatios": "1: I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.0; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 7-speed automatic transmission (electronically controlled)",
+      "grossWeight": "2460 kg",
+      "height": "1498 mm",
+      "kerbWeight": "1955 kg",
+      "length": "4919 mm",
+      "maximumSpeed": "1: 250 km/h (electronically governed)",
       "name": "E 63 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 378,
+      "powerPs": 514,
+      "powerRpm": "6800",
+      "prices": "04.2006: EUR 97,208.00 08.2006: EUR 97,498.00 01.2007: EUR 100,019.50 07.2007: EUR 100,436.00",
+      "productionPeriod": "12.2005 / 06.2006 - 05.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "378 kW / 514 hp at 6800 rpm",
+      "ratedTorque": "630 Nm at 5200 rpm",
+      "rearSprings": "air suspension struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension / air suspension strut with level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-22",
           "url": "https://sportlichleicht.com/models/s211"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-63-AMG-station-wagon--S-211-E-62-AMG-2006---2009.xhtml?oid=2461897"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "torqueNm": 630
+      "torqueNm": 630,
+      "torqueRpm": "5200",
+      "track": "1559 / 1552 mm",
+      "tyres": "front: 245/40 ZR 18; rear: 265/35 ZR 18 XL",
+      "unitsProduced": "726",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variable adjustment)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 8 1/2 J x 18 H 2; rear: 9 J x 18 H 2",
+      "wheelbase": "2854 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1822 mm"
     },
     "e-63-amg-with-performance-package-211-077": {
       "acceleration": "1: 4.5 s",

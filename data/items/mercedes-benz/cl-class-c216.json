@@ -29,38 +29,264 @@
     {
       "retrieved": "2026-12-24",
       "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/216-series-CL-Coups-2010---2014.xhtml?oid=191239114"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/216-series-CL-Coups-2006---2010.xhtml?oid=453324"
     }
   ],
   "type": "item",
   "variant": {
     "cl-500-216-371": {
+      "acceleration": "5.4 s",
+      "batteryCapacity": "70 + 35 Ah (in the engine compartment and in the boot)",
+      "bore": "98.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "216.371",
-      "engineType": "273.961",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "10.7",
+      "coolantCapacity": "12.0 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 216 E 55",
+      "displacement": "5461 cc",
+      "doors": "2",
+      "dragCoefficient": "0.27",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "273.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500-2006---2010.xhtml?oid=191251324"
+              }
+            ],
+            "value": "M 273 E 55 / 273.961"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters",
+      "finalDriveRatio": "2.65",
+      "forwardGears": "7",
       "from": "2006-05",
+      "frontAxle": "four-link suspension with Active Body Control (ABC)",
+      "frontAxleLoad": "1195 kg",
+      "frontBrakeDiameter": "350 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "8 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1601 mm",
+      "frontTyres": "235/55 R 17",
+      "fuelConsumption": "18.1 / 8.5 / 12.1 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "90 / 11 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC Sport",
+      "gearing": "automatic",
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2510 kg",
+      "height": "1418 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1995 kg",
+      "length": "5065 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CL 500",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "electrically (manually operated via push button)",
+      "payload": "515 kg",
+      "powerKw": 285,
+      "powerPs": 388,
+      "powerRpm": "6000",
+      "prices": "06.2006: EUR 105,850.00 07.2007: EUR 110,372.50 07.2008: EUR 112,276.50 01.2009: EUR 114.775,50 02.2010: EUR 116,441.50",
+      "productionPeriod": "05.2005 / 05.2006 - 07.2010",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "285 kW / 388 DIN/hp at 6000 rpm",
+      "ratedTorque": "530 Nm at 2800 - 4800 rpm",
+      "rearAxle": "multilink suspension with Active Body Control (ABC)",
+      "rearAxleLoad": "1335 kg",
+      "rearBrakeDiameter": "320 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1607 mm",
+      "rearTyres": "235/55 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c216"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500-2006---2010.xhtml?oid=191251324"
         }
       ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System / coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "90.5 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-07",
-      "unitsProduced": "14,550"
+      "torqueNm": 530,
+      "torqueRpm": "2800 - 4800",
+      "turningCircle": "11.60 m",
+      "unitsProduced": "14,550",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2955 mm",
+      "width": "1871 mm"
     },
     "cl-500-4matic-216-386": {
+      "acceleration": "5.4 s",
+      "bore": "98.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "216.386",
-      "engineType": "273.968",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "10.7",
+      "coolantCapacity": "12.0 l",
+      "cylinderArrangement": "8 / 90° V",
+      "displacement": "5461 cc",
+      "doors": "2",
+      "drivenWheels": "permanent all-wheel drive, controlled via electronic traction system 4ETS",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "273.968"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500-4MATIC-2008---2010.xhtml?oid=191251551"
+              }
+            ],
+            "value": "M 273 E 55 / 273.968"
+          }
+        ]
+      },
+      "exhaustTreatment": "2 catalytic converters",
+      "finalDriveRatio": "2.65",
+      "forwardGears": "7",
       "from": "2008-03",
-      "gearing": "722.961",
+      "frontAxle": "four-link suspension with Active Body Control (ABC)",
+      "frontAxleLoad": "1195 kg",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "8.5 J x 18",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1601 mm",
+      "frontTyres": "255/45 R 18",
+      "fuelConsumption": "18.1-18.5 / 8.7-8.9 / 12.1-12.3 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "90 / 11 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC Sport",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "722.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500-4MATIC-2008---2010.xhtml?oid=191251551"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2520 w",
+      "grossWeight": "2510 kg",
+      "height": "1418 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "2045 kg",
+      "length": "5065 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CL 500 4MATIC",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "electrically (manually operated via push button)",
+      "payload": "465 kg",
+      "powerKw": 285,
+      "powerPs": 388,
+      "powerRpm": "6000",
+      "prices": "07.2008: EUR 117,096.00 01.2009: EUR 119,595.00 02.2010: EUR 121,023.00",
+      "productionPeriod": "03.2007 / 03.2008 - 08.2010",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "285 kW / 388 DIN/hp at 6000 rpm",
+      "ratedTorque": "530 Nm at 2800 - 4800 rpm",
+      "rearAxle": "multilink suspension with Active Body Control (ABC)",
+      "rearAxleLoad": "1335 kg",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 18",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1607 mm",
+      "rearTyres": "255/45 R 18",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c216"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-500-4MATIC-2008---2010.xhtml?oid=191251551"
         }
       ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System / coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "90.5 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-08",
-      "unitsProduced": "2,932"
+      "torqueDistribution": "45 % front / 55 % rear",
+      "torqueNm": 530,
+      "torqueRpm": "2800 - 4800",
+      "turningCircle": "11.60 m",
+      "unitsProduced": "2,932",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2955 mm",
+      "width": "1871 mm"
     },
     "cl-500-4matic-blueefficiency-216-394": {
       "acceleration": "4.9 s",
@@ -320,18 +546,69 @@
     },
     "cl-600-216-376": {
       "acceleration": "4.6 s",
+      "batteryCapacity": "70 + 35 Ah (in the engine compartment and in the boot)",
       "bore": "82.0 mm",
       "camshaftDrive": "duplex roller chain",
       "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "216.376",
       "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
       "compressionRatio": "9.0",
-      "coolantCapacity": "14.5 l",
+      "coolantCapacity": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "14.5 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 15.0 l | 2010-2014: 14.5 l"
+          }
+        ]
+      },
       "cylinderArrangement": "12 / 60° V",
       "designName": "C 216 E 55 LA",
       "displacement": "5513 cc",
       "doors": "2",
-      "dragCoefficient": "0.27",
+      "dragCoefficient": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "0.27"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 0.28 | 2010-2014: 0.27"
+          }
+        ]
+      },
       "drivenWheels": "rear wheel drive",
       "engineLayout": "front",
       "engineOrientation": "longitudinally; over axle",
@@ -349,6 +626,10 @@
           {
             "sources": [
               {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
                 "retrieved": "2026-12-24",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
               }
@@ -360,7 +641,12 @@
       "exhaustTreatment": "2 catalytic converters",
       "finalDriveRatio": "2.65",
       "forwardGears": "5",
-      "from": {
+      "from": "2006-05",
+      "frontAxle": "four-link suspension with Active Body Control (ABC)",
+      "frontAxleLoad": "1285 kg",
+      "frontBrakeCaliper": "fixed caliper",
+      "frontBrakeDiameter": "360 mm",
+      "frontBrakes": {
         "disputed": [
           {
             "sources": [
@@ -369,57 +655,306 @@
                 "url": "https://sportlichleicht.com/models/c216"
               }
             ],
-            "value": "2006-05"
+            "value": "discs, internally ventilated an perforated"
           },
           {
             "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
               {
                 "retrieved": "2026-12-24",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
               }
             ],
-            "value": "2010-07"
+            "value": "2006-2010: discs, internally ventilated | 2010-2014: discs, internally ventilated an perforated"
           }
         ]
       },
-      "frontAxle": "four-link suspension with Active Body Control (ABC)",
-      "frontAxleLoad": "1285 kg",
-      "frontBrakeCaliper": "fixed caliper",
-      "frontBrakeDiameter": "360 mm",
-      "frontBrakes": "discs, internally ventilated an perforated",
       "frontRims": "8.5 J x 18",
       "frontSuspension": "independent suspension",
       "frontTrack": "1601 mm",
       "frontTyres": "255/45 R 18",
-      "fuelConsumption": "21.1-21.2 / 9.6-9.9 / 13.8-14.0 l per 100 km (super plus petrol)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "21.1-21.2 / 9.6-9.9 / 13.8-14.0 l per 100 km (super plus petrol)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 21.7 / 10.0 / 14.3 l per 100 km (premium petrol) | 2010-2014: 21.1-21.2 / 9.6-9.9 / 13.8-14.0 l per 100 km (super plus petrol)"
+          }
+        ]
+      },
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
-      "fuelTank": "in front of rear axle",
+      "fuelTank": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "in front of rear axle"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: above the rear axle | 2010-2014: in front of rear axle"
+          }
+        ]
+      },
       "fuelTankCapacity": "90 / 11 l",
-      "gearRatios": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2010-2014: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16"
+          }
+        ]
+      },
       "gearShift": "electrohydraulic",
       "gearboxAvailability": "as standard",
       "gearboxDesign": "planetary gear group",
       "gearboxType": "5-speed automatic with tipping shift",
       "gearing": "automatic",
-      "generator": "three-phase AC",
+      "generator": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "three-phase AC"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: three-phase AC / 3080 w | 2010-2014: three-phase AC"
+          }
+        ]
+      },
       "grossWeight": "2620 kg",
       "height": "1419 mm",
-      "ignitionSystem": "twin-spark ignition",
+      "ignitionSystem": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "twin-spark ignition"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: electronic mapped ignition; twin-spark ignition | 2010-2014: twin-spark ignition"
+          }
+        ]
+      },
       "injectionLocation": "intake duct",
       "injectionPumpType": "electric delivery pump",
       "kerbWeight": "2185 kg",
-      "length": "5095 mm",
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "5095 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 5065 mm | 2010-2014: 5095 mm"
+          }
+        ]
+      },
       "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CL 600",
       "oilChangeQuantity": "9.0 l",
-      "parkingBrake": "electrical (automatic or manually operated via push button)",
+      "parkingBrake": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "electrical (automatic or manually operated via push button)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: electrically (manually operated via push button) | 2010-2014: electrical (automatic or manually operated via push button)"
+          }
+        ]
+      },
       "payload": "435 kg",
       "powerKw": 380,
       "powerPs": 517,
       "powerRpm": "5000",
-      "prices": "07.2010: EUR 162,792.00 04.2011: EUR 164,220.00 04.2012: EUR 165,053.00 04.2013: EUR 165,053.00",
-      "productionPeriod": "07.2010 - 11.2013",
-      "productionPeriodNote": "production standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "07.2010: EUR 162,792.00 04.2011: EUR 164,220.00 04.2012: EUR 165,053.00 04.2013: EUR 165,053.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 06.2006: EUR 149,640.00 07.2007: EUR 155,295.00 07.2008: EUR 157.199,00 01.2009: EUR 159,698.00 02.2010: EUR 161,483.00 | 2010-2014: 07.2010: EUR 162,792.00 04.2011: EUR 164,220.00 04.2012: EUR 165,053.00 04.2013: EUR 165,053.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "07.2010 - 11.2013"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 05.2005 / 05.2006 - 07.2010 | 2010-2014: 07.2010 - 11.2013"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: production start-up pre-production series / standard production - end of production | 2010-2014: production standard production - end of production"
+          }
+        ]
+      },
       "ratedOutput": "380 kW / 517 DIN/hp at 5000 rpm",
       "ratedTorque": "830 Nm at 1800 - 3500 rpm",
       "rearAxle": "multilink suspension with Active Body Control (ABC)",
@@ -437,21 +972,125 @@
           "url": "https://sportlichleicht.com/models/c216"
         },
         {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+        },
+        {
           "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
         }
       ],
       "springs": "coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System / coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System",
       "steering": "rack-and-pinion",
-      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "steeringAssistance": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "hydraulically assisted, speed-dependent"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: hydraulically assisted | 2010-2014: hydraulically assisted, speed-dependent"
+          }
+        ]
+      },
       "stroke": "87.0 mm",
       "structure": "Coupé",
-      "supplyVoltage": "14 v",
+      "supplyVoltage": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "14 v"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 12 v | 2010-2014: 14 v"
+          }
+        ]
+      },
       "to": "2013-11",
       "torqueNm": 830,
       "torqueRpm": "1800 - 3500",
-      "turningCircle": "11.63 m",
-      "unitsProduced": "2,357",
+      "turningCircle": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "11.63 m"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: 11.60 m | 2010-2014: 11.63 m"
+          }
+        ]
+      },
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "2,357"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2006---2010.xhtml?oid=191257867"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-600-2010---2013.xhtml?oid=191250214"
+              }
+            ],
+            "value": "2006-2010: not separately documented | 2010-2014: 2,357"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
       "valvesPerCylinder": "3",
       "wheelbase": "2955 mm",
@@ -569,28 +1208,158 @@
       "width": "1871 mm"
     },
     "cl-63-amg-216-377": {
+      "acceleration": "4.6 s",
+      "batteryCapacity": "95 + 35 Ah (in the engine compartment and in the boot)",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "216.377",
-      "engineType": "156.984",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "10.7 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 216 E 62 AMG",
+      "displacement": "6208 cc",
+      "doors": "2",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "156.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-63-AMG-2006---2010.xhtml?oid=191257868"
+              }
+            ],
+            "value": "M 156 E 62 / 156.984"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter with secondary air injection",
+      "finalDriveRatio": "3.06",
+      "forwardGears": "7",
       "from": "2006-11",
+      "frontAxle": "four-link suspension with Active Body Control (ABC)",
+      "frontAxleLoad": "1240 kg",
+      "frontBrakeCaliper": "two sliding calipers",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "compound discs, internally ventilated und perforated",
+      "frontRims": "8.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1601 mm",
+      "frontTyres": "255/40 ZR 19",
+      "fuelConsumption": "23.2 / 10.2 / 14.9 l per 100 km (super plus petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "90 / 14 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "AMG SPEEDSHIFT 7G-TRONIC",
+      "gearing": "automatic",
+      "generator": "three-phase AC / 3080 w",
+      "grossWeight": "2585 kg",
+      "height": "1426 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "2085 kg",
+      "length": "5065 mm",
+      "maximumSpeed": "250 km/h (electronically limited); with optional equipment \"AMG Driver's Package\" (from approx. 02.2010): 300 km/h (electronically limited)",
       "name": "CL 63 AMG",
+      "oilChangeQuantity": "8.75 l",
+      "parkingBrake": "electrically (manually operated via push button)",
+      "payload": "500 kg",
+      "powerKw": 386,
+      "powerPs": 525,
+      "powerRpm": "6800",
+      "prices": "01.2007: EUR 144,406.50 01.2008: EUR 148,095.50 01.2009: EUR 150,654.00 02.2010: EUR 154,700.00",
+      "productionPeriod": "05.2006 / 11.2006 - 07.2010",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "386 kW / 525 DIN/hp at 6800 rpm",
+      "ratedTorque": "630 Nm at 5200 rpm",
+      "rearAxle": "multilink suspension with Active Body Control (ABC)",
+      "rearAxleLoad": "1335 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "365 mm",
+      "rearBrakes": "compound discs, internally ventilated und perforated",
+      "rearRims": "9.5 J x 19",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1607 mm",
+      "rearTyres": "275/40 ZR 19",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c216"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-63-AMG-2006---2010.xhtml?oid=191257868"
         }
       ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System / coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "94.6 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-07",
-      "unitsProduced": "5,100"
+      "torqueNm": 630,
+      "torqueRpm": "5200",
+      "turningCircle": "11.60 m",
+      "unitsProduced": "5,100",
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2955 mm",
+      "width": "1871 mm"
     },
     "cl-65-amg-216-379": {
       "acceleration": "4.4 s",
+      "batteryCapacity": "95 + 35 Ah (in the engine compartment and in the boot)",
       "bore": "82.6 mm",
       "camshaftDrive": "duplex roller chain",
       "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "216.379",
       "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
       "compressionRatio": "9.0",
-      "coolantCapacity": "15.0 l",
+      "coolantCapacity": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "15.0 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 13.9 l | 2010-2014: 15.0 l"
+          }
+        ]
+      },
       "cylinderArrangement": "12 / 60° V",
       "designName": "C 216 E 60 LA AMG",
       "displacement": "5980 cc",
@@ -613,11 +1382,15 @@
           {
             "sources": [
               {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
                 "retrieved": "2026-12-24",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
               }
             ],
-            "value": "M 275 E 60 LA ULEV / 275.982"
+            "value": "2006-2010: M 275 E 60 LA AMG / 275.982 | 2010-2014: M 275 E 60 LA ULEV / 275.982"
           }
         ]
       },
@@ -638,16 +1411,45 @@
           {
             "sources": [
               {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
                 "retrieved": "2026-12-24",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
               }
             ],
-            "value": "2010-07"
+            "value": "2007-03"
           }
         ]
       },
       "frontAxle": "four-link suspension with Active Body Control (ABC)",
-      "frontAxleLoad": "1315 kg",
+      "frontAxleLoad": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "1315 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 1310 kg | 2010-2014: 1315 kg"
+          }
+        ]
+      },
       "frontBrakeCaliper": "two sliding calipers",
       "frontBrakeDiameter": "390 mm",
       "frontBrakes": "compound discs, internally ventilated und perforated",
@@ -655,9 +1457,59 @@
       "frontSuspension": "independent suspension",
       "frontTrack": "1601 mm",
       "frontTyres": "255/35 ZR 20",
-      "fuelConsumption": "21.8 / 9.9 / 14.3 l per 100 km (super plus petrol)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "21.8 / 9.9 / 14.3 l per 100 km (super plus petrol)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 23.1 / 10.0 / 14.8 l per 100 km (super plus petrol) | 2010-2014: 21.8 / 9.9 / 14.3 l per 100 km (super plus petrol)"
+          }
+        ]
+      },
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
-      "fuelTank": "in front of rear axle",
+      "fuelTank": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "in front of rear axle"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: above the rear axle | 2010-2014: in front of rear axle"
+          }
+        ]
+      },
       "fuelTankCapacity": "90 / 14 l",
       "gearRatios": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
       "gearShift": "electrohydraulic",
@@ -666,23 +1518,348 @@
       "gearboxType": "AMG SPEEDSHIFT 5-speed automatic",
       "gearing": "automatic",
       "generator": "three-phase AC / 3080 w",
-      "grossWeight": "2645 kg",
-      "height": "1428 mm",
-      "ignitionSystem": "twin-spark ignition",
+      "grossWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "2645 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 2635 kg | 2010-2014: 2645 kg"
+          }
+        ]
+      },
+      "height": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "1428 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 1426 mm | 2010-2014: 1428 mm"
+          }
+        ]
+      },
+      "ignitionSystem": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "twin-spark ignition"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: electronic mapped ignition; twin-spark ignition | 2010-2014: twin-spark ignition"
+          }
+        ]
+      },
       "injectionLocation": "intake duct",
       "injectionPumpType": "electric delivery pump",
-      "kerbWeight": "2245 kg",
-      "length": "5106 mm",
-      "maximumSpeed": "250 km/h (electronically limited); with optional \"AMG Driver's Package\": 300 km/h (electronically limited)",
+      "kerbWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "2245 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 2240 kg | 2010-2014: 2245 kg"
+          }
+        ]
+      },
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "5106 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 5084 mm | 2010-2014: 5106 mm"
+          }
+        ]
+      },
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "250 km/h (electronically limited); with optional \"AMG Driver's Package\": 300 km/h (electronically limited)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 250 km/h (electronically limited); with optional equipment \"AMG Driver's Package\" (from approx. 02.2010): 300 km/h (electronically limited) | 2010-2014: 250 km/h (electronically limited); with optional \"AMG Driver's Package\": 300 km/h (electronically limited)"
+          }
+        ]
+      },
       "name": "CL 65 AMG",
       "oilChangeQuantity": "9.0 l",
-      "parkingBrake": "electronic",
-      "payload": "400 kg",
-      "prices": "07.2010: EUR 227,825.50 04.2011: EUR 229,253.50 04.2012: EUR 230,205.50 04.2013: EUR 230,205.50",
-      "productionPeriod": "07.2010 - 11.2013",
-      "productionPeriodNote": "production standard production - end of production",
-      "ratedOutput": "463 kW / 630 DIN/hp at 4600 - 5000 rpm",
-      "ratedTorque": "1000 Nm at 2300 - 4300 rpm (electronically limited)",
+      "parkingBrake": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "electronic"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: electrically (manually operated via push button) | 2010-2014: electronic"
+          }
+        ]
+      },
+      "payload": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "400 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 395 kg | 2010-2014: 400 kg"
+          }
+        ]
+      },
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "07.2010: EUR 227,825.50 04.2011: EUR 229,253.50 04.2012: EUR 230,205.50 04.2013: EUR 230,205.50"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 07.2007: EUR 219,555.00 07.2008: EUR 221,459.00 01.2009: EUR 224,315.00 02.2010: EUR 226,100.00 | 2010-2014: 07.2010: EUR 227,825.50 04.2011: EUR 229,253.50 04.2012: EUR 230,205.50 04.2013: EUR 230,205.50"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "07.2010 - 11.2013"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 01.2007 / 03.2007 - 07.2010 | 2010-2014: 07.2010 - 11.2013"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "production standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: production start-up pre-production series / standard production - end of production | 2010-2014: production standard production - end of production"
+          }
+        ]
+      },
+      "ratedOutput": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "463 kW / 630 DIN/hp at 4600 - 5000 rpm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 450 kW / 612 DIN/hp at 4800 - 5100 rpm | 2010-2014: 463 kW / 630 DIN/hp at 4600 - 5000 rpm"
+          }
+        ]
+      },
+      "ratedTorque": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "1000 Nm at 2300 - 4300 rpm (electronically limited)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 1000 Nm at 2000 - 4000 rpm (electronically limited) | 2010-2014: 1000 Nm at 2300 - 4300 rpm (electronically limited)"
+          }
+        ]
+      },
       "rearAxle": "multilink suspension with Active Body Control (ABC)",
       "rearAxleLoad": "1390 kg",
       "rearBrakeCaliper": "sliding caliper",
@@ -698,19 +1875,98 @@
           "url": "https://sportlichleicht.com/models/c216"
         },
         {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+        },
+        {
           "retrieved": "2026-12-24",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
         }
       ],
       "springs": "coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System / coil springs, twin-tube gas pressure shock absorbers with Adaptive Damping System",
       "steering": "rack-and-pinion",
-      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "steeringAssistance": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "hydraulically assisted, speed-dependent"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: hydraulically assisted | 2010-2014: hydraulically assisted, speed-dependent"
+          }
+        ]
+      },
       "stroke": "93.0 mm",
       "structure": "Coupé",
       "supplyVoltage": "12 v",
       "to": "2013-11",
-      "turningCircle": "11.63 m",
-      "unitsProduced": "1,132",
+      "turningCircle": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "11.63 m"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: 11.60 m | 2010-2014: 11.63 m"
+          }
+        ]
+      },
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c216"
+              }
+            ],
+            "value": "1,132"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2007---2010.xhtml?oid=191257869"
+              },
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CL-65-AMG-2010---2013.xhtml?oid=191251005"
+              }
+            ],
+            "value": "2006-2010: not separately documented | 2010-2014: 1,132"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
       "valvesPerCylinder": "3",
       "wheelbase": "2955 mm",
