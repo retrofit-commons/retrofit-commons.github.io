@@ -31,7 +31,7 @@ export const newKey = (name: string, code: string | number | undefined): string 
 /** A later name a title gives the same car, such as "(from approx. 04.2013: R 20)". */
 const renamed = /\s*\((?:from|ab) [^():]*: ([^()]*)\)/u
 /** A note on where a car was sold. */
-const sold = /\s*\(only (?:for|as) export[^()]*\)/u
+const sold = /\s*\((?:only (?:for|as) export|export model only|for export only)[^()]*\)/u
 /** The years a title ends with, which say when and not what. */
 const years = /,\s*(?:approx\. )?\d{4}(?:\s*-\s*\d{4})?/u
 
