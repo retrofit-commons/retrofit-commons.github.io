@@ -82,3 +82,10 @@ void test("a cabriolet, a station wagon and a partner's name are also already sa
   assert.equal(matchVariant(variants, "E 200 station wagon", "2"), "b")
   assert.equal(matchVariant(variants, "SLR McLaren", "3"), "c")
 })
+
+void test("two levels of special protection are two cars, though a name without a level matches either", () => {
+  const variants = { a: { name: "R 20 (special protection model B6)", code: "1" }, b: { name: "R 20 (special protection model B7)", code: "1" }, c: { name: "R 30 Guard", code: "2" } }
+  assert.equal(matchVariant(variants, "R 20 (special protection model B6), 2001 - 2008", "1"), "a")
+  assert.equal(matchVariant({ b: variants.b }, "R 20 (special protection model B6)", "1"), undefined)
+  assert.equal(matchVariant(variants, "R 30 Guard (special protection model B4)", "2"), "c")
+})

@@ -11596,6 +11596,92 @@
       "wheelbase": "3165 mm",
       "width": "1871 mm"
     },
+    "s-600-guard-long-wheelbase-special-protection-models-b6-b7-221-176": {
+      "batteryCapacity": "35 + 95 Ah",
+      "bore": "82.0 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
+      "code": "221.176",
+      "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
+      "compressionRatio": "9.0",
+      "coolantCapacity": "13,9 l",
+      "cylinderArrangement": "12 / 60° V",
+      "designName": "V 221 E 55 LA",
+      "displacement": "5513 cc",
+      "doors": "4",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": "M 275 E 55 LA / 275.953",
+      "exhaustTreatment": "2 catalytic converters",
+      "finalDriveRatio": "2.65",
+      "forwardGears": "5",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1900 kg",
+      "frontBrakeDiameter": "390 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "PAX 235-470 A",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1600 mm",
+      "frontTyres": "PAX 245-700 R 470 AC",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "90 / 11 l",
+      "gearRatios": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "5-speed automatic with tipping shift",
+      "gearing": "automatic",
+      "generator": "three-phase AC / 3080 w",
+      "grossWeight": "4260 kg",
+      "height": "1479 mm",
+      "ignitionSystem": "electronic mapped ignition; twin-spark ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "3755 kg",
+      "length": "5226 mm",
+      "maximumSpeed": "max. permissible speed dependent on tyres: 210 km/h",
+      "name": "S 600 Guard long wheelbase (special protection models B6 / B7)",
+      "oilChangeQuantity": "9.0 l",
+      "parkingBrake": "electrical (operated via push button)",
+      "payload": "505 kg",
+      "powerKw": 380,
+      "powerPs": 517,
+      "powerRpm": "5000",
+      "productionPeriod": "2006 - 2009",
+      "productionPeriodNote": "production start-up - end of production",
+      "ratedOutput": "380 kW / 517 DIN/hp at 5000 rpm",
+      "ratedTorque": "830 Nm at 1800 - 3500 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "2360 kg",
+      "rearBrakeDiameter": "365 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "PAX 235-470 A",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1606 mm",
+      "rearTyres": "PAX 245-700 R 470 AC",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+        }
+      ],
+      "springs": "air suspension, gas-pressure shock absorbers with Adaptive Damping System, torsion bar / air suspension, additional coil springs, gas-pressure shock absorbers with Adaptive Damping System, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "87.0 mm",
+      "structure": "Saloon",
+      "supplyVoltage": "12 v",
+      "torqueNm": 830,
+      "torqueRpm": "1800 - 3500",
+      "turningCircle": "12.20 m",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valvesPerCylinder": "3",
+      "wheelbase": "3165 mm",
+      "width": "1871 mm"
+    },
     "s-600-guard-long-wheelbase-special-protection-models-vr6-vr7-221-176": {
       "acceleration": "6.7 s",
       "batteryCapacity": "35 + 95 Ah",
@@ -11605,7 +11691,28 @@
       "code": "221.176",
       "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
       "compressionRatio": "9.0",
-      "coolantCapacity": "2005-2009: 13,9 l | 2009-2013: 16,5 l",
+      "coolantCapacity": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: 13,9 l | 2009-2013: 16,5 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "16,5 l"
+          }
+        ]
+      },
       "cylinderArrangement": "12 / 60° V",
       "designName": "V 221 E 55 LA",
       "displacement": "5513 cc",
@@ -11629,29 +11736,176 @@
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
       "fuelTank": "above the rear axle",
       "fuelTankCapacity": "90 / 11 l",
-      "gearRatios": "2005-2009: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2009-2013: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2009-2013: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16"
+          }
+        ]
+      },
       "gearShift": "electrohydraulic",
       "gearboxAvailability": "as standard",
       "gearboxDesign": "planetary gear group",
       "gearboxType": "5-speed automatic with tipping shift",
       "gearing": "automatic",
-      "generator": "2005-2009: three-phase AC / 3080 w | 2009-2013: three-phase AC",
-      "grossWeight": "2005-2009: 4260 kg | 2009-2013: 4300 kg",
+      "generator": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: three-phase AC / 3080 w | 2009-2013: three-phase AC"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "three-phase AC"
+          }
+        ]
+      },
+      "grossWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: 4260 kg | 2009-2013: 4300 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "4300 kg"
+          }
+        ]
+      },
       "height": "1479 mm",
-      "ignitionSystem": "2005-2009: electronic mapped ignition; twin-spark ignition | 2009-2013: AC ignition",
+      "ignitionSystem": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: electronic mapped ignition; twin-spark ignition | 2009-2013: AC ignition"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "AC ignition"
+          }
+        ]
+      },
       "injectionLocation": "intake duct",
       "injectionPumpType": "electric delivery pump",
-      "kerbWeight": "2005-2009: 3755 kg | 2009-2013: 3835 kg",
+      "kerbWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: 3755 kg | 2009-2013: 3835 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "3835 kg"
+          }
+        ]
+      },
       "length": "5226 mm",
       "maximumSpeed": "max. permissible speed dependent on tyres: 210 km/h",
       "name": "S 600 Guard long wheelbase (special protection models VR6 / VR7)",
       "oilChangeQuantity": "9.0 l",
       "parkingBrake": "electrical (operated via push button)",
-      "payload": "2005-2009: 505 kg | 2009-2013: 465 kg",
+      "payload": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: 505 kg | 2009-2013: 465 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "465 kg"
+          }
+        ]
+      },
       "powerKw": 380,
       "powerPs": 517,
       "powerRpm": "5000",
-      "productionPeriod": "2005-2009: 2006 - 2009 | 2009-2013: 2009 - 2014",
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: 2006 - 2009 | 2009-2013: 2009 - 2014"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "2009 - 2014"
+          }
+        ]
+      },
       "productionPeriodNote": "production start-up - end of production",
       "ratedOutput": "380 kW / 517 DIN/hp at 5000 rpm",
       "ratedTorque": "830 Nm at 1800 - 3500 rpm",
@@ -11674,7 +11928,28 @@
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
         }
       ],
-      "springs": "2005-2009: air suspension, gas-pressure shock absorbers with Adaptive Damping System, torsion bar / air suspension, additional coil springs, gas-pressure shock absorbers with Adaptive Damping System, torsion bar | 2009-2013: air suspension, single-tube gas pressure shock absorbers with Adaptive Damping System , torsion bar / air suspension, single-tube gas pressure shock absorbers with Adaptive Damping System, torsion bar",
+      "springs": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-B6--B7-2006---2009.xhtml?oid=191730166"
+              }
+            ],
+            "value": "2005-2009: air suspension, gas-pressure shock absorbers with Adaptive Damping System, torsion bar / air suspension, additional coil springs, gas-pressure shock absorbers with Adaptive Damping System, torsion bar | 2009-2013: air suspension, single-tube gas pressure shock absorbers with Adaptive Damping System , torsion bar / air suspension, single-tube gas pressure shock absorbers with Adaptive Damping System, torsion bar"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Guard-long-wheelbase-special-protection-models-VR6--VR7-2009---2014.xhtml?oid=191730361"
+              }
+            ],
+            "value": "air suspension, single-tube gas pressure shock absorbers with Adaptive Damping System , torsion bar / air suspension, single-tube gas pressure shock absorbers with Adaptive Damping System, torsion bar"
+          }
+        ]
+      },
       "steering": "rack-and-pinion",
       "steeringAssistance": "hydraulically assisted, speed-dependent",
       "stroke": "87.0 mm",
@@ -12216,7 +12491,7 @@
       "wheelbase": "3165 mm",
       "width": "1871 mm"
     },
-    "s-600-pullman-guard-special-protection-models-vr6-vr7-221-176": {
+    "s-600-pullman-guard-special-protection-models-b6-b7-221-176": {
       "batteryCapacity": "35 + 95 Ah",
       "bore": "82.0 mm",
       "camshaftDrive": "duplex roller chain",
@@ -12224,7 +12499,7 @@
       "code": "221.176",
       "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
       "compressionRatio": "9.0",
-      "coolantCapacity": "2005-2009: 13,9 l | 2009-2013: 16,5 l",
+      "coolantCapacity": "13,9 l",
       "cylinderArrangement": "12 / 60° V",
       "designName": "V 221 E 55 LA",
       "displacement": "5513 cc",
@@ -12244,16 +12519,180 @@
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
       "fuelTank": "above the rear axle",
       "fuelTankCapacity": "90 / 11 l",
-      "gearRatios": "2005-2009: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2009-2013: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearRatios": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
       "gearShift": "electrohydraulic",
       "gearboxAvailability": "as standard",
       "gearboxDesign": "planetary gear group",
       "gearboxType": "5-speed automatic with tipping shift",
       "gearing": "automatic",
-      "generator": "2005-2009: three-phase AC / 3080 w | 2009-2013: three-phase AC",
+      "generator": "three-phase AC / 3080 w",
       "grossWeight": "5360 kg",
       "height": "1534 mm",
-      "ignitionSystem": "2005-2009: electronic mapped ignition; twin-spark ignition | 2009-2013: AC ignition",
+      "ignitionSystem": "electronic mapped ignition; twin-spark ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "4815 kg",
+      "length": "6356 mm",
+      "maximumSpeed": "max. permissible speed dependent on tyres: 160 km/h",
+      "name": "S 600 Pullman Guard (special protection models B6 / B7)",
+      "oilChangeQuantity": "9.0 l",
+      "parkingBrake": "electrical (operated via push button)",
+      "payload": "545 kg",
+      "powerKw": 380,
+      "powerPs": 517,
+      "powerRpm": "5000",
+      "productionPeriod": "2008 - 2009",
+      "productionPeriodNote": "production start-up - end of production",
+      "ratedOutput": "380 kW / 517 DIN/hp at 5000 rpm",
+      "ratedTorque": "830 Nm at 1800 - 3500 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "PAX 235-470 A",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1610 mm",
+      "rearTyres": "PAX 245-700 R 470 AC",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-B6--B7-2008---2009.xhtml?oid=191730167"
+        }
+      ],
+      "springs": "air suspension, gas-pressure shock absorbers with Adaptive Damping System, torsion bar / air suspension, additional coil springs, gas-pressure shock absorbers with Adaptive Damping System, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "87.0 mm",
+      "structure": "Pullman Saloon",
+      "supplyVoltage": "12 v",
+      "torqueNm": 830,
+      "torqueRpm": "1800 - 3500",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valvesPerCylinder": "3",
+      "wheelbase": "4315 mm",
+      "width": "1871 mm"
+    },
+    "s-600-pullman-guard-special-protection-models-vr6-vr7-221-176": {
+      "batteryCapacity": "35 + 95 Ah",
+      "bore": "82.0 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
+      "code": "221.176",
+      "combustionPrinciple": "four-stroke petrol engine with biturbo charging and two intercoolers",
+      "compressionRatio": "9.0",
+      "coolantCapacity": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-B6--B7-2008---2009.xhtml?oid=191730167"
+              }
+            ],
+            "value": "2005-2009: 13,9 l | 2009-2013: 16,5 l"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-VR6--VR7-2009---2013.xhtml?oid=191730362"
+              }
+            ],
+            "value": "16,5 l"
+          }
+        ]
+      },
+      "cylinderArrangement": "12 / 60° V",
+      "designName": "V 221 E 55 LA",
+      "displacement": "5513 cc",
+      "doors": "4",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": "M 275 E 55 LA / 275.953",
+      "exhaustTreatment": "2 catalytic converters",
+      "forwardGears": "5",
+      "frontAxle": "four-link suspension",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "PAX 235-470 A",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1614 mm",
+      "frontTyres": "PAX 245-700 R 470 AC",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "90 / 11 l",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-B6--B7-2008---2009.xhtml?oid=191730167"
+              }
+            ],
+            "value": "2005-2009: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17 | 2009-2013: I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-VR6--VR7-2009---2013.xhtml?oid=191730362"
+              }
+            ],
+            "value": "I. 3.60; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16"
+          }
+        ]
+      },
+      "gearShift": "electrohydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "5-speed automatic with tipping shift",
+      "gearing": "automatic",
+      "generator": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-B6--B7-2008---2009.xhtml?oid=191730167"
+              }
+            ],
+            "value": "2005-2009: three-phase AC / 3080 w | 2009-2013: three-phase AC"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-VR6--VR7-2009---2013.xhtml?oid=191730362"
+              }
+            ],
+            "value": "three-phase AC"
+          }
+        ]
+      },
+      "grossWeight": "5360 kg",
+      "height": "1534 mm",
+      "ignitionSystem": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-B6--B7-2008---2009.xhtml?oid=191730167"
+              }
+            ],
+            "value": "2005-2009: electronic mapped ignition; twin-spark ignition | 2009-2013: AC ignition"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-VR6--VR7-2009---2013.xhtml?oid=191730362"
+              }
+            ],
+            "value": "AC ignition"
+          }
+        ]
+      },
       "injectionLocation": "intake duct",
       "injectionPumpType": "electric delivery pump",
       "kerbWeight": "4815 kg",
@@ -12266,7 +12705,28 @@
       "powerKw": 380,
       "powerPs": 517,
       "powerRpm": "5000",
-      "productionPeriod": "2005-2009: 2008 - 2009 | 2009-2013: 2009 - 2013",
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-B6--B7-2008---2009.xhtml?oid=191730167"
+              }
+            ],
+            "value": "2005-2009: 2008 - 2009 | 2009-2013: 2009 - 2013"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-Guard-special-protection-models-VR6--VR7-2009---2013.xhtml?oid=191730362"
+              }
+            ],
+            "value": "2009 - 2013"
+          }
+        ]
+      },
       "productionPeriodNote": "production start-up - end of production",
       "ratedOutput": "380 kW / 517 DIN/hp at 5000 rpm",
       "ratedTorque": "830 Nm at 1800 - 3500 rpm",

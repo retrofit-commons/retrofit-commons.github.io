@@ -13,9 +13,15 @@ export type Variant = z.infer<typeof variantRecord>
 
 const urlOf = (entry: Source): string => typeof entry === "string" ? entry : entry.url
 
+/** The level of special protection a name states, such as "B6", when it states one. */
+const protection = (name: string): string | undefined => /\(special protection models? ([^)]*)\)/u.exec(name)?.[1]
+
+/** Whether two names can be the same car's as far as protection goes: they differ only where both state a level. */
+const protectedAlike = (first: string, second: string): boolean => [protection(first), protection(second)].includes(undefined) || protection(first) === protection(second)
+
 /** Names that differ only in spelling or in how the special protection models are described are one name. */
 const normalisedName = (name: string): string => name.toLowerCase()
-  .replace(/\(special protection model[^)]*\)/u, "")
+  .replace(/\(special protection models?[^)]*\)/u, "")
   .replaceAll("compressor", "kompressor")
   .replace(/\b(?:long wheelbase|lang)\b/u, "lwb")
   .replace(/[^a-z0-9]/gu, "")
@@ -51,7 +57,7 @@ export const matchVariant = (variants: Readonly<Record<string, Variant>>, title:
   const coded = Object.entries(variants).filter(([, variant]) => variant.code === code)
   const found = (name: string, recorded: (variant: Readonly<Variant>) => readonly string[]): string | undefined => {
     const wanted = normalisedName(name)
-    const matches = coded.filter(([, variant]) => recorded(variant).some((each) => normalisedName(each) === wanted))
+    const matches = coded.filter(([, variant]) => recorded(variant).some((each) => normalisedName(each) === wanted) && protectedAlike(name, variant.name))
     if (matches.length > 1) throw new Error(`${title} (${String(code)}) matches ${matches.map(([key]) => key).join(" and ")}`)
 
     return matches[0]?.[0]
