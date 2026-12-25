@@ -27,6 +27,8 @@ interface Comparison {
   rows: { record: Link; current: boolean; values: string[] }[]
   /** How many siblings are left out. */
   more: number
+  /** How many differing facts are left out, each still on the sibling's own page. */
+  moreColumns: number
 }
 
 export interface Page {
@@ -556,16 +558,19 @@ function typeName(model: Model, node: Node): string {
 
 /** As many siblings as are read at a glance: those nearest the page's own in order. */
 const mostSiblings = 8
+/** The most differing facts a comparison shows: a thing with a full specification differs in scores of them, and every one would be repeated on each sibling's page. */
+const mostFacts = 12
 
 /** Rows cut to the page's neighbours, and columns cut to those that differ. */
 function differing(heading: string, columns: readonly string[], rows: Comparison["rows"]): Comparison[] {
   const at = Math.max(rows.findIndex(({ current }) => current), 0)
   const from = Math.max(0, Math.min(at - Math.floor(mostSiblings / 2), rows.length - mostSiblings))
   const shown = rows.slice(from, from + mostSiblings)
-  const kept = columns.flatMap((_, index) => (new Set(shown.map(({ values }) => values[index])).size > 1 ? [index] : []))
+  const differ = columns.flatMap((_, index) => (new Set(shown.map(({ values }) => values[index])).size > 1 ? [index] : []))
+  const kept = differ.slice(0, mostFacts)
   if (shown.length < 2) return []
 
-  return [{ heading, columns: kept.map((index) => columns[index] ?? ""), rows: shown.map((row) => ({ ...row, values: kept.map((index) => row.values[index] ?? "") })), more: rows.length - shown.length }]
+  return [{ heading, columns: kept.map((index) => columns[index] ?? ""), rows: shown.map((row) => ({ ...row, values: kept.map((index) => row.values[index] ?? "") })), more: rows.length - shown.length, moreColumns: differ.length - kept.length }]
 }
 
 /** The configurations that have a dimension value, by what differs between them. */
@@ -580,7 +585,7 @@ function madeWith(model: Model, node: Node): Comparison[] {
 
   return rows.length < 2
     ? []
-    : [{ heading: "Configurations compared", columns: kept.map((index) => keys[index]?.name ?? ""), rows: rows.map((row) => ({ ...row, values: kept.map((index) => row.values[index] ?? "") })), more: 0 }]
+    : [{ heading: "Configurations compared", columns: kept.map((index) => keys[index]?.name ?? ""), rows: rows.map((row) => ({ ...row, values: kept.map((index) => row.values[index] ?? "") })), more: 0, moreColumns: 0 }]
 }
 
 /** What makes another record a sibling: of the same sort and place. */

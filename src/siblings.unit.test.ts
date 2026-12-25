@@ -72,3 +72,14 @@ void test("what changes includes an option recorded on the host that one of the 
   const found = changes(model, config("one"), config("two"))
   assert.deepEqual([found.newlyRuledOut.map(({ text }) => text), found.newlyPossible], [["Shifter"], []])
 })
+
+void test("a comparison shows only so many differing facts, and says how many more there are", (context) => {
+  const shown = 12
+  const extra = 3
+  const names = Array.from({ length: shown + extra }, (_value, index) => `f${String(index)}`)
+  const synth = (name: string, value: number) => item("synth", name, Object.fromEntries(names.map((field) => [field, value])))
+  const kind = { type: "kind", name: "Synth", fields: Object.fromEntries(names.map((field) => [field, { type: "integer" }])) }
+  const made = loadModel(repository(context, { ...files, "kinds/synth.json": kind, "items/acme/s1.json": synth("S1", 1), "items/acme/s2.json": synth("S2", 2) }))
+  const [table] = pageModel(made, "items/acme/s1").compare
+  assert.deepEqual([table?.columns.length, table?.rows.map(({ values }) => values.length), table?.moreColumns], [shown, [shown, shown], extra])
+})

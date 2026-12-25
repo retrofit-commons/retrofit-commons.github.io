@@ -5,7 +5,7 @@ import { Section } from "./sections.tsx"
 
 /** A page's thing beside its siblings, showing only what differs. */
 export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
-  return page.compare.map(({ heading, columns, rows, more }) => (
+  return page.compare.map(({ heading, columns, rows, more, moreColumns }) => (
     <Section key={heading} heading={heading} searched={false}>
       {columns.length === 0 ? (
         <Text size="sm">Nothing recorded differs.</Text>
@@ -44,6 +44,7 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
         </TableScrollContainer>
       )}
       {more === 0 ? null : <Text size="sm">{more} more not shown.</Text>}
+      {moreColumns === 0 ? null : <Text size="sm">{moreColumns} more facts differ, each on its own page.</Text>}
     </Section>
   ))
 }
