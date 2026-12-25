@@ -37,24 +37,149 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz SLR McLaren (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/199-series-SLR-McLaren-High-Performance-Sports-Car-2004---2009.xhtml?oid=453313"
     }
   ],
   "type": "item",
   "variant": {
     "slr-199-376": {
+      "acceleration": "1: 3.8 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "199.376",
-      "engineType": "155.980",
+      "combustionPrinciple": "Four-stroke gasoline (with intake manifold injection and super charger with charge air cooling; Emission control system with controlled 3-way catalytic converter)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 199 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c199"
+              }
+            ],
+            "value": "155.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren--C-199-E-55-ML-2004---2008.xhtml?oid=2461963"
+              }
+            ],
+            "value": "M 155 E 55 ML / 155.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.06",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; fibre-reinforced ceramic disc brakes front (internally ventilated) and rear",
+      "frame": "Monocoque in CRP",
       "from": "2004-04",
-      "gearing": "722.648",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 20.8 / 10.8 / 14.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 97,6 l",
+      "gearRatios": "1: I. 3.56; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c199"
+              }
+            ],
+            "value": "722.648"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren--C-199-E-55-ML-2004---2008.xhtml?oid=2461963"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1940 kg",
+      "height": "1261 mm",
+      "kerbWeight": "1768 kg",
+      "length": "4656 mm",
+      "maximumSpeed": "1: 334 km/h",
       "name": "SLR",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 460,
+      "powerPs": 626,
+      "powerRpm": "6500",
+      "prices": "09.2003: EUR 435,000.00 04.2006: EUR 440,800.00 01.2007: EUR 452,200.00",
+      "productionPeriod": "12.2001 / 04.2004 - 06.2008",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "460 kW / 626 hp at 6500 rpm",
+      "ratedTorque": "780 Nm at 3250 - 5000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c199"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren--C-199-E-55-ML-2004---2008.xhtml?oid=2461963"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2008-06",
-      "unitsProduced": "combined *"
+      "torqueNm": 780,
+      "torqueRpm": "3250 - 5000",
+      "track": "1638 / 1569 mm",
+      "tyres": "front: 245/40 ZR 18; rear: 295/35 ZR 18",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c199"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren--C-199-E-55-ML-2004---2008.xhtml?oid=2461963"
+              }
+            ],
+            "value": "1,412 (incl. 150 pieces of the 722 GT and 150 pieces of 722 Edition)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 9 J x 18 H 2; rear: 11 1/2 J x 18 H 2",
+      "wheelbase": "2700 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1908 mm"
     },
     "slr-722-gt-199-376": {
       "code": "199.376",
@@ -86,20 +211,256 @@
       "to": "2009",
       "unitsProduced": "150"
     },
+    "slr-mclaren-722-edition-199-376": {
+      "acceleration": "1: 3.6 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "199.376",
+      "combustionPrinciple": "Four-stroke gasoline (with intake manifold injection and super charger with charge air cooling; Emission control system with controlled 3-way catalytic converter)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 199 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 155 E 55 ML / 155.980",
+      "finalDriveRatio": "1: 3.06",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; fibre-reinforced ceramic disc brakes front (internally ventilated) and rear",
+      "frame": "Monocoque in CRP",
+      "from": "2006-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 20.8 / 10.8 / 14.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 97,6 l",
+      "gearRatios": "1: I. 3.56; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1940 kg",
+      "height": "1251 mm",
+      "kerbWeight": "1724 kg",
+      "length": "4656 mm",
+      "maximumSpeed": "1: 337 km/h",
+      "name": "SLR McLaren 722 Edition",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 478,
+      "powerPs": 650,
+      "powerRpm": "6500",
+      "prices": "07.2006: EUR 464,000.00 01.2007: EUR 476,000.00",
+      "productionPeriod": "08.2006 - 06.2008",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "478 kW / 650 hp at 6500 rpm",
+      "ratedTorque": "820 Nm at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren-722-Edition--C-199-E-55-ML-2006---2008.xhtml?oid=2461964"
+        }
+      ],
+      "steering": "rack-and-pinion parameter power steering",
+      "to": "2008-06",
+      "torqueNm": 820,
+      "torqueRpm": "4000",
+      "track": "1638 / 1569 mm",
+      "tyres": "front: 255/35 ZR 19; rear: 295/30 ZR 19",
+      "unitsProduced": "150 (limited)",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 9 J x 19 H 2; rear: 11 1/2 J x 19 H 2",
+      "wheelbase": "2700 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1908 mm"
+    },
     "slr-mclaren-roadster-199-476": {
+      "acceleration": "1: 3.8 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "199.476",
-      "engineType": "155.980",
+      "combustionPrinciple": "Four-stroke gasoline (with intake manifold injection and super charger with charge air cooling; Emission control system with controlled 3-way catalytic converter)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 199 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r199"
+              }
+            ],
+            "value": "155.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren-Roadster--R-199-E-55-ML-2007---2009.xhtml?oid=2461965"
+              }
+            ],
+            "value": "M 155 E 55 ML / 155.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.06",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; fibre-reinforced ceramic disc brakes front (internally ventilated) and rear",
+      "frame": "Monocoque in CRP",
       "from": "2007-08",
-      "gearing": "722.648",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 20.8 / 10.8 / 14.5 l",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 97,6 l",
+      "gearRatios": "1: I. 3.56; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r199"
+              }
+            ],
+            "value": "722.648"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren-Roadster--R-199-E-55-ML-2007---2009.xhtml?oid=2461965"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1980 kg",
+      "height": "1281 mm",
+      "kerbWeight": "1825 kg",
+      "length": "4656 mm",
+      "maximumSpeed": "1: 332 km/h",
       "name": "SLR McLaren Roadster",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 460,
+      "powerPs": 626,
+      "powerRpm": "6500",
+      "prices": "07.2007: EUR 493,850.00",
+      "productionPeriod": "05.2007 / 08.2007 - 05.2009",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "460 kW / 626 hp at 6500 rpm",
+      "ratedTorque": "780 Nm at 3250 - 5000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r199"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-McLaren-Roadster--R-199-E-55-ML-2007---2009.xhtml?oid=2461965"
         }
       ],
+      "steering": "rack-and-pinion parameter power steering",
       "to": "2009-05",
-      "unitsProduced": "670"
+      "torqueNm": 780,
+      "torqueRpm": "3250 - 5000",
+      "track": "1638 / 1569 mm",
+      "tyres": "front: 245/40 ZR 18; rear: 295/35 ZR 18",
+      "unitsProduced": "670",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 9 J x 18 H 2; rear: 11 1/2 J x 18 H 2",
+      "wheelbase": "2700 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1908 mm"
+    },
+    "slr-stirling-moss-z-199-e-55-ml-199-976": {
+      "acceleration": "1: <=3,5 s",
+      "boreAndStroke": "97.0 x 92.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: dry single-disc clutch",
+      "code": "199.976",
+      "combustionPrinciple": "Four-stroke gasoline (with intake manifold injection and super charger with charge air cooling; Emission control system with controlled 3-way catalytic converter)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "Z 199 E 55 ML",
+      "displacement": "5439 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 155 E 55 ML / 155.980",
+      "finalDriveRatio": "1: 3.06",
+      "footBrake": "Sensotronic Brake Control electrohydraulic brake system with antilock system and Brake Assist; fibre-reinforced ceramic disc brakes front (internally ventilated) and rear",
+      "frame": "Monocoque in CRP",
+      "from": "2009-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "microprocessor-controlled injection system with HFM (Bosch ME engine management) / supercharger with intercooling",
+      "fuelTank": "above the rear axle / 97,6 l",
+      "gearRatios": "1: I. 3.56; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.17",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "1789 kg",
+      "height": "1220 mm",
+      "kerbWeight": "1551 kg",
+      "length": "4820 mm",
+      "maximumSpeed": "1: 350 km/h",
+      "name": "SLR Stirling Moss / Z 199 E 55 ML",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 478,
+      "powerPs": 650,
+      "powerRpm": "6500",
+      "prices": "750,000 EUR",
+      "productionPeriod": "06.2009 - 12.2009",
+      "ratedOutput": "478 kW / 650 hp at 6500 rpm",
+      "ratedTorque": "820 Nm at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "double wishbone",
+      "shockAbsorbers": "twin-tube gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/SLR-Stirling-Moss--Z-199-E-55-ML-2009.xhtml?oid=188408567"
+        }
+      ],
+      "steering": "rack-and-pinion parameter power steering",
+      "to": "2009-12",
+      "torqueNm": 820,
+      "torqueRpm": "4000",
+      "track": "1635 / 1569 mm",
+      "tyres": "front: 245/35 19; rear: 295/30 ZR 18",
+      "unitsProduced": "75",
+      "valveOperation": "1 overhead camshaft per cylinder bank (adjustable)",
+      "valves": "2 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "front: 9 J x 19 ET 45; rear: 11 1/2 J x 19 ET 44",
+      "wheelbase": "2700 mm",
+      "wheels": "light-alloy wheels",
+      "width": "2194 mm"
     }
   }
 }

@@ -172,7 +172,7 @@ const figures = (fields: Readonly<Fields>): Fields => {
   const output = /^(\d+) kW \/ (\d+) (?:DIN\/)?hp at (\d+) rpm$/u.exec(String(fields.ratedOutput))
   const torque = /^(\d+) Nm at (\d+(?: ?- ?\d+)?) rpm$/u.exec(String(fields.ratedTorque))
   // Pre-production, then series production, then its end; a car is dated from series production.
-  const period = /^(?:\d\d\.\d{4} \/ )?(\d\d)\.(\d{4}) - (\d\d)\.(\d{4})$/u.exec(String(fields.productionPeriod))
+  const period = /^(?:\d\d\.\d{4} \/ )?(0[1-9]|1[0-2])\.(\d{4}) - (0[1-9]|1[0-2])\.(\d{4})$/u.exec(String(fields.productionPeriod))
 
   return {
     // The archive's "hp" is the metric horsepower, which the records call PS.

@@ -25,128 +25,1258 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz CLS (C219) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS_(C219)"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/219-series-CLS-Coups-2008---2010.xhtml?oid=453334"
+    },
+    {
+      "retrieved": "2026-12-25",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/219-series-CLS-Coups-2004---2008.xhtml?oid=453318"
     }
   ],
   "type": "item",
   "variant": {
     "cls-280-cls-300-219-354": {
+      "acceleration": "7.7 s",
+      "batteryCapacity": "35 + 60 Ah (in the engine compartment and boot)",
+      "bore": "88.0 mm",
+      "camshaftDrive": "intake camshafts via duplex roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.354",
-      "engineType": "272.943",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "6 / 90° V",
+      "designName": "C 219 E 30",
+      "displacement": "2996 cc",
+      "doors": "4",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "272.943"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-280-2008---2010-from-042009-CLS-300.xhtml?oid=192528705"
+              }
+            ],
+            "value": "M 272 KE 30 / 272.943"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.27",
+      "forwardGears": "7",
       "from": "2008-01",
-      "gearing": "722.999",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1050 kg",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1593 mm",
+      "frontTyres": "245/45 R 17",
+      "fuelConsumption": "13.8-14.1 / 7.4-7.7 / 9.8-10.0 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.41",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.999"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-280-2008---2010-from-042009-CLS-300.xhtml?oid=192528705"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2195 kg",
+      "height": "1403 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1730 kg",
+      "length": "4913 mm",
+      "maximumSpeed": "245 km/h",
       "name": "CLS 280 / CLS 300",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 170,
+      "powerPs": 231,
+      "powerRpm": "6000",
+      "prices": "01.2008: EUR 55,692.00 01.2009: EUR 56,822.50 02.2010: EUR 57,417.50",
+      "productionPeriod": "05.2007 / 01.2008 - 07.2010",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "170 kW / 231 DIN/hp at 6000 rpm",
+      "ratedTorque": "300 Nm at 2500 - 5000 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1190 kg",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1603 mm",
+      "rearTyres": "245/45 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-280-2008---2010-from-042009-CLS-300.xhtml?oid=192528705"
         }
       ],
+      "springs": "coil springs, gas pressure shock absorbers, torsion bar / coil springs, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "82.1 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-07",
-      "unitsProduced": "6,559"
+      "torqueNm": 300,
+      "torqueRpm": "2500 - 5000",
+      "turningCircle": "11.20 m",
+      "unitsProduced": "6,559",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-320-cdi-219-322": {
+      "acceleration": "7.0 s",
+      "batteryCapacity": "60 + 60 Ah (in the engine compartment and boot)",
+      "bore": "83.0 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.322",
-      "engineType": "642.920",
+      "combustionPrinciple": "four-stroke diesel engine with turbocharger and intercooler",
+      "compressionRatio": "17.7",
+      "coolantCapacity": "12.6 l",
+      "cylinderArrangement": "6 / 72° V",
+      "designName": "C 219 D 30",
+      "displacement": "2987 cc",
+      "doors": "4",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "642.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2005---2008.xhtml?oid=192528691"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2008---2010-from-042009-CLS-350-CDI.xhtml?oid=192528704"
+              }
+            ],
+            "value": "OM 642 DE 30 LA / 642.920"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter and particulate filter",
+      "finalDriveRatio": "2004-2008: 2.47 | 2008-2010: 2.65",
+      "forwardGears": "7",
       "from": "2005-07",
-      "gearing": "722.902",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1135 kg",
+      "frontBrakeDiameter": "312 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1593 mm",
+      "frontTyres": "245/45 R 17",
+      "fuelConsumption": "10.6-11.0 / 5.9-6.4 / 7.6-8.1 l per 100 km (diesel fuel)",
+      "fuelSystem": "common rail",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.41",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.902"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2005---2008.xhtml?oid=192528691"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2008---2010-from-042009-CLS-350-CDI.xhtml?oid=192528704"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 3080 w",
+      "grossWeight": "2280 kg",
+      "height": "1403 mm",
+      "ignitionSystem": "compression ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "common rail",
+      "kerbWeight": "1815 kg",
+      "length": "4913 mm",
+      "maximumSpeed": "246 km/h",
       "name": "CLS 320 CDI",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 165,
+      "powerPs": 224,
+      "powerRpm": "3800",
+      "prices": "2004-2008: 05.2005: EUR 55,622.00 02.2006: EUR 56,434.00 07.2007: EUR 58,905.00 | 2008-2010: 01.2008: EUR 60,035.50 01.2009: EUR 61,225.50 02.2010: EUR 61,820.50",
+      "productionPeriod": "2004-2008: 04.2004 / 07.2005 - 01.2008 | 2008-2010: 01.2008 - 07.2010",
+      "productionPeriodNote": "2004-2008: production start-up pre-production series / standard production - end of production | 2008-2010: production start-up standard production - end of production",
+      "ratedOutput": "165 kW / 224 DIN/hp at 3800 rpm",
+      "ratedTorque": "2004-2008: 510 Nm at 1600 - 2800 rpm (from 06.2006: 540 Nm at 1600 - 2400 rpm) | 2008-2010: 510 Nm at 1600 - 2400 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1190 kg",
+      "rearBrakeDiameter": "330 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1603 mm",
+      "rearTyres": "245/45 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2005---2008.xhtml?oid=192528691"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2008---2010-from-042009-CLS-350-CDI.xhtml?oid=192528704"
         }
       ],
+      "springs": "coil springs, gas pressure shock absorbers, torsion bar / coil springs, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "92.0 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-07",
-      "unitsProduced": "combined * | 48,706"
+      "torqueNm": 510,
+      "torqueRpm": "1600 - 2400",
+      "turningCircle": "11.20 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "combined * | 48,706"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2005---2008.xhtml?oid=192528691"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-320-CDI-2008---2010-from-042009-CLS-350-CDI.xhtml?oid=192528704"
+              }
+            ],
+            "value": "2004-2008: not separately documented | 2008-2010: 48,706"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-350-219-356": {
+      "acceleration": "7.0 s",
+      "batteryCapacity": "35 + 60 Ah (in the engine compartment and boot)",
+      "bore": "92.9 mm",
+      "camshaftDrive": "intake camshafts via duplex roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.356",
-      "engineType": "272.964",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "10.7",
+      "coolantCapacity": "10.0 l",
+      "cylinderArrangement": "6 / 90° V",
+      "designName": "C 219 E 35",
+      "displacement": "3498 cc",
+      "doors": "4",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "272.964"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-2004---2006-only-for-export-until-2010.xhtml?oid=192528692"
+              }
+            ],
+            "value": "M 272 E 35 / 272.964"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.27",
+      "forwardGears": "7",
       "from": "2004-08",
-      "gearing": "722.906",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1050 kg",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1593 mm",
+      "frontTyres": "245/45 R 17",
+      "fuelConsumption": "14.3-15.1 / 7.8-8.0 / 10.1-10.6 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.906"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-2004---2006-only-for-export-until-2010.xhtml?oid=192528692"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2195 kg",
+      "height": "1403 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1730 kg",
+      "length": "4913 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CLS 350",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 200,
+      "powerPs": 272,
+      "powerRpm": "6000",
+      "prices": "06.2004: EUR 54,346.00 05.2005: EUR 56,028.00 02.2006: EUR 56,840.00",
+      "productionPeriod": "12.2003 / 08.2004 - 07.2010",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 kW / 272 DIN/hp at 6000 rpm",
+      "ratedTorque": "350 Nm at 2400 - 5000 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1190 kg",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1603 mm",
+      "rearTyres": "245/45 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-2004---2006-only-for-export-until-2010.xhtml?oid=192528692"
         }
       ],
-      "to": "2010-07"
+      "springs": "coil springs, gas pressure shock absorbers, torsion bar / coil springs, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "86.0 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
+      "to": "2010-07",
+      "torqueNm": 350,
+      "torqueRpm": "2400 - 5000",
+      "turningCircle": "11.20 m",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-350-cgi-219-357": {
+      "acceleration": "6.7 s",
+      "batteryCapacity": "35 + 60 Ah (in the engine compartment and boot)",
+      "bore": "92.9 mm",
+      "camshaftDrive": "intake camshafts via duplex roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.357",
-      "engineType": "272.985",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "12.2",
+      "coolantCapacity": "12.0 l",
+      "cylinderArrangement": "6 / 90° V",
+      "designName": "C 219 E 35 DE",
+      "displacement": "3498 cc",
+      "doors": "4",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "272.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2006--2008.xhtml?oid=192528693"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2008--2010.xhtml?oid=192528706"
+              }
+            ],
+            "value": "M 272 E 35 DE / 272.985"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.27",
+      "forwardGears": "7",
       "from": "2006-06",
-      "gearing": "722.906",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1055 kg",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated",
+      "frontRims": "8.5 J x 17",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1593 mm",
+      "frontTyres": "245/45 R 17",
+      "fuelConsumption": "13.0-13.2 / 7.0-7.2 / 9.1-9.3 l per 100 km (premium petrol)",
+      "fuelSystem": "spray-guided gasoline direct injection with piezo-controlled injectors",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.906"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2006--2008.xhtml?oid=192528693"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2008--2010.xhtml?oid=192528706"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2200 kg",
+      "height": "1403 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "cylinder direct",
+      "injectionPumpType": "high-pressure pump",
+      "kerbWeight": "1735 kg",
+      "length": "4913 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CLS 350 CGI",
+      "oilChangeQuantity": "8.0 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 215,
+      "powerPs": 292,
+      "powerRpm": "6400",
+      "prices": "2004-2008: 04.2006: EUR 58,232.00 07.2007: EUR 60,273.50 | 2008-2010: 01.2008: EUR 61,404.00 01.2009: EUR 62,653.50 02.2010: EUR 63,248.50",
+      "productionPeriod": "2004-2008: 11.2005 / 06.2006 - 01.2008 | 2008-2010: 01.2008 - 07.2010",
+      "productionPeriodNote": "2004-2008: production start-up pre-production series / standard production - end of production | 2008-2010: production start-up standard production - end of production",
+      "ratedOutput": "215 kW / 292 DIN/hp at 6400 rpm",
+      "ratedTorque": "365 Nm at 3000 - 5100 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1190 kg",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 17",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1603 mm",
+      "rearTyres": "245/45 R 17",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2006--2008.xhtml?oid=192528693"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2008--2010.xhtml?oid=192528706"
         }
       ],
+      "springs": "coil springs, gas pressure shock absorbers, torsion bar / coil springs, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "86.0 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-07",
-      "unitsProduced": "combined * | 7,267"
+      "torqueNm": 365,
+      "torqueRpm": "3000 - 5100",
+      "turningCircle": "11.20 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "combined * | 7,267"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2006--2008.xhtml?oid=192528693"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-350-CGI-2008--2010.xhtml?oid=192528706"
+              }
+            ],
+            "value": "2004-2008: not separately documented | 2008-2010: 7,267"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-500-219-372": {
+      "acceleration": "5.4 s",
+      "batteryCapacity": "35 + 70 Ah",
+      "bore": "98.0 mm",
+      "camshaftDrive": "intake camshafts via double roller chain, outlet camshafts via gearwheel engagement with intake camshafts",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.372",
-      "engineType": "273.960",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "10.7",
+      "coolantCapacity": "11.5 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 219 E 55",
+      "displacement": "5461 cc",
+      "doors": "4",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "273.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2006---2008.xhtml?oid=192528695"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2008---2010.xhtml?oid=192528707"
+              }
+            ],
+            "value": "M 273 E 55 / 273.960"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2.65",
+      "forwardGears": "7",
       "from": "2006-05",
-      "gearing": "722.904",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1110 kg",
+      "frontBrakeDiameter": "350 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 18",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1587 mm",
+      "frontTyres": "245/40 R 18",
+      "fuelConsumption": "17.4-17.6 / 8.5-8.7 / 11.7-11,9 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.904"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2006---2008.xhtml?oid=192528695"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2008---2010.xhtml?oid=192528707"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2300 kg",
+      "height": "1390 mm",
+      "ignitionSystem": "electronic map-controlled ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1835 kg",
+      "length": "4913 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CLS 500",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 285,
+      "powerPs": 388,
+      "powerRpm": "6000",
+      "prices": "2004-2008: 04.2006: EUR 71,282.00 07.2007: EUR 74,137.00 | 2008-2010: 01.2008: EUR 75,267.50 01.2009: EUR 76,517.00 02.2010: EUR 77,112.00",
+      "productionPeriod": "2004-2008: 10.2005 / 05.2006 - 01.2008 | 2008-2010: 01.2008 - 08.2010",
+      "productionPeriodNote": "2004-2008: production start-up pre-production series / standard production - end of production | 2008-2010: production start-up standard production - end of production",
+      "ratedOutput": "285 kW / 388 DIN/hp at 6000 rpm",
+      "ratedTorque": "530 Nm at 2800 - 4800 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1235 kg",
+      "rearBrakeDiameter": "320 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 18",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1600 mm",
+      "rearTyres": "245/40 R 18",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2006---2008.xhtml?oid=192528695"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2008---2010.xhtml?oid=192528707"
         }
       ],
+      "springs": "air suspension, gas pressure shock absorbers, torsion bar / air suspension, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "90.5 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-08",
-      "unitsProduced": "combined * | 26,471"
+      "torqueNm": 530,
+      "torqueRpm": "2800 - 4800",
+      "turningCircle": "11.21 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "combined * | 26,471"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2006---2008.xhtml?oid=192528695"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2008---2010.xhtml?oid=192528707"
+              }
+            ],
+            "value": "2004-2008: not separately documented | 2008-2010: 26,471"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-500-219-375": {
+      "acceleration": "6.1 s",
+      "batteryCapacity": "35 + 70 Ah (in the engine compartment and boot)",
+      "bore": "97,0 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.375",
-      "engineType": "113.967",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "10.0",
+      "coolantCapacity": "11.3 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 219 E 50",
+      "displacement": "4966 cc",
+      "doors": "4",
+      "dragCoefficient": "0.30",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "113.967"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2004---2006.xhtml?oid=192528694"
+              }
+            ],
+            "value": "M 113 E 50 / 113.967"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "3.06",
+      "forwardGears": "7",
       "from": "2004-09",
-      "gearing": "722.901",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1095 kg",
+      "frontBrakeDiameter": "330 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 18",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1593 mm",
+      "frontTyres": "245/40 R 18",
+      "fuelConsumption": "16.4-17.8 / 8.3-8.9 / 11.3-12.1 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.901"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2004---2006.xhtml?oid=192528694"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2275 kg",
+      "height": "1390 mm",
+      "ignitionSystem": "electronic map-controlled phased twin-spark ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1810 kg",
+      "length": "4913 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CLS 500",
+      "oilChangeQuantity": "9.0 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 225,
+      "powerPs": 306,
+      "powerRpm": "5600",
+      "prices": "06.2004: EUR 67,280.00 05.2005: EUR 69,310.00 02.2006: EUR 70,122.00",
+      "productionPeriod": "12.2003 / 09.2004 - 06.2006",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 kW / 306 DIN/hp at 5600 rpm",
+      "ratedTorque": "460 Nm at 2700 - 4250 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1225 kg",
+      "rearBrakeDiameter": "300 mm",
+      "rearBrakes": "discs, internally ventilated",
+      "rearRims": "8.5 J x 18",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1603 mm",
+      "rearTyres": "245/40 R 18",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-500-2004---2006.xhtml?oid=192528694"
         }
       ],
+      "springs": "air suspension, gas pressure shock absorbers, torsion bar / air suspension, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "84,0 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2006-06",
-      "unitsProduced": "32,064"
+      "torqueNm": 460,
+      "torqueRpm": "2700 - 4250",
+      "turningCircle": "11.21 m",
+      "unitsProduced": "32,064",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valvesPerCylinder": "3",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-55-amg-219-376": {
+      "acceleration": "4.7 s",
+      "batteryCapacity": "35 + 70 Ah (in the engine compartment and boot)",
+      "bore": "97,0 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.376",
-      "engineType": "113.990",
+      "combustionPrinciple": "four-stroke petrol engine with supercharger and intercooler",
+      "compressionRatio": "9.0",
+      "coolantCapacity": "13.1 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 219 E 55 AMG",
+      "displacement": "5439 cc",
+      "doors": "4",
+      "dragCoefficient": "0.31",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "113.990"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-55-AMG-2004---2006.xhtml?oid=192528696"
+              }
+            ],
+            "value": "M 113 E 55 ML AMG / 113.990"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2.65",
+      "forwardGears": "5",
       "from": "2004-11",
-      "gearing": "722.643",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1175 kg",
+      "frontBrakeDiameter": "360 mm",
+      "frontBrakes": "discs, internally ventilated and perforated",
+      "frontRims": "8.5 J x 18",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1599 mm",
+      "frontTyres": "255/40 R 18",
+      "fuelConsumption": "20.1 / 9.8 / 13.6 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 9.0 l",
+      "gearRatios": "I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "AMG SPEEDSHIFT 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.643"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-55-AMG-2004---2006.xhtml?oid=192528696"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2385 kg",
+      "height": "1389 mm",
+      "ignitionSystem": "electronic map-controlled phased twin-spark ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1920 kg",
+      "length": "4915 mm",
+      "maximumSpeed": "250 km/h (electronically limited)",
       "name": "CLS 55 AMG",
+      "oilChangeQuantity": "8.5 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 350,
+      "powerPs": 476,
+      "powerRpm": "6100",
+      "prices": "06.2004: EUR 96,164.00 05.2005: EUR 98,078.00 02.2006: EUR 99,238.00",
+      "productionPeriod": "03.2004 / 11.2004 - 05.2006",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "350 kW / 476 DIN/hp at 6100 rpm",
+      "ratedTorque": "700 Nm bei 2650 - 4500 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1255 kg",
+      "rearBrakeDiameter": "330 mm",
+      "rearBrakes": "discs, internally ventilated and perforated",
+      "rearRims": "9.5 J x 18",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1583 mm",
+      "rearTyres": "285/35 R 18",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-55-AMG-2004---2006.xhtml?oid=192528696"
         }
       ],
+      "springs": "air suspension, gas pressure shock absorbers, torsion bar / air suspension, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "92,0 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2006-05",
-      "unitsProduced": "6,586"
+      "turningCircle": "11.50 m",
+      "unitsProduced": "6,586",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valvesPerCylinder": "3",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     },
     "cls-63-amg-219-377": {
+      "acceleration": "4.5 s",
+      "batteryCapacity": "35 + 70 Ah (in the engine compartment and boot)",
+      "bore": "102.2 mm",
+      "camshaftDrive": "duplex roller chain",
+      "clutch": "hydraulic torque converter with lock-up clutch (governed)",
       "code": "219.377",
-      "engineType": "156.983",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.3",
+      "coolantCapacity": "11.8 l",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 219 E 63 AMG",
+      "displacement": "6208 cc",
+      "doors": "4",
+      "dragCoefficient": "0.31",
+      "drivenWheels": "rear wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "longitudinally; over axle",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "156.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2006---2008.xhtml?oid=192528697"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2008---2010.xhtml?oid=192528708"
+              }
+            ],
+            "value": "M 156 E 62 / 156.983"
+          }
+        ]
+      },
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "2.82",
+      "forwardGears": "7",
       "from": "2006-06",
-      "gearing": "722.907",
+      "frontAxle": "four-link suspension",
+      "frontAxleLoad": "1165 kg",
+      "frontBrakeDiameter": "360 mm",
+      "frontBrakes": "compound discs, internally ventilated und perforated",
+      "frontRims": "2004-2008: 8.5 J x 18 | 2008-2010: 8.5 J x 19",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1599 mm",
+      "frontTyres": "2004-2008: 255/40 R 18 | 2008-2010: 255/35 R 19",
+      "fuelConsumption": "22.6 / 9.9 / 14.5 l per 100 km (super plus petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "above the rear axle",
+      "fuelTankCapacity": "80 / 14.0 l",
+      "gearRatios": "I. 4.38; II. 2.86; III. 1.92; IV. 1.37; V. 1.00; VI. 0.82; VII. 0.73; R. 3.42",
+      "gearShift": "hydraulic",
+      "gearboxAvailability": "as standard",
+      "gearboxDesign": "planetary gear group",
+      "gearboxType": "AMG SPEEDSHIFT 7G-TRONIC",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "722.907"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2006---2008.xhtml?oid=192528697"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2008---2010.xhtml?oid=192528708"
+              }
+            ],
+            "value": "automatic"
+          }
+        ]
+      },
+      "generator": "three-phase AC / 2100 w",
+      "grossWeight": "2370 kg",
+      "height": "1389 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1905 kg",
+      "length": "4915 mm",
+      "maximumSpeed": "2004-2008: 250 km/h (electronically limited) | 2008-2010: 250 km/h (electronically limited); with optional equipment \"AMG Driver's Package\" (from 10.2009): 300 km/h (electronically limited)",
       "name": "CLS 63 AMG",
+      "oilChangeQuantity": "8.8 l",
+      "parkingBrake": "mechanical (foot-operated)",
+      "payload": "465 kg",
+      "powerKw": 378,
+      "powerPs": 514,
+      "powerRpm": "6800",
+      "prices": "2004-2008: 04.2006: EUR 101,094.00 07.2007: EUR 104,720.00 | 2008-2010: 01.2008: EUR 106,624.00 01.2009: EUR 107,933.00 02.2010: EUR 108,587.50",
+      "productionPeriod": "2004-2008: 12.2005 / 06.2006 - 01.2008 | 2008-2010: 01.2008 - 06.2010",
+      "productionPeriodNote": "2004-2008: production start-up pre-production series / standard production - end of production | 2008-2010: production start-up standard production - end of production",
+      "ratedOutput": "378 kW / 514 DIN/hp at 6800 rpm",
+      "ratedTorque": "630 Nm at 5000 rpm",
+      "rearAxle": "multi-link suspension",
+      "rearAxleLoad": "1250 kg",
+      "rearBrakeDiameter": "330 mm",
+      "rearBrakes": "discs, internally ventilated und perforated",
+      "rearRims": "2004-2008: 9.5 J x 18 | 2008-2010: 9.5 J x 19",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1583 mm",
+      "rearTyres": "2004-2008: 285/35 R 18 | 2008-2010: 285/30 R 19",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c219"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2006---2008.xhtml?oid=192528697"
+        },
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2008---2010.xhtml?oid=192528708"
         }
       ],
+      "springs": "air suspension, gas pressure shock absorbers, torsion bar / air suspension, gas pressure shock absorbers, torsion bar",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted, speed-dependent",
+      "stroke": "94.6 mm",
+      "structure": "Coupé",
+      "supplyVoltage": "12 v",
       "to": "2010-06",
-      "unitsProduced": "combined * | 4,846"
+      "torqueNm": 630,
+      "torqueRpm": "5000",
+      "turningCircle": "11.50 m",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c219"
+              }
+            ],
+            "value": "combined * | 4,846"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2006---2008.xhtml?oid=192528697"
+              },
+              {
+                "retrieved": "2026-12-25",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/CLS-63-AMG-2008---2010.xhtml?oid=192528708"
+              }
+            ],
+            "value": "2004-2008: not separately documented | 2008-2010: 4,846"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshaft per cylinder bank (variably adjustable)",
+      "valvesPerCylinder": "4",
+      "wheelbase": "2854 mm",
+      "width": "1873 mm"
     }
   }
 }
