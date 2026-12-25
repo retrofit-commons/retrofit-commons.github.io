@@ -68,3 +68,10 @@ void test("a long wheelbase written out, in either language, is the same as its 
 void test("every way the archive notes a car was sold abroad is left out of its name", () => {
   for (const note of ["only for export until 2017", "only as export model for North America", "export model only", "for export only until 2011"]) assert.equal(titleName(`R 20 (${note})`), "R 20")
 })
+
+void test("the number of doors, or an estate's body word on either side, does not make another variant", () => {
+  const variants = { a: { name: "R 20", code: "1" }, b: { name: "R 30 CDI Wagon", code: "2" } }
+  assert.equal(matchVariant(variants, "R 20 5-door", "1"), "a")
+  assert.equal(matchVariant(variants, "R 30 CDI", "2"), "b")
+  assert.equal(matchVariant(variants, "R 30 CDI Estate", "2"), "b")
+})

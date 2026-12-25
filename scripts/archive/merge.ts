@@ -39,7 +39,7 @@ const years = /,\s*(?:approx\. )?\d{4}(?:\s*-\s*\d{4})?/u
 export const titleName = (title: string): string => title.replace(renamed, "").replace(sold, "").replace(years, "").trim()
 
 /** A body a title names, which the type code already says. */
-const bodyWord = /\s+(?:Coupé|Roadster)(?![\p{L}])/u
+const bodyWord = /\s+(?:Coupé|Roadster|Wagon|Estate|[35]-door)(?![\p{L}])/u
 
 /** The names a title gives, the one it was first sold under before any later one. */
 const titleNames = (title: string): string[] => [titleName(title), ...[renamed.exec(title)?.[1]].flatMap((later) => (later === undefined ? [] : [titleName(later)]))]
@@ -62,7 +62,7 @@ export const matchVariant = (variants: Readonly<Record<string, Variant>>, title:
   const attempts = [
     ...names.map((name) => () => found(name, (variant) => [variant.name])),
     ...names.map((name) => () => found(name, (variant) => [variant.name, ...variant.name.split(" / ")])),
-    ...names.map((name) => () => found(name.replace(bodyWord, ""), (variant) => [variant.name])),
+    ...names.map((name) => () => found(name.replace(bodyWord, ""), (variant) => (variant.name.includes(" / ") ? [] : [variant.name.replace(bodyWord, "")]))),
   ]
 
   // Each is tried only where those before it found nothing.
