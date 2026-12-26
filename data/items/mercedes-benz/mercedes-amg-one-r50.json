@@ -1,0 +1,48 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "R50"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes-AMG ONE (R50)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-AMG One (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-amg-one-r50": {
+      "batteryType": "800 V lithium-ion battery",
+      "electricRange": "18.1 km",
+      "engineLayout": "Mid-engine, all-wheel-drive",
+      "engineType": "1.6 L Mercedes-Benz PU106B Hybrid E-turbo V6",
+      "gearing": "7-speed single-clutch automated manual",
+      "height": "1261 mm",
+      "kerbWeight": "1695-1745 kg",
+      "length": "4756 mm",
+      "motorType": "1 MGU-H turbocharger; 1 MGU-K E-motor; 2 front-axle E-motors",
+      "name": "Mercedes-AMG ONE (R50)",
+      "productionPeriod": "August 2022 – 2025 (275 units planned)",
+      "ratedOutput": "422 kW (engine); 90 kW (MGU-H turbocharger); 120 kW (MGU-K electric motor); 240 kW (front axle electric motors); 782 kW (combined output)",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-AMG One (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One"
+        }
+      ],
+      "wheelbase": "2720 mm",
+      "width": "2010 mm"
+    }
+  }
+}

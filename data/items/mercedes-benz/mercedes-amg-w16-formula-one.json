@@ -1,0 +1,46 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes-AMG W16 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes W16 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_W16"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-amg-w16-formula-one": {
+      "displacement": "NNNN cc",
+      "engineType": "Mercedes-AMG F1 M16 E Performance; 1.6 L direct injection V6 turbocharged engine limited to 15,000 RPM in a mid-mounted, rear-wheel drive layout",
+      "frontSuspension": "Carbon fibre wishbone and pushrod-activated springs and dampers",
+      "gearing": "Mercedes 8-speed hydraulic actuated semi automatic sequential gearbox, + 1 reverse gear",
+      "height": "950 mm",
+      "kerbWeight": "800 kg (including driver, excluding fuel)",
+      "length": "over 5000 mm",
+      "motorType": "Motor Generator Unit Kinetic (MGU-K) and thermal energy recovery systems",
+      "name": "Mercedes-AMG W16 (Formula One)",
+      "ratedOutput": "NNN hp",
+      "rearSuspension": "Carbon fibre wishbone and pushrod-activated springs and dampers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes W16 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_W16"
+        }
+      ],
+      "track": "NNNN mm",
+      "tyres": "Pirelli P Zero (Dry/Slick); Pirelli Cinturato (Wet/Treaded) with BBS forged magnesium wheels: 18\"",
+      "wheelbase": "NNNN mm",
+      "width": "2000 mm"
+    }
+  }
+}

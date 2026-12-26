@@ -1,0 +1,37 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "L1500, L3000 and L4500 trucks",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz L3000 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_L3000"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz trucks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "l1500-l3000-and-l4500-trucks": {
+      "engineType": "OM 65/4 4849 cc Diesel engine",
+      "height": "2.600 m",
+      "kerbWeight": "4,020 kg",
+      "length": "6.255 m",
+      "name": "L1500, L3000 and L4500 trucks",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz L3000 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_L3000"
+        }
+      ],
+      "width": "2.350 m"
+    }
+  }
+}

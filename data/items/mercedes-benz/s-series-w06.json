@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "S-Series (W06)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz S-Series (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Series"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "s-series-w06": {
+      "engineLayout": "FMR layout",
+      "engineType": "supercharged SOHC I6",
+      "name": "S-Series (W06)",
+      "productionPeriod": "1926–1933",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz S-Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Series"
+        }
+      ]
+    }
+  }
+}

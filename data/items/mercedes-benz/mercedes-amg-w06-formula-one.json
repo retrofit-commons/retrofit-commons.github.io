@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes-AMG W06 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes F1 W06 Hybrid (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_F1_W06_Hybrid"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item"
+}

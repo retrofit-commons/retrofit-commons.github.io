@@ -1,0 +1,39 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W196"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "W196",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz W196 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W196"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "w196": {
+      "cylinderArrangement": "I8",
+      "displacement": "2497 cc",
+      "engineType": "Mercedes-Benz M196",
+      "name": "W196",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz W196 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W196"
+        }
+      ],
+      "tyres": "Continental"
+    }
+  }
+}

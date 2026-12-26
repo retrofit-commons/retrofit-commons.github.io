@@ -1,0 +1,47 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes-AMG W13 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes W13 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_W13"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-amg-w13-formula-one": {
+      "engineType": "Mercedes-AMG F1 M13 E Performance; 1.6 L direct injection V6 turbocharged engine limited to 15,000 RPM in a mid-mounted, rear-wheel drive layout",
+      "footBrake": "Brembo carbon discs and pads with rear brake-by-wire system",
+      "frame": "Moulded carbon fibre and honeycomb composite structure with FIA safety structures",
+      "frontSuspension": "Carbon fiber double wishbone push-rod actuated torsion springs, rockers, and anti-roll bar",
+      "gearboxDesign": "Mercedes co-developed with Xtrac",
+      "gearing": "8-speed hydraulic actuated semi automatic sequential gearbox, + 1 reverse gear",
+      "height": "970 mm",
+      "kerbWeight": "795 kg",
+      "length": "over 5000 mm",
+      "motorType": "Motor Generator Unit Kinetic (MGU-K) and thermal energy recovery systems",
+      "name": "Mercedes-AMG W13 (Formula One)",
+      "ratedOutput": "1030 hp",
+      "rearSuspension": "Carbon fiber double wishbone pull-rod actuated inboard springs, dampers and anti-roll bar",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes W13 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_W13"
+        }
+      ],
+      "tyres": "Pirelli P Zero (Dry/Slick); Pirelli Cinturato (Wet/Treaded) with BBS forged magnesium wheels: 18\"",
+      "wheelbase": "under 3600 mm",
+      "width": "2000 mm"
+    }
+  }
+}
