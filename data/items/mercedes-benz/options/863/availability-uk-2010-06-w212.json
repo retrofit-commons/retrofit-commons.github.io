@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/relations/availability.schema.json",
+  "edition": "E-Class Saloon and Estate price list effective from 1 June 2010",
+  "evidence": "documented",
+  "market": "United Kingdom",
+  "relation": "relations/availability",
+  "roles": {
+    "host": "items/mercedes-benz/e-class-212",
+    "thing": "items/mercedes-benz/options/863"
+  },
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz UK, E-Class Saloon and Estate price list effective from 1 June 2010 (copy hosted by w212.net)",
+      "url": "https://www.w212.net/%5BDealer%20Info%5D%202010%20E-Class%20Saloon%20and%20Estate%20Price%20List%20(EUR)%20(4%20MB).pdf"
+    }
+  ],
+  "status": "optional",
+  "type": "claim",
+  "when": [
+    "items/mercedes-benz/e-class-212/body/saloon",
+    "items/mercedes-benz/e-class-212/body/estate"
+  ]
+}

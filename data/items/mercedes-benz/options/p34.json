@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/option.schema.json",
+  "code": "P34",
+  "kind": "kinds/option",
+  "maker": "organisations/mercedes-benz",
+  "name": "Luxury Package",
+  "recordedFor": "items/mercedes-benz/e-class-212",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz UK, E-Class Saloon and Estate price list effective from 1 June 2010 (copy hosted by w212.net)",
+      "url": "https://www.w212.net/%5BDealer%20Info%5D%202010%20E-Class%20Saloon%20and%20Estate%20Price%20List%20(EUR)%20(4%20MB).pdf"
+    }
+  ],
+  "type": "item"
+}
