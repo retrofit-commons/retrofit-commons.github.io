@@ -1,0 +1,170 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes 8/18 hp, 8/22 hp and 12/32 hp, 1911 - 1917",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-818-hp-822-hp-and-1232-hp-1911---1917.xhtml?oid=6021"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-ambulance-type-uk-with-12-32-hp-engine": {
+      "boreAndStroke": "84 x 140 mm",
+      "chassisWeight": "1100 kg",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (block)",
+      "displacement": "3013 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2600 kg",
+      "maximumSpeed": "1: 50 km/h",
+      "name": "Daimler ambulance Type UK with 12/32 hp engine",
+      "productionPeriod": "1918 - 1919",
+      "ratedOutput": "32 hp at 1800 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-ambulance-Type-UK-with-1232-hp-engine-1918---1919.xhtml?oid=6025"
+        }
+      ],
+      "track": "1450 / 1450 mm",
+      "tyres": "pneumatic tyres 895 x 135 (rear wheels: single tyres)",
+      "wheelbase": "3240 mm"
+    },
+    "mercedes-12-32-hp": {
+      "boreAndStroke": "84 x 140 mm",
+      "camshaftDrive": "via spur gears",
+      "clutch": "1: leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (block)",
+      "displacement": "3013 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "cylindrical rotary valve carburettor",
+      "fuelTank": "under the car's rear",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "kerbWeight": "1800 kg",
+      "name": "Mercedes 12/32 hp",
+      "parkingBrake": "mechanical, acting on rear wheels (cable-actuated)",
+      "productionPeriod": "1914 - 1917",
+      "ratedOutput": "32 hp at 1800 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-1232-hp-1914---1917.xhtml?oid=6024"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1350 / 1350 mm",
+      "tyres": "820 x 120 mm",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (L-disposition)",
+      "wheelbase": "3075 or 3240 mm",
+      "wheels": "wooden-spoke wheels"
+    },
+    "mercedes-8-18-hp-from-1913-8-20-hp": {
+      "boreAndStroke": "70 x 120 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "780 kg",
+      "clutch": "1: leather cone clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "1846 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "cylindrical rotary valve carburettor",
+      "fuelTank": "under the car's rear / 60 l",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1650 kg",
+      "maximumSpeed": "1: 55 - 60 km/h",
+      "name": "Mercedes 8/18 hp, from 1913: 8/20 hp",
+      "parkingBrake": "mechanical, acting on rear wheels (cable-actuated)",
+      "productionPeriod": "1911 - 1913",
+      "ratedOutput": "18 - 20 hp at 1800 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-818-hp-from-1913-820-hp-1911---1913.xhtml?oid=6023"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1300 / 1300 mm",
+      "tyres": "815 x 105 mm",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (L-disposition)",
+      "wheelbase": "2760 mm",
+      "wheels": "wooden-spoke wheels"
+    },
+    "mercedes-8-22-hp": {
+      "boreAndStroke": "74 x 120 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "915 kg",
+      "clutch": "1: leather cone clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (block)",
+      "displacement": "2064 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "cylindrical rotary valve carburettor",
+      "fuelTank": "under the car's rear",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1900 kg",
+      "height": "1580 mm",
+      "kerbWeight": "1350 kg",
+      "length": "4000 mm",
+      "maximumSpeed": "1: 60 km/h",
+      "name": "Mercedes 8/22 hp",
+      "parkingBrake": "mechanical, acting on rear wheels (cable-actuated)",
+      "productionPeriod": "1914 - 1921",
+      "ratedOutput": "22 hp at 1800 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-822-hp-1913---1921.xhtml?oid=6022"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1300 / 1300 mm",
+      "tyres": "815 x 105 mm",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (L-disposition)",
+      "wheelbase": "2890 mm",
+      "wheels": "wooden-spoke wheels",
+      "width": "1550 mm"
+    }
+  }
+}

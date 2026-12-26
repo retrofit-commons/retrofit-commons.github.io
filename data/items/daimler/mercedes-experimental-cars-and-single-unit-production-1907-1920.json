@@ -1,0 +1,80 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes experimental cars and single-unit production, 1907 - 1920",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-experimental-cars-and-single-unit-production-1907---1920.xhtml?oid=6007"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-46-100-hp": {
+      "boreAndStroke": "150 x 170 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4",
+      "displacement": "12010 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "Daimler airship engine",
+      "gearboxDesign": "1: change-speed gear",
+      "name": "Mercedes 46/100 hp",
+      "productionPeriod": "1913",
+      "ratedOutput": "100 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-46100-hp-1913.xhtml?oid=6011"
+        }
+      ],
+      "typeRemark": "experimental car"
+    },
+    "mercedes-79-200-hp": {
+      "boreAndStroke": "160 x 170 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "6",
+      "displacement": "20500 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "Daimler airship engine",
+      "gearboxDesign": "1: change-speed gear",
+      "name": "Mercedes 79/200 hp",
+      "productionPeriod": "1915",
+      "ratedOutput": "200 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-79200-hp-1915.xhtml?oid=6012"
+        }
+      ],
+      "typeRemark": "experimental car",
+      "unitsProduced": "1"
+    },
+    "mercedes-92-160-hp": {
+      "boreAndStroke": "150 x 170 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "8",
+      "displacement": "24030 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "Daimler airship engine",
+      "gearboxDesign": "1: change-speed gear",
+      "name": "Mercedes 92/160 hp",
+      "productionPeriod": "1917 - 1918",
+      "ratedOutput": "160 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-92160-hp-1917---1918.xhtml?oid=6010"
+        }
+      ],
+      "typeRemark": "experimental car"
+    }
+  }
+}

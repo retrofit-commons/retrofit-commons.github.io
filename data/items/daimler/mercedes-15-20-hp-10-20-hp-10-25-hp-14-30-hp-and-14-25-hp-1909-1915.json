@@ -1,0 +1,168 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes 15/20 hp, 10/20 hp, 10/25 hp, 14/30 hp and 14/25 hp, 1909 - 1915",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-1520-hp-1020-hp-1025-hp-1430-hp-and-1425-hp-1909---1915.xhtml?oid=5998"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-ambulance-type-uk-1-with-10-25-hp-engine": {
+      "boreAndStroke": "80 x 130 mm",
+      "chassisWeight": "1350 kg",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "2610 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "3000 kg",
+      "maximumSpeed": "1: 35 km/h",
+      "name": "Daimler ambulance Type UK 1 with 10/25 hp engine",
+      "productionPeriod": "1912",
+      "ratedOutput": "25 hp at 1600 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-ambulance-Type-UK-1-with-1025-hp-engine-1912.xhtml?oid=6002"
+        }
+      ],
+      "track": "1420 / 1420 mm",
+      "tyres": "pneumatic tyres 880 x 120 (rear wheels: twin tyres)",
+      "wheelbase": "3380 mm"
+    },
+    "daimler-ambulance-type-uk-2-with-14-35-hp-engine": {
+      "boreAndStroke": "90 x 140 mm",
+      "chassisWeight": "1375 kg",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "3560 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "3025 kg",
+      "maximumSpeed": "1: 45 km/h",
+      "name": "Daimler ambulance Type UK 2 with 14/35 hp engine",
+      "productionPeriod": "1912",
+      "ratedOutput": "35 hp at 1700 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-ambulance-Type-UK-2-with-1435-hp-engine-1912.xhtml?oid=6003"
+        }
+      ],
+      "track": "1420 / 1420 mm",
+      "tyres": "pneumatic tyres 880 x 120 (rear wheels: twin tyres)",
+      "wheelbase": "3380 mm"
+    },
+    "mercedes-14-30-hp-from-1913-14-35-hp": {
+      "boreAndStroke": "90 x 140 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1035 kg",
+      "clutch": "1: coil spring clutch, from 1912 leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "3560 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: 3.35",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelConsumption": "1: 17 - 20 l",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "under the driver's seat or under the car's rear / 70 l",
+      "gearRatios": "1: I. 4.26; II. 2.33; III. 1.43; IV. 1.0",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2100 kg",
+      "height": "2250 mm",
+      "kerbWeight": "1600 kg",
+      "length": "4450 mm",
+      "maximumSpeed": "1: 75 km/h",
+      "name": "Mercedes 14/30 hp, from 1913: 14/35 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1910 - 1915",
+      "ratedOutput": "30 hp at 1600 rpm; 35 hp at 1700 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-1430-hp-from-1913-1435-hp-1909---1915.xhtml?oid=6000"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1350 / 1350 mm",
+      "tyres": "820 x 120",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake / overhead; 1 exhaust / vertical",
+      "wheelbase": "2815, 3015 or 3075 mm",
+      "wheels": "wooden-spoke wheels with steel rims",
+      "width": "1650 mm"
+    },
+    "mercedes-15-20-hp-10-20-hp-10-25-hp": {
+      "boreAndStroke": "80 x 130 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1000 kg",
+      "clutch": "1: coil spring clutch, from 1912 leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "2610 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: 4.06",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelConsumption": "1: 15 - 17 l",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "under the driver's seat or under the car's rear / 60 l",
+      "gearRatios": "1: I. 4.26; II. 2.33; III. 1.43; IV. 1.0",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2100 kg",
+      "height": "2250 mm",
+      "kerbWeight": "1550 kg",
+      "length": "4450 mm",
+      "maximumSpeed": "1: 65 km/h",
+      "name": "Mercedes 15/20 hp, 10/20 hp, 10/25 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "Mk. 12,800.-",
+      "productionPeriod": "1909 - 1915",
+      "ratedOutput": "25 hp at 1600 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-1520-hp-1020-hp-1025-hp-1909---1915.xhtml?oid=5999"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1350 / 1350 mm",
+      "typeRemark": "from 1909: Mercedes 10/20 hp, from 1912: 10/25 hp",
+      "tyres": "815 x 105 or 820 x 120",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake / overhead; 1 exhaust / vertical",
+      "wheelbase": "2400, 2815, 3015 or 3075 mm",
+      "wheels": "wooden-spoke wheels with steel rims",
+      "width": "1650 mm"
+    }
+  }
+}

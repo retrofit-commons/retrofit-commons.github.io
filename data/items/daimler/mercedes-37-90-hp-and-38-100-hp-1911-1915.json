@@ -1,0 +1,105 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes 37/90 hp and 38/100 hp, 1911 - 1915",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-3790-hp-and-38100-hp-1911---1915.xhtml?oid=6004"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-37-90-hp-from-1913-37-95-hp": {
+      "boreAndStroke": "130 x 180 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1525 kg",
+      "clutch": "1: coil spring clutch, from 1912 leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (single cylinder with cooling-water jackets welded on)",
+      "displacement": "9530 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "encapsulated chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: chain 1.90 or 1.70:1",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelConsumption": "1: 28 - 33 l",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "under the car's rear / 125 l",
+      "gearRatios": "1: I. 4.0; II. 2.20 or 2.40; III. 1.40; IV. 1.0",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2650 kg",
+      "height": "1600 mm",
+      "kerbWeight": "1950 kg",
+      "length": "4870 - 5100 mm",
+      "maximumSpeed": "1: 115 km/h",
+      "name": "Mercedes 37/90 hp, from 1913: 37/95 hp",
+      "parkingBrake": "mechanical, acting on rear wheels; hillholder",
+      "productionPeriod": "1911 - 1914",
+      "ratedOutput": "90 - 95 hp at 1300 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-3790-hp-from-1913-3795-hp-1911---1914.xhtml?oid=6005"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1450 / 1450 mm; from 1912: 1520 / 1520 mm",
+      "tyres": "front: 915 x 105; rear: 935 x 135",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 2 exhaust / overhead",
+      "wheelbase": "3380, 3525 or 3580 mm",
+      "wheels": "wooden-spoke, wire-spoke or disc wheels",
+      "width": "1750 mm"
+    },
+    "mercedes-38-100-hp": {
+      "boreAndStroke": "132 x 180 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1525 kg",
+      "clutch": "1: coil spring clutch, from 1912 leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (single cylinder with cooling-water jackets welded on)",
+      "displacement": "9850 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "encapsulated chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "under the car's rear",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "name": "Mercedes 38/100 hp",
+      "parkingBrake": "mechanical, acting on rear wheels; hillholder",
+      "productionPeriod": "1915",
+      "ratedOutput": "100 hp at 1300 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-38100-hp-1915.xhtml?oid=6006"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1620 / 1620 mm",
+      "tyres": "front: 935 x 135; rear: 935 x 135",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 2 exhaust / overhead",
+      "wheelbase": "3580 mm",
+      "wheels": "wooden-spoke wheels with steel rims (detachable)"
+    }
+  }
+}
