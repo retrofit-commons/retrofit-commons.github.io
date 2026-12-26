@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz AG has determined that on AMG ONE (298 platform) vehicles locking pins on the hydraulic line of the rear spoiler might not be installed as required."
+  ],
+  "code": "R/2025/213",
+  "date": "2025-06-13",
+  "name": "Srpc2510 – locking pin of rear spoiler hydraulic line (UK R/2025/213)",
+  "notes": "United Kingdom recall. DVSA names the model as \"AMG One\" and states a build window, not a body code. Manufacturer reference: SRPC2510 / 8892108.",
+  "remedy": "As a remedy Mercedes-Benz AG via its official AMG ONE Service Hubs will check the installation of the locking pins on the hydraulic line of the rear spoiler on the affected vehicles and correct it if necessary.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-26",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-02-16",
+      "of": "items/mercedes-benz/mercedes-amg-one-r50/built",
+      "to": "2024-11-22"
+    }
+  ]
+}

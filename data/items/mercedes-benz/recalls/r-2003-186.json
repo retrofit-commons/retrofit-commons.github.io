@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 113,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The tyre valve may not be to specification and could leak at its fitting in the wheel."
+  ],
+  "code": "R/2003/186",
+  "date": "2004-06-17",
+  "name": "Tyre valves may leak where fitted in wheel. (UK R/2003/186)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: 1691.",
+  "remedy": "Recall the affected vehicles and fit new tyre valves that comply with the specification.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-26",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2000-12-01",
+      "of": "items/mercedes-benz/sprinter-first-generation-w901-to-w905/built",
+      "to": "2003-12-01"
+    }
+  ]
+}

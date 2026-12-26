@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "It has been identified that the lens of the interior lamps located in the air ducts may not conform to specification under conditions of continuous operation. This may result in an electrical short circuit and an isolated cable fire."
+  ],
+  "code": "R/2008/007",
+  "date": "2008-05-06",
+  "name": "Risk of fire (UK R/2008/007)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: C136.",
+  "remedy": "Recalled vehicles will have the subject lamps replaced.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-26",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2004-01-01",
+      "of": "items/mercedes-benz/sprinter-first-generation-w901-to-w905/built",
+      "to": "2004-12-31"
+    }
+  ]
+}
