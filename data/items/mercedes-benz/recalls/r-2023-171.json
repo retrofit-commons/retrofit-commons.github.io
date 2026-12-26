@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "On affected vehicles the oil supply for the rear axle drive shaft bearing might not meet specifications."
+  ],
+  "code": "R/2023/171",
+  "date": "2023-07-10",
+  "name": "On affected vehicles the oil supply for the rear axle drive shaft bearing might not meet specifications. (UK R/2023/171)",
+  "notes": "United Kingdom recall. DVSA names the model as \"G CLASS\" and states a build window, not a body code. Manufacturer reference: SRPC2314 / 3594019.",
+  "remedy": "Replace the rear axle differential housing cover.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-26",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2008-09-04",
+      "of": "items/mercedes-benz/g-class-463-1990/built",
+      "to": "2011-07-06"
+    }
+  ]
+}
