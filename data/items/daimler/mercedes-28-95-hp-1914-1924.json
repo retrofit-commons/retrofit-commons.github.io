@@ -1,0 +1,115 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes 28/95 hp, 1914 - 1924",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-2895-hp-1914---1924.xhtml?oid=5916"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-28-95-hp": {
+      "boreAndStroke": "105 x 140 mm",
+      "camshaftDrive": "vertical shaft",
+      "chassisWeight": "1260 kg",
+      "clutch": "1: leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "6 / in-line (steel cylinders with cooling-water jackets welded on)",
+      "displacement": "7280 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: 2.39; 2.59; 3.00 or different",
+      "footBrake": ": mechanical; acting on drive shaft | : mechanical; acting on drive shaft, from 1923 additionally on front wheels",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelConsumption": "1: 26 l",
+      "fuelSystem": ": 2 Pallas carburettors | : 2 Pallas carburettors, from 1922: 2 Mercedes carburettors",
+      "fuelTank": "under the car's rear / 110 l",
+      "gearRatios": "1: I. 3.75; II. 2.10; III. 1.35; IV. 1.0",
+      "gearShift": "1: shift lever, right exterior or interior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2200 kg",
+      "height": "phaeton: 1600 mm",
+      "kerbWeight": "1800 kg",
+      "length": "phaeton: 4650 mm",
+      "maximumSpeed": "1: 110 - 138 km/h, depending on rear axle ratio and tyres",
+      "name": "Mercedes 28/95 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": ": 1914 - 1915 | : 1920 - 1924",
+      "ratedOutput": "90 hp at 1800 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-2895-hp-1914---1915.xhtml?oid=5917"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-2895-hp-1920---1924.xhtml?oid=5918"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": ": 1350 / 1350 mm | : 1400 / 1350 mm",
+      "tyres": ": front 875 x 105, rear 895 x 135 | : 895 x 135; 895 x 150 or 935 x 135",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "wheelbase": ": 3390 mm | : 3370 mm",
+      "wheels": "wooden- or wire-spoke wheels",
+      "width": "phaeton: 1580 mm"
+    },
+    "mercedes-28-95-hp-sport": {
+      "boreAndStroke": "105 x 140 mm",
+      "camshaftDrive": "vertical shaft",
+      "chassisWeight": "1260 kg",
+      "clutch": "1: leather biconical clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "6 / in-line (steel cylinders with cooling-water jackets welded on)",
+      "displacement": "7280 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: 2.39; 2.59; 3.00 or different",
+      "footBrake": "mechanical; acting on drive shaft, front and rear wheels",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelConsumption": "1: 26 l",
+      "fuelSystem": "2 Pallas carburettors, from 1922: 2 Mercedes carburettors",
+      "fuelTank": "under the car's rear / 110 l",
+      "gearRatios": "1: I. 3.75; II. 2.10; III. 1.35; IV. 1.0",
+      "gearShift": "1: shift lever, right exterior or interior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2200 kg",
+      "length": "4350 mm",
+      "maximumSpeed": "1: 110 - 138 km/h, depending on rear axle ratio and tyres",
+      "name": "Mercedes 28/95 hp Sport",
+      "parkingBrake": "mechanical, acting on front- and rear wheels",
+      "productionPeriod": "1921 - 1923",
+      "ratedOutput": "90 hp at 1800 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-2895-hp-Sport-1921---1923.xhtml?oid=5920"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1400 / 1350 mm",
+      "tyres": "895 x 135; 895 x 150 or 935 x 135",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "wheelbase": "3065 mm",
+      "wheels": "wooden- or wire-spoke wheels"
+    }
+  }
+}
