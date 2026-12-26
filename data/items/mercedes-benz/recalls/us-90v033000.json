@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "BOLTS USED FOR THE BRAKE STRUT SUPPORT DO NOT MEET SPECIFICATIONS AND MAY BREAK."
+  ],
+  "code": "90V033000",
+  "consequence": "THE FAILURE OF THE BOLTS MAY RESULT IN A DETERIORATION OF VEHICLE STEERING AND BRAKING WHICH COULD RESULT IN LOSS OF CONTROL AND AN ACCIDENT.",
+  "date": "1990-01",
+  "evidence": "official",
+  "name": "service brakes, hydraulic: foundation components (US 90V033000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for 300, 420, 560, model years 1990. NHTSA names models and model years, not body codes. NHTSA gives only the model number, which several series share.",
+  "remedy": "REPLACE HEX NUT BOLTS WITH BOLTS THAT MEET SPECIFICATIONS.",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=90V033000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126",
+    "items/mercedes-benz/sl-r129"
+  ]
+}

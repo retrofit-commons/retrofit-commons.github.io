@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "category": "fault",
+  "causes": [
+    "STATUS:THIS INVESTIGATION IS ONGOING.==="
+  ],
+  "date": "1987-10",
+  "evidence": "official",
+  "name": "Investigation: sudden acceleration (US EA88003)",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1990-07. NHTSA lists it for 300, model years 1986, 1987.",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126"
+  ]
+}

@@ -53,7 +53,8 @@ for (const [code, { columns, cars, models, years, caveats }] of found) {
     $schema: "https://retrofit-commons.github.io/schema/issue.schema.json",
     authority: "organisations/national-highway-traffic-safety-administration",
     category: "recall",
-    causes: [at("summary")],
+    // Some of the oldest recalls have no summary.
+    ...at("summary") === "" ? {} : { causes: [at("summary")] },
     code,
     ...at("consequence") === "" ? {} : { consequence: at("consequence") },
     date: `${year}-${month}`,

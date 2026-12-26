@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "DUE TO HEAT EFFECTS, THE THROTTLE BUSHING LOCATED ON THE ACCELERATOR CONTROL CABLE, CAN FATIGUE AND BREAK, CAUSING THE THROTTLE LINKAGE TO SEPARATE."
+  ],
+  "code": "93V095000",
+  "consequence": "IF THE THROTTLE LINKAGE SEPARATES, THE ENGINE WILL RETURNTO IDLE SPEED, AND REMAIN AT IDLE, WITH NO ACCELERATION ABILITY. LOSS OF ENGINESPEED WITHOUT PRIOR WARNING COULD LEAD TO LOSS OF VEHICLE CONTROL AND ANACCIDENT.",
+  "date": "1993-05",
+  "evidence": "official",
+  "name": "vehicle speed control (US 93V095000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for 300, model years 1987, 1988, 1989, 1990, 1991. NHTSA names models and model years, not body codes. NHTSA gives only the model number, which several series share.",
+  "remedy": "REPLACE THE THROTTLE BUSHING WITH A NEW BUSHING MADE FROM MORE HEAT-RESISTANT MATERIALS.",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=93V095000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126",
+    "items/mercedes-benz/sl-r129"
+  ]
+}
