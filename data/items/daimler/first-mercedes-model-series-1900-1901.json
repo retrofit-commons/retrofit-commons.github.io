@@ -1,0 +1,126 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "First Mercedes model series, 1900/1901",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/First-Mercedes-model-series-19001901.xhtml?oid=5899"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-12-16-hp": {
+      "boreAndStroke": "91 x 110 mm",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "2860 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor or box-type carburettor",
+      "gearShift": "1: shift lever on the steering wheel (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "name": "Mercedes 12/16 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1901 - 1902",
+      "ratedOutput": "12 hp",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-1216-hp-1901---1902.xhtml?oid=5900"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "tyres": "pneumatic tyres",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheels": "wooden-spoke wheels"
+    },
+    "mercedes-35-hp": {
+      "boreAndStroke": "116 x 140 mm",
+      "camshaftDrive": "via spur gears",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "5913 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "initially spraying nozzle carburettor, then piston-type carburettor",
+      "fuelTank": "in front of the rear axle",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "kerbWeight": "1200 kg",
+      "maximumSpeed": "1: 70 - 75 km/h",
+      "name": "Mercedes 35 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "phaeton (4 seats): Mk. 16,000.-",
+      "productionPeriod": "1900 - 1902",
+      "ratedOutput": "35 hp at 950 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-35-hp-1900---1902.xhtml?oid=5901"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "tyres": "front: 910 x 90; rear: 1020 x 120",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    },
+    "mercedes-8-11-hp": {
+      "boreAndStroke": "75 x 100 mm",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "1760 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor or box-type carburettor",
+      "gearShift": "1: shift lever on the steering wheel (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "name": "Mercedes 8/11 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1901 - 1902",
+      "ratedOutput": "8 hp",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-811-hp-1901---1902.xhtml?oid=5902"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1400 / 1400 mm",
+      "tyres": "pneumatic tyres",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheelbase": "2325 mm",
+      "wheels": "wooden-spoke wheels"
+    }
+  }
+}

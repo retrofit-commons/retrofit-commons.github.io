@@ -1,0 +1,327 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/benz",
+  "name": "Benz Dos-à-Dos and other types with contra engine, 1898 - 1902",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Dos--Dos-and-other-types-with-contra-engine-1898---1902.xhtml?oid=453302"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "benz-break-12-seats": {
+      "boreAndStroke": "130 x 160 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "4245 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 3 forward gears",
+      "height": "1800 mm",
+      "kerbWeight": "depending on body from 1050 kg",
+      "length": "3250 mm",
+      "maximumSpeed": "1: 30 km/h",
+      "name": "Benz »Break« 12 seats",
+      "prices": "from Mk. 6,500.-",
+      "productionPeriod": "1898 - 1900",
+      "ratedOutput": "13 - 15 hp at 820 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Break-12-seats-1898---1900.xhtml?oid=4411"
+        }
+      ],
+      "tyres": "solid-rubber or pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1750 mm"
+    },
+    "benz-break-8-seats": {
+      "boreAndStroke": "120 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2000 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 3 forward gears",
+      "maximumSpeed": "1: 30 km/h",
+      "name": "Benz »Break« 8 seats",
+      "prices": "from Mk. 6,500.-",
+      "productionPeriod": "1899 - 1901",
+      "ratedOutput": "8 - 10 hp at 920 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Break-8-seats-1899---1901.xhtml?oid=4398"
+        }
+      ],
+      "tyres": "solid-rubber or pneumatic tyres",
+      "wheels": "wooden-spoke wheels"
+    },
+    "benz-dos-a-dos-5-hp": {
+      "boreAndStroke": "100 x 110 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "1710 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "kerbWeight": "650 - 1300 kg, depending on version",
+      "maximumSpeed": "1: 35 - 40 km/h",
+      "name": "Benz »Dos-à-Dos« (5 hp)",
+      "prices": "between Mk. 3,800.- and Mk. 7,800.- (depending on the model)",
+      "productionPeriod": "1898 - 1900",
+      "ratedOutput": "5 hp at 940 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Dos--Dos-5-hp-1898---1900.xhtml?oid=4416"
+        }
+      ],
+      "tyres": "solid-rubber or pneumatic tyres",
+      "wheels": "wooden-spoke wheels"
+    },
+    "benz-dos-a-dos-mylord-coupe-10-hp": {
+      "boreAndStroke": "120 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2690 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "height": "\"Mylord Coupé\": 2200 mm",
+      "kerbWeight": "650 - 1300 kg, depending on version",
+      "length": "\"Mylord Coupé\": 3300 mm",
+      "maximumSpeed": "1: 35 - 40 km/h",
+      "name": "Benz »Dos-à-Dos«, »Mylord Coupe« (10 hp)",
+      "prices": "between Mk. 3,800.- and Mk. 7,800.- (depending on the model)",
+      "productionPeriod": "1901",
+      "ratedOutput": "10 hp at 920 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Dos--Dos-Mylord-Coupe-10-hp-1901.xhtml?oid=4399"
+        }
+      ],
+      "tyres": "solid-rubber or pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "\"Mylord Coupé\": 1850 mm"
+    },
+    "benz-dos-a-dos-mylord-phaeton-8-hp": {
+      "boreAndStroke": "120 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2690 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "kerbWeight": "650 - 1300 kg, depending on version",
+      "maximumSpeed": "1: 35 - 40 km/h",
+      "name": "Benz »Dos-à-Dos«, »Mylord«, »Phaeton« (8 hp)",
+      "prices": "between Mk. 3,800.- and Mk. 7,800.- (depending on the model)",
+      "productionPeriod": "1899",
+      "ratedOutput": "8 hp at 920 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Dos--Dos-Mylord-Phaeton-8-hp-1899.xhtml?oid=4408"
+        }
+      ],
+      "tyres": "solid-rubber or pneumatic tyres",
+      "wheels": "wooden-spoke wheels"
+    },
+    "benz-dos-a-dos-mylord-phaeton-9-hp": {
+      "boreAndStroke": "120 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2690 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "kerbWeight": "650 - 1300 kg, depending on version",
+      "maximumSpeed": "1: 35 - 40 km/h",
+      "name": "Benz »Dos-à-Dos«, »Mylord«, »Phaeton« (9 hp)",
+      "prices": "between Mk. 3,800.- and Mk. 7,800.- (depending on the model)",
+      "productionPeriod": "1900",
+      "ratedOutput": "9 hp at 920 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Dos--Dos-Mylord-Phaeton-9-hp-1900.xhtml?oid=4410"
+        }
+      ],
+      "tyres": "solid-rubber or pneumatic tyres",
+      "wheels": "wooden-spoke wheels"
+    },
+    "benz-elegant-elegant-tonneau-elegant-phaeton": {
+      "boreAndStroke": "115 x 110 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "1 / horizontal",
+      "displacement": "1090 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "front, horizontal",
+      "gearing": "1: 4 forward gears",
+      "height": "1500 mm",
+      "kerbWeight": "\"phaeton\": 750 kg",
+      "length": "2900 mm",
+      "maximumSpeed": "1: 40 - 45 km/h",
+      "name": "Benz »Elegant«, »Elegant Tonneau«, »Elegant Phaeton«",
+      "prices": "phaeton: Mk. 7,500.-",
+      "productionPeriod": "1900 - 1902",
+      "ratedOutput": "5 - 6 hp at 980 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Elegant-Elegant-Tonneau-Elegant-Phaeton-1900---1902.xhtml?oid=4412"
+        }
+      ],
+      "tyres": "pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1580 mm"
+    },
+    "benz-spider-tonneau": {
+      "boreAndStroke": "120 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2690 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "rear, horizontal",
+      "gearing": "1: 4 forward gears",
+      "height": "1750 mm",
+      "kerbWeight": "1000 kg",
+      "length": "2900 mm",
+      "maximumSpeed": "1: 40 - 45 km/h",
+      "name": "Benz »Spider«, »Tonneau«",
+      "prices": "from Mk. 8,500.-",
+      "productionPeriod": "1900 - 1901",
+      "ratedOutput": "10 hp at 920 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Spider-Tonneau-1900---1901.xhtml?oid=4400"
+        }
+      ],
+      "tyres": "pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1600 mm"
+    },
+    "benz-tonneau-phaeton-12-hp": {
+      "boreAndStroke": "120 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2690 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "front, horizontal",
+      "gearing": "1: 4 forward gears",
+      "height": "1700 mm",
+      "kerbWeight": "900 - 1000 kg",
+      "length": "3350 mm",
+      "maximumSpeed": "1: 50 - 60 km/h",
+      "name": "Benz »Tonneau«, »Phaeton« (12 hp)",
+      "prices": "Mk. 8,900.-",
+      "productionPeriod": "1902",
+      "ratedOutput": "12 hp at 980 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Tonneau-Phaeton-12-hp-1902.xhtml?oid=4414"
+        }
+      ],
+      "tyres": "pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1600 mm"
+    },
+    "benz-tonneau-phaeton-15-hp": {
+      "boreAndStroke": "125 x 120 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2940 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "front, horizontal",
+      "gearing": "1: 4 forward gears",
+      "height": "1700 mm",
+      "kerbWeight": "900 - 1000 kg",
+      "length": "3350 mm",
+      "maximumSpeed": "1: 50 - 60 km/h",
+      "name": "Benz »Tonneau«, »Phaeton« (15 hp)",
+      "prices": "Mk. 12,000.-",
+      "productionPeriod": "1902",
+      "ratedOutput": "15 hp at 1020 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Tonneau-Phaeton-15-hp-1902.xhtml?oid=4403"
+        }
+      ],
+      "tyres": "pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1600 mm"
+    },
+    "benz-tonneau-phaeton-20-hp": {
+      "boreAndStroke": "135 x 130 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "3720 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "front, horizontal",
+      "gearing": "1: 4 forward gears",
+      "height": "1700 mm",
+      "kerbWeight": "900 - 1000 kg",
+      "length": "3350 mm",
+      "maximumSpeed": "1: 50 - 60 km/h",
+      "name": "Benz »Tonneau«, »Phaeton« (20 hp)",
+      "prices": "Mk. 15,200.-",
+      "productionPeriod": "1902",
+      "ratedOutput": "20 hp at 980 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Tonneau-Phaeton-20-hp-1902.xhtml?oid=4415"
+        }
+      ],
+      "tyres": "pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1600 mm"
+    },
+    "benz-tonneau-phaeton-9-hp": {
+      "boreAndStroke": "100 x 110 mm",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "1710 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt on intermediate gearbox; chains on rear wheels",
+      "engineLayout": "front, horizontal",
+      "gearing": "1: 4 forward gears",
+      "height": "1700 mm",
+      "kerbWeight": "900 - 1000 kg",
+      "length": "3350 mm",
+      "maximumSpeed": "1: 50 - 60 km/h",
+      "name": "Benz »Tonneau«, »Phaeton« (9 hp)",
+      "prices": "Mk. 7,520.-",
+      "productionPeriod": "1902",
+      "ratedOutput": "9 hp at 920 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Tonneau-Phaeton-9-hp-1902.xhtml?oid=4402"
+        }
+      ],
+      "tyres": "pneumatic tyres",
+      "wheels": "wooden-spoke wheels",
+      "width": "1600 mm"
+    }
+  }
+}

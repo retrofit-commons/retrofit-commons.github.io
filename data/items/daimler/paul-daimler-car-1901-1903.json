@@ -1,0 +1,98 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "\"Paul Daimler car\", 1901 - 1903",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Paul-Daimler-car-1901---1903.xhtml?oid=6014"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-subcompact-car-tonneau": {
+      "boreAndStroke": "88 x 116 mm",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / in line",
+      "displacement": "1410 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, transverse; vertical",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "full-elliptic springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "spraying nozzle carburettor",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "kerbWeight": "850 kg",
+      "length": "1400 mm",
+      "maximumSpeed": "1: 45 km/h",
+      "name": "Daimler subcompact car (tonneau)",
+      "parkingBrake": "mechanical, acting on rear wheel tyres",
+      "prices": "tonneau (4 seats): Mk. 6,500.-",
+      "productionPeriod": "1902",
+      "ratedOutput": "8 hp at 850 rpm",
+      "rearSprings": "full-elliptic springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-subcompact-car-tonneau-1902.xhtml?oid=6016"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1400 mm",
+      "tyres": "pneumatic tyres 760 x 90",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheelbase": "1785 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    },
+    "daimler-subcompact-car-two-seater": {
+      "boreAndStroke": "88 x 116 mm",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / in line",
+      "displacement": "1410 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "via chains and pinion gears on internal toothed rings at the rear wheels",
+      "engineLayout": "front, transverse; vertical",
+      "footBrake": "mechanical, acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "full-elliptic springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "spraying nozzle carburettor",
+      "gearShift": "1: shift lever at the steering column",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "kerbWeight": "850 kg",
+      "length": "1400 mm",
+      "maximumSpeed": "1: 45 km/h",
+      "name": "Daimler subcompact car (two-seater)",
+      "parkingBrake": "mechanical, acting on rear wheel tyres",
+      "prices": "two-seater with roof half: Mk. 6,500.-",
+      "productionPeriod": "1901 - 1902",
+      "ratedOutput": "8 hp at 850 rpm",
+      "rearSprings": "full-elliptic springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-subcompact-car-two-seater-1901---1902.xhtml?oid=6015"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1400 mm",
+      "tyres": "solid-rubber tyres; front: 870 x 90, rear: 1010 x 120",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheelbase": "1710 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    }
+  }
+}

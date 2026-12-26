@@ -1,0 +1,143 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/benz",
+  "name": "Benz Ideal, 1898 - 1902",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Ideal-1898---1902.xhtml?oid=453303"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "benz-ideal-3-hp": {
+      "boreAndStroke": "110 x 110 mm",
+      "clutch": "1: not fitted",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "1 / horizontal, vertical flywheel",
+      "displacement": "1045 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "1 flat belt from the engine to the countershaft with intermediate transmission and integrated differential; one chain from the countershaft to each of the rear wheels",
+      "engineLayout": "rear, horizontal; transverse",
+      "footBrake": "outside band brake, acting on rear wheels",
+      "frame": "sectional-steel frame with fitted bodywork",
+      "frontSprings": "full-elliptic springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "Benz float-type carburettor",
+      "fuelTank": "under the driver's seat",
+      "gearShift": "1: 2 levers under steering crank",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "height": "1500 mm (with cabriolet top 2250 mm)",
+      "kerbWeight": "425 kg",
+      "length": "2400 mm",
+      "maximumSpeed": "1: 30 km/h",
+      "name": "Benz »Ideal« (3 hp)",
+      "parkingBrake": "outside band brake, acting on rear wheels",
+      "prices": "Mk. 3,800.-",
+      "productionPeriod": "1898",
+      "ratedOutput": "3 hp at 700 rpm",
+      "rearSprings": "full-elliptic springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Ideal-3-hp-1898.xhtml?oid=4361"
+        }
+      ],
+      "steering": "king-pin steering; vertical steering column in centre of car",
+      "track": "1120 / 1120 mm",
+      "tyres": "pneumatic tyres",
+      "valves": "1 intake (auto.), 1 exhaust (controlled) / horizontal, facing",
+      "wheelbase": "1560 mm",
+      "wheels": "wire-spoke wheels",
+      "width": "1350 mm"
+    },
+    "benz-ideal-4-5-hp": {
+      "boreAndStroke": "115 x 110 mm",
+      "clutch": "1: not fitted",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "1 / horizontal, vertical flywheel",
+      "displacement": "1140 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "1 flat belt from the engine to the countershaft with intermediate transmission and integrated differential; one chain from the countershaft to each of the rear wheels",
+      "engineLayout": "rear, horizontal; transverse",
+      "footBrake": "outside band brake, acting on rear wheels",
+      "frame": "sectional-steel frame with fitted bodywork",
+      "frontSprings": "full-elliptic springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "Benz float-type carburettor",
+      "fuelTank": "under the driver's seat",
+      "gearShift": "1: 2 levers under steering crank",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "height": "1500 mm (with cabriolet top 2250 mm)",
+      "kerbWeight": "425 kg",
+      "length": "2400 mm",
+      "maximumSpeed": "1: 35 km/h",
+      "name": "Benz »Ideal« (4.5 hp)",
+      "parkingBrake": "outside band brake, acting on rear wheels",
+      "prices": "Mk. 4,500.-",
+      "productionPeriod": "1899 - 1901",
+      "ratedOutput": "4.5 hp at 960 rpm",
+      "rearSprings": "full-elliptic springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Ideal-45-hp-1899---1901.xhtml?oid=4359"
+        }
+      ],
+      "steering": "king-pin steering; vertical steering column in centre of car",
+      "track": "1120 / 1120 mm",
+      "tyres": "pneumatic tyres",
+      "valves": "1 intake (auto.), 1 exhaust (controlled) / horizontal, facing",
+      "wheelbase": "1560 mm",
+      "wheels": "wire-spoke wheels",
+      "width": "1350 mm"
+    },
+    "benz-ideal-8-hp": {
+      "boreAndStroke": "100 x 110 mm",
+      "clutch": "1: not fitted",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / opposed cylinders (Benz Contra engine)",
+      "displacement": "2090 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "1 flat belt from the engine to the countershaft with intermediate transmission and integrated differential; one chain from the countershaft to each of the rear wheels",
+      "engineLayout": "rear, horizontal; transverse",
+      "footBrake": "outside band brake, acting on rear wheels",
+      "frame": "sectional-steel frame with fitted bodywork",
+      "frontSprings": "full-elliptic springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "Benz float-type carburettor",
+      "fuelTank": "under the driver's seat",
+      "gearShift": "1: 2 levers under steering crank",
+      "gearing": "1: 3 forward gears, 1 reverse gear",
+      "height": "1500 mm (with cabriolet top 2250 mm)",
+      "kerbWeight": "600 kg",
+      "length": "2400 mm",
+      "maximumSpeed": "1: 50 km/h",
+      "name": "Benz »Ideal« (8 hp)",
+      "parkingBrake": "outside band brake, acting on rear wheels",
+      "prices": "Mk. 5,200.-",
+      "productionPeriod": "1902",
+      "ratedOutput": "8 hp at 1000 rpm",
+      "rearSprings": "full-elliptic springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Benz-Ideal-8-hp-1902.xhtml?oid=4357"
+        }
+      ],
+      "steering": "king-pin steering; vertical steering column in centre of car",
+      "track": "1150 / 1150 mm",
+      "tyres": "pneumatic tyres",
+      "unitsProduced": "approx. 300",
+      "valves": "1 intake (auto.), 1 exhaust (controlled) / horizontal, facing",
+      "wheelbase": "1620 mm",
+      "wheels": "wire-spoke wheels",
+      "width": "1350 mm"
+    }
+  }
+}

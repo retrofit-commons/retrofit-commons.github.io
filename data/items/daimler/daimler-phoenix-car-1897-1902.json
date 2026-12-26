@@ -1,0 +1,90 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Daimler \"Phoenix\" car, 1897 - 1902",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-Phoenix-car-1897---1902.xhtml?oid=5982"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-motor-carriage-phoenix-car-4-hp": {
+      "boreAndStroke": "75 x 120 mm",
+      "clutch": "1: leather cone clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / in line",
+      "displacement": "1060 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "Daimler \"Phoenix\" engine",
+      "footBrake": "outside shoe-type brake, acting on drive shaft",
+      "frame": "U-section sheet-steel frame",
+      "frontSprings": "semi- or full-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "spraying nozzle carburettor",
+      "fuelTank": "under the car's front",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "kerbWeight": "1000 kg",
+      "name": "Daimler motor carriage (»Phoenix car«, 4 hp)",
+      "parkingBrake": "external shoe-type brake, acting on rear wheels; hillholder",
+      "prices": "short chassis: dog-car (2 seats): Mk. 9,400.- vis-à-vis (4 seats): Mk. 9,400.- long chassis: victoria: Mk. 9,500.- phaeton: Mk. 9,500.- coupe: Mk. 10,000.-",
+      "productionPeriod": "1897 - 1902",
+      "ratedOutput": "4 hp at 700 rpm",
+      "rearSprings": "semi- or full-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-motor-carriage-Phoenix-car-4-hp-1897---1902.xhtml?oid=5983"
+        }
+      ],
+      "steering": "king-pin steering; steering crank, steering wheel crank or steering wheel",
+      "tyres": "solid-rubber or pneumatic tyres",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheels": "wooden-spoke wheels"
+    },
+    "daimler-motor-carriage-phoenix-car-6-hp": {
+      "boreAndStroke": "70 x 120 mm",
+      "clutch": "1: leather cone clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line",
+      "displacement": "1845 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "Daimler \"Phoenix\" engine",
+      "footBrake": "outside shoe-type brake, acting on drive shaft",
+      "frame": "U-section sheet-steel frame",
+      "frontSprings": "semi- or full-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "spraying nozzle carburettor",
+      "fuelTank": "under the car's front",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "kerbWeight": "1200 kg",
+      "name": "Daimler motor carriage (»Phoenix car«, 6 hp)",
+      "parkingBrake": "external shoe-type brake, acting on rear wheels; hillholder",
+      "prices": "short chassis: dog-car (2 seats): Mk. 12,800.- vis-à-vis (4 seats): Mk. 12,800.- long chassis: victoria: Mk. 12,000.- phaeton: Mk. 12,000.- coupe: Mk. 12,500.- landau: Mk. 13,100.-",
+      "productionPeriod": "1898 - 1902",
+      "ratedOutput": "6 hp",
+      "rearSprings": "semi- or full-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-motor-carriage-Phoenix-car-6-hp-1898---1902.xhtml?oid=5984"
+        }
+      ],
+      "steering": "king-pin steering; steering crank, steering wheel crank or steering wheel",
+      "tyres": "solid-rubber or pneumatic tyres",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheels": "wooden-spoke wheels"
+    }
+  }
+}
