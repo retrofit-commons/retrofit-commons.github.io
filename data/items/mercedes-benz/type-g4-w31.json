@@ -1,0 +1,40 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Type G4 (W31)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz W31 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W31"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "type-g4-w31": {
+      "engineType": "5.0L M24 I8 (1934–1936); 5.3L M24 I8 (1937); 5.4L M24-II I8 (1938–1939)",
+      "gearing": "4-speed manual",
+      "height": "1900 mm",
+      "kerbWeight": "3700 kg",
+      "length": "5920 mm",
+      "name": "Type G4 (W31)",
+      "productionPeriod": "1934–1939; 57 produced",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz W31 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W31"
+        }
+      ],
+      "wheelbase": "4050 mm",
+      "width": "1870 mm"
+    }
+  }
+}

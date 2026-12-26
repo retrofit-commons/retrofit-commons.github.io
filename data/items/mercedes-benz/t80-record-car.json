@@ -1,0 +1,45 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "T80"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "T80 record car",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz T80 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T80"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "t80-record-car": {
+      "engineLayout": "Mid engine, 4 Wheel Drive (6×4)",
+      "engineType": "44520 cc Daimler-Benz DB 603 Supercharged V12",
+      "gearing": "Single Speed Direct Drive",
+      "height": "1245 mm",
+      "kerbWeight": "2896 kg",
+      "length": "8128 mm",
+      "name": "T80 record car",
+      "productionPeriod": "1939 (1 made)",
+      "ratedOutput": "3452 bhp @ 3,000 rpm; 4352 N.m @ 1,500 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz T80 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T80"
+        }
+      ],
+      "wheelbase": "5128 mm",
+      "width": "(body without wings):; 1753 mm; (body with wings):; 3200 mm"
+    }
+  }
+}

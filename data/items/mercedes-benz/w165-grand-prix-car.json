@@ -1,0 +1,45 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W165"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "W165 Grand Prix car",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz W165 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W165"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "w165-grand-prix-car": {
+      "cylinderArrangement": "V8 90°",
+      "displacement": "1.5 litre",
+      "engineType": "M164",
+      "frame": "Oval tubular frame",
+      "frontSuspension": "Independent suspension with wishbones, coil springs, hydraulic dampers",
+      "gearboxDesign": "Mercedes-Benz",
+      "name": "W165 Grand Prix car",
+      "ratedOutput": "254 horsepower",
+      "rearSuspension": "De Dion tube, torsion bars, cockpit adjustable hydraulic dampers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz W165 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W165"
+        }
+      ],
+      "track": "1440 mm (front); 1280 mm (rear)",
+      "wheelbase": "2450 mm"
+    }
+  }
+}

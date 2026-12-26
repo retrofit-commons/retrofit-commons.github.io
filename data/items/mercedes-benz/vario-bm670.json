@@ -1,0 +1,41 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "aliases": [
+    "BM670"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "Vario (BM670)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz Vario (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "vario-bm670": {
+      "engineLayout": "Front engine, rear-wheel drive; Front engine, four-wheel drive",
+      "engineType": "Mercedes-Benz OM602; Mercedes-Benz OM904",
+      "gearing": "5-speed manual; 6-speed manual; 4-speed automatic; 5-speed automatic",
+      "name": "Vario (BM670)",
+      "productionPeriod": "1996–2013",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz Vario (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "wheelbase": "3150-4800 mm",
+      "width": "2200 mm"
+    }
+  }
+}

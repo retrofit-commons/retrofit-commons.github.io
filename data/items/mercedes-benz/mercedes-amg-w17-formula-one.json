@@ -1,0 +1,45 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes-AMG W17 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes W17 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_W17"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-amg-w17-formula-one": {
+      "displacement": "NNNN cc",
+      "engineType": "Mercedes-AMG F1 M17 E Performance",
+      "frontSuspension": "Carbon fibre wishbone and pushrod-activated springs and dampers",
+      "gearing": "Mercedes 8-speed hydraulic actuated semi automatic sequential gearbox, + 1 reverse gear",
+      "height": "950 mm",
+      "kerbWeight": "772 kg (including driver, coolant and oil)",
+      "length": "5505 mm",
+      "name": "Mercedes-AMG W17 (Formula One)",
+      "ratedOutput": "NNN hp",
+      "rearSuspension": "Carbon fibre wishbone and pushrod-activated springs and dampers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes W17 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_W17"
+        }
+      ],
+      "track": "NNNN mm",
+      "tyres": "Pirelli P Zero (Dry/Slick); Pirelli Cinturato (Wet/Treaded)",
+      "wheelbase": "3400 mm",
+      "width": "1900 mm"
+    }
+  }
+}

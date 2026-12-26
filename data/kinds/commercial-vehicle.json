@@ -1,5 +1,393 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kind.schema.json",
+  "dimensions": {
+    "variant": {
+      "fields": {
+        "acceleration": {
+          "type": "text"
+        },
+        "approachAngle": {
+          "type": "text"
+        },
+        "batteryCapacity": {
+          "type": "text"
+        },
+        "batteryMaximumPower": {
+          "type": "text"
+        },
+        "batteryNominalCapacity": {
+          "type": "text"
+        },
+        "batteryOperatingVoltage": {
+          "type": "text"
+        },
+        "batteryType": {
+          "type": "text"
+        },
+        "batteryVoltage": {
+          "type": "text"
+        },
+        "batteryWeight": {
+          "type": "text"
+        },
+        "bore": {
+          "type": "text"
+        },
+        "boreAndStroke": {
+          "type": "text"
+        },
+        "breakoverAngle": {
+          "type": "text"
+        },
+        "camshaftDrive": {
+          "type": "text"
+        },
+        "chargingPowerAc": {
+          "type": "text"
+        },
+        "chargingTimeAc": {
+          "type": "text"
+        },
+        "chassisWeight": {
+          "type": "text"
+        },
+        "climbingAbility": {
+          "type": "text"
+        },
+        "clutch": {
+          "type": "text"
+        },
+        "code": {
+          "type": "text"
+        },
+        "combustionPrinciple": {
+          "type": "text"
+        },
+        "compressionRatio": {
+          "type": "text"
+        },
+        "coolantCapacity": {
+          "type": "text"
+        },
+        "cylinderArrangement": {
+          "type": "text"
+        },
+        "designName": {
+          "type": "text"
+        },
+        "displacement": {
+          "type": "text"
+        },
+        "doors": {
+          "type": "text"
+        },
+        "dragCoefficient": {
+          "type": "text"
+        },
+        "drivenWheels": {
+          "type": "text"
+        },
+        "driveshaft": {
+          "type": "text"
+        },
+        "drivetrain": {
+          "type": "text"
+        },
+        "electricRange": {
+          "type": "text"
+        },
+        "engineLayout": {
+          "type": "text"
+        },
+        "engineOrientation": {
+          "type": "text"
+        },
+        "engineType": {
+          "type": "text"
+        },
+        "exhaustTreatment": {
+          "type": "text"
+        },
+        "finalDriveRatio": {
+          "type": "text"
+        },
+        "footBrake": {
+          "type": "text"
+        },
+        "fordingDepth": {
+          "type": "text"
+        },
+        "forwardGears": {
+          "type": "text"
+        },
+        "frame": {
+          "type": "text"
+        },
+        "from": {
+          "type": "period"
+        },
+        "frontAxle": {
+          "type": "text"
+        },
+        "frontAxleLoad": {
+          "type": "text"
+        },
+        "frontBrakeCaliper": {
+          "type": "text"
+        },
+        "frontBrakeDiameter": {
+          "type": "text"
+        },
+        "frontBrakes": {
+          "type": "text"
+        },
+        "frontRims": {
+          "type": "text"
+        },
+        "frontSprings": {
+          "type": "text"
+        },
+        "frontSuspension": {
+          "type": "text"
+        },
+        "frontTrack": {
+          "type": "text"
+        },
+        "frontTyres": {
+          "type": "text"
+        },
+        "fuelConsumption": {
+          "type": "text"
+        },
+        "fuelConsumptionBasis": {
+          "type": "text"
+        },
+        "fuelSystem": {
+          "type": "text"
+        },
+        "fuelTank": {
+          "type": "text"
+        },
+        "fuelTankCapacity": {
+          "type": "text"
+        },
+        "gearRatios": {
+          "type": "text"
+        },
+        "gearShift": {
+          "type": "text"
+        },
+        "gearboxAvailability": {
+          "type": "text"
+        },
+        "gearboxDesign": {
+          "type": "text"
+        },
+        "gearboxType": {
+          "type": "text"
+        },
+        "gearing": {
+          "type": "text"
+        },
+        "generator": {
+          "type": "text"
+        },
+        "grossWeight": {
+          "type": "text"
+        },
+        "height": {
+          "type": "text"
+        },
+        "ignitionSystem": {
+          "type": "text"
+        },
+        "injectionLocation": {
+          "type": "text"
+        },
+        "injectionPumpType": {
+          "type": "text"
+        },
+        "kerbWeight": {
+          "type": "text"
+        },
+        "length": {
+          "type": "text"
+        },
+        "maximumSpeed": {
+          "type": "text"
+        },
+        "motorOutput": {
+          "type": "text"
+        },
+        "motorTorque": {
+          "type": "text"
+        },
+        "motorType": {
+          "type": "text"
+        },
+        "oilChangeQuantity": {
+          "type": "text"
+        },
+        "parkingBrake": {
+          "type": "text"
+        },
+        "payload": {
+          "type": "text"
+        },
+        "powerHp": {
+          "type": "number"
+        },
+        "powerKw": {
+          "type": "number"
+        },
+        "powerPs": {
+          "type": "number"
+        },
+        "powerRpm": {
+          "type": "text"
+        },
+        "prices": {
+          "type": "text"
+        },
+        "productionDetails": {
+          "type": "text"
+        },
+        "productionPeriod": {
+          "type": "text"
+        },
+        "productionPeriodNote": {
+          "type": "text"
+        },
+        "ratedOutput": {
+          "type": "text"
+        },
+        "ratedTorque": {
+          "type": "text"
+        },
+        "rearAxle": {
+          "type": "text"
+        },
+        "rearAxleLoad": {
+          "type": "text"
+        },
+        "rearBrakeCaliper": {
+          "type": "text"
+        },
+        "rearBrakeDiameter": {
+          "type": "text"
+        },
+        "rearBrakes": {
+          "type": "text"
+        },
+        "rearRims": {
+          "type": "text"
+        },
+        "rearSprings": {
+          "type": "text"
+        },
+        "rearSuspension": {
+          "type": "text"
+        },
+        "rearTrack": {
+          "type": "text"
+        },
+        "rearTyres": {
+          "type": "text"
+        },
+        "shockAbsorbers": {
+          "type": "text"
+        },
+        "springs": {
+          "type": "text"
+        },
+        "steering": {
+          "type": "text"
+        },
+        "steeringAssistance": {
+          "type": "text"
+        },
+        "stroke": {
+          "type": "text"
+        },
+        "structure": {
+          "type": "text"
+        },
+        "supplyVoltage": {
+          "type": "text"
+        },
+        "systemOutput": {
+          "type": "text"
+        },
+        "systemTorque": {
+          "type": "text"
+        },
+        "tiltAngle": {
+          "type": "text"
+        },
+        "to": {
+          "type": "period"
+        },
+        "torqueDistribution": {
+          "type": "text"
+        },
+        "torqueNm": {
+          "type": "number"
+        },
+        "torqueRpm": {
+          "type": "text"
+        },
+        "track": {
+          "type": "text"
+        },
+        "trailerLoad": {
+          "type": "text"
+        },
+        "transferRatioOffRoad": {
+          "type": "text"
+        },
+        "transferRatioRoad": {
+          "type": "text"
+        },
+        "turningCircle": {
+          "type": "text"
+        },
+        "typeRemark": {
+          "type": "text"
+        },
+        "tyres": {
+          "type": "text"
+        },
+        "unitsProduced": {
+          "type": "text"
+        },
+        "valveOperation": {
+          "type": "text"
+        },
+        "valves": {
+          "type": "text"
+        },
+        "valvesPerCylinder": {
+          "type": "text"
+        },
+        "weightBasis": {
+          "type": "text"
+        },
+        "wheelRims": {
+          "type": "text"
+        },
+        "wheelbase": {
+          "type": "text"
+        },
+        "wheels": {
+          "type": "text"
+        },
+        "width": {
+          "type": "text"
+        }
+      },
+      "name": "Variant"
+    }
+  },
   "host": true,
   "measures": {
     "built": {

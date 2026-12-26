@@ -1,0 +1,41 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C292"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C292 sports prototype",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz C292 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C292"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "c292-sports-prototype": {
+      "engineType": "Mercedes-Benz M291 180° 3.5 L (3,497cc) flat-12, naturally aspirated",
+      "frame": "Lightweight carbonfiber composite monocoque",
+      "frontSuspension": "Unknown",
+      "name": "C292 sports prototype",
+      "ratedOutput": "NNN hp",
+      "rearSuspension": "Unknown",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz C292 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C292"
+        }
+      ],
+      "tyres": "Goodyear"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "aliases": [
+    "W903"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "Sprinter, first generation (W901 to W905)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz Sprinter (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "sprinter-first-generation-w901-to-w905": {
+      "engineLayout": "FR layout; F4 layout",
+      "engineType": "Phase I 1995–2000:; 2.3L I4 \"OM601\" 79 hp Diesel; 2.9L I5 \"OM602\" 102 hp Turbodiesel; 2.9L I5 \"OM602\" 129 hp Turbodiesel; 2.3L I4 \"M111\" 143 hp DOHC 16v MPI; 2.5L I4 \"Maxion HSD\" 95–115 hp Turbodiesel (derived from 300Tdi, Argentina); Phase II 2000–2006:; 2.1L I4 \"OM611\" 82 hp CDI; 2.1L I4 \"OM611\" 109 hp CDI; 2.1L I4 \"OM611\" 129 hp CDI; 2.7L I5 \"OM612\"/\"OM647\" 156 hp CDI; 2.3L I4 \"M111\" 143 hp DOHC 16V MPI",
+      "gearing": "5-speed manual; 5-speed automatic",
+      "name": "Sprinter, first generation (W901 to W905)",
+      "productionPeriod": "1995–2006 (Europe); 2001–2007 (North America) 1996–2012 (Argentina) 2013–2020 (As Sprinter Classic by MB and GAZ; Russia Only)",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz Sprinter (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    }
+  }
+}

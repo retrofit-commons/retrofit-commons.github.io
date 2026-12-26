@@ -1,0 +1,15 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "L3/4 and L1000 Express trucks",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz trucks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks"
+    }
+  ],
+  "type": "item"
+}

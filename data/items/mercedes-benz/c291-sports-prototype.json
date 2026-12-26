@@ -1,0 +1,42 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C291"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C291 sports prototype",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz C291 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C291"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "c291-sports-prototype": {
+      "engineType": "Mercedes-Benz M291 180° 3.5 L (3,500cc) flat-12, naturally aspirated",
+      "frame": "Carbon fiber reinforced plastic monocoque",
+      "frontSuspension": "Independent double wishbone, pushrod springs and dampers",
+      "gearboxDesign": "6-speed transverse manual",
+      "name": "C291 sports prototype",
+      "ratedOutput": "NNN hp",
+      "rearSuspension": "Independent double wishbone, pushrod springs and dampers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz C291 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C291"
+        }
+      ],
+      "tyres": "Goodyear"
+    }
+  }
+}

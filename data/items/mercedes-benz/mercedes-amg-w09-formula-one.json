@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes-AMG W09 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes AMG F1 W09 EQ Power+ (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_AMG_F1_W09_EQ_Power+"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item"
+}

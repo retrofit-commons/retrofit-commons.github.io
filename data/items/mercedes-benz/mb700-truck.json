@@ -1,0 +1,41 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "MB700 truck",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "title": "Mercedes-Benz MB700 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB700"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "title": "List of Mercedes-Benz trucks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mb700-truck": {
+      "engineLayout": "Front mid-engine, rear-wheel-drive",
+      "engineType": "3972 cc OM364 I4 (NA & TD)",
+      "gearing": "5-speed ZF S5-42 manual transmission",
+      "height": "2384 mm (MB800); 1773 mm (MBO800)",
+      "kerbWeight": "2340 kg (MB800); 2190 kg (MBO800)",
+      "length": "6001 mm (MB800); 6910 mm (MBO800)",
+      "name": "MB700 truck",
+      "productionPeriod": "1994–2002",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "title": "Mercedes-Benz MB700 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB700"
+        }
+      ],
+      "wheelbase": "3276 mm (MB800); 3800 mm (MBO800)",
+      "width": "1977 mm"
+    }
+  }
+}
