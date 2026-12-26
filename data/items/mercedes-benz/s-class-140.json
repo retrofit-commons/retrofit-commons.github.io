@@ -49,6 +49,10 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W140 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+    },
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/140-series-S-Class-Saloons-1994---1998.xhtml?oid=4938"
     }
   ],
   "type": "item",
@@ -261,45 +265,412 @@
       "unitsProduced": "combined *"
     },
     "s-280-140-028": {
+      "acceleration": "5-speed manual transmission: 10.1 s | 4-speed automatic transmission: 10.1 s | 5-speed automatic transmission: 10.1 s | 5-speed automatic transmission: 10.1 s",
+      "boreAndStroke": "89.9 x 73.5 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "140.028",
-      "engineType": "104.944",
-      "gearing": "717.4 / 722.3 / 722.5 / 722.6",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 140 E 28",
+      "displacement": "2799 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "104.944"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-280--W-140-E-28-1994---1998.xhtml?oid=4942"
+              }
+            ],
+            "value": "M 104 E 28 / 104.944"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.92; from 06.1996: 3.89 | 4-speed automatic transmission: 3.46 | 5-speed automatic transmission: 3.69 | 5-speed automatic transmission: 3.45",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 8.6 / 10.6 / 15.6 l | 4-speed automatic transmission: 9.6 / 11.6 / 14.1 l | 5-speed automatic transmission: 8.8 / 10.7 / 14.6 l | 5-speed automatic transmission: 8.5 / 10.5 / 14.3 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional (until 05.1996) | 5-speed automatic transmission: optional (until 05.1996) | 5-speed automatic transmission: optional (from 06.1996)",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "717.4 / 722.3 / 722.5 / 722.6"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-280--W-140-E-28-1994---1998.xhtml?oid=4942"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2550 kg",
+      "height": "1486 mm",
+      "kerbWeight": "1890 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "5-speed manual transmission: 215 km/h | 4-speed automatic transmission: 210 km/h | 5-speed automatic transmission: 210 km/h | 5-speed automatic transmission: 210 km/h",
       "name": "S 280",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 142,
+      "powerPs": 193,
+      "powerRpm": "5500",
+      "prices": "03.1994: DM 84,467.50 08.1994: DM 86,422.50 05.1995: DM 88,550.00 03.1997: DM 90,275.00 04.1998: DM 92,104.00",
+      "productionPeriod": "03.1994 - 08.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "142 kW / 193 hp at 5500 rpm",
+      "ratedTorque": "270 Nm at 3750 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-280--W-140-E-28-1994---1998.xhtml?oid=4942"
         }
       ],
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-08",
+      "torqueNm": 270,
+      "torqueRpm": "3750",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 R 16 100 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-280--W-140-E-28-1994---1998.xhtml?oid=4942"
+              }
+            ],
+            "value": "a total of 22,784 (from 09.1992)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1886 mm"
     },
     "s-300-turbodiesel-140-135": {
+      "acceleration": "1: 11.2 s",
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
       "code": "140.135",
-      "engineType": "606.961",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection, exhaust TC with charge-air cooling and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 140 D 30 LA",
+      "displacement": "2996 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "606.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-300-Turbodiesel--W-140-D-30-LA-1996---1998.xhtml?oid=4941"
+              }
+            ],
+            "value": "OM 606 D 30 LA / 606.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1996-06",
-      "gearing": "722.6",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 6.7 / 8.7 / 11.2 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically-electronically controlled; Bosch 6-plunger injection pump / turbocharger with intercooling",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "1: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "722.6"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-300-Turbodiesel--W-140-D-30-LA-1996---1998.xhtml?oid=4941"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2610 kg",
+      "height": "1486 mm",
+      "kerbWeight": "1960 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "1: 206 km/h",
       "name": "S 300 Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 130,
+      "powerPs": 177,
+      "powerRpm": "4400",
+      "prices": "06.1996: DM 93,150.00 03.1997: DM 94,875.00 04.1998: DM 96,744.00",
+      "productionPeriod": "06.1995 / 06.1996 - 08.1998",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "130 kW / 177 hp at 4400 rpm",
+      "ratedTorque": "210 Nm at 1600 - 3600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-300-Turbodiesel--W-140-D-30-LA-1996---1998.xhtml?oid=4941"
         }
       ],
+      "steering": "recirculating-ball parameter power steering",
       "to": "1998-08",
-      "unitsProduced": "7,583"
+      "torqueNm": 210,
+      "torqueRpm": "1600 - 3600",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 R 16 100 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "7,583"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-300-Turbodiesel--W-140-D-30-LA-1996---1998.xhtml?oid=4941"
+              }
+            ],
+            "value": "7583"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1886 mm"
     },
     "s-320-140-032": {
+      "acceleration": "4-speed automatic transmission: 8.9 s | 5-speed automatic transmission: 8.9 s | 5-speed automatic transmission: 8.9 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "140.032",
-      "engineType": "104.994",
-      "gearing": "722.5 / 722.6",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 140 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "104.994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-320--W-140-E-32-1994---1998.xhtml?oid=4943"
+              }
+            ],
+            "value": "M 104 E 32 / 104.994"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 3.27 | 5-speed automatic transmission: 3.46 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 9.6 / 11.6 / 14.5 l | 5-speed automatic transmission: 8.8 / 10.7 / 14.9 l | 5-speed automatic transmission: 9.6 / 11.6 / 14.5 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM; from 06.1996: Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 05.1996) | 5-speed automatic transmission: optional (until 05.1996) | 5-speed automatic transmission: as standard (until 05.1996)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "722.5 / 722.6"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-320--W-140-E-32-1994---1998.xhtml?oid=4943"
+              }
+            ],
+            "value": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2550 kg",
+      "height": "1486 mm",
+      "kerbWeight": "1890 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "4-speed automatic transmission: 225 km/h | 5-speed automatic transmission: 225 km/h | 5-speed automatic transmission: 225 km/h",
       "name": "S 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 170,
+      "powerPs": 231,
+      "powerRpm": "5600",
+      "prices": "03.1994: DM 101,372.50 08.1994: DM 103,672.50 05.1995: DM 105,800.00 03.1997: DM 107,525.00 04.1998: DM 109,968.00",
+      "productionPeriod": "03.1994 - 09.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "170 kW / 231 hp at 5600 rpm",
+      "ratedTorque": "315 Nm at 3750 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-320--W-140-E-32-1994---1998.xhtml?oid=4943"
         }
       ],
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-09",
+      "torqueNm": 315,
+      "torqueRpm": "3750",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 R 16 100 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-320--W-140-E-32-1994---1998.xhtml?oid=4943"
+              }
+            ],
+            "value": "a total of 98,095 (from 01.1991)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
     },
     "s-320-long-140-033": {
       "code": "140.033",
@@ -314,33 +685,367 @@
       ],
       "unitsProduced": "combined *"
     },
+    "s-320-long-wheelbase-140-033": {
+      "acceleration": "5-speed automatic transmission: 8.9 s | 4-speed automatic transmission: 8.9 s | 5-speed automatic transmission: 8.9 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed) | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "140.033",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "V 140 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 104 E 32 / 104.994",
+      "finalDriveRatio": "5-speed automatic transmission: 3.46 | 4-speed automatic transmission: 3.27 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed automatic transmission: 9.6 / 11.6 / 14.5 l | 4-speed automatic transmission: 9.6 / 11.6 / 14.5 l | 5-speed automatic transmission: 8.8 / 10.7 / 14.9 l",
+      "fuelConsumptionBasis": "5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM; from 06.1996: Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59",
+      "gearShift": "5-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed automatic transmission: as standard (until 05.1996) | 4-speed automatic transmission: as standard (until 05.1996) | 5-speed automatic transmission: optional (until 05.1996)",
+      "gearboxDesign": "5-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed automatic transmission: 5-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2560 kg",
+      "height": "1486 mm",
+      "kerbWeight": "1900 kg",
+      "length": "5213 mm",
+      "maximumSpeed": "5-speed automatic transmission: 225 km/h | 4-speed automatic transmission: 225 km/h | 5-speed automatic transmission: 225 km/h",
+      "name": "S 320 long wheelbase",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 170,
+      "powerPs": 231,
+      "powerRpm": "5600",
+      "prices": "03.1994: DM 105,512.50 08.1994: DM 107,870.00 05.1995: DM 109,940.00 03.1997: DM 111,665.00 04.1998: DM 114,144.00",
+      "productionPeriod": "03.1994 - 09.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "170 kW / 231 hp at 5600 rpm",
+      "ratedTorque": "315 Nm at 3750 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-320-long-wheelbase--V-140-E-32-1994---1998.xhtml?oid=4939"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-09",
+      "torqueNm": 315,
+      "torqueRpm": "3750",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 R 16 100 V",
+      "unitsProduced": "a total of 85,346 (from 01.1991)",
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
     "s-350-turbodiesel-140-134": {
+      "acceleration": "1: 13.1 s",
+      "boreAndStroke": "89.0 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "140.134",
-      "engineType": "603.971",
-      "from": "1993-06",
-      "gearing": "722.3",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection, exhaust turbocharger and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 140 D 35 A",
+      "displacement": "3449 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "603.971"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-350-Turbodiesel--W-140-D-35-A-1994---1996.xhtml?oid=4951"
+              }
+            ],
+            "value": "OM 603 D 35 A / 603.971"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "1993-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-350-Turbodiesel--W-140-D-35-A-1994---1996.xhtml?oid=4951"
+              }
+            ],
+            "value": "1994-03"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 7.7 / 9.7 / 11.7 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 6-plunger injection pump / exhaust-gas turbocharger",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "722.3"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-350-Turbodiesel--W-140-D-35-A-1994---1996.xhtml?oid=4951"
+              }
+            ],
+            "value": "1: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2590 kg",
+      "height": "1486 mm",
+      "kerbWeight": "1940 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "1: 185 km/h",
       "name": "S 350 Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 110,
+      "powerPs": 150,
+      "powerRpm": "4000",
+      "prices": "03.1994: DM 88,837.50 08.1994: DM 90,907.50 05.1995: DM 93,150.00",
+      "productionPeriod": "03.1994 - 08.1996",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "110 kW / 150 hp at 4000 rpm",
+      "ratedTorque": "310 Nm at 2000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-350-Turbodiesel--W-140-D-35-A-1994---1996.xhtml?oid=4951"
         }
       ],
+      "steering": "recirculating-ball parameter power steering",
       "to": "1996-08",
-      "unitsProduced": "combined *"
+      "torqueNm": 310,
+      "torqueRpm": "2000",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 R 16 100 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-350-Turbodiesel--W-140-D-35-A-1994---1996.xhtml?oid=4951"
+              }
+            ],
+            "value": "a total of 20,518 (from 09.1990)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1886 mm"
     },
     "s-420-140-042": {
+      "acceleration": "4-speed automatic transmission: 8.3 s | 5-speed automatic transmission: 8.3 s",
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "140.042",
-      "engineType": "119.971 / 119.981",
-      "gearing": "722.3 / 722.6",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "11.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 140 E 42",
+      "displacement": "4196 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "119.971 / 119.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-420--W-140-E-42-1994---1998.xhtml?oid=4948"
+              }
+            ],
+            "value": "M 119 E 42 / 119.971; from 09.1995: 119.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 2.82 | 5-speed automatic transmission: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 9.7 / 11.7 / 16.0 l | 5-speed automatic transmission: 8.4 / 10.0 / 15.8 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "722.3 / 722.6"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-420--W-140-E-42-1994---1998.xhtml?oid=4948"
+              }
+            ],
+            "value": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2640 kg",
+      "height": "1486 mm",
+      "kerbWeight": "1990 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "4-speed automatic transmission: 245 km/h | 5-speed automatic transmission: 245 km/h",
       "name": "S 420",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 205,
+      "powerPs": 279,
+      "powerRpm": "5700",
+      "prices": "03.1994: DM 123,567.50 08.1994: DM 126,212.50 05.1995: DM 127,362.50 03.1997: DM 128,225.00 04.1998: DM 129,340.00",
+      "productionPeriod": "03.1994 - 08.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "205 kW / 279 hp at 5700 rpm",
+      "ratedTorque": "400 Nm at 3900 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-420--W-140-E-42-1994---1998.xhtml?oid=4948"
         }
       ],
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-08",
+      "torqueNm": 400,
+      "torqueRpm": "3900",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 ZR 16",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-420--W-140-E-42-1994---1998.xhtml?oid=4948"
+              }
+            ],
+            "value": "a total of 14,277 (from 08.1990)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
     },
     "s-420-coupe-140-063": {
       "code": "140.063",
@@ -370,18 +1075,210 @@
       ],
       "unitsProduced": "combined *"
     },
+    "s-420-long-wheelbase-140-043": {
+      "acceleration": "4-speed automatic transmission: 8.3 s | 5-speed automatic transmission: 8.3 s",
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.043",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "11.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 140 E 42",
+      "displacement": "4196 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 119 E 42 / 119.971; from 09.1995: 119.981",
+      "finalDriveRatio": "4-speed automatic transmission: 2.82 | 5-speed automatic transmission: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 9.7 / 11.7 / 16.0 l | 5-speed automatic transmission: 8.4 / 10.0 / 15.8 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2650 kg",
+      "height": "1486 mm",
+      "kerbWeight": "2000 kg",
+      "length": "5213 mm",
+      "maximumSpeed": "4-speed automatic transmission: 245 km/h | 5-speed automatic transmission: 245 km/h",
+      "name": "S 420 long wheelbase",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 205,
+      "powerPs": 279,
+      "powerRpm": "5700",
+      "prices": "03.1994: DM 127,707.50 08.1994: DM 130,352.50 05.1995: DM 131,502.50 03.1997: DM 132,365.00 04.1998: DM 133,516.00",
+      "productionPeriod": "03.1994 - 09.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "205 kW / 279 hp at 5700 rpm",
+      "ratedTorque": "400 Nm at 3900 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-420-long-wheelbase--V-140-E-42-1994---1998.xhtml?oid=4952"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-09",
+      "torqueNm": 400,
+      "torqueRpm": "3900",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 ZR 16",
+      "unitsProduced": "a total of 35,191 (from 08.1990)",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
     "s-500-140-050": {
+      "acceleration": "4-speed automatic transmission: 7.3 s | 5-speed automatic transmission: 7.3 s",
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "140.050",
-      "engineType": "119.970 / 119.980",
-      "gearing": "722.3 / 722.6",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0; from 09.1995: 11.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 140 E 50",
+      "displacement": "4973 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "119.970 / 119.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500--W-140-E-50-1994---1998.xhtml?oid=4947"
+              }
+            ],
+            "value": "M 119 E 50 / 119.970; from 09.1995: 119.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 2.65 | 5-speed automatic transmission: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 10.0 / 11.9 / 17.2 l | 5-speed automatic transmission: 8.7 / 10.3 / 17.2 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "722.3 / 722.6"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500--W-140-E-50-1994---1998.xhtml?oid=4947"
+              }
+            ],
+            "value": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2650 kg",
+      "height": "1486 mm",
+      "kerbWeight": "2000 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "4-speed automatic transmission: 250 km/h (electronically governed) | 5-speed automatic transmission: 250 km/h (electronically governed)",
       "name": "S 500",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 235,
+      "powerPs": 320,
+      "powerRpm": "5600",
+      "prices": "03.1994: DM 132,250.00 08.1994: DM 135,125.00 05.1995: DM 137,827.50 03.1997: DM 139,495.00 04.1998: DM 141,984.00",
+      "productionPeriod": "03.1994 - 08.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "235 kW / 320 hp at 5600 rpm",
+      "ratedTorque": "470 Nm at 3900 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500--W-140-E-50-1994---1998.xhtml?oid=4947"
         }
       ],
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-08",
+      "torqueNm": 470,
+      "torqueRpm": "3900",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 ZR 16",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500--W-140-E-50-1994---1998.xhtml?oid=4947"
+              }
+            ],
+            "value": "a total of 21,942 (from 07.1990)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
     },
     "s-500-coupe-140-070": {
       "code": "140.070",
@@ -411,18 +1308,334 @@
       ],
       "unitsProduced": "combined *"
     },
+    "s-500-long-wheelbase-140-051": {
+      "acceleration": "4-speed automatic transmission: 7.3 s | 5-speed automatic transmission: 7.3 s",
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.051",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0; from 09.1995: 11.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 140 E 50",
+      "displacement": "4973 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 119 E 50 / 119.970; from 09.1995: 119.980",
+      "finalDriveRatio": "4-speed automatic transmission: 2.65 | 5-speed automatic transmission: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 10.0 / 11.9 / 17.2 l | 5-speed automatic transmission: 8.7 / 10.3 / 17.2 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2660 kg",
+      "height": "1486 mm",
+      "kerbWeight": "2010 kg",
+      "length": "5213 mm",
+      "maximumSpeed": "4-speed automatic transmission: 250 km/h (electronically governed) | 5-speed automatic transmission: 250 km/h (electronically governed)",
+      "name": "S 500 long wheelbase",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 235,
+      "powerPs": 320,
+      "powerRpm": "5600",
+      "prices": "03.1994: DM 139,265.00 08.1994: DM 142,312.50 05.1995: DM 145,015.00 03.1997: DM 146,740.00 04.1998: DM 149,292.00",
+      "productionPeriod": "03.1994 - 09.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "235 kW / 320 hp at 5600 rpm",
+      "ratedTorque": "470 Nm at 3900 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500-long-wheelbase--V-140-E-50-1994---1998.xhtml?oid=4949"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-09",
+      "torqueNm": 470,
+      "torqueRpm": "3900",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 ZR 16",
+      "unitsProduced": "a total of 65,065 (from 07.1990)",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
+    "s-500-long-wheelbase-special-protection-edition-140-051": {
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.051",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0; from 09.1995: 11.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V/B 140 E 50 B6/B7",
+      "displacement": "4973 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 119 E 50 / 119.970; from 09.1995: 119.980",
+      "finalDriveRatio": "4-speed automatic transmission: 3.46 | 5-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, since 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "4100 kg",
+      "height": "1486 mm",
+      "kerbWeight": "3665 kg",
+      "length": "5213 mm",
+      "maximumSpeed": "4-speed automatic transmission: max. permissible speed dependent on tyres: 210 km/h | 5-speed automatic transmission: max. permissible speed dependent on tyres: 210 km/h",
+      "name": "S 500 long wheelbase (special protection edition)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 235,
+      "powerPs": 320,
+      "powerRpm": "5600",
+      "prices": "no list price",
+      "productionPeriod": "01.1994 - 2000",
+      "ratedOutput": "235 kW / 320 hp at 5600 rpm",
+      "ratedTorque": "470 Nm at 3900 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500-long-wheelbase-special-protection-edition--VB-140-E-50-B6B7-1994---2000.xhtml?oid=4954"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "torqueNm": 470,
+      "torqueRpm": "3900",
+      "track": "1606 / 1579 mm",
+      "tyres": "CT 265/40 R 500 114 H",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "CT 500 x 180 A",
+      "wheelbase": "3140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
+    "s-500-pullman-limousine-140-051": {
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.051",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "11.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 140 E 50 Pullman",
+      "displacement": "4973 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 119 E 50 / 119.980",
+      "finalDriveRatio": "1: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "microprocessor-controlled injection system w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "3150 kg",
+      "height": "1486 mm",
+      "kerbWeight": "2650 kg",
+      "length": "6213 mm",
+      "maximumSpeed": "1: max. permissible speed dependent on tyres: 210 km/h",
+      "name": "S 500 Pullman limousine",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 235,
+      "powerPs": 320,
+      "powerRpm": "5600",
+      "prices": "no list price",
+      "productionPeriod": "09.1997 - 2000",
+      "ratedOutput": "235 kW / 320 hp at 5600 rpm",
+      "ratedTorque": "470 Nm at 3900 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-500-Pullman-limousine--V-140-E-50-Pullman-1997---2000.xhtml?oid=4945"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "torqueNm": 470,
+      "torqueRpm": "3900",
+      "track": "1606 / 1579 mm",
+      "tyres": "255/45 ZR 18",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "8 1/2 J x 18 H 2",
+      "wheelbase": "4140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
     "s-600-140-056": {
+      "acceleration": "4-speed automatic transmission: 6.6 s | 5-speed automatic transmission: 6.6 s",
+      "boreAndStroke": "89.0 x 80.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "140.056",
-      "engineType": "120.980 / 120.982",
-      "gearing": "722.3 / 722.6",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "W 140 E 60",
+      "displacement": "5987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "120.980 / 120.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600--W-140-E-60-1994---1998.xhtml?oid=4950"
+              }
+            ],
+            "value": "M 120 E 60 / 120.980; from 09.1995: 120.982"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 2.65 | 5-speed automatic transmission: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 11.8 / 13.7 / 20.7 l | 5-speed automatic transmission: 10.0 / 12.1 / 20.6 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "722.3 / 722.6"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600--W-140-E-60-1994---1998.xhtml?oid=4950"
+              }
+            ],
+            "value": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2710 kg",
+      "height": "1482 mm",
+      "kerbWeight": "2180 kg",
+      "length": "5113 mm",
+      "maximumSpeed": "4-speed automatic transmission: 250 km/h (electronically governed) | 5-speed automatic transmission: 250 km/h (electronically governed)",
       "name": "S 600",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 290,
+      "powerPs": 394,
+      "powerRpm": "5200",
+      "prices": "03.1994: DM 201,940.00 08.1994: DM 206,022.50 03.1997: DM 206,080.00 04.1998: DM 207,872.00",
+      "productionPeriod": "03.1994 - 07.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "290 kW / 394 hp at 5200 rpm",
+      "ratedTorque": "570 Nm at 3800 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w140"
+        },
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600--W-140-E-60-1994---1998.xhtml?oid=4950"
         }
       ],
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-07",
+      "torqueNm": 570,
+      "torqueRpm": "3800",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 ZR 16",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w140"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600--W-140-E-60-1994---1998.xhtml?oid=4950"
+              }
+            ],
+            "value": "a total of 3399 (from 10.1990)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3040 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
     },
     "s-600-coupe-140-076": {
       "code": "140.076",
@@ -451,6 +1664,261 @@
         }
       ],
       "unitsProduced": "combined *"
+    },
+    "s-600-long-wheelbase-140-057": {
+      "acceleration": "4-speed automatic transmission: 6.6 s | 5-speed automatic transmission: 6.6 s",
+      "boreAndStroke": "89.0 x 80.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.057",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "V 140 E 60",
+      "displacement": "5987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 120 E 60 / 120.980; from 09.1995: 120.982",
+      "finalDriveRatio": "4-speed automatic transmission: 2.65 | 5-speed automatic transmission: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": "1994-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 11.8 / 13.7 / 20.7 l | 5-speed automatic transmission: 10.0 / 12.1 / 20.6 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "2720 kg",
+      "height": "1482 mm",
+      "kerbWeight": "2190 kg",
+      "length": "5213 mm",
+      "maximumSpeed": "4-speed automatic transmission: 250 km/h (electronically governed) | 5-speed automatic transmission: 250 km/h (electronically governed)",
+      "name": "S 600 long wheelbase",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 290,
+      "powerPs": 394,
+      "powerRpm": "5200",
+      "prices": "03.1994: DM 206,022.50 08.1994: DM 210,220.00 04.1998: DM 212,048.00",
+      "productionPeriod": "03.1994 - 09.1998",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "290 kW / 394 hp at 5200 rpm",
+      "ratedTorque": "570 Nm at 3800 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-long-wheelbase--V-140-E-60-1994---1998.xhtml?oid=4953"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "to": "1998-09",
+      "torqueNm": 570,
+      "torqueRpm": "3800",
+      "track": "1606 / 1579 mm",
+      "tyres": "235/60 ZR 16",
+      "unitsProduced": "a total of 32,517 (from 08.1990)",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 16 H 2",
+      "wheelbase": "3140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
+    "s-600-long-wheelbase-special-protection-version-140-057": {
+      "boreAndStroke": "89.0 x 80.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.057",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "V/B 140 E 60 B6/B7",
+      "displacement": "5987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 120 E 60 / 120.980; from 09.1995: 120.982",
+      "finalDriveRatio": "4-speed automatic transmission: 3.31 | 5-speed automatic transmission: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, since 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "4150 kg",
+      "height": "1482 mm",
+      "kerbWeight": "3715 kg",
+      "length": "5213 mm",
+      "maximumSpeed": "4-speed automatic transmission: max. permissible speed dependent on tyres: 210 km/h | 5-speed automatic transmission: max. permissible speed dependent on tyres: 210 km/h",
+      "name": "S 600 long wheelbase (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 290,
+      "powerPs": 394,
+      "powerRpm": "5200",
+      "prices": "no list price",
+      "productionPeriod": "01.1994 - 2000",
+      "ratedOutput": "290 kW / 394 hp at 5200 rpm",
+      "ratedTorque": "570 Nm at 3800 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-long-wheelbase-special-protection-version--VB-140-E-60-B6B7-1994---2000.xhtml?oid=4955"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "torqueNm": 570,
+      "torqueRpm": "3800",
+      "track": "1606 / 1579 mm",
+      "tyres": "CT 265/40 R 500 114 H",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "CT 500 x 180 A",
+      "wheelbase": "3140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
+    "s-600-pullman-limousine-140-057": {
+      "boreAndStroke": "89.0 x 80.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.057",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "V 140 E 60 Pullman",
+      "displacement": "5987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 120 E 60 / 120.982",
+      "finalDriveRatio": "1: 3.31",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "microprocessor-controlled injection system w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "1: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 5-speed automatic transmission",
+      "grossWeight": "3200 kg",
+      "height": "1482 mm",
+      "kerbWeight": "2700 kg",
+      "length": "6213 mm",
+      "maximumSpeed": "1: max. permissible speed dependent on tyres: 210 km/h",
+      "name": "S 600 Pullman limousine",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 290,
+      "powerPs": 394,
+      "powerRpm": "5200",
+      "prices": "no list price",
+      "productionPeriod": "07.1996 - 2000",
+      "ratedOutput": "290 kW / 394 hp at 5200 rpm",
+      "ratedTorque": "570 Nm at 3800 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-limousine--V-140-E-60-Pullman-1996---2000.xhtml?oid=4946"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "torqueNm": 570,
+      "torqueRpm": "3800",
+      "track": "1606 / 1579 mm",
+      "tyres": "255/45 ZR 18",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "8 1/2 J x 18 H 2",
+      "wheelbase": "4140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
+    },
+    "s-600-pullman-limousine-special-protection-version-140-057": {
+      "boreAndStroke": "89.0 x 80.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
+      "code": "140.057",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "12 / 60° V; light-alloy block",
+      "designName": "V/B 140 E 60 Pullman",
+      "displacement": "5987 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 120 E 60 / 120.980; from 09.1995: 120.982",
+      "finalDriveRatio": "4-speed automatic transmission: 3.31 | 5-speed automatic transmission: 3.31",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, since 12.1996 with Brake Assist; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "microprocessor-controlled injection system w/ hot-wire air-mass sensor (LH-Jetronic); from 09.1995 w/ HFM (Bosch ME engine management)",
+      "fuelTank": "above the rear axle / 100 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.59; II. 2.19; III. 1.41; IV. 1.0; V. 0.83; R. 3.16",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 08.1995) | 5-speed automatic transmission: as standard (from 09.1995)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "grossWeight": "4880 kg",
+      "height": "1482 mm",
+      "kerbWeight": "4400 kg",
+      "length": "6213 mm",
+      "maximumSpeed": "4-speed automatic transmission: max. permissible speed dependent on tyres: 160 km/h | 5-speed automatic transmission: max. permissible speed dependent on tyres: 160 km/h",
+      "name": "S 600 Pullman limousine (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 290,
+      "powerPs": 394,
+      "powerRpm": "5200",
+      "prices": "no list price",
+      "productionPeriod": "03.1995 - 2000",
+      "ratedOutput": "290 kW / 394 hp at 5200 rpm",
+      "ratedTorque": "570 Nm at 3800 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/S-600-Pullman-limousine-special-protection-version--VB-140-E-60-Pullman-1995---2000.xhtml?oid=4956"
+        }
+      ],
+      "steering": "recirculating-ball parameter power steering",
+      "torqueNm": 570,
+      "torqueRpm": "3800",
+      "track": "1606 / 1579 mm",
+      "tyres": "CT 265/40 R 500 114 H",
+      "valveOperation": "2 overhead camshafts per cylinder bank (intake camshafts adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "CT 500 x 180 A",
+      "wheelbase": "4140 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1886 mm"
     }
   }
 }
