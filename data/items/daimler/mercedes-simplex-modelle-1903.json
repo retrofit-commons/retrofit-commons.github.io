@@ -1,0 +1,101 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes-Simplex Modelle, 1903",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-Modelle-1903.xhtml?oid=5967"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-simplex-18-22-hp": {
+      "boreAndStroke": "90 x 120 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "650 kg",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "3054 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "three-quarter elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "maximumSpeed": "1: 70 km/h",
+      "name": "Mercedes-Simplex 18/22 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1903 - 1904",
+      "ratedOutput": "22 hp at 1200 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-1822-hp-1903---1904.xhtml?oid=5968"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1325 / 1325 mm",
+      "tyres": "pneumatic tyres",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake / overhead in centre of cylinder; 1 exhaust / lateral, vertical",
+      "wheelbase": "2100 or 2230 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    },
+    "mercedes-simplex-60-hp": {
+      "boreAndStroke": "140 x 150 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1300 kg",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "9235 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "under the car's rear / 120 l",
+      "gearShift": "1: shift lever, right exterior or interior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "height": "long-distance saloon: 2540 mm",
+      "kerbWeight": "long-distance saloon: 2230 kg",
+      "length": "long-distance saloon: 4730 mm",
+      "maximumSpeed": "1: 80 - 90 km/h",
+      "name": "Mercedes-Simplex 60 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1903 - 1905",
+      "ratedOutput": "60 hp at 1600 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-60-hp-1903---1905.xhtml?oid=5969"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1450 / 1450 mm",
+      "tyres": "front: 910 x 100; rear: 920 or 1020 x 120",
+      "valveOperation": "1 lateral camshaft",
+      "valves": "1 intake / overhead in centre of cylinder; 1 exhaust / lateral, vertical",
+      "wheelbase": "2650, 2750 or 3475 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)",
+      "width": "long-distance saloon: 1870 mm"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes-Simplex models, 1902",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-models-1902.xhtml?oid=5937"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-simplex-20-hp": {
+      "boreAndStroke": "100 x 130 mm",
+      "camshaftDrive": "via spur gears",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "4084 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "in front of the rear axle",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "maximumSpeed": "1: 75 km/h",
+      "name": "Mercedes-Simplex 20 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1902 - 1903",
+      "ratedOutput": "20 hp at 1050 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-20-hp-1902---1903.xhtml?oid=5938"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1414 / 1414 mm",
+      "tyres": "front: 910 x 90; rear: 1020 x 120",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheelbase": "2100 or 2400 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    },
+    "mercedes-simplex-28-hp": {
+      "boreAndStroke": "110 x 140 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1000 kg",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "compressionRatio": "4.5",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "5315 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "in front of the rear axle",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1650 kg",
+      "kerbWeight": "1250 kg",
+      "maximumSpeed": "1: 60 km/h",
+      "name": "Mercedes-Simplex 28 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "phaeton (4 seats): Mk. 20,000.-",
+      "productionPeriod": "1902 - 1903",
+      "ratedOutput": "32 hp at 1200 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-28-hp-1902---1903.xhtml?oid=5941"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1420 / 1420 mm",
+      "tyres": "front: 915 x 105; rear: 920 x 120",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheelbase": "2400 or 2620 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    },
+    "mercedes-simplex-40-hp": {
+      "boreAndStroke": "120 x 150 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1250 kg",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "4 / in-line (in pairs)",
+      "displacement": "6785 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "piston-type carburettor",
+      "fuelTank": "under the car's rear",
+      "gearShift": "1: shift lever, right exterior or interior (gate shift)",
+      "gearboxDesign": "1: gearwheel thrust transmission",
+      "gearing": "1: 4-speed manual transmission",
+      "maximumSpeed": "1: 75 - 80 km/h",
+      "name": "Mercedes-Simplex 40 hp",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1902 - 1903",
+      "ratedOutput": "45 hp at 1100 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-Simplex-40-hp-1902---1903.xhtml?oid=5939"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1450 / 1450 mm",
+      "tyres": "front: 910 x 90; rear: 920 or 1020 x 120",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheelbase": "2450 or 2600 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    }
+  }
+}

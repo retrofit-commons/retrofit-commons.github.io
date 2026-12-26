@@ -1,0 +1,100 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Mercedes six-cylinder models, 1907 - 1911",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-six-cylinder-models-1907---1911.xhtml?oid=5985"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "mercedes-65-hp-from-1909-37-70-hp": {
+      "boreAndStroke": "120 x 140 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1380 kg",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "6 / in-line (in pairs)",
+      "displacement": "9495 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: chain 1.65:1",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "double-piston-type carburettor",
+      "fuelTank": "under the car's rear",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "maximumSpeed": "1: 90 km/h",
+      "name": "Mercedes 65 hp, from 1909: 37/70 hp",
+      "parkingBrake": "mechanical, acting on rear wheels; hillholder",
+      "productionPeriod": "1907 - 1910",
+      "ratedOutput": "65 - 70 hp at 1300 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-65-hp-from-1909-3770-hp-1907---1910.xhtml?oid=5987"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1450 / 1450 mm",
+      "tyres": "front: 915 x 105; rear: 935 x 135",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheelbase": "3545 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    },
+    "mercedes-75-hp-39-75-hp-from-1909-39-80-hp": {
+      "boreAndStroke": "120 x 150 mm",
+      "camshaftDrive": "via spur gears",
+      "chassisWeight": "1450 kg",
+      "clutch": "1: coil spring clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "6 / in-line (in pairs)",
+      "displacement": "10180 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "chains",
+      "engineLayout": "front, longitudinal; vertical",
+      "finalDriveRatio": "1: chain 1.54:1",
+      "footBrake": "mechanical (water-cooled), acting on drive shaft",
+      "frame": "U-section pressed-steel frame",
+      "frontSprings": "semi-elliptical springs",
+      "frontSuspension": "rigid axle",
+      "fuelSystem": "double-piston-type carburettor",
+      "fuelTank": "under the car's rear",
+      "gearShift": "1: shift lever, right exterior (gate shift)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "maximumSpeed": "1: 95 km/h",
+      "name": "Mercedes 75 hp, 39/75 hp from 1909: 39/80 hp",
+      "parkingBrake": "mechanical, acting on rear wheels; hillholder",
+      "productionPeriod": "1907 - 1911",
+      "ratedOutput": "75 - 80 hp at 1300 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Mercedes-75-hp-3975-hp-from-1909-3980-hp-1907---1911.xhtml?oid=5986"
+        }
+      ],
+      "steering": "worm-and-nut steering, right-hand",
+      "track": "1450 / 1450 mm",
+      "tyres": "front: 920 x 120; rear: 935 x 135",
+      "valveOperation": "2 lateral camshafts",
+      "valves": "1 intake, 1 exhaust / lateral, vertical (T-disposition)",
+      "wheelbase": "3645 mm",
+      "wheels": "wooden-spoke wheels with steel rims (not detachable)"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Daimler motor carriage, 1886",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-motor-carriage-1886.xhtml?oid=5903"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-motor-carriage": {
+      "boreAndStroke": "70 x 120 mm",
+      "clutch": "1: wooden cone engageable into cast iron cone mounted to crankshaft",
+      "combustionPrinciple": "four-stroke",
+      "compressionRatio": "2.6",
+      "cylinderArrangement": "1 / vertical, vertical flywheel",
+      "displacement": "462 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "flat belt from the engine to the drive shaft; pinion gear on the drive shaft with external toothed rings at the rear wheels",
+      "engineLayout": "vertical, between front and rear bench",
+      "footBrake": "not fitted",
+      "frame": "wood, reinforced with iron",
+      "frontSprings": "full-elliptic springs",
+      "frontSuspension": "rigid axle",
+      "fuelConsumption": "1: 2 l",
+      "fuelSystem": "surface carburettor",
+      "fuelTank": "not fitted (2 l fuel in the surface carburettor)",
+      "gearShift": "1: traversing the belts by hand lever (whilst car is not in motion)",
+      "gearboxDesign": "1: two-stage pulley sets on output shaft and countershaft",
+      "gearing": "1: 2 forward gears, no reverse gear",
+      "height": "1695 mm",
+      "kerbWeight": "290 kg",
+      "length": "2530 mm",
+      "maximumSpeed": "1: 18 km/h",
+      "name": "Daimler motor carriage",
+      "parkingBrake": "pad brake, operated by hand crank; acting on rear wheels",
+      "prices": "not for sale",
+      "productionPeriod": "1886",
+      "ratedOutput": "1.1 hp at 650 rpm (maximum rpm 900 rpm)",
+      "rearSprings": "full-elliptic springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-motor-carriage-1886.xhtml?oid=5904"
+        }
+      ],
+      "steering": "fifth-wheel steering, operated via toothed sector and pinion",
+      "track": "1160 / 1160 mm",
+      "typeRemark": "experimental car",
+      "tyres": "iron tyres; 37 mm wide",
+      "unitsProduced": "1",
+      "valveOperation": "cornering groove control",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheelbase": "1300 mm",
+      "wheels": "wooden-spoke wheels; front 930 mm , rear 1165 mm",
+      "width": "1475 mm"
+    }
+  }
+}

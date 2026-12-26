@@ -1,0 +1,99 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Daimler wire-wheel car, 1889",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-wire-wheel-car-1889.xhtml?oid=5921"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-car-with-chain-drive-schroedter-car": {
+      "boreAndStroke": "67 x 108 mm - 75 x 120 mm",
+      "clutch": "1: cone clutch",
+      "combustionPrinciple": "four-stroke",
+      "cylinderArrangement": "2 / parallel",
+      "displacement": "760 cc - 1060 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "from the engine via chains to rear wheels",
+      "engineLayout": "vertical, in front of real axle under seat",
+      "footBrake": "not fitted",
+      "frame": "steel-tube frame",
+      "frontSprings": "not fitted",
+      "frontSuspension": "bicycle forks, no axle",
+      "fuelConsumption": "1: 2 l",
+      "fuelSystem": "surface carburettor",
+      "fuelTank": "not fitted (2 l fuel in the surface carburettor)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 3 forward gears, no reverse gear",
+      "kerbWeight": "550 - 600 kg",
+      "maximumSpeed": "1: 18 km/h",
+      "name": "Daimler car with chain drive (»Schroedter car«)",
+      "parkingBrake": "solid-rubber pad brakes, acting on solid-rubber tyres of rear wheels",
+      "productionPeriod": "1892 - 1895",
+      "ratedOutput": "1.8 hp at 750 rpm - 2.1 hp at 720 rpm",
+      "rearSprings": "semi-elliptical springs",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-car-with-chain-drive-Schroedter-car-1892---1895.xhtml?oid=5927"
+        }
+      ],
+      "steering": "steering of both bicycle forks via common steering track rod",
+      "track": "1150 / 1150 mm",
+      "tyres": "solid-rubber tyres",
+      "unitsProduced": "12",
+      "valveOperation": "cornering groove control",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheelbase": "1600 - 1700 mm",
+      "wheels": "wooden-spoke wheels; front 750 mm, rear 1000 mm"
+    },
+    "daimler-wire-wheeled-car": {
+      "boreAndStroke": "60 x 100 mm",
+      "clutch": "1: cone clutch",
+      "combustionPrinciple": "four-stroke",
+      "compressionRatio": "2.5",
+      "cylinderArrangement": "2 / V-type arrangement of 17 degrees",
+      "displacement": "565 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "directly via gear wheels to rear axle",
+      "engineLayout": "vertical, in front of real axle under seat",
+      "footBrake": "not fitted",
+      "frame": "steel-tube frame",
+      "frontSprings": "not fitted",
+      "frontSuspension": "bicycle forks, no axle",
+      "fuelConsumption": "1: 2 l",
+      "fuelSystem": "surface carburettor",
+      "fuelTank": "not fitted (2 l fuel in the surface carburettor)",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4 forward gears, no reverse gear",
+      "kerbWeight": "300 kg",
+      "maximumSpeed": "1: 18 km/h",
+      "name": "Daimler wire-wheeled car",
+      "parkingBrake": "external band brake in the left rear wheel",
+      "productionPeriod": "1889",
+      "ratedOutput": "1.5 hp at 700 rpm",
+      "rearSprings": "not fitted (the bench is mounted on small coil springs)",
+      "rearSuspension": "rigid axle",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-wire-wheeled-car-1889.xhtml?oid=5922"
+        }
+      ],
+      "steering": "steering of both bicycle forks via common steering track rod",
+      "track": "1150 / 1150 mm",
+      "tyres": "solid-rubber tyres",
+      "unitsProduced": "2",
+      "valveOperation": "cornering groove control",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheelbase": "1400 mm",
+      "wheels": "wire-spoke wheels; front 900 mm, rear 1000 mm"
+    }
+  }
+}

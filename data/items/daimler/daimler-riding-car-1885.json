@@ -1,0 +1,63 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/daimler",
+  "name": "Daimler riding car, 1885",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-riding-car-1885.xhtml?oid=5971"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "daimler-riding-car": {
+      "boreAndStroke": "58 x 100 mm",
+      "clutch": "1: not fitted",
+      "combustionPrinciple": "four-stroke",
+      "compressionRatio": "2.6",
+      "cylinderArrangement": "1 / vertical, vertical flywheel",
+      "displacement": "264 cc",
+      "drivenWheels": "rear wheel",
+      "driveshaft": "flat belt from the engine to the drive shaft; pinion gear on the drive shaft with internal toothed ring at the rear wheel",
+      "engineLayout": "vertical, below seat",
+      "footBrake": "not fitted",
+      "frame": "wood",
+      "frontSprings": "not fitted",
+      "frontSuspension": "in fork",
+      "fuelSystem": "surface carburettor",
+      "fuelTank": "not fitted (fuel in the surface carburettor)",
+      "gearShift": "1: traversing the belt by hand (whilst vehicle is not in motion)",
+      "gearboxDesign": "1: two-stage pulley sets on output shaft and countershaft",
+      "gearing": "1: 2 forward gears, no reverse gear",
+      "height": "1040 mm",
+      "kerbWeight": "90 kg",
+      "length": "1680 mm",
+      "maximumSpeed": "1: 12 km/h",
+      "name": "Daimler \"riding car\"",
+      "parkingBrake": "pad brake, operated by hand lever; acting on rear wheel",
+      "prices": "not for sale",
+      "productionPeriod": "1885",
+      "ratedOutput": "0.5 hp at 600 rpm",
+      "rearSprings": "not fitted",
+      "rearSuspension": "directly in the frame",
+      "sources": [
+        {
+          "retrieved": "2026-12-26",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Daimler-riding-car-1885.xhtml?oid=5972"
+        }
+      ],
+      "steering": "handlebar, operated directly",
+      "track": "stabilizing wheels: 550 mm",
+      "typeRemark": "experimental car",
+      "tyres": "iron tyres; 35 mm wide",
+      "unitsProduced": "1",
+      "valveOperation": "cornering groove control",
+      "valves": "1 intake (automatic) / overhead; 1 exhaust (controlled) / lateral, vertical",
+      "wheelbase": "1030 mm",
+      "wheels": "wooden-spoke wheels, 600 mm",
+      "width": "610 mm"
+    }
+  }
+}
