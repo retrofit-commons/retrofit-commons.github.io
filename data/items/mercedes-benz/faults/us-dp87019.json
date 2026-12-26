@@ -7,19 +7,17 @@
   "date": "1987-05",
   "evidence": "official",
   "name": "Investigation: sudden acceleration (US DP87019)",
-  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1987-10. NHTSA lists it for 190, model years 1984, 1985, 1986.",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1987-10. NHTSA lists it for 190, 300, 500, model years 1984, 1985, 1986.",
   "sources": [
     {
-      "retrieved": "2026-12-24",
+      "retrieved": "2026-12-26",
       "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
     }
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 1984,
-      "of": "items/mercedes-benz/190-w201/model-year",
-      "to": 1986
-    }
+    "items/mercedes-benz/190-w201",
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126"
   ]
 }

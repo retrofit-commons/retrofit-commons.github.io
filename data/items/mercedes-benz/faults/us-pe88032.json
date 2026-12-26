@@ -7,19 +7,17 @@
   "date": "1988-03",
   "evidence": "official",
   "name": "Investigation: abs failures (US PE88032)",
-  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1988-05. NHTSA lists it for 190, model years 1985, 1986, 1987.",
+  "notes": "A defect investigation by the US National Highway Traffic Safety Administration, which is not by itself a finding of a defect. It was closed in 1988-05. NHTSA lists it for 190, 300, 560, model years 1985, 1986, 1987.",
   "sources": [
     {
-      "retrieved": "2026-12-24",
+      "retrieved": "2026-12-26",
       "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
     }
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 1985,
-      "of": "items/mercedes-benz/190-w201/model-year",
-      "to": 1987
-    }
+    "items/mercedes-benz/190-w201",
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126"
   ]
 }

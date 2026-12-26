@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-26",
+  "name": "No United States defect investigation found",
+  "noteType": "empty-search",
+  "sources": [
+    {
+      "retrieved": "2026-12-26",
+      "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
+    }
+  ],
+  "text": "No model name in the National Highway Traffic Safety Administration's file of defect investigations identifies this car. Other countries' investigations have not been searched.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/114-115-series"
+  ]
+}
