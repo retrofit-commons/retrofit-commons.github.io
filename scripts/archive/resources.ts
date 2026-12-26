@@ -22,13 +22,16 @@ const pages = [...manifest].flatMap(([key, { status, url }]) => {
   const page = status === "fetched" && !key.includes("-") ? html(key) : undefined
   if (page === undefined || !propertiesOf(page).every(({ code }) => eventCodes.test(code))) return []
   const [section, subsection] = crumbsOf(page)
-  if (section === undefined) return []
   // An event's date is a fact and is kept; its description is the archive's prose and is not.
   const dates = [...new Set(propertiesOf(page).filter(({ code }) => code === "EVT_DATUM").map(({ value }) => value))]
-  const heading = titleOf(page) ?? section.name
+  // A section's own page has no trail leading to it, and is named by its title.
+  const heading = titleOf(page) ?? section?.name
+  if (heading === undefined) throw new Error(`${url} has neither a title nor a trail`)
   const title = dates.length === 0 ? heading : `${heading} (${dates.join(", ")})`
 
-  return [{ url, title, group: subsection === undefined ? section.name : `${section.name}: ${subsection.name}` }]
+  const name = section?.name ?? heading
+
+  return [{ url, title, group: subsection === undefined ? name : `${name}: ${subsection.name}` }]
 })
 
 rmSync(folder, { recursive: true, force: true })
