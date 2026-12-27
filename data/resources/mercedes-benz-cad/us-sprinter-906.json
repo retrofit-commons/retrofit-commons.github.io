@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "2D DXF drawings of the Sprinter (906) (United States)",
+  "notes": "Published by Mercedes-Benz and downloadable without signing in, in large zip archives: cargo, passenger and cab chassis drawings. Two-dimensional only.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20260714065420/https://www.mbvans.com/en/upfitter/tech-info/drawings/2d",
+      "retrieved": "2026-12-27",
+      "title": "Mercedes-Benz Vans Upfitter Portal: 2D drawings (US)",
+      "url": "https://www.mbvans.com/en/upfitter/tech-info/drawings/2d"
+    }
+  ],
+  "type": "resource",
+  "url": "https://www.mbvans.com/en/upfitter/tech-info/drawings/2d",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2016
+    }
+  ]
+}

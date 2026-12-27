@@ -47,7 +47,7 @@ A record's path is its id and its address, and another record names it by writin
 | `item` | a thing: a host, an engine, a factory option, a part | `kind`, `name`, `sources`, and whatever its kind declares |
 | `claim` | a statement relating things | `relation`, `roles`, and usually `sources` and `when` |
 | `issue` | a fault, recall or other problem | `name`, `code`, `category`, `symptoms`, `remedy`, `checks`, `warning`, `when` |
-| `resource` | a manual, diagram or guide | `name`, `resourceType`, `url`, `when` |
+| `resource` | a manual, diagram, CAD drawing or model, or guide | `name`, `resourceType`, `url`, `when` |
 | `organisation` | a maker, publisher or supplier | `name`, `url`, `activity`, `location` |
 | `note` | something research did not settle | `name`, `noteType`, `text`, `when` |
 

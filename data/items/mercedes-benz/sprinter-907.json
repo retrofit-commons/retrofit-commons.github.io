@@ -1,0 +1,44 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "907",
+    "C907"
+  ],
+  "body": {
+    "van": {
+      "code": "907",
+      "name": "Van",
+      "sources": [
+        {
+          "archive": "https://web.archive.org/web/20260714065420/https://www.mbvans.com/en/upfitter/tech-info/drawings/2d",
+          "retrieved": "2026-12-27",
+          "title": "Mercedes-Benz Vans Upfitter Portal: 2D drawings (US)",
+          "url": "https://www.mbvans.com/en/upfitter/tech-info/drawings/2d"
+        },
+        {
+          "retrieved": "2026-12-27",
+          "title": "Bodybuilder Portal: technology and information, vans",
+          "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/transporter/technik-und-informationen"
+        }
+      ]
+    }
+  },
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Sprinter (907)",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20260714065420/https://www.mbvans.com/en/upfitter/tech-info/drawings/2d",
+      "retrieved": "2026-12-27",
+      "title": "Mercedes-Benz Vans Upfitter Portal: 2D drawings (US)",
+      "url": "https://www.mbvans.com/en/upfitter/tech-info/drawings/2d"
+    },
+    {
+      "retrieved": "2026-12-27",
+      "title": "Bodybuilder Portal: technology and information, vans",
+      "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/transporter/technik-und-informationen"
+    }
+  ],
+  "type": "item"
+}

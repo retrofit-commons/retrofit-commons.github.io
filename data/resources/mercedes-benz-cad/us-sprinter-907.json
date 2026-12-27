@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "2D DXF drawings of the Sprinter and eSprinter (907) (United States)",
+  "notes": "Published by Mercedes-Benz and downloadable without signing in, in large zip archives: Sprinter cargo, passenger, cab chassis and crew drawings from model year 2020, and the eSprinter cargo van from 2024. The 2019 drawings on the page are PDF only. Two-dimensional only.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20260714065420/https://www.mbvans.com/en/upfitter/tech-info/drawings/2d",
+      "retrieved": "2026-12-27",
+      "title": "Mercedes-Benz Vans Upfitter Portal: 2D drawings (US)",
+      "url": "https://www.mbvans.com/en/upfitter/tech-info/drawings/2d"
+    }
+  ],
+  "type": "resource",
+  "url": "https://www.mbvans.com/en/upfitter/tech-info/drawings/2d",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/sprinter-907/model-year"
+    }
+  ]
+}

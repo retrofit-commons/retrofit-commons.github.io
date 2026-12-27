@@ -229,7 +229,7 @@ export const issueFields = {
 export const resourceFields = {
   type: z.literal("resource"),
   name: text,
-  resourceType: z.enum(["manual", "wiring-diagram", "fitting-guide", "guide", "other"]),
+  resourceType: z.enum(["manual", "wiring-diagram", "cad-model", "fitting-guide", "guide", "other"]),
   url: webUrl.optional(),
   reference: text.optional(),
   notes: text.optional(),
