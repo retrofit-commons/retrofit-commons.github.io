@@ -23,3 +23,8 @@ globalStyle("td li", { overflowWrap: "normal" })
 globalStyle("a[data-underline][href]", { paddingBlock: "0.4rem", paddingInline: "3px", marginInline: "-3px" })
 
 export const wrapped = style({ whiteSpace: "pre-wrap" })
+// The typography styles paint inline code, which within a wrapped block would mark each line apart and indent the first.
+globalStyle(`${wrapped} code`, { padding: 0, background: "transparent", borderRadius: 0 })
+
+// The default border of an unchecked box or an unfocused list is under 3:1 against its background.
+globalStyle('input[type="checkbox"]:not(:checked, :indeterminate), select:not(:focus)', { borderColor: "var(--mantine-color-dimmed) !important" })

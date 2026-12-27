@@ -13,7 +13,7 @@ export function Outline({ headings }: Readonly<{ headings: readonly OutlineHeadi
       <Text size="sm" fw={700} mb="xs">
         On this page
       </Text>
-      <TableOfContents size="sm" scrollSpyOptions={options} initialData={headings.map((heading) => ({ ...heading, depth: 2 }))} getControlProps={({ data: heading }) => ({ component: "a", href: `#${heading.id}`, children: heading.value })} />
+      <TableOfContents size="sm" scrollSpyOptions={options} initialData={headings.map((heading) => ({ ...heading, depth: 2 }))} getControlProps={({ active, data: heading }) => ({ component: "a", href: `#${heading.id}`, "aria-current": active ? "location" : undefined, children: heading.value })} />
     </Box>
   )
 }

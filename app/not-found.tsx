@@ -1,6 +1,11 @@
 import { Anchor, Text, Title } from "@mantine/core"
+import type { Metadata } from "next"
 import type { ReactNode } from "react"
+import { documentTitle } from "../src/headline.ts"
+import { siteName } from "../src/social.ts"
 import { Shell } from "./_components/shell.tsx"
+
+export const metadata: Metadata = { title: documentTitle("Page not found", siteName) }
 
 export default function NotFound(): ReactNode {
   return (

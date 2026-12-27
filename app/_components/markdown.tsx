@@ -1,4 +1,4 @@
-import { Alert, Anchor, TableScrollContainer, Typography } from "@mantine/core"
+import { Alert, Anchor, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableThead, TableTr, Typography } from "@mantine/core"
 import { Info, TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
 import ReactMarkdown from "react-markdown"
@@ -57,11 +57,17 @@ export function markdown({ source, path }: Readonly<{ source: string; path: stri
             )
           },
           pre: ({ children }) => <pre className={wrapped}>{children}</pre>,
+          // Wide enough that a column of prose keeps more than a few words to a line, and focusable so that the keyboard can scroll it.
           table: ({ children }) => (
-            <TableScrollContainer minWidth={0} type="native">
-              <table>{children}</table>
+            <TableScrollContainer minWidth={400} type="native" tabIndex={0}>
+              <Table>{children}</Table>
             </TableScrollContainer>
           ),
+          thead: ({ children }) => <TableThead>{children}</TableThead>,
+          tbody: ({ children }) => <TableTbody>{children}</TableTbody>,
+          tr: ({ children }) => <TableTr>{children}</TableTr>,
+          th: ({ children, style }) => <TableTh style={style}>{children}</TableTh>,
+          td: ({ children, style }) => <TableTd style={style}>{children}</TableTd>,
         },
       })}
     </Typography>
