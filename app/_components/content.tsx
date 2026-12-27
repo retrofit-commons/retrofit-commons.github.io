@@ -1,4 +1,4 @@
-import { Anchor, Box, Code, Flex, Text, Title } from "@mantine/core"
+import { Anchor, Box, Code, Flex, List, ListItem, Text, Title } from "@mantine/core"
 import { Pencil } from "lucide-react"
 import type { ReactNode } from "react"
 import { wrapped } from "../_theme/elements.css.ts"
@@ -21,7 +21,7 @@ import { Contribute, fileActions, type Action } from "./contribute.tsx"
 function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
   return (
     <Box mt="xl" data-pagefind-ignore>
-      <Anchor href={`${repository}/edit/main/${written.file}`} size="sm" display="inline-flex">
+      <Anchor href={`${repository}/edit/main/${written.file}`} size="sm" display="inline-flex" style={{ alignItems: "center" }}>
         <Pencil size={14} aria-hidden="true" />
         &nbsp;Edit this page
       </Anchor>
@@ -74,7 +74,7 @@ function listActions(records: Node["type"], path: string): Action[] {
     ? []
     : [
         { label: found.label, href: found.href(path), icon: "add" },
-        { label: "Browse the data folder", href: directoryUrl(found.directory), icon: "folder" },
+        { label: "Browse folder", href: directoryUrl(found.directory), icon: "folder" },
       ]
 }
 
@@ -137,13 +137,21 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
   if (content.type === "guide") return <Guide id={content.id} written={content.written} path={path} />
   if (content.type === "licences") {
     return (
-      <Frame searched={false}>
+      <Frame searched={false} outline={content.texts.map(({ name }) => ({ id: name.toLowerCase(), value: name }))}>
         <Title order={1} mb="md">
           {title}
         </Title>
         <Text>
-          Which licence covers what is set out under <Anchor href="/#licences">Licences</Anchor> on the home page.
+          Which licence covers what is set out in the <Anchor href="/#licences">licence summary on the home page</Anchor>.
         </Text>
+        {/* The outline beside the text is left out on a narrow screen. */}
+        <List hiddenFrom="lg" mt="md" withPadding>
+          {content.texts.map(({ name }) => (
+            <ListItem key={name}>
+              <Anchor href={`#${name.toLowerCase()}`}>{name}</Anchor>
+            </ListItem>
+          ))}
+        </List>
         {content.texts.map(({ name, text }) => (
           <section key={name}>
             <Title order={2} id={name.toLowerCase()} mt="xl" mb="sm">
@@ -165,9 +173,9 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
     // A list of records is left out of search, which finds each record on its own page.
     <Frame outline={records === undefined ? headings : []} wide={records !== undefined} searched={records === undefined}>
       {body}
+      {section === undefined ? null : <PageList section={section} />}
       {records === undefined ? <Contribute actions={[{ label: "Suggest a correction", href: issueUrl("correct-or-add", `Correction: ${title}`, about(path, [written.file])), icon: "correct" }]} /> : <Contribute actions={listActions(records, path)} />}
       {records === undefined ? null : <DataTable table={listingTable(entries(records))} />}
-      {section === undefined ? null : <PageList section={section} />}
       <EditLink written={written} />
     </Frame>
   )

@@ -6,7 +6,7 @@ To see what fits, start with [Items](https://retrofit-commons.github.io/items) o
 
 ## Contributing
 
-Open an issue with the "Report a fitment" or "Add a part" form, or send a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it covers evidence, privacy, copyright, safety, records and guides.
+Open an issue with the ["Report a fitment"](https://github.com/retrofit-commons/retrofit-commons.github.io/issues/new?template=report-a-fitment.yml), ["Add a part"](https://github.com/retrofit-commons/retrofit-commons.github.io/issues/new?template=add-a-part.yml) or ["Correct or add information"](https://github.com/retrofit-commons/retrofit-commons.github.io/issues/new?template=correct-or-add.yml) form, or send a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it covers evidence, privacy, copyright, safety, records and guides.
 
 ## Getting started
 

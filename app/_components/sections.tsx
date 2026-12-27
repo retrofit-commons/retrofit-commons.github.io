@@ -138,7 +138,7 @@ export function SectionList(): ReactNode {
         {sections.map(({ id, value }) => {
           const on = !hidden.includes(id)
           // A tab marks only the one chosen, so while stacked each is marked as switched on or off here.
-          const marked = stacked ? { "data-active": on ? true : undefined, "aria-selected": on, tabIndex: 0, onClick: () => { toggle(id) } } : {}
+          const marked = stacked ? { "data-active": on ? true : undefined, "aria-selected": on, tabIndex: 0, onClick: () => { toggle(id) } } : { "aria-controls": `${id}-panel` }
 
           return (
             <Tabs.Tab key={id} id={`${id}-tab`} value={id} data-section={id} {...marked}>
@@ -162,7 +162,7 @@ export function Section({ heading, searched = true, children }: Readonly<{ headi
 
   return (
     // Hidden by its style, so that search still reads it from the page as built.
-    <Box component="section" data-tabled={viewed ? true : undefined} data-pagefind-ignore={searched ? undefined : true} display={shown ? undefined : "none"}>
+    <Box component="section" id={tabbed ? `${id}-panel` : undefined} role={tabbed ? "tabpanel" : undefined} aria-labelledby={tabbed ? `${id}-tab` : undefined} data-tabled={viewed ? true : undefined} data-pagefind-ignore={searched ? undefined : true} display={shown ? undefined : "none"}>
       {tabbed ? <VisuallyHidden component="div">{title}</VisuallyHidden> : title}
       {children}
     </Box>

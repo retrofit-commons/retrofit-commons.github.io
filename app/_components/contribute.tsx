@@ -20,7 +20,7 @@ export function fileActions(files: readonly string[]): Action[] {
 /** Links that ask for a change to what is shown, or lead to where it is kept. They are left out of search. */
 export function Contribute({ actions }: Readonly<{ actions: readonly Action[] }>): ReactNode {
   return (
-    <Group component="nav" aria-label="Improve this page" gap="md" mb="md" data-pagefind-ignore>
+    <Group component="nav" aria-label="Improve this page" gap="md" mb="md" style={{ rowGap: 0 }} data-pagefind-ignore>
       {actions.map(({ label, href, icon }) => {
         const Icon = icons[icon]
 
