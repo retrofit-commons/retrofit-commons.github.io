@@ -105,7 +105,7 @@ export function HostTables({ host, id, headings, list }: Readonly<{ host: string
           </Text>
         </>
       ) : null}
-      <UnitBar model={model} id={id} host={host} groups={groups} chosen={chosen} unit={unit} onChoose={choose} />
+      <UnitBar model={model} id={id} host={host} groups={groups} chosen={chosen} unit={unit} onChoose={choose} hint={headings.length > 0 && model.nodes.get(id)?.type !== "configuration" ? "Choose what yours has to narrow the tables to it." : undefined} />
       {list ? <SectionList /> : null}
       <Tables tables={found} />
       {headings.filter((heading) => !found.some((table) => table.heading === heading)).map((heading) => (
