@@ -2,6 +2,8 @@
 
 Shared hardware, electronics and modification knowledge for vehicles, appliances and other equipment, starting with Mercedes and BMW cars. The repository holds JSON records and Markdown guides about any kind of equipment, and builds them into the site at [retrofit-commons.github.io](https://retrofit-commons.github.io), a statically exported Next.js site written in TypeScript.
 
+To see what fits, start with [Items](https://retrofit-commons.github.io/items) or [Compatibility](https://retrofit-commons.github.io/compatibility).
+
 ## Contributing
 
 Open an issue with the "Report a fitment" or "Add a part" form, or send a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: it covers evidence, privacy, copyright, safety, records and guides.

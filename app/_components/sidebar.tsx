@@ -2,7 +2,7 @@
 
 import { ActionIcon, Box, Flex, List, NavLink, Text } from "@mantine/core"
 import { ChevronDown, ChevronRight } from "lucide-react"
-import { type ReactNode, useState } from "react"
+import { type ReactNode, useRef, useState } from "react"
 import { type Branch, childrenAt } from "../../src/navigation.ts"
 
 let loading: Promise<Branch[]> | undefined
@@ -11,6 +11,7 @@ const isTree = (value: unknown): value is Branch[] => Array.isArray(value) && va
 
 /** The whole tree, fetched once, when a branch this page does not carry is first opened. */
 async function full(): Promise<Branch[]> {
+  // A failure is forgotten, so that the next try fetches again.
   loading ??= fetch("/navigation.json").then(async (response): Promise<Branch[]> => {
     if (!response.ok) throw new Error(`navigation.json: ${String(response.status)}`)
 
@@ -18,6 +19,9 @@ async function full(): Promise<Branch[]> {
     if (!isTree(tree)) throw new Error("navigation.json is not a tree of pages")
 
     return tree
+  }).catch((error: unknown) => {
+    loading = undefined
+    throw error
   })
 
   return loading
@@ -27,12 +31,21 @@ function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly s
   const [open, setOpen] = useState(item.items !== undefined)
   const [children, setChildren] = useState(item.items)
   const [partial, setPartial] = useState(item.closed === true && item.items !== undefined)
+  const [failed, setFailed] = useState(false)
+  const list = useRef<HTMLDivElement>(null)
   const here = [...trail, item.text]
   const load = (): void => {
-    void full().then((tree) => {
-      setChildren(childrenAt(tree, here))
-      setPartial(false)
-    })
+    setFailed(false)
+    void full()
+      .then((tree) => {
+        // The button that asked goes away with the rest still to show, so focus moves to the list.
+        if (partial) list.current?.focus()
+        setChildren(childrenAt(tree, here))
+        setPartial(false)
+      })
+      .catch(() => {
+        setFailed(true)
+      })
   }
   const toggle = (): void => {
     setOpen(!open)
@@ -53,11 +66,12 @@ function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly s
         </Flex>
       )}
       {open && children !== undefined ? (
-        <Box pl="sm">
+        <Box pl="sm" ref={list} tabIndex={-1}>
           <Tree items={children} trail={here} path={path} />
           {partial ? <NavLink component="button" type="button" label={`Show all under ${item.text}`} onClick={load} /> : null}
         </Box>
       ) : null}
+      {open && failed ? <NavLink component="button" type="button" label={`Could not load ${item.text}. Try again`} onClick={load} /> : null}
     </li>
   )
 }

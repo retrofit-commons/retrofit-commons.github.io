@@ -4,7 +4,7 @@ import { test } from "node:test"
 import type { NavigationItem } from "./derive.ts"
 import { alertProperty, remarkAlerts, siteLink, withoutFrontMatter } from "./markdown.ts"
 import { childrenAt, prune } from "./navigation.ts"
-import { excerptPieces, hit } from "./search.ts"
+import { excerptPieces, hit, search } from "./search.ts"
 import { site } from "./site.ts"
 import { recordTable } from "./table.ts"
 import { pagesIn, writtenSections } from "./written.ts"
@@ -72,4 +72,14 @@ void test("every record and hand-written page of the repository has an address",
   for (const id of model.nodes.keys()) assert.ok(routes.has(`/${id}`), id)
   const written = writtenSections.flatMap((section) => [`/${section}`, ...pagesIn(root, section).map(({ link }) => link)])
   for (const path of ["/", "/CONTRIBUTING", "/licences", "/items", "/compatibility", ...written]) assert.ok(routes.has(path), path)
+})
+
+await test("a search says how many results there are, not only those it returns", async () => {
+  const result = { data: async () => Promise.resolve({ meta: { title: "A" }, url: "/a.html", excerpt: "a" }) }
+  const module = { debouncedSearch: async () => Promise.resolve({ results: [result, result, result] }) }
+  const limit = 2
+  const found = await search(module, "a", limit)
+
+  assert.equal(found?.hits.length, limit)
+  assert.equal(found.total, [result, result, result].length)
 })
