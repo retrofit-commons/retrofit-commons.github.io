@@ -37,8 +37,14 @@ export function hit(data: unknown): Hit {
 
 const callable = (value: unknown): value is (...arguments_: readonly unknown[]) => unknown => typeof value === "function"
 
+/** The first `limit` results, and how many there are in all. */
+export interface Found {
+  hits: Hit[]
+  total: number
+}
+
 /** Searches with Pagefind's browser module. Undefined when a later search replaced this one before it ran. */
-export async function search(pagefind: unknown, term: string, limit: number): Promise<Hit[] | undefined> {
+export async function search(pagefind: unknown, term: string, limit: number): Promise<Found | undefined> {
   const debounced = field(pagefind, "debouncedSearch")
   if (!callable(debounced)) throw new Error("this is not Pagefind's module")
   const response: unknown = await debounced(term)
@@ -46,7 +52,7 @@ export async function search(pagefind: unknown, term: string, limit: number): Pr
   const results = field(response, "results")
   if (!Array.isArray(results)) throw new Error("the search index gave no results list")
 
-  return Promise.all(
+  const hits = await Promise.all(
     results.slice(0, limit).map(async (result: unknown) => {
       const data = field(result, "data")
       if (!callable(data)) throw new Error("a search result has no data")
@@ -54,4 +60,6 @@ export async function search(pagefind: unknown, term: string, limit: number): Pr
       return hit(await data())
     }),
   )
+
+  return { hits, total: results.length }
 }
