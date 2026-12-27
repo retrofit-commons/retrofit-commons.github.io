@@ -1,0 +1,227 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "2D drawings and 3D data for vans (Mercedes-Benz Bodybuilder Portal)",
+  "notes": "The portal's table of benefits gives 2D chassis drawings and 3D data to registered bodybuilders, not to unregistered visitors. Its model list includes these vans, current or archived; each model page says further technical data appears after signing in, which was not done, so which of them have 3D data is not known.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "retrieved": "2026-12-27",
+      "title": "Bodybuilder Portal: technology and information, vans",
+      "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/transporter/technik-und-informationen"
+    },
+    {
+      "retrieved": "2026-12-27",
+      "title": "Bodybuilder Portal: the portal at a glance",
+      "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/portal-im-ueberblick"
+    }
+  ],
+  "type": "resource",
+  "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/transporter/technik-und-informationen",
+  "when": {
+    "kind": "or",
+    "left": {
+      "kind": "or",
+      "left": {
+        "kind": "or",
+        "left": {
+          "kind": "or",
+          "left": {
+            "kind": "or",
+            "left": {
+              "kind": "or",
+              "left": {
+                "kind": "or",
+                "left": {
+                  "kind": "or",
+                  "left": {
+                    "kind": "or",
+                    "left": {
+                      "kind": "or",
+                      "left": {
+                        "kind": "or",
+                        "left": {
+                          "kind": "or",
+                          "left": {
+                            "kind": "or",
+                            "left": {
+                              "kind": "compare",
+                              "left": {
+                                "key": "items/mercedes-benz/sprinter-first-generation-w901-to-w905",
+                                "kind": "reference"
+                              },
+                              "op": "eq",
+                              "right": {
+                                "kind": "booleanLiteral",
+                                "value": true
+                              }
+                            },
+                            "right": {
+                              "kind": "compare",
+                              "left": {
+                                "key": "items/mercedes-benz/sprinter-906",
+                                "kind": "reference"
+                              },
+                              "op": "eq",
+                              "right": {
+                                "kind": "booleanLiteral",
+                                "value": true
+                              }
+                            }
+                          },
+                          "right": {
+                            "kind": "compare",
+                            "left": {
+                              "key": "items/mercedes-benz/sprinter-907",
+                              "kind": "reference"
+                            },
+                            "op": "eq",
+                            "right": {
+                              "kind": "booleanLiteral",
+                              "value": true
+                            }
+                          }
+                        },
+                        "right": {
+                          "kind": "compare",
+                          "left": {
+                            "key": "items/mercedes-benz/vito-447",
+                            "kind": "reference"
+                          },
+                          "op": "eq",
+                          "right": {
+                            "kind": "booleanLiteral",
+                            "value": true
+                          }
+                        }
+                      },
+                      "right": {
+                        "kind": "compare",
+                        "left": {
+                          "key": "items/mercedes-benz/vito-639",
+                          "kind": "reference"
+                        },
+                        "op": "eq",
+                        "right": {
+                          "kind": "booleanLiteral",
+                          "value": true
+                        }
+                      }
+                    },
+                    "right": {
+                      "kind": "compare",
+                      "left": {
+                        "key": "items/mercedes-benz/v-class-638",
+                        "kind": "reference"
+                      },
+                      "op": "eq",
+                      "right": {
+                        "kind": "booleanLiteral",
+                        "value": true
+                      }
+                    }
+                  },
+                  "right": {
+                    "kind": "compare",
+                    "left": {
+                      "key": "items/mercedes-benz/vario",
+                      "kind": "reference"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "booleanLiteral",
+                      "value": true
+                    }
+                  }
+                },
+                "right": {
+                  "kind": "compare",
+                  "left": {
+                    "key": "items/mercedes-benz/vario-bm670",
+                    "kind": "reference"
+                  },
+                  "op": "eq",
+                  "right": {
+                    "kind": "booleanLiteral",
+                    "value": true
+                  }
+                }
+              },
+              "right": {
+                "kind": "compare",
+                "left": {
+                  "key": "items/mercedes-benz/vaneo-w414",
+                  "kind": "reference"
+                },
+                "op": "eq",
+                "right": {
+                  "kind": "booleanLiteral",
+                  "value": true
+                }
+              }
+            },
+            "right": {
+              "kind": "compare",
+              "left": {
+                "key": "items/mercedes-benz/citan-w415",
+                "kind": "reference"
+              },
+              "op": "eq",
+              "right": {
+                "kind": "booleanLiteral",
+                "value": true
+              }
+            }
+          },
+          "right": {
+            "kind": "compare",
+            "left": {
+              "key": "items/mercedes-benz/citan-w420",
+              "kind": "reference"
+            },
+            "op": "eq",
+            "right": {
+              "kind": "booleanLiteral",
+              "value": true
+            }
+          }
+        },
+        "right": {
+          "kind": "compare",
+          "left": {
+            "key": "items/mercedes-benz/x-class-470",
+            "kind": "reference"
+          },
+          "op": "eq",
+          "right": {
+            "kind": "booleanLiteral",
+            "value": true
+          }
+        }
+      },
+      "right": {
+        "kind": "compare",
+        "left": {
+          "key": "items/mercedes-benz/mb100",
+          "kind": "reference"
+        },
+        "op": "eq",
+        "right": {
+          "kind": "booleanLiteral",
+          "value": true
+        }
+      }
+    },
+    "right": {
+      "kind": "compare",
+      "left": {
+        "key": "items/mercedes-benz/t2",
+        "kind": "reference"
+      },
+      "op": "eq",
+      "right": {
+        "kind": "booleanLiteral",
+        "value": true
+      }
+    }
+  }
+}

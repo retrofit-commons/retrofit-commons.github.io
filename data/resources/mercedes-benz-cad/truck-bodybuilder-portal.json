@@ -1,0 +1,159 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "2D DXF drawings and 3D data for trucks (Mercedes-Benz Trucks Bodybuilder Portal)",
+  "notes": "Daimler Truck's portal. An account is needed. Its user guide of March 2026 describes 2D chassis drawings and 3D design data, the latter for bodybuilders only and not given to private persons. An Australian guide of August 2020 says 3D data of the Econic, Unimog and Zetros is approved case by case. Which series have 3D data was not checked.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "retrieved": "2026-12-27",
+      "title": "Bodybuilder Portal: engineering and information, trucks",
+      "url": "https://bb-portal.mercedes-benz-trucks.com/en/GLOBAL/lastkraftwagen/technik-und-informationen"
+    },
+    {
+      "archive": "https://web.archive.org/web/20261124094820/https://bb-portal.mercedes-benz-trucks.com/zeiginfo.php?kat=ZIU&kennung=UserGuide",
+      "retrieved": "2026-12-27",
+      "title": "User guide engineering, Mercedes-Benz Truck Bodybuilder Portal (March 2026)",
+      "url": "https://bb-portal.mercedes-benz-trucks.com/zeiginfo.php?kat=ZIU&kennung=UserGuide"
+    },
+    {
+      "archive": "https://web.archive.org/web/20250314185446/https://www.daimlertruck.com.au/siteassets/3d-cad-guide.pdf",
+      "retrieved": "2026-12-27",
+      "title": "Downloading of 3D CAD data, Mercedes-Benz Trucks (18 August 2020)",
+      "url": "https://www.daimlertruck.com.au/siteassets/3d-cad-guide.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://bb-portal.mercedes-benz-trucks.com/en/GLOBAL/lastkraftwagen/technik-und-informationen",
+  "when": {
+    "kind": "or",
+    "left": {
+      "kind": "or",
+      "left": {
+        "kind": "or",
+        "left": {
+          "kind": "or",
+          "left": {
+            "kind": "or",
+            "left": {
+              "kind": "or",
+              "left": {
+                "kind": "or",
+                "left": {
+                  "kind": "or",
+                  "left": {
+                    "kind": "compare",
+                    "left": {
+                      "key": "items/mercedes-benz/actros",
+                      "kind": "reference"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "booleanLiteral",
+                      "value": true
+                    }
+                  },
+                  "right": {
+                    "kind": "compare",
+                    "left": {
+                      "key": "items/mercedes-benz/antos",
+                      "kind": "reference"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "booleanLiteral",
+                      "value": true
+                    }
+                  }
+                },
+                "right": {
+                  "kind": "compare",
+                  "left": {
+                    "key": "items/mercedes-benz/arocs",
+                    "kind": "reference"
+                  },
+                  "op": "eq",
+                  "right": {
+                    "kind": "booleanLiteral",
+                    "value": true
+                  }
+                }
+              },
+              "right": {
+                "kind": "compare",
+                "left": {
+                  "key": "items/mercedes-benz/atego",
+                  "kind": "reference"
+                },
+                "op": "eq",
+                "right": {
+                  "kind": "booleanLiteral",
+                  "value": true
+                }
+              }
+            },
+            "right": {
+              "kind": "compare",
+              "left": {
+                "key": "items/mercedes-benz/axor",
+                "kind": "reference"
+              },
+              "op": "eq",
+              "right": {
+                "kind": "booleanLiteral",
+                "value": true
+              }
+            }
+          },
+          "right": {
+            "kind": "compare",
+            "left": {
+              "key": "items/mercedes-benz/econic",
+              "kind": "reference"
+            },
+            "op": "eq",
+            "right": {
+              "kind": "booleanLiteral",
+              "value": true
+            }
+          }
+        },
+        "right": {
+          "kind": "compare",
+          "left": {
+            "key": "items/mercedes-benz/sk",
+            "kind": "reference"
+          },
+          "op": "eq",
+          "right": {
+            "kind": "booleanLiteral",
+            "value": true
+          }
+        }
+      },
+      "right": {
+        "kind": "compare",
+        "left": {
+          "key": "items/mercedes-benz/unimog",
+          "kind": "reference"
+        },
+        "op": "eq",
+        "right": {
+          "kind": "booleanLiteral",
+          "value": true
+        }
+      }
+    },
+    "right": {
+      "kind": "compare",
+      "left": {
+        "key": "items/mercedes-benz/zetros",
+        "kind": "reference"
+      },
+      "op": "eq",
+      "right": {
+        "kind": "booleanLiteral",
+        "value": true
+      }
+    }
+  }
+}
