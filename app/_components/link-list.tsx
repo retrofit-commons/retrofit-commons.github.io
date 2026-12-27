@@ -3,9 +3,9 @@ import type { ReactNode } from "react"
 import type { Link } from "../../src/fits.ts"
 
 /** Links one under another. */
-export function LinkList({ links }: Readonly<{ links: readonly Link[] }>): ReactNode {
+export function LinkList({ links, size }: Readonly<{ links: readonly Link[]; size?: "sm" }>): ReactNode {
   return (
-    <List size="sm" withPadding>
+    <List size={size} withPadding>
       {links.map(({ text, link }) => (
         <ListItem key={link}>
           <Anchor href={link} inherit>

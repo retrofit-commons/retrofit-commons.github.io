@@ -1,6 +1,6 @@
 "use client"
 
-import { Checkbox, Group, NativeSelect, Pagination, Table, Text, UnstyledButton, VisuallyHidden } from "@mantine/core"
+import { Checkbox, Group, NativeSelect, Pagination, Table, Text, TextInput, UnstyledButton, VisuallyHidden } from "@mantine/core"
 import {
   type ColumnDef,
   columnFilteringFeature,
@@ -18,7 +18,7 @@ import {
   useTable,
 } from "@tanstack/react-table"
 import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
-import { Fragment, type ReactNode, useEffect, useMemo, useState } from "react"
+import { type ReactNode, useEffect, useMemo, useState } from "react"
 import { facetValues, hasValue } from "../../src/filter.ts"
 import { correctionUrl } from "../../src/github.ts"
 import { type Cell, rowRecord, type Table as TableData } from "../../src/table.ts"
@@ -54,6 +54,9 @@ const untouched: State = { sorting: [], filters: [], pagination: { pageIndex: 0,
 /** The column whose values long lists can be gathered by. */
 const conditions = "fits"
 
+/** The column naming each record, which is narrowed by typing part of a name. */
+const named = "record"
+
 /** A list this long is offered grouping: a shorter one is read at a glance. */
 const longList = 10
 
@@ -61,7 +64,7 @@ function Shown({ cell }: Readonly<{ cell: Cell }>): ReactNode {
   if (cell.shown !== undefined) return <Phrase parts={cell.shown} />
   if (cell.listed === undefined) return cell.values.join(", ")
 
-  return <LinkList links={cell.listed} />
+  return <LinkList links={cell.listed} size="sm" />
 }
 
 function Improve({ record, says }: Readonly<{ record: ReturnType<typeof rowRecord>; says: string }>): ReactNode {
@@ -110,7 +113,11 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
         id: column.id,
         accessorFn: (row) => row[index]?.values.join(", ") ?? "",
         sortFn: "alphanumeric",
-        filterFn: (row: { original: Cell[] }, _: string, chosen: unknown) => hasValue(row.original[index]?.values ?? [], String(chosen)),
+        filterFn: (row: { original: Cell[] }, _: string, chosen: unknown) => {
+          const values = row.original[index]?.values ?? []
+
+          return column.id === named ? values.join(", ").toLowerCase().includes(String(chosen).toLowerCase()) : hasValue(values, String(chosen))
+        },
       })),
     [columns],
   )
@@ -134,15 +141,24 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
   const pages = table.getPageCount()
   const at = columns.findIndex(({ id }) => id === conditions)
   const groupable = at !== -1 && rows.length > longList
-  const heading = (index: number): string | undefined => {
-    const value = shown[index]?.original[at]?.values.join(", ")
+  // Each run of rows that fit in one place is a group of its own, under that place.
+  const gathered = (): { key: string; title: string | undefined; members: typeof shown }[] => {
+    if (!state.grouped) return [{ key: "all", title: undefined, members: shown }]
+    const groups: { key: string; title: string; members: typeof shown }[] = []
+    for (const row of shown) {
+      const place = row.original[at]?.values.join(", ") ?? ""
+      const title = place === "" ? "No place given" : place
+      const last = groups.at(-1)
+      if (last?.title === title) last.members.push(row)
+      else groups.push({ key: row.id, title, members: [row] })
+    }
 
-    return state.grouped && value !== shown[index - 1]?.original[at]?.values.join(", ") ? value : undefined
+    return groups
   }
 
   return (
     <>
-      {groupable ? <Checkbox size="xs" mb="xs" label="Group by where it fits" checked={state.grouped} onChange={(event) => { change({ ...state, grouped: event.currentTarget.checked, pagination: untouched.pagination }) }} /> : null}
+      {groupable ? <Checkbox size="sm" mb="xs" label="Group by where it fits" checked={state.grouped} onChange={(event) => { change({ ...state, grouped: event.currentTarget.checked, pagination: untouched.pagination }) }} /> : null}
       <Table.ScrollContainer minWidth={0} type="native">
         <Table fz="sm">
           <Table.Thead>
@@ -157,13 +173,16 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
                 if (sorted === "desc") Arrow = ArrowDown
 
                 return (
-                  <Table.Th key={column.id} aria-sort={sorted === false ? "none" : `${sorted}ending`}>
+                  <Table.Th key={column.id} aria-label={column.label} aria-sort={sorted === false ? "none" : `${sorted}ending`}>
                     <UnstyledButton fz="sm" fw={700} mih={24} onClick={model?.getToggleSortingHandler()}>
                       <Group gap={6} wrap="nowrap">
                         {column.label}
                         <Arrow size={14} aria-hidden="true" color={sorted === false ? "var(--mantine-color-dimmed)" : "var(--mantine-color-anchor)"} />
                       </Group>
                     </UnstyledButton>
+                    {column.id === named && (rows.length > longList || chosen !== "") ? (
+                      <TextInput size="xs" mt={4} miw="8rem" aria-label={`Filter by ${column.label}`} placeholder="Name contains" value={chosen} onChange={(event) => model?.setFilterValue(event.target.value === "" ? undefined : event.target.value)} />
+                    ) : null}
                     {column.filter ? (
                       <NativeSelect
                         size="xs"
@@ -185,41 +204,45 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
               </Table.Th>
             </Table.Tr>
           </Table.Thead>
-          <Table.Tbody>
-            {shown.length === 0 ? (
+          {shown.length === 0 ? (
+            <Table.Tbody>
               <Table.Tr>
                 <Table.Td colSpan={columns.length + 1}>Nothing matches these filters.</Table.Td>
               </Table.Tr>
-            ) : (
-              shown.map((row, position) => {
-                const gathered = heading(position)
-
-                return (
-                  <Fragment key={row.id}>
-                    {gathered === undefined ? null : (
-                      <Table.Tr>
-                        <Table.Th colSpan={columns.length + 1}>{gathered}</Table.Th>
-                      </Table.Tr>
-                    )}
-                    <Table.Tr>
-                      {row.original.map((cell, index) => (
+            </Table.Tbody>
+          ) : (
+            gathered().map(({ key, title, members }) => (
+              <Table.Tbody key={key}>
+                {title === undefined ? null : (
+                  <Table.Tr>
+                    <Table.Th scope="rowgroup" colSpan={columns.length + 1}>{title}</Table.Th>
+                  </Table.Tr>
+                )}
+                {members.map((row) => (
+                  <Table.Tr key={row.id}>
+                    {row.original.map((cell, index) =>
+                      index === 0 ? (
+                        <Table.Th key={columns[index]?.id} scope="row" fw={400}>
+                          <Shown cell={cell} />
+                        </Table.Th>
+                      ) : (
                         <Table.Td key={columns[index]?.id}>
                           <Shown cell={cell} />
                         </Table.Td>
-                      ))}
-                      <Table.Td>
-                        {mounted ? <Improve record={rowRecord(data, row.index)} says={row.original.map((cell, index) => `${columns[index]?.label ?? ""}: ${cell.values.join(", ")}`).join("\n")} /> : null}
-                      </Table.Td>
-                    </Table.Tr>
-                  </Fragment>
-                )
-              })
-            )}
-          </Table.Tbody>
+                      ),
+                    )}
+                    <Table.Td>
+                      {mounted ? <Improve record={rowRecord(data, row.index)} says={row.original.map((cell, index) => `${columns[index]?.label ?? ""}: ${cell.values.join(", ")}`).join("\n")} /> : null}
+                    </Table.Td>
+                  </Table.Tr>
+                ))}
+              </Table.Tbody>
+            ))
+          )}
         </Table>
       </Table.ScrollContainer>
-      {pages > 1 ? (
-        <Group mt="sm">
+      <Group mt="sm">
+        {pages > 1 ? (
           <Pagination
             size="sm"
             total={pages}
@@ -227,11 +250,13 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
             onChange={(page) => { table.setPageIndex(page - 1) }}
             getControlProps={(control) => ({ "aria-label": `${control.charAt(0).toUpperCase()}${control.slice(1)} page` })}
           />
-          <Text size="sm">
-            Page {state.pagination.pageIndex + 1} of {pages}, {matching} rows
-          </Text>
-        </Group>
-      ) : null}
+        ) : null}
+        {/* Always on the page, so that a screen reader hears the count change as filters do. */}
+        <Text size="sm" role="status">
+          {pages > 1 ? `Page ${String(state.pagination.pageIndex + 1)} of ${String(pages)}, ` : ""}
+          {matching} {matching === 1 ? "row" : "rows"}
+        </Text>
+      </Group>
     </>
   )
 }
