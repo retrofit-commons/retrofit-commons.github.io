@@ -21,8 +21,20 @@ export interface Cell {
 export interface Table {
   columns: Column[]
   rows: Cell[][]
-  /** What each row is about, in the order of the rows, for asking that it be changed. */
-  records: { name: string; path: string; files: readonly string[] }[]
+  /** The files behind each row, in the order of the rows. Null stands for the file named after the row's own address, which most rows have, so that the page does not carry it. */
+  files: (readonly string[] | null)[]
+}
+
+/** The file a record at `path` is in when it has one to itself. */
+const ownFile = (path: string): string => `data${path}.json`
+
+/** What one row is about, for asking that it be changed. The first cell of every row names its record and links to it. */
+export function rowRecord({ rows, files }: Readonly<Table>, index: number): { name: string; path: string; files: readonly string[] } | undefined {
+  const [cell] = rows[index] ?? []
+  const [link] = cell?.shown ?? []
+  if (link === undefined || typeof link === "string") return undefined
+
+  return { name: link.text, path: link.link, files: files[index] ?? [ownFile(link.link)] }
 }
 
 const words = (parts: Phrase): string => parts.map((part) => (typeof part === "string" ? part : part.text)).join("")
@@ -44,7 +56,7 @@ function table<T extends Pick<Row, "record" | "files">>(rows: readonly T[], defi
   return {
     columns: definitions.filter((_, index) => filled[index] === true).map(({ id, label, filter }) => ({ id, label, filter })),
     rows: cells.map((row) => row.filter((_, index) => filled[index] === true)),
-    records: rows.map(({ record, files }) => ({ name: record.text, path: record.link, files })),
+    files: rows.map(({ record, files }) => (files.length === 1 && files[0] === ownFile(record.link) ? null : files)),
   }
 }
 

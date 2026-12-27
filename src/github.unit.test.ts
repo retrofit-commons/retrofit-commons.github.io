@@ -4,7 +4,9 @@ import { join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { test } from "node:test"
 import { type Form, additionUrl, issueUrl } from "./github.ts"
+import { pageModel } from "./derive.ts"
 import { loadModel } from "./model.ts"
+import { listingTable, rowRecord } from "./table.ts"
 import { item, repository } from "./test-support.ts"
 
 /** What the address keeps of a value, and a length past it. */
@@ -35,8 +37,26 @@ void test("a record's files leave out the records filed within it, with the file
   assert.deepEqual(model.files("items/skiff/oar"), ["data/items/skiff/oar.json"])
 })
 
+void test("a fact is put right in the file that says it", (context) => {
+  const model = loadModel(
+    repository(context, {
+      "kinds/boat.json": { type: "kind", name: "Boat", fields: { length: { type: "integer" } } },
+      "items/skiff/index.json": item("boat", "Skiff"),
+      "items/skiff/length.json": "4",
+    }),
+  )
+  assert.deepEqual(pageModel(model, "items/skiff").facts.map(({ label, files }) => [label, files]), [["Length", ["data/items/skiff/length.json"]]])
+})
+
+void test("a row carries its files only where they are not the one named after it", () => {
+  const row = { record: { text: "Skiff", link: "/items/skiff" }, type: "Boat", group: "", involves: [], fits: [], says: {} }
+  const table = listingTable([{ ...row, files: ["data/items/skiff.json"] }, { ...row, files: ["data/items/skiff/index.json"] }])
+  assert.deepEqual(table.files, [null, ["data/items/skiff/index.json"]])
+  assert.deepEqual(rowRecord(table, 0), { name: "Skiff", path: "/items/skiff", files: ["data/items/skiff.json"] })
+})
+
 void test("every field an issue link fills in is one its form has", () => {
-  const used: Readonly<Record<Form, readonly string[]>> = { "correct-or-add": ["record", "file", "current"], "add-a-part": [], "report-a-fitment": ["host", "part"] }
+  const used: Readonly<Record<Form, readonly string[]>> = { "correct-or-add": ["record", "file", "current"], "add-a-part": ["category", "manufacturer", "notes"], "report-a-fitment": ["host", "part", "notes"] }
   for (const [form, fields] of Object.entries(used)) {
     const source = readFileSync(join(root, ".github/ISSUE_TEMPLATE", `${form}.yml`), "utf8")
     for (const field of fields) assert.match(source, new RegExp(`^ {4}id: ${field}$`, "m"), `${form}: ${field}`)

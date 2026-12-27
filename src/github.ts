@@ -31,6 +31,16 @@ export function about(path: string, files: readonly string[]): Record<string, st
   return { record: `${siteUrl}${path}`, file: files.join("\n") }
 }
 
+/** An issue offering a part, with what is already known of it and the page it was offered from. */
+export function partUrl(path: string, known: Readonly<{ category?: string; manufacturer?: string }> = {}): string {
+  return issueUrl("add-a-part", "Part: ", { ...known, notes: `Offered from ${siteUrl}${path}` })
+}
+
+/** An issue reporting a fitment from a page that names neither the host nor the part. */
+export function fitmentUrl(path: string): string {
+  return issueUrl("report-a-fitment", "Fitment: ", { notes: `Offered from ${siteUrl}${path}` })
+}
+
 /** An issue saying something recorded is wrong. */
 export function correctionUrl(name: string, path: string, files: readonly string[], current = ""): string {
   return issueUrl("correct-or-add", `Correction: ${name}`, { ...about(path, files), ...(current === "" ? {} : { current }) })

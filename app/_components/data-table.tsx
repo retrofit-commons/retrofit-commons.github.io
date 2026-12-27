@@ -21,7 +21,7 @@ import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
 import { Fragment, type ReactNode, useEffect, useMemo, useState } from "react"
 import { facetValues, hasValue } from "../../src/filter.ts"
 import { correctionUrl } from "../../src/github.ts"
-import type { Cell, Table as TableData } from "../../src/table.ts"
+import { type Cell, rowRecord, type Table as TableData } from "../../src/table.ts"
 import { RowActions } from "./contribute.tsx"
 import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
@@ -64,13 +64,17 @@ function Shown({ cell }: Readonly<{ cell: Cell }>): ReactNode {
   return <LinkList links={cell.listed} />
 }
 
-function Improve({ record, says }: Readonly<{ record: TableData["records"][number] | undefined; says: string }>): ReactNode {
+function Improve({ record, says }: Readonly<{ record: ReturnType<typeof rowRecord>; says: string }>): ReactNode {
   return record === undefined ? null : <RowActions name={record.name} correction={correctionUrl(record.name, record.path, record.files, says)} file={record.files[0]} />
 }
 
 /** A table sorted and filtered from its column headings. The choices are kept in the page address, each name after `prefix`. */
-export function DataTable({ table: { columns, rows, records }, prefix = "", empty = "Nothing recorded yet." }: Readonly<{ table: TableData; prefix?: string; empty?: string }>): ReactNode {
+export function DataTable({ table: data, prefix = "", empty = "Nothing recorded yet." }: Readonly<{ table: TableData; prefix?: string; empty?: string }>): ReactNode {
+  const { columns, rows } = data
   const [state, setState] = useState(untouched)
+  // Row links are long, so they are added in the browser and the built page does not carry one for every row.
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => { setMounted(true) }, [])
 
   // The address is read after mounting so that the built page and the first render agree.
   useEffect(() => {
@@ -203,7 +207,7 @@ export function DataTable({ table: { columns, rows, records }, prefix = "", empt
                         </Table.Td>
                       ))}
                       <Table.Td>
-                        <Improve record={records[row.index]} says={row.original.map((cell, index) => `${columns[index]?.label ?? ""}: ${cell.values.join(", ")}`).join("\n")} />
+                        {mounted ? <Improve record={rowRecord(data, row.index)} says={row.original.map((cell, index) => `${columns[index]?.label ?? ""}: ${cell.values.join(", ")}`).join("\n")} /> : null}
                       </Table.Td>
                     </Table.Tr>
                   </Fragment>

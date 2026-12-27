@@ -45,7 +45,9 @@ export interface Page {
   /** What sort of thing it is, such as a kind's name. */
   type: string
   /** A fact whose sources disagree lists each value with who says it, and picks none. */
-  facts: { label: string; value: string; disputed?: { value: string; sources: Source[] }[] }[]
+  facts: { label: string; value: string; files: readonly string[]; disputed?: { value: string; sources: Source[] }[] }[]
+  /** The files that say what limits it. */
+  onlyFiles: readonly string[]
   only: Phrase
   warning: string
   checks: string[]
@@ -500,6 +502,13 @@ function links(model: Model, id: string): Page["links"] {
 
 const described = new Set(["type", "occupies", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested", "variations"])
 
+/** The files that say one field of a record. A field nothing states, such as what a kind implies, is put right where the record is. */
+function filesOf(model: Model, id: string, field: string): readonly string[] {
+  const stated = model.files(`${id}/${field}`)
+
+  return stated.length > 0 ? stated : model.files(id)
+}
+
 function facts(model: Model, node: Node): Page["facts"] {
   const dimensions = model.kinds.get(node.kind ?? "")?.dimensions ?? {}
   const linked = new Set([...model.relations.values()].map(({ field }) => field?.replace("configurations.*.", "")))
@@ -509,9 +518,10 @@ function facts(model: Model, node: Node): Page["facts"] {
     .map(([key, value]) => {
       const label = capitalised(key.replaceAll(/([A-Z])/g, " $1").toLowerCase())
       const found = disputedEntries.safeParse(value)
-      if (!found.success) return { label, value: written(value) }
+      const files = filesOf(model, node.id, key)
+      if (!found.success) return { label, value: written(value), files }
 
-      return { label, value: "Sources disagree", disputed: found.data.disputed.map((entry) => ({ value: written(entry.value), sources: cite(entry.sources) })) }
+      return { label, files, value: "Sources disagree", disputed: found.data.disputed.map((entry) => ({ value: written(entry.value), sources: cite(entry.sources) })) }
     })
 }
 
@@ -523,6 +533,7 @@ function parts(model: Model, node: Node): Page["facts"] {
   const positions = configuredPositions(model, node.owner ?? "")
   const fact = (label: string, holding: readonly string[]): Page["facts"][number] => ({
     label,
+    files: filesOf(model, node.id, "of"),
     value: holding.length === 0 ? "Not established" : holding.map((path) => labelled(model, path, members)).join(" or "),
   })
 
@@ -545,7 +556,7 @@ function takes(model: Model, id: string): Page["facts"] {
   const hosts = [...model.kinds.values()].filter((kind) => kind.host === true)
   const names = positionsTaken(model, id).map((position) => hosts.map((kind) => kind.positions?.[position]?.name).find((name) => name !== undefined) ?? position)
 
-  return names.length === 0 ? [] : [{ label: "Takes the position of", value: names.join(", ") }]
+  return names.length === 0 ? [] : [{ label: "Takes the position of", value: names.join(", "), files: filesOf(model, id, "occupies") }]
 }
 
 function typeName(model: Model, node: Node): string {
@@ -672,6 +683,7 @@ export function pageModel(model: Model, id: string): Page {
     type: typeName(model, node),
     facts: [...parts(model, node), ...facts(model, node), ...takes(model, id)],
     only: phrase(model, data.when ?? []),
+    onlyFiles: filesOf(model, id, "when"),
     warning: data.warning ?? "",
     checks: data.checks ?? [],
     notes: data.notes ?? "",
