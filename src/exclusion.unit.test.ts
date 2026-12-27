@@ -61,7 +61,7 @@ const ruled = (model: Model, id: string): string[] => pageModel(model, id).ruled
 const why = (model: Model, id: string, thing: string): string =>
   pageModel(model, id)
     .ruledOut.filter(({ things }) => things.some(({ link }) => link === `/${thing}`))
-    .map(({ why: parts }) => parts.map((part) => (typeof part === "string" ? part : part.text)).join(""))
+    .map(({ own, why: parts }) => (own ? "it" : "") + parts.map((part) => (typeof part === "string" ? part : part.text)).join(""))
     .join("; ")
 
 void test("a full position rules out every other thing that takes it", (context) => {
@@ -103,7 +103,7 @@ void test("what requires an excluded thing is excluded too, through any number o
   assert.equal(on(model, stick, variant("plain")), "no")
   assert.ok(ruled(model, auto).includes(paddle))
   assert.ok(ruled(model, horn).includes(paddle))
-  assert.match(why(model, auto, paddle), /paddle requires[^]*stick requires[^]*Manual[^]*Gearbox/i)
+  assert.match(why(model, auto, paddle), /it requires[^]*stick requires[^]*Manual[^]*Gearbox/i)
 })
 
 void test("a manual-only feature is ruled out on an automatic, and depends where either gearbox was sold", (context) => {
@@ -152,4 +152,11 @@ void test("a claim that can never hold is rejected", (context) => {
 
 void test("a limit needs to say what it is limited to", (context) => {
   assert.throws(() => load(context, { "claims/a.json": claim("only", { thing: clutch, host: skiff }) }), /when/)
+})
+
+void test("things ruled out for reasons that differ only in their own names are told together", (context) => {
+  const model = load(context, { "claims/a.json": needs(stick, manual), "claims/b.json": needs(paddle, manual) })
+  const together = pageModel(model, auto).ruledOut.find(({ things }) => things.some(({ link }) => link === `/${stick}`))
+  assert.equal(together?.own, true)
+  assert.ok(together.things.some(({ link }) => link === `/${paddle}`))
 })

@@ -5,6 +5,9 @@ import { correctionUrl } from "../../src/github.ts"
 import { RowActions } from "./contribute.tsx"
 import { Section } from "./sections.tsx"
 
+/** More characters than this wrap to a tall narrow column. */
+const longValue = 80
+
 /** A page's thing beside its siblings, showing only what differs. */
 export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.compare.map(({ heading, columns, rows, more, moreColumns }) => (
@@ -27,21 +30,22 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
               </TableTr>
             </TableThead>
             <TableTbody>
-              {rows.map(({ record, files, current, values }) => (
+              {rows.map(({ record, name, files, current, values }) => (
                 <TableTr key={record.link}>
                   <TableTd>
                     {current ? (
                       <Text size="sm" fw={700} aria-current="page">
-                        {record.text}
+                        {name}
                       </Text>
                     ) : (
                       <Anchor href={record.link} inherit>
-                        {record.text}
+                        {name}
                       </Anchor>
                     )}
                   </TableTd>
                   {values.map((value, index) => (
-                    <TableTd key={columns[index]}>{value}</TableTd>
+                    // A long value keeps a readable width, and the table scrolls.
+                    <TableTd key={columns[index]} miw={value.length > longValue ? "18rem" : undefined}>{value}</TableTd>
                   ))}
                   <TableTd>
                     <RowActions name={record.text} correction={correctionUrl(record.text, record.link, files, values.map((value, index) => `${columns[index] ?? ""}: ${value}`).join("\n"))} file={files[0]} />
@@ -52,8 +56,8 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
           </Table>
         </TableScrollContainer>
       )}
-      {more === 0 ? null : <Text size="sm">{more} more not shown.</Text>}
-      {moreColumns === 0 ? null : <Text size="sm">{moreColumns} more facts differ, each on its own page.</Text>}
+      {more === 0 ? null : <Text size="sm" mt="xs">{more} more not shown.</Text>}
+      {moreColumns === 0 ? null : <Text size="sm" mt="xs">{moreColumns} more facts differ, each on its own page.</Text>}
     </Section>
   ))
 }
