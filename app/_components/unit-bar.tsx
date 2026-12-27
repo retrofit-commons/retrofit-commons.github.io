@@ -87,7 +87,7 @@ function Saved({ id, host, groups, chosen }: Readonly<Pick<Props, "id" | "host" 
   )
 }
 
-const takenWords = (count: number): string => (count === 0 ? "None of those codes is recorded here." : `Chosen ${String(count)} recorded ${count === 1 ? "code" : "codes"}.`)
+const takenWords = (count: number): string => (count === 0 ? "None of those codes is recorded here." : `Found and chose ${String(count)} recorded ${count === 1 ? "code" : "codes"}. Anything else was ignored.`)
 
 /** Fills the options from pasted text, keeping only the codes the host records. The text itself is dropped. */
 function Paste({ groups, chosen, onChoose }: Readonly<Pick<Props, "groups" | "chosen" | "onChoose">>): ReactNode {
@@ -104,17 +104,17 @@ function Paste({ groups, chosen, onChoose }: Readonly<Pick<Props, "groups" | "ch
   return (
     <Popover opened={opened} onChange={setOpened} width="20rem" trapFocus>
       <Popover.Target>
-        <Button variant="default" size="xs" leftSection={<ClipboardPaste size={14} aria-hidden="true" />} onClick={() => { setOpened(!opened) }}>
+        <Button variant="default" size="xs" leftSection={<ClipboardPaste size={14} aria-hidden="true" />} onClick={() => { setTaken(undefined); setOpened(!opened) }}>
           Paste option codes
         </Button>
       </Popover.Target>
       <Popover.Dropdown>
         <Stack gap="xs">
-          <Textarea autosize minRows={3} maxRows={8} aria-label="Option codes" placeholder="Codes from a data card or vehicle order" value={text} onChange={(event) => { setText(event.currentTarget.value) }} />
+          <Textarea autosize minRows={3} maxRows={8} aria-label="Option codes" placeholder="Codes from a data card or vehicle order" value={text} onChange={(event) => { setTaken(undefined); setText(event.currentTarget.value) }} />
           <Text size="xs" c="dimmed">
             Only codes recorded here are taken. Nothing else you paste is kept, and no VIN.
           </Text>
-          <Button size="xs" disabled={text === ""} onClick={take}>
+          <Button size="xs" onClick={take}>
             Use these codes
           </Button>
           {/* Only how many were taken: the text may hold a VIN. */}
@@ -196,21 +196,22 @@ export function UnitBar({ model, id, host, groups, chosen, unit, onChoose, hint 
             </Anchor>
           </Text>
         )}
-        {clash === undefined ? null : (
-          <Alert color="yellow" icon={<TriangleAlert size={18} aria-hidden="true" />} title={`${label(clash.first)} and ${label(clash.second)} clash`}>
-            <Text size="sm">
-              Because <Phrase parts={clash.why} />.
-            </Text>
-            <Group gap="xs" mt="xs">
-              {clash.droppable.map((path) => (
-                <Button key={path} size="compact-xs" variant="default" onClick={() => { onChoose(chosen.filter((each) => each !== path)) }}>
-                  Drop {label(path)}
-                </Button>
-              ))}
-            </Group>
-          </Alert>
-        )}
       </Stack>
+      {/* Outside the status region, as an alert announces itself. */}
+      {clash === undefined ? null : (
+        <Alert color="yellow" icon={<TriangleAlert size={18} aria-hidden="true" />} title={`${label(clash.first)} and ${label(clash.second)} clash`}>
+          <Text size="sm">
+            Because <Phrase parts={clash.why} />.
+          </Text>
+          <Group gap="xs" mt="xs">
+            {clash.droppable.map((path) => (
+              <Button key={path} size="compact-xs" variant="default" onClick={() => { onChoose(chosen.filter((each) => each !== path)) }}>
+                Drop {label(path)}
+              </Button>
+            ))}
+          </Group>
+        </Alert>
+      )}
     </Stack>
   )
 }

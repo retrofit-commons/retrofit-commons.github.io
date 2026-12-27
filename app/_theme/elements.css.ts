@@ -27,4 +27,7 @@ export const wrapped = style({ whiteSpace: "pre-wrap" })
 globalStyle(`${wrapped} code`, { padding: 0, background: "transparent", borderRadius: 0 })
 
 // The default border of an unchecked box or an unfocused list is under 3:1 against its background.
-globalStyle('input[type="checkbox"]:not(:checked, :indeterminate), select:not(:focus)', { borderColor: "var(--mantine-color-dimmed) !important" })
+globalStyle('input[type="checkbox"]:not(:checked, :indeterminate), select:not(:focus), input.mantine-TextInput-input:not(:focus)', { borderColor: "var(--mantine-color-dimmed) !important" })
+
+// Each group of rows is a body of its own, and Mantine leaves the last row of a body without a border.
+globalStyle("tbody + tbody > tr:first-child > *", { borderTop: "1px solid var(--mantine-color-default-border)" })
