@@ -319,7 +319,8 @@ function covered(model: Model, host: string): Set<string> {
 /** What a page of `id` lists, under each heading. */
 export function tables(model: Model, id: string): Page["tables"] {
   const target = model.nodes.get(id)
-  if (target === undefined || (target.type !== "item" && target.owner === undefined)) return []
+  // An organisation's page lists what it offers.
+  if (target === undefined || (target.type !== "item" && target.type !== "organisation" && target.owner === undefined)) return []
   const place = target.owner !== undefined || isHost(model, id)
   const relevant = place ? covered(model, ownerOf(model, id)) : new Set([id])
   const index = indexOf(model)
@@ -363,7 +364,7 @@ function settleRivals(model: Model, host: string, headed: readonly { row: Row }[
   const reported = headed.flatMap(({ row }) => {
     const id = row.record.link.slice(1)
     const relation = model.relations.get(claimEdge(model, id)?.relation ?? "")
-    const open = row.fits.every((part) => part === "Yes" || part === "All variants")
+    const open = row.fits.every((part) => part === "Yes" || part === "No limit recorded")
 
     return relation?.reportsFitted === true && open ? placedBy(model, id).map((thing) => ({ row, thing })) : []
   })
@@ -745,21 +746,30 @@ function aboutHost(model: Model, values: readonly string[], condition: When | un
   return named.some((path) => isHost(model, ownerOf(model, anchorOf(model, path))))
 }
 
+/** A condition with the hosts it is about named before it, unless it names them itself. */
+function hosted(model: Model, when: When): Phrase {
+  const named = paths(when)
+  const hosts = [...new Set(named.map((path) => ownerOf(model, anchorOf(model, path))))].filter((path) => isHost(model, path) && !named.includes(path))
+  const words = phrase(model, when)
+
+  return hosts.length === 0 ? words : [...hosts.flatMap((host, index) => (index === 0 ? phrase(model, host) : [", ", ...phrase(model, host)])), ": ", ...words]
+}
+
 /**
  * Where a listed record applies. A claim is worded as its host's page words it, with what the things it places require and are limited to.
- * An issue that nothing limits applies to all variants; a thing is not limited by being listed.
+ * An issue that nothing limits says so, and one that something limits names the hosts its condition does not, which a list has no page to supply; a thing is not limited by being listed.
  */
 function listedFits(model: Model, node: Node): Phrase {
   const { scope, when, values } = limits(model, node.id)
   if (node.type !== "claim") {
-    if (when !== undefined) return phrase(model, when)
+    if (when !== undefined) return hosted(model, when)
 
-    return node.type === "issue" ? ["All variants"] : []
+    return node.type === "issue" ? ["No limit recorded"] : []
   }
   if (!aboutHost(model, values, effective(model, scope, when))) return []
   const hosts = (scope.length > 0 ? scope : values).filter((path) => isHost(model, path))
   const [host, ...others] = hosts
-  if (host === undefined || others.length > 0) return when === undefined ? ["All variants"] : phrase(model, when)
+  if (host === undefined || others.length > 0) return when === undefined ? ["No limit recorded"] : hosted(model, when)
   const conditionOnly = model.relations.get(claimEdge(model, node.id)?.relation ?? "")?.conditionOnly === true
 
   return fitting(model, { at: host, scope, when, things: placedBy(model, node.id), applies: "depends", conditionOnly })

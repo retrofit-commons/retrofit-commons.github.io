@@ -229,5 +229,5 @@ export function fitting(model: Model, { at, scope, when, things, applies, condit
   )
   if (stated.length > 0) return stated
 
-  return [narrowed && !(conditionOnly && applies === "yes") ? "Not established" : "All variants"]
+  return [narrowed && !(conditionOnly && applies === "yes") ? "Not established" : "No limit recorded"]
 }
