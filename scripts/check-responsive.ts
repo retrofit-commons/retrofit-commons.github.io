@@ -84,7 +84,7 @@ async function problems(page: Page, screen: number): Promise<string[]> {
         const name = `${control.tagName.toLowerCase()} "${(control.getAttribute("aria-label") ?? control.textContent).trim().slice(0, longest)}"`
         // A link within a sentence is the height of its line, which WCAG excepts.
         const inline = style.display === "inline" && [...(control.parentElement?.childNodes ?? [])].some((node) => node !== control && (node.textContent ?? "").trim() !== "")
-        if (!inline && (box.width < smallest || box.height < smallest)) wrong.push(`has a ${String(Math.round(box.width))} by ${String(Math.round(box.height))} target: ${name}`)
+        if (!inline && (box.width < smallest || box.height < smallest)) wrong.push(`has a ${box.width.toFixed(1)} by ${box.height.toFixed(1)} target: ${name}`)
         // In a set of tabs or choices one is reached by Tab and the rest by the arrow keys.
         const set = control.closest("[role=tablist], [role=radiogroup]")
         const reachable = control.tabIndex >= 0 || [...(set?.querySelectorAll<HTMLElement>("*") ?? [])].some((each) => each.tabIndex >= 0)

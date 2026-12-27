@@ -18,6 +18,6 @@ globalStyle("p a[href], li a[href]", { textDecoration: "underline" })
 globalStyle("li", { overflowWrap: "anywhere" })
 
 // A link is tapped by its box, which this makes at least 24px each way without moving the lines around it. Named by the attribute Mantine gives a link, to outweigh the padding it resets and leave other components' alone.
-globalStyle("a[data-underline][href]", { paddingBlock: "0.3rem", paddingInline: "1px" })
+globalStyle("a[data-underline][href]", { paddingBlock: "0.4rem", paddingInline: "3px" })
 
 export const wrapped = style({ whiteSpace: "pre-wrap" })
