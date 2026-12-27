@@ -46,7 +46,8 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
   const narrow = useMediaQuery("(max-width: 61.99em)")
   const burger = useRef<HTMLButtonElement>(null)
   useWindowEvent("keydown", (event) => {
-    if (event.key !== "Escape" || !opened) return
+    // Search is a dialog over the menu, and closes first.
+    if (event.key !== "Escape" || !opened || document.querySelector("[role=dialog]") !== null) return
     close()
     burger.current?.focus()
   })
@@ -67,7 +68,7 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
 
   return (
     <AppShell padding="md" header={{ height: 56 }} navbar={{ width: 272, breakpoint: "md", collapsed: { mobile: !opened } }}>
-      <Anchor href="#content" size="sm" className={skipLink}>
+      <Anchor href="#content" size="sm" className={skipLink} onClick={close}>
         Skip to content
       </Anchor>
       <AppShell.Header>

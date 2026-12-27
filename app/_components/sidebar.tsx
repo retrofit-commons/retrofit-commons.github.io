@@ -35,11 +35,12 @@ function Group({ item, trail, path }: Readonly<{ item: Branch; trail: readonly s
   const list = useRef<HTMLDivElement>(null)
   const here = [...trail, item.text]
   const load = (): void => {
-    setFailed(false)
     void full()
       .then((tree) => {
         // The button that asked goes away with the rest still to show, so focus moves to the list.
         if (partial) list.current?.focus()
+        // The failure stays until the retry succeeds, so that its button keeps focus.
+        setFailed(false)
         setChildren(childrenAt(tree, here))
         setPartial(false)
       })

@@ -43,8 +43,9 @@ export function Search(): ReactNode {
   }
   const found = typeof answer?.found === "object" ? answer.found : undefined
   const status = (): string => {
-    if (typeof answer?.found === "string") return answer.found
-    if (found === undefined || answer?.term !== term) return ""
+    if (answer?.term !== term) return ""
+    if (typeof answer.found === "string") return answer.found
+    if (found === undefined) return ""
     if (found.total === 0) return "Nothing found."
     if (found.total > found.hits.length) return `Showing ${String(found.hits.length)} of ${String(found.total)}. Add words to narrow the search.`
 
