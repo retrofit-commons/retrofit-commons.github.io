@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "3D STEP data of the Metris, the North American Vito (United States)",
+  "notes": "The Body and Equipment Guideline says STEP AP214 data packages for the Metris are available to eXpertUpfitters in the Upfitter Portal from the beginning of 2018. It needs an upfitter login, which was not used.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20260412084336/https://www.mbvans.com/content/dam/mb-vans/us/upfitter/Metris%20BEG.pdf",
+      "retrieved": "2026-12-27",
+      "title": "Body and Equipment Guideline, Metris, edition MY2022 (Mercedes-Benz USA)",
+      "url": "https://www.mbvans.com/content/dam/mb-vans/us/upfitter/Metris%20BEG.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://www.mbvans.com/en/upfitter",
+  "when": [
+    "items/mercedes-benz/vito-447"
+  ]
+}
