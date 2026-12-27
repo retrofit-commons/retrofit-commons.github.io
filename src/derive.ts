@@ -9,6 +9,8 @@ import { type Applies, anchorOf, applicability, decider, isHost, notStated, owne
 
 export interface Row {
   record: Link
+  /** The files that state the row. */
+  files: readonly string[]
   applies: Applies
   /** The others the statement is about. */
   involves: Link[]
@@ -24,7 +26,7 @@ interface Comparison {
   heading: string
   columns: string[]
   /** The page's own row is among them, linking to itself. */
-  rows: { record: Link; current: boolean; values: string[] }[]
+  rows: { record: Link; files: readonly string[]; current: boolean; values: string[] }[]
   /** How many siblings are left out. */
   more: number
   /** How many differing facts are left out, each still on the sibling's own page. */
@@ -33,6 +35,8 @@ interface Comparison {
 
 export interface Page {
   id: string
+  /** The files that say what it is. */
+  files: readonly string[]
   /** Which sort of record, dimension value or configuration the page is of. */
   recordType: Node["type"]
   title: string
@@ -337,7 +341,7 @@ export function tables(model: Model, id: string): Page["tables"] {
     const things = record.type === "claim" ? placedBy(model, record.id) : []
     const fits = aboutHost(model, values, condition) ? fitting(model, { at: id, scope, when, things, applies, conditionOnly: relation?.conditionOnly === true }) : []
 
-    return [{ heading, row: { record: link(model, record.id), applies, involves, fits, says: says(model, record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
+    return [{ heading, row: { record: link(model, record.id), files: model.files(record.id), applies, involves, fits, says: says(model, record), notStated: place && condition !== undefined ? notStated(model, condition, id) : [] } }]
   })
 
   settleRivals(model, ownerOf(model, id), headed)
@@ -579,7 +583,7 @@ function madeWith(model: Model, node: Node): Comparison[] {
   const keys = keysOf(model, host).filter(({ key }) => key !== node.dimension)
   const rows = configurationsOfHost(model, host)
     .filter((each) => listed(each).includes(node.id))
-    .map((each) => ({ record: link(model, each.id), current: false, values: keys.map((key) => valueOf(model, each, key)) }))
+    .map((each) => ({ record: link(model, each.id), files: model.files(each.id), current: false, values: keys.map((key) => valueOf(model, each, key)) }))
     .sort((first, second) => compare(first.record.text, second.record.text))
   const kept = keys.flatMap((_, index) => (new Set(rows.map(({ values }) => values[index])).size > 1 ? [index] : []))
 
@@ -623,7 +627,7 @@ function peers(model: Model, node: Node): Comparison[] {
   // Only the rows shown are worked out, so that a page costs the same however many siblings there are.
   const near = ordered.slice(from, from + mostSiblings).map((each) => ({ ...each, facts: siblingFacts(model, each.node) }))
   const columns = [...new Set(near.flatMap((each) => [...each.facts.keys()]))]
-  const [found] = differing("Compared with its siblings", columns, near.map((each) => ({ record: each.record, current: each.node.id === node.id, values: columns.map((column) => each.facts.get(column) ?? "") })))
+  const [found] = differing("Compared with its siblings", columns, near.map((each) => ({ record: each.record, files: model.files(each.node.id), current: each.node.id === node.id, values: columns.map((column) => each.facts.get(column) ?? "") })))
 
   return found === undefined || found.columns.length === 0 ? [] : [{ ...found, more: ordered.length - near.length }]
 }
@@ -661,6 +665,7 @@ export function pageModel(model: Model, id: string): Page {
 
   return {
     id,
+    files: model.files(id),
     recordType: node.type,
     title: title(model, id),
     host: node.owner ?? (node.type === "item" && isHost(model, id) ? id : undefined),
@@ -710,6 +715,7 @@ export function navigation(model: Model): NavigationItem[] {
 
 export interface Entry {
   record: Link
+  files: readonly string[]
   /** A kind's name, or what sort of record it is. */
   type: string
   /** What the grouping relation puts an item under. */
@@ -753,6 +759,7 @@ export function listing(model: Model, type: Node["type"]): Entry[] {
     .filter((node) => node.type === type)
     .map((node) => ({
       record: link(model, node.id),
+      files: model.files(node.id),
       type: typeName(model, node),
       group: groupOf(model, node.id)?.name ?? "",
       involves: sorted(model, Object.values(claimEdge(model, node.id)?.roles ?? {}).flat()),

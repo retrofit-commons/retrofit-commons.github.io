@@ -1,6 +1,6 @@
 "use client"
 
-import { Checkbox, Group, NativeSelect, Pagination, Table, Text, UnstyledButton } from "@mantine/core"
+import { Checkbox, Group, NativeSelect, Pagination, Table, Text, UnstyledButton, VisuallyHidden } from "@mantine/core"
 import {
   type ColumnDef,
   columnFilteringFeature,
@@ -20,7 +20,9 @@ import {
 import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
 import { Fragment, type ReactNode, useEffect, useMemo, useState } from "react"
 import { facetValues, hasValue } from "../../src/filter.ts"
+import { correctionUrl } from "../../src/github.ts"
 import type { Cell, Table as TableData } from "../../src/table.ts"
+import { RowActions } from "./contribute.tsx"
 import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
 
@@ -62,8 +64,12 @@ function Shown({ cell }: Readonly<{ cell: Cell }>): ReactNode {
   return <LinkList links={cell.listed} />
 }
 
+function Improve({ record, says }: Readonly<{ record: TableData["records"][number] | undefined; says: string }>): ReactNode {
+  return record === undefined ? null : <RowActions name={record.name} correction={correctionUrl(record.name, record.path, record.files, says)} file={record.files[0]} />
+}
+
 /** A table sorted and filtered from its column headings. The choices are kept in the page address, each name after `prefix`. */
-export function DataTable({ table: { columns, rows }, prefix = "", empty = "Nothing recorded yet." }: Readonly<{ table: TableData; prefix?: string; empty?: string }>): ReactNode {
+export function DataTable({ table: { columns, rows, records }, prefix = "", empty = "Nothing recorded yet." }: Readonly<{ table: TableData; prefix?: string; empty?: string }>): ReactNode {
   const [state, setState] = useState(untouched)
 
   // The address is read after mounting so that the built page and the first render agree.
@@ -169,12 +175,15 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
                   </Table.Th>
                 )
               })}
+              <Table.Th>
+                <VisuallyHidden>Improve</VisuallyHidden>
+              </Table.Th>
             </Table.Tr>
           </Table.Thead>
           <Table.Tbody>
             {shown.length === 0 ? (
               <Table.Tr>
-                <Table.Td colSpan={columns.length}>Nothing matches these filters.</Table.Td>
+                <Table.Td colSpan={columns.length + 1}>Nothing matches these filters.</Table.Td>
               </Table.Tr>
             ) : (
               shown.map((row, position) => {
@@ -184,7 +193,7 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
                   <Fragment key={row.id}>
                     {gathered === undefined ? null : (
                       <Table.Tr>
-                        <Table.Th colSpan={columns.length}>{gathered}</Table.Th>
+                        <Table.Th colSpan={columns.length + 1}>{gathered}</Table.Th>
                       </Table.Tr>
                     )}
                     <Table.Tr>
@@ -193,6 +202,9 @@ export function DataTable({ table: { columns, rows }, prefix = "", empty = "Noth
                           <Shown cell={cell} />
                         </Table.Td>
                       ))}
+                      <Table.Td>
+                        <Improve record={records[row.index]} says={row.original.map((cell, index) => `${columns[index]?.label ?? ""}: ${cell.values.join(", ")}`).join("\n")} />
+                      </Table.Td>
                     </Table.Tr>
                   </Fragment>
                 )

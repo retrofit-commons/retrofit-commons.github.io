@@ -13,7 +13,10 @@ import { markdown } from "./markdown.tsx"
 import { Outline } from "./outline.tsx"
 import { Sections } from "./sections.tsx"
 import { guideParts, tableHeadings, Parts, recordParts } from "./records.tsx"
-import { repository } from "./repository.ts"
+import { about, additionUrl, correctionUrl, directoryUrl, folderUrl, issueUrl, repository } from "../../src/github.ts"
+import type { Page } from "../../src/derive.ts"
+import type { Node } from "../../src/model.ts"
+import { Contribute, fileActions, type Action } from "./contribute.tsx"
 
 function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
   return (
@@ -24,6 +27,43 @@ function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
       </Anchor>
     </Box>
   )
+}
+
+/** What can be done about a record: ask for a correction or an addition, and see where it is kept. */
+function recordActions(page: Page): Action[] {
+  const path = `/${page.id}`
+  const [first] = page.files
+
+  return [
+    { label: "Suggest a correction", href: correctionUrl(page.title, path, page.files), icon: "correct" },
+    { label: "Add information", href: additionUrl(page.title, path, page.files), icon: "add" },
+    ...(page.recordType === "item" ? [{ label: "Report a fitment", href: issueUrl("report-a-fitment", `Fitment: ${page.title}`, { [page.host === page.id ? "host" : "part"]: page.title }), icon: "add" } satisfies Action] : []),
+    ...fileActions(page.files),
+    ...(first === undefined ? [] : [{ label: "Browse folder", href: folderUrl(first), icon: "folder" } satisfies Action]),
+  ]
+}
+
+/** For each list of records, how one more is offered and the folder its files go in. */
+const additions: Readonly<Record<Node["type"], Readonly<{ label: string; href: (path: string) => string; directory: string }> | undefined>> = {
+  item: { label: "Add an item", href: () => issueUrl("add-a-part", "Part: "), directory: "data/items" },
+  claim: { label: "Report a fitment", href: () => issueUrl("report-a-fitment", "Fitment: "), directory: "data/items" },
+  issue: { label: "Add an issue", href: (path) => additionUrl("new issue", path, []), directory: "data/items" },
+  resource: { label: "Add a resource", href: (path) => additionUrl("new resource", path, []), directory: "data/resources" },
+  organisation: { label: "Add an organisation", href: (path) => additionUrl("new organisation", path, []), directory: "data/organisations" },
+  note: undefined,
+  dimension: undefined,
+  configuration: undefined,
+}
+
+function listActions(records: Node["type"], path: string): Action[] {
+  const found = additions[records]
+
+  return found === undefined
+    ? []
+    : [
+        { label: found.label, href: found.href(path), icon: "add" },
+        { label: "Browse the data folder", href: directoryUrl(found.directory), icon: "folder" },
+      ]
 }
 
 /** A page's content beside the outline of its hand-written text. Text is held to a readable width; tables take what there is. */
@@ -47,6 +87,7 @@ function Guide({ id, written, path }: Readonly<{ id: string; written: Written; p
 
   return (
     <Frame outline={headings} wide={page.tables.length > 0}>
+      <Contribute actions={recordActions(page)} />
       <Context page={page} />
       {body}
       <Sections sections={sections}>
@@ -74,6 +115,7 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
         <Title order={1} mb="md">
           {title}
         </Title>
+        <Contribute actions={recordActions(page)} />
         <Sections sections={tableHeadings(parts, page)}>
           <Parts parts={parts} page={page} />
         </Sections>
@@ -111,6 +153,7 @@ export function PageContent({ content, path, title }: Readonly<{ content: Conten
     // A list of records is left out of search, which finds each record on its own page.
     <Frame outline={records === undefined ? headings : []} wide={records !== undefined} searched={records === undefined}>
       {body}
+      {records === undefined ? <Contribute actions={[{ label: "Suggest a correction", href: issueUrl("correct-or-add", `Correction: ${title}`, about(path, [written.file])), icon: "correct" }]} /> : <Contribute actions={listActions(records, path)} />}
       {records === undefined ? null : <DataTable table={listingTable(entries(records))} />}
       {section === undefined ? null : <PageList section={section} />}
       <EditLink written={written} />

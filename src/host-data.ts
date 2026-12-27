@@ -14,11 +14,14 @@ const node = z.strictObject({
   owner: z.string().optional(),
   dimension: z.string().optional(),
   data: z.record(z.string(), z.unknown()),
+  /** Which of the sent files say what it is, by place, so that each path is sent once. */
+  from: z.array(z.number()),
 })
 
 const edge = z.strictObject({ relation: z.string(), roles: z.record(z.string(), z.array(z.string())), source: z.string(), claim: z.boolean(), when: whenSchema.optional() })
 
 const shape = z.strictObject({
+  files: z.array(z.string()),
   records: z.array(z.string()),
   nodes: z.array(node),
   kinds: z.array(z.tuple([z.string(), kindDefinition])),
@@ -101,10 +104,15 @@ export function hostData(model: Model, host: string): HostData {
     }
   }
 
+  // In the model's own order, which the order of rows follows.
+  const sent = [...model.nodes.values()].filter((each) => nodes.has(each.id))
+  const files = [...new Set(sent.flatMap((each) => model.files(each.id)))]
+  const place = new Map(files.map((file, index) => [file, index]))
+
   return {
+    files,
     records: [...model.records.keys()].filter((id) => nodes.has(id)),
-    // In the model's own order, which the order of rows follows.
-    nodes: [...model.nodes.values()].filter((each) => nodes.has(each.id)),
+    nodes: sent.map((each) => ({ ...each, from: model.files(each.id).map((file) => place.get(file) ?? -1) })),
     kinds: [...model.kinds],
     relations: [...model.relations],
     edges: model.edges.filter((each) => edges.has(each)),
@@ -115,6 +123,7 @@ export function hostData(model: Model, host: string): HostData {
 export function revive(sent: unknown): Model {
   const data = shape.parse(sent)
   const nodes = new Map<string, Node>(data.nodes.map((each) => [each.id, each]))
+  const files = new Map(data.nodes.map((each) => [each.id, each.from.flatMap((index) => data.files[index] ?? [])]))
 
   return {
     records: new Map(data.records.flatMap((id): [string, Node][] => {
@@ -128,5 +137,6 @@ export function revive(sent: unknown): Model {
     edges: data.edges,
     documents: new Map(),
     where: (id) => id,
+    files: (id) => files.get(id) ?? [],
   }
 }

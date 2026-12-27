@@ -21,6 +21,8 @@ export interface Cell {
 export interface Table {
   columns: Column[]
   rows: Cell[][]
+  /** What each row is about, in the order of the rows, for asking that it be changed. */
+  records: { name: string; path: string; files: readonly string[] }[]
 }
 
 const words = (parts: Phrase): string => parts.map((part) => (typeof part === "string" ? part : part.text)).join("")
@@ -35,13 +37,14 @@ const listed = (links: readonly Link[]): Cell => ({ values: links.map((link) => 
 const phrased = (parts: Phrase): Cell => ({ values: [words(parts)], shown: parts })
 
 /** Leaves out the columns that no row fills. */
-function table<T>(rows: readonly T[], definitions: readonly Definition<T>[]): Table {
+function table<T extends Pick<Row, "record" | "files">>(rows: readonly T[], definitions: readonly Definition<T>[]): Table {
   const cells = rows.map((row) => definitions.map((definition) => definition.cell(row)))
   const filled = definitions.map((_, index) => cells.some((row) => (row[index]?.values.join("") ?? "") !== ""))
 
   return {
     columns: definitions.filter((_, index) => filled[index] === true).map(({ id, label, filter }) => ({ id, label, filter })),
     rows: cells.map((row) => row.filter((_, index) => filled[index] === true)),
+    records: rows.map(({ record, files }) => ({ name: record.text, path: record.link, files })),
   }
 }
 
