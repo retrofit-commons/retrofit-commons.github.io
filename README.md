@@ -23,7 +23,7 @@ pnpm dev
 
 | Command | Does |
 | --- | --- |
-| `pnpm check` | All that CI runs: type check, lint, unused-code check, tests, record and privacy checks, site build |
+| `pnpm check` | All that CI runs: type check, lint, unused-code check, tests, record and privacy checks, site build, browser check of the built site |
 | `pnpm test` | All tests |
 | `node --test src/model.unit.test.ts` | One test file |
 | `pnpm lint:fix` | Lint and fix |
@@ -46,6 +46,7 @@ pnpm dev
 - The interface is [Mantine](https://mantine.dev), and `app/_theme/theme.ts` holds what differs from its defaults. Use a component prop or the theme first; `.css.ts` files (vanilla-extract) hold only what neither can say. `app/layout.tsx` imports the styles of the components in use, so a new component needs its stylesheet there.
 - A page carries only its own branch of the sidebar, and a table draws a fixed number of rows at a time, so that a page's size does not grow with the number of records; `app/navigation.json/` holds the whole tree.
 - `scripts/finish-export.ts` indexes the export with Pagefind and writes the service worker.
+- `scripts/check-responsive.ts` reads one page of each sort from the export in the installed Google Chrome, at phone to desktop widths in both colour schemes, and fails on a page wider than the screen, a small or unreachable control or a serious accessibility violation.
 - `systems/` holds pages that span hosts. `hardware/` and `software/` hold projects.
 - `public/files/` holds the documents that may be redistributed.
 - The built site is an installable web app. The app and the list pages read offline from the first visit, and any other page once it has been opened. `src/pwa.ts` holds its manifest, icon and favicon, and the build draws the icon images and each page's link preview image.

@@ -70,7 +70,7 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
                 // The links stay in the page while the menu is closed, so that they can be followed without it.
                 <Menu key={section.text} keepMounted>
                   <Menu.Target>
-                    <UnstyledButton fz="sm">
+                    <UnstyledButton fz="sm" mih={24}>
                       <Group gap={2} wrap="nowrap">
                         {section.text}
                         <ChevronDown size={14} aria-hidden="true" />

@@ -48,7 +48,7 @@ export function Search(): ReactNode {
           Search
         </Text>
       </Button>
-      <Modal opened={opened} onClose={close} title="Search" size="lg">
+      <Modal opened={opened} onClose={close} title="Search" size="lg" closeButtonProps={{ "aria-label": "Close search" }}>
         <TextInput data-autofocus type="search" aria-label="Search the site" placeholder="Search" value={term} onChange={(event) => { type(event.target.value) }} />
         {typeof found === "string" ? <Text mt="sm">{found}</Text> : null}
         {Array.isArray(found) && term !== "" && found.length === 0 ? <Text mt="sm">Nothing found.</Text> : null}

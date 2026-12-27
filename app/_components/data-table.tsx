@@ -158,7 +158,7 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
 
                 return (
                   <Table.Th key={column.id} aria-sort={sorted === false ? "none" : `${sorted}ending`}>
-                    <UnstyledButton fz="sm" fw={700} onClick={model?.getToggleSortingHandler()}>
+                    <UnstyledButton fz="sm" fw={700} mih={24} onClick={model?.getToggleSortingHandler()}>
                       <Group gap={6} wrap="nowrap">
                         {column.label}
                         <Arrow size={14} aria-hidden="true" color={sorted === false ? "var(--mantine-color-dimmed)" : "var(--mantine-color-anchor)"} />
