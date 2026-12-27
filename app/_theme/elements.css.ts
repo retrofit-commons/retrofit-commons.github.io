@@ -16,8 +16,10 @@ globalStyle("p a[href], li a[href]", { textDecoration: "underline" })
 
 // An address in a list has nowhere to break, and its own inline box would otherwise widen the page.
 globalStyle("li", { overflowWrap: "anywhere" })
+// A table scrolls sideways, so a column keeps whole words rather than shrinking to fit.
+globalStyle("td li", { overflowWrap: "normal" })
 
 // A link is tapped by its box, which this makes at least 24px each way without moving the lines around it. Named by the attribute Mantine gives a link, to outweigh the padding it resets and leave other components' alone.
-globalStyle("a[data-underline][href]", { paddingBlock: "0.4rem", paddingInline: "3px" })
+globalStyle("a[data-underline][href]", { paddingBlock: "0.4rem", paddingInline: "3px", marginInline: "-3px" })
 
 export const wrapped = style({ whiteSpace: "pre-wrap" })

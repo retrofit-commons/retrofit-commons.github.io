@@ -9,7 +9,7 @@ export const theme = createTheme({
   components: {
     ActionIcon: ActionIcon.extend({ defaultProps: { variant: "subtle", color: "gray", size: "lg" } }),
     // A tick box is tapped by its label, which at the small size is shorter than a tap needs.
-    Checkbox: Checkbox.extend({ styles: { label: { paddingBlock: 5 } } }),
+    Checkbox: Checkbox.extend({ styles: { body: { alignItems: "center" }, label: { paddingBlock: 5 } } }),
     // A variant's name can be longer than a phone is wide.
     SegmentedControl: SegmentedControl.extend({ styles: { label: { minHeight: 24 } } }),
     Chip: Chip.extend({ styles: { label: { height: "auto", minHeight: "var(--chip-size)", whiteSpace: "normal" } } }),
