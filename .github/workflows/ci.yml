@@ -69,6 +69,8 @@ jobs:
       - run: pnpm run release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The release pushes a tag, which would run the pre-push hook's full check again and time the job out between the tag and the release. The check job has already run it.
+          HUSKY: 0
 
   # Builds after the release, so that the site links to the release that includes it.
   site:
