@@ -24,136 +24,15 @@
   ],
   "type": "resource",
   "url": "https://bb-portal.mercedes-benz-trucks.com/en/GLOBAL/lastkraftwagen/technik-und-informationen",
-  "when": {
-    "kind": "or",
-    "left": {
-      "kind": "or",
-      "left": {
-        "kind": "or",
-        "left": {
-          "kind": "or",
-          "left": {
-            "kind": "or",
-            "left": {
-              "kind": "or",
-              "left": {
-                "kind": "or",
-                "left": {
-                  "kind": "or",
-                  "left": {
-                    "kind": "compare",
-                    "left": {
-                      "key": "items/mercedes-benz/actros",
-                      "kind": "reference"
-                    },
-                    "op": "eq",
-                    "right": {
-                      "kind": "booleanLiteral",
-                      "value": true
-                    }
-                  },
-                  "right": {
-                    "kind": "compare",
-                    "left": {
-                      "key": "items/mercedes-benz/antos",
-                      "kind": "reference"
-                    },
-                    "op": "eq",
-                    "right": {
-                      "kind": "booleanLiteral",
-                      "value": true
-                    }
-                  }
-                },
-                "right": {
-                  "kind": "compare",
-                  "left": {
-                    "key": "items/mercedes-benz/arocs",
-                    "kind": "reference"
-                  },
-                  "op": "eq",
-                  "right": {
-                    "kind": "booleanLiteral",
-                    "value": true
-                  }
-                }
-              },
-              "right": {
-                "kind": "compare",
-                "left": {
-                  "key": "items/mercedes-benz/atego",
-                  "kind": "reference"
-                },
-                "op": "eq",
-                "right": {
-                  "kind": "booleanLiteral",
-                  "value": true
-                }
-              }
-            },
-            "right": {
-              "kind": "compare",
-              "left": {
-                "key": "items/mercedes-benz/axor",
-                "kind": "reference"
-              },
-              "op": "eq",
-              "right": {
-                "kind": "booleanLiteral",
-                "value": true
-              }
-            }
-          },
-          "right": {
-            "kind": "compare",
-            "left": {
-              "key": "items/mercedes-benz/econic",
-              "kind": "reference"
-            },
-            "op": "eq",
-            "right": {
-              "kind": "booleanLiteral",
-              "value": true
-            }
-          }
-        },
-        "right": {
-          "kind": "compare",
-          "left": {
-            "key": "items/mercedes-benz/sk",
-            "kind": "reference"
-          },
-          "op": "eq",
-          "right": {
-            "kind": "booleanLiteral",
-            "value": true
-          }
-        }
-      },
-      "right": {
-        "kind": "compare",
-        "left": {
-          "key": "items/mercedes-benz/unimog",
-          "kind": "reference"
-        },
-        "op": "eq",
-        "right": {
-          "kind": "booleanLiteral",
-          "value": true
-        }
-      }
-    },
-    "right": {
-      "kind": "compare",
-      "left": {
-        "key": "items/mercedes-benz/zetros",
-        "kind": "reference"
-      },
-      "op": "eq",
-      "right": {
-        "kind": "booleanLiteral",
-        "value": true
-      }
-    }
-  }
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego",
+    "items/mercedes-benz/axor",
+    "items/mercedes-benz/econic",
+    "items/mercedes-benz/sk",
+    "items/mercedes-benz/unimog",
+    "items/mercedes-benz/zetros"
+  ]
 }

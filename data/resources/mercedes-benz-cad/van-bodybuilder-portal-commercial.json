@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "2D drawings and 3D data for the older Sprinter, Vario, MB100 and T2 (Mercedes-Benz Bodybuilder Portal)",
+  "notes": "The portal's table of benefits gives 2D chassis drawings and 3D data to registered bodybuilders, not to unregistered visitors. Its model list includes these vans, current or archived; its model pages say further technical data appears after signing in, which was not done, so which of them have 3D data is not known.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "retrieved": "2026-12-27",
+      "title": "Bodybuilder Portal: technology and information, vans",
+      "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/transporter/technik-und-informationen"
+    },
+    {
+      "retrieved": "2026-12-27",
+      "title": "Bodybuilder Portal: the portal at a glance",
+      "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/portal-im-ueberblick"
+    }
+  ],
+  "type": "resource",
+  "url": "https://bb-portal.mercedes-benz-vans.com/en/GLOBAL/transporter/technik-und-informationen",
+  "when": [
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905",
+    "items/mercedes-benz/vario",
+    "items/mercedes-benz/vario-bm670",
+    "items/mercedes-benz/mb100",
+    "items/mercedes-benz/t2"
+  ]
+}
