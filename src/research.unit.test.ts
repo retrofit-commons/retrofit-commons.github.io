@@ -26,7 +26,7 @@ void test("a field whose sources disagree holds every value with who says it, an
   ]
   const widget = (watts: unknown): Files => ({ ...boats, "items/acme/w.json": item("widget", "W", { watts, sources: [url] }) })
   const facts = pageModel(loadModel(repository(context, widget({ disputed }))), "items/acme/w").facts
-  assert.deepEqual(facts, [{ label: "Watts", value: "Sources disagree", disputed: [{ value: "100", sources: [{ url }] }, { value: "110", sources: [{ url: "https://example.com/b" }] }] }])
+  assert.deepEqual(facts, [{ label: "Watts", files: ["data/items/acme/w.json"], value: "Sources disagree", disputed: [{ value: "100", sources: [{ url }] }, { value: "110", sources: [{ url: "https://example.com/b" }] }] }])
   assert.throws(() => loadModel(repository(context, widget({ disputed: [disputed[0]] }))), /watts/)
   assert.throws(() => loadModel(repository(context, widget({ disputed: [disputed[0], { value: 100, sources: ["https://example.com/b"] }] }))), /repeats/)
   assert.throws(() => loadModel(repository(context, widget({ disputed: [disputed[0], { value: "much", sources: [url] }] }))), /watts/)
