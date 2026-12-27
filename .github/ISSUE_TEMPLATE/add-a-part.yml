@@ -6,26 +6,31 @@ body:
     attributes:
       value: This issue is public. Do not include a VIN, registration number or anyone's personal details.
   - type: input
+    id: name
     attributes:
       label: Name
     validations:
       required: true
   - type: input
+    id: category
     attributes:
       label: Category
       description: A short lower-case name, such as head-unit, cable or control-board
     validations:
       required: true
   - type: input
+    id: manufacturer
     attributes:
       label: Manufacturer
     validations:
       required: true
   - type: textarea
+    id: part-numbers
     attributes:
       label: Part numbers
       description: Leave empty for a part that has none
   - type: textarea
+    id: notes
     attributes:
       label: Notes and sources
       description: Give a source. If there is none because you made the part, report a fitment for it as well

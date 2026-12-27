@@ -71,6 +71,8 @@ export interface Model {
   documents: Map<string, string>
   /** The files that define a record or value, for error messages. */
   where: (id: string) => string
+  /** The files that say what a record or value is, leaving out the records filed within it, with the one that names it first. */
+  files: (id: string) => readonly string[]
 }
 
 type Raw = Map<string, Record<string, unknown>>
@@ -359,6 +361,30 @@ function checkSchemaLines(tree: Tree, raw: Raw): void {
   }
 }
 
+/** Works out, once for each path asked about, which files say what is there. */
+function ownFiles(tree: Tree): Model["files"] {
+  const found = new Map<string, readonly string[]>()
+  const gather = (value: unknown, path: string, into: Set<string>): void => {
+    const held = isObject(value) ? Object.entries(value) : []
+    if (held.length === 0) for (const file of tree.files.get(path) ?? []) into.add(file)
+    for (const [key, entry] of held) if (!(isObject(entry) && isRecord(entry))) gather(entry, `${path}/${key}`, into)
+  }
+
+  return (id) => {
+    let files = found.get(id)
+    if (files === undefined) {
+      const value = id.split("/").reduce<unknown>((at, segment) => (isObject(at) ? at[segment] : undefined), tree.value)
+      const into = new Set<string>()
+      gather(value, id, into)
+      const naming = tree.files.get(`${id}/name`)?.[0]
+      files = [...into].sort((first, second) => Number(second === naming) - Number(first === naming) || first.localeCompare(second, "en-GB"))
+      found.set(id, files)
+    }
+
+    return files
+  }
+}
+
 /**
  * Reads, validates and links every record under `<root>/data`.
  * Throws, naming the files, on anything a kind or relation does not allow.
@@ -405,7 +431,7 @@ export function loadModel(root: string): Model {
   checkSchemaLines(tree, raw)
 
   const documents = new Map(tree.documents)
-  const model: Model = { records, nodes, kinds, relations, edges: statements(nodes, { kinds, relations }), documents, where }
+  const model: Model = { records, nodes, kinds, relations, edges: statements(nodes, { kinds, relations }), documents, where, files: ownFiles(tree) }
   checkReferences(model)
   checkVariations(model)
   checkStatements(model)

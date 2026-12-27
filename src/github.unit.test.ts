@@ -1,0 +1,52 @@
+import assert from "node:assert/strict"
+import { existsSync, readFileSync } from "node:fs"
+import { join } from "node:path"
+import { fileURLToPath } from "node:url"
+import { test } from "node:test"
+import { type Form, additionUrl, issueUrl } from "./github.ts"
+import { loadModel } from "./model.ts"
+import { item, repository } from "./test-support.ts"
+
+/** What the address keeps of a value, and a length past it. */
+const kept = 600
+const tooLong = kept * 2
+
+const root = fileURLToPath(new URL("..", import.meta.url))
+
+void test("every record and value names files that exist", () => {
+  const model = loadModel(root)
+  for (const id of model.nodes.keys()) {
+    const files = model.files(id)
+    assert.ok(files.length > 0, id)
+    for (const file of files) assert.ok(existsSync(join(root, file)), `${id}: ${file}`)
+  }
+})
+
+void test("a record's files leave out the records filed within it, with the file that names it first", (context) => {
+  const model = loadModel(
+    repository(context, {
+      "kinds/boat.json": { type: "kind", name: "Boat", fields: { length: { type: "integer" } } },
+      "items/skiff/index.json": item("boat", "Skiff"),
+      "items/skiff/length.json": "4",
+      "items/skiff/oar.json": item("boat", "Oar"),
+    }),
+  )
+  assert.deepEqual(model.files("items/skiff"), ["data/items/skiff/index.json", "data/items/skiff/length.json"])
+  assert.deepEqual(model.files("items/skiff/oar"), ["data/items/skiff/oar.json"])
+})
+
+void test("every field an issue link fills in is one its form has", () => {
+  const used: Readonly<Record<Form, readonly string[]>> = { "correct-or-add": ["record", "file", "current"], "add-a-part": [], "report-a-fitment": ["host", "part"] }
+  for (const [form, fields] of Object.entries(used)) {
+    const source = readFileSync(join(root, ".github/ISSUE_TEMPLATE", `${form}.yml`), "utf8")
+    for (const field of fields) assert.match(source, new RegExp(`^ {4}id: ${field}$`, "m"), `${form}: ${field}`)
+  }
+})
+
+void test("what is filled in survives being put in an address, and is cut where it is too long", () => {
+  const value = `A & B # "c" é\n${"x".repeat(tooLong)}`
+  const url = new URL(issueUrl("correct-or-add", value, { current: value }))
+  assert.equal(url.searchParams.get("title"), value)
+  assert.equal(url.searchParams.get("current"), `${value.slice(0, kept)}...`)
+  assert.equal(new URL(additionUrl("Skiff", "/items/skiff", ["data/a.json", "data/b.json"])).searchParams.get("file"), "data/a.json\ndata/b.json")
+})

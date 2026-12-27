@@ -3,6 +3,8 @@ import { TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
 import type { Source } from "../../src/definitions.ts"
 import type { Page } from "../../src/derive.ts"
+import { correctionUrl } from "../../src/github.ts"
+import { RowActions } from "./contribute.tsx"
 import { Section } from "./sections.tsx"
 import { HostTables } from "./host-tables.tsx"
 import { LinkList } from "./link-list.tsx"
@@ -56,7 +58,7 @@ export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
         <TableTbody>
           <TableTr>
             <TableTh>Type</TableTh>
-            <TableTd>{page.type}</TableTd>
+            <TableTd colSpan={2}>{page.type}</TableTd>
           </TableTr>
           {page.facts.map(({ label, value, disputed }) => (
             <TableTr key={label}>
@@ -74,12 +76,15 @@ export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
                   </List>
                 )}
               </TableTd>
+              <TableTd w={1}>
+                <RowActions name={`${label} of ${page.title}`} correction={correctionUrl(`${label} of ${page.title}`, `/${page.id}`, page.files, `${label}: ${disputed === undefined ? value : disputed.map((each) => each.value).join(" or ")}`)} file={page.files[0]} />
+              </TableTd>
             </TableTr>
           ))}
           {page.only.length === 0 ? null : (
             <TableTr>
               <TableTh>Only</TableTh>
-              <TableTd>
+              <TableTd colSpan={2}>
                 <Phrase parts={page.only} />
               </TableTd>
             </TableTr>

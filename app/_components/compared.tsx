@@ -1,6 +1,8 @@
-import { Anchor, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableThead, TableTr, Text } from "@mantine/core"
+import { Anchor, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableThead, TableTr, Text, VisuallyHidden } from "@mantine/core"
 import type { ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
+import { correctionUrl } from "../../src/github.ts"
+import { RowActions } from "./contribute.tsx"
 import { Section } from "./sections.tsx"
 
 /** A page's thing beside its siblings, showing only what differs. */
@@ -18,10 +20,13 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
                 {columns.map((column) => (
                   <TableTh key={column}>{column}</TableTh>
                 ))}
+                <TableTh>
+                  <VisuallyHidden>Improve</VisuallyHidden>
+                </TableTh>
               </TableTr>
             </TableThead>
             <TableTbody>
-              {rows.map(({ record, current, values }) => (
+              {rows.map(({ record, files, current, values }) => (
                 <TableTr key={record.link}>
                   <TableTd>
                     {current ? (
@@ -37,6 +42,9 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
                   {values.map((value, index) => (
                     <TableTd key={columns[index]}>{value}</TableTd>
                   ))}
+                  <TableTd>
+                    <RowActions name={record.text} correction={correctionUrl(record.text, record.link, files, values.map((value, index) => `${columns[index] ?? ""}: ${value}`).join("\n"))} file={files[0]} />
+                  </TableTd>
                 </TableTr>
               ))}
             </TableTbody>
