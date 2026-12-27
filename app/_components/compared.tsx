@@ -20,7 +20,8 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
                 {columns.map((column) => (
                   <TableTh key={column}>{column}</TableTh>
                 ))}
-                <TableTh>
+                {/* Positioned, so that the hidden text stays inside the scrolling table and does not widen the page. */}
+                <TableTh pos="relative">
                   <VisuallyHidden>Improve</VisuallyHidden>
                 </TableTh>
               </TableTr>
