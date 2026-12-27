@@ -38,6 +38,7 @@ function List({ row }: Readonly<{ row: Row }>): ReactNode {
   return (
     <Select
       label={row.name}
+      miw="14rem"
       maw="24rem"
       searchable
       allowDeselect={false}
@@ -140,15 +141,17 @@ export function Switcher({ model, id }: Readonly<{ model: Model; id: string }>):
 
   return (
     <Stack gap="md" my="md" data-pagefind-ignore>
-      {rows.map((row) =>
-        row.options.length > mostButtons ? (
-          <List key={row.name} row={row} />
-        ) : (
-          <Input.Wrapper key={row.name} label={row.name} labelElement="div" description={notes(row)} inputWrapperOrder={["label", "input", "description"]}>
-            <Buttons row={row} />
-          </Input.Wrapper>
-        ),
-      )}
+      <Group gap="md" align="flex-start">
+        {rows.map((row) =>
+          row.options.length > mostButtons ? (
+            <List key={row.name} row={row} />
+          ) : (
+            <Input.Wrapper key={row.name} label={row.name} labelElement="div" description={notes(row)} inputWrapperOrder={["label", "input", "description"]} maw="100%">
+              <Buttons row={row} />
+            </Input.Wrapper>
+          ),
+        )}
+      </Group>
       <Differences model={model} id={id} rows={rows} />
     </Stack>
   )
