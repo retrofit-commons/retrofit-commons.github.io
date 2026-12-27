@@ -77,9 +77,12 @@ export function recordTable(rows: readonly Row[]): Table {
 
 /** Every record of one type. */
 export function listingTable(entries: readonly Entry[]): Table {
+  // A column saying the same of every record tells none apart, and offers a filter with one choice.
+  const typed = new Set(entries.map(({ type }) => type)).size > 1
+
   return table(entries, [
     { id: "record", label: "Record", filter: false, cell: (row) => linked(row.record) },
-    { id: "type", label: "Type", filter: true, cell: (row) => text(row.type) },
+    { id: "type", label: "Type", filter: true, cell: (row) => text(typed ? row.type : "") },
     { id: "group", label: "Maker", filter: true, cell: (row) => text(row.group) },
     { id: "involves", label: "About", filter: true, cell: (row) => listed(row.involves) },
     { id: "fits", label: "Fits", filter: true, cell: (row) => phrased(row.fits) },

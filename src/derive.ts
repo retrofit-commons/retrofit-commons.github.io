@@ -26,7 +26,8 @@ interface Comparison {
   heading: string
   columns: string[]
   /** The page's own row is among them, linking to itself. */
-  rows: { record: Link; files: readonly string[]; current: boolean; values: string[] }[]
+  /** `name` is what the row shows; `record.text` is the record's full title. */
+  rows: { record: Link; name: string; files: readonly string[]; current: boolean; values: string[] }[]
   /** How many siblings are left out. */
   more: number
   /** How many differing facts are left out, each still on the sibling's own page. */
@@ -60,7 +61,8 @@ export interface Page {
   /** It set beside its siblings, by only what differs between them. */
   compare: Comparison[]
   /** What cannot be had with it, gathered by why. */
-  ruledOut: { why: Phrase; things: Link[] }[]
+  /** `own` says the reason starts with the thing ruled out, which `why` then leaves unnamed. */
+  ruledOut: { why: Phrase; own: boolean; things: Link[] }[]
 }
 
 export interface NavigationItem {
@@ -268,6 +270,14 @@ function link(model: Model, id: string): Link {
 
 const sorted = (model: Model, ids: Readonly<Iterable<string>>): Link[] => [...new Set(ids)].map((id) => link(model, id)).sort((first, second) => compare(first.text, second.text))
 
+/** A dimension value or configuration by the name that tells it from the others of its item, for where the item is already named. */
+function shortName(model: Model, id: string): string {
+  const node = model.nodes.get(id)
+  if (node?.owner === undefined) return title(model, id)
+
+  return node.type === "configuration" ? configurationName(model, node) : valueName(model, node)
+}
+
 /** What limits a statement: its own "when", and for a claim the value of its relation's scope. */
 function limits(model: Model, id: string): { scope: string[]; when: When | undefined; values: string[] } {
   const { when } = read.parse(model.nodes.get(id)?.data ?? {})
@@ -297,6 +307,13 @@ function said(value: unknown): string {
   return found.success ? `disputed: ${found.data.disputed.map((entry) => written(entry.value)).join(" or ")}` : written(value)
 }
 
+/** A fact's value as words: the kind of a note and the sort of evidence are slugs in the data. */
+function factWords(key: string, value: unknown): string {
+  if (key === "noteType") return capitalised(String(value))
+
+  return key === "evidence" ? written(value).replaceAll("-", " ") : written(value)
+}
+
 /** A claim's attributes, as words. */
 function says(model: Model, node: Node): Record<string, string> {
   if (node.type === "note") return { Kind: capitalised(String(node.data.noteType)) }
@@ -304,7 +321,7 @@ function says(model: Model, node: Node): Record<string, string> {
 
   const attributes = model.relations.get(claimEdge(model, node.id)?.relation ?? "")?.attributes
   // A choice is a slug in the data and words on a page.
-  const worded = (key: string, value: unknown): string => (attributes?.[key]?.type === "choice" ? said(value).replaceAll("-", " ") : said(value))
+  const worded = (key: string, value: unknown): string => (attributes?.[key]?.type === "choice" || key === "evidence" ? said(value).replaceAll("-", " ") : said(value))
 
   return Object.fromEntries(Object.entries(node.data).flatMap(([key, value]): [string, string][] => (own.has(key) ? [] : [[capitalised(key), worded(key, value)]])))
 }
@@ -462,10 +479,16 @@ export function ruledOut(model: Model, id: string): Page["ruledOut"] {
   const found = candidates.flatMap(({ id: thing }) => {
     const reason = ruledBy(model, id, thing)
 
-    return reason === undefined ? [] : [{ thing, why: reasoned(model, reason, thing) }]
+    if (reason === undefined) return []
+    const why = reasoned(model, reason, thing)
+    const [first, next] = why
+    // A reason that starts with the thing itself is worded without it, so that things ruled out alike read as one.
+    const itself = typeof first === "object" && first.link === `/${thing}` && typeof next === "string" && /^ (?:requires|is|replaces) /.test(next)
+
+    return [{ thing, own: itself, why: itself ? why.slice(1) : why }]
   })
 
-  return [...Map.groupBy(found, ({ why }) => JSON.stringify(why)).values()].map((same) => ({ why: same[0]?.why ?? [], things: sorted(model, same.map(({ thing }) => thing)) }))
+  return [...Map.groupBy(found, (each) => JSON.stringify([each.own, each.why])).values()].map((same) => ({ why: same[0]?.why ?? [], own: same[0]?.own ?? false, things: sorted(model, same.map(({ thing }) => thing)) }))
 }
 
 /** The other ends of every statement about `id`, under what each is to it. Claims on a thing are in its tables instead. */
@@ -498,7 +521,9 @@ function links(model: Model, id: string): Page["links"] {
     for (const value of values) add(type === "configuration" ? "Configurations" : (kind?.dimensions?.[value.dimension ?? ""]?.name ?? ""), [value.id])
   }
 
-  return [...found].sort(([first], [second]) => compare(first, second)).map(([heading, ids]) => ({ heading, items: sorted(model, ids) }))
+  const named = ({ text, link: to }: Link): Link => ({ link: to, text: model.nodes.get(to.slice(1))?.owner === id ? shortName(model, to.slice(1)) : text })
+
+  return [...found].sort(([first], [second]) => compare(first, second)).map(([heading, ids]) => ({ heading, items: sorted(model, ids).map((each) => named(each)) }))
 }
 
 const described = new Set(["type", "occupies", "kind", "relation", "roles", "when", "name", "notes", "sources", "warning", "checks", "url", "configurations", "of", "configurationsPartial", "tested", "variations"])
@@ -520,7 +545,7 @@ function facts(model: Model, node: Node): Page["facts"] {
       const label = capitalised(key.replaceAll(/([A-Z])/g, " $1").toLowerCase())
       const found = disputedEntries.safeParse(value)
       const files = filesOf(model, node.id, key)
-      if (!found.success) return { label, value: written(value), files }
+      if (!found.success) return { label, value: factWords(key, value), files }
 
       return { label, files, value: "Sources disagree", disputed: found.data.disputed.map((entry) => ({ value: written(entry.value), sources: cite(entry.sources) })) }
     })
@@ -595,7 +620,7 @@ function madeWith(model: Model, node: Node): Comparison[] {
   const keys = keysOf(model, host).filter(({ key }) => key !== node.dimension)
   const rows = configurationsOfHost(model, host)
     .filter((each) => listed(each).includes(node.id))
-    .map((each) => ({ record: link(model, each.id), files: model.files(each.id), current: false, values: keys.map((key) => valueOf(model, each, key)) }))
+    .map((each) => ({ record: link(model, each.id), name: shortName(model, each.id), files: model.files(each.id), current: false, values: keys.map((key) => valueOf(model, each, key)) }))
     .sort((first, second) => compare(first.record.text, second.record.text))
   const kept = keys.flatMap((_, index) => (new Set(rows.map(({ values }) => values[index])).size > 1 ? [index] : []))
 
@@ -639,7 +664,7 @@ function peers(model: Model, node: Node): Comparison[] {
   // Only the rows shown are worked out, so that a page costs the same however many siblings there are.
   const near = ordered.slice(from, from + mostSiblings).map((each) => ({ ...each, facts: siblingFacts(model, each.node) }))
   const columns = [...new Set(near.flatMap((each) => [...each.facts.keys()]))]
-  const [found] = differing("Compared with its siblings", columns, near.map((each) => ({ record: each.record, files: model.files(each.node.id), current: each.node.id === node.id, values: columns.map((column) => each.facts.get(column) ?? "") })))
+  const [found] = differing("Compared with its siblings", columns, near.map((each) => ({ record: each.record, name: shortName(model, each.node.id), files: model.files(each.node.id), current: each.node.id === node.id, values: columns.map((column) => each.facts.get(column) ?? "") })))
 
   return found === undefined || found.columns.length === 0 ? [] : [{ ...found, more: ordered.length - near.length }]
 }
@@ -650,7 +675,8 @@ const asText = (phrased: Phrase): string => phrased.map((part) => (typeof part =
 function siblingFacts(model: Model, node: Node): Map<string, string> {
   const stated = facts(model, node).map(({ label, value }) => [label, value] as const)
   const { code, when } = read.parse(node.data)
-  const attributes = Object.entries(says(model, node)).filter(([key]) => key !== "Edition")
+  // A note's one attribute is its kind, which its facts already give.
+  const attributes = node.type === "note" ? [] : Object.entries(says(model, node)).filter(([key]) => key !== "Edition")
 
   return new Map([...(code === undefined ? [] : [["Code", code] as const]), ...stated, ...attributes, ...(when === undefined ? [] : [["Only", asText(phrase(model, when))] as const])])
 }

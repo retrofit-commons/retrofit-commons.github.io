@@ -150,9 +150,9 @@ const named = 30
 export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
   return page.ruledOut.length === 0 ? null : (
     <Section heading="Ruled out">
-      <List size="sm" withPadding>
-        {page.ruledOut.map(({ why, things }) => (
-          <ListItem key={things[0]?.link}>
+      <List withPadding>
+        {page.ruledOut.map(({ why, own, things }) => (
+          <ListItem key={`${String(own)} ${things[0]?.link ?? ""}`}>
             {things.slice(0, named).map(({ text, link }, index) => (
               <span key={link}>
                 {index === 0 ? "" : ", "}
@@ -163,6 +163,7 @@ export function RuledOut({ page }: Readonly<{ page: Page }>): ReactNode {
             ))}
             {things.length > named ? ` and ${String(things.length - named)} more` : null}
             {": because "}
+            {own ? (things.length > 1 ? "each" : "it") : null}
             <Phrase parts={why} />
           </ListItem>
         ))}

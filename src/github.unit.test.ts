@@ -55,6 +55,13 @@ void test("a row carries its files only where they are not the one named after i
   assert.deepEqual(rowRecord(table, 0), { name: "Skiff", path: "/items/skiff", files: ["data/items/skiff.json"] })
 })
 
+void test("a list of one type of thing has no column saying so", () => {
+  const row = { record: { text: "Skiff", link: "/items/skiff" }, type: "Boat", group: "", involves: [], fits: [], says: {}, files: [] }
+  const columns = (types: readonly string[]): string[] => listingTable(types.map((type) => ({ ...row, type }))).columns.map(({ id }) => id)
+  assert.deepEqual(columns(["Boat", "Boat"]), ["record"])
+  assert.deepEqual(columns(["Boat", "Motor"]), ["record", "type"])
+})
+
 void test("every field an issue link fills in is one its form has", () => {
   const used: Readonly<Record<Form, readonly string[]>> = { "correct-or-add": ["record", "file", "current"], "add-a-part": ["category", "manufacturer", "notes"], "report-a-fitment": ["host", "part", "notes"] }
   for (const [form, fields] of Object.entries(used)) {

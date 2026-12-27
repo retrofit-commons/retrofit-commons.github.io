@@ -83,3 +83,13 @@ void test("a comparison shows only so many differing facts, and says how many mo
   const [table] = pageModel(made, "items/acme/s1").compare
   assert.deepEqual([table?.columns.length, table?.rows.map(({ values }) => values.length), table?.moreColumns], [shown, [shown, shown], extra])
 })
+
+void test("a comparison names a value by itself and keeps its full title for what is asked about it", (context) => {
+  const [table] = pageModel(load(context), `${skiff}/hull/short`).compare
+  assert.deepEqual(table?.rows.map(({ name, record }) => record.text === `Skiff: ${name}`), [true, true])
+})
+
+void test("an item's page lists its own values without repeating its title", (context) => {
+  const listed = pageModel(load(context), skiff).links.find(({ heading }) => heading === "Hull")
+  assert.deepEqual(listed?.items.map(({ text }) => text).sort(), ["Long", "Short"])
+})
