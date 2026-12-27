@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "3D STEP data of the Sprinter 907 (United States)",
+  "notes": "The Body and Equipment Guideline says STEP AP214 data packages for the Sprinter 907 are available to eXpertUpfitters in the Upfitter Portal from the beginning of 2018, and names 3D data there for, among other things, the radar sensors, cameras and additional weld studs. The eSprinter supplement points to 3D data on the portal for its high-voltage battery, and a Mercedes-Benz presentation of September 2024 says 3D CAD of two geometry changes for model year 2025 is there. It needs an upfitter login, which was not used.",
+  "resourceType": "cad-model",
+  "sources": [
+    {
+      "retrieved": "2026-12-27",
+      "title": "Body and Equipment Guideline, Sprinter model designation 907, edition 2025-06 (Mercedes-Benz USA)",
+      "url": "https://www.mbvans.com/content/dam/mb-vans/us/upfitter/06062025_BEG_Sprinter_907.pdf"
+    },
+    {
+      "retrieved": "2026-12-27",
+      "title": "Supplemental Body and Equipment Guideline for eSprinter, model series 907, edition 2023-8",
+      "url": "https://www.mbvans.com/content/dam/mb-vans/us/upfitter/08302023_eSprinter_907_BEG_Edition2023-8_en.pdf"
+    },
+    {
+      "retrieved": "2026-12-27",
+      "title": "Mercedes-Benz Upfitter Days 2024 presentation",
+      "url": "https://dam.oneweb.mercedes-benz.com/api/public/content/b2a13527-8419-4c8a-a957-1d9935836faf-mercedes-benz_upfitter_days_2024__9a1e8656-b277-4256-937a-22f8dc32f2d7.pdf?v=b35cab64"
+    }
+  ],
+  "type": "resource",
+  "url": "https://www.mbvans.com/en/upfitter",
+  "when": [
+    "items/mercedes-benz/sprinter-907"
+  ]
+}
