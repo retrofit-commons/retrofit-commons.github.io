@@ -2,7 +2,7 @@ import { Anchor, Box, Code, Flex, Text, Title } from "@mantine/core"
 import { Pencil } from "lucide-react"
 import type { ReactNode } from "react"
 import { wrapped } from "../_theme/elements.css.ts"
-import { entries, recordPage, type Content, type Written } from "../../src/site.ts"
+import { entries, recordPage, site, type Content, type Written } from "../../src/site.ts"
 import { pagesIn } from "../../src/written.ts"
 import { listingTable } from "../../src/table.ts"
 import { Context } from "./blocks.tsx"
@@ -13,7 +13,7 @@ import { markdown } from "./markdown.tsx"
 import { Outline } from "./outline.tsx"
 import { Sections } from "./sections.tsx"
 import { guideParts, tableHeadings, Parts, recordParts } from "./records.tsx"
-import { about, additionUrl, correctionUrl, directoryUrl, folderUrl, issueUrl, repository } from "../../src/github.ts"
+import { about, additionUrl, correctionUrl, directoryUrl, fitmentUrl, folderUrl, issueUrl, partUrl, repository } from "../../src/github.ts"
 import type { Page } from "../../src/derive.ts"
 import type { Node } from "../../src/model.ts"
 import { Contribute, fileActions, type Action } from "./contribute.tsx"
@@ -29,6 +29,17 @@ function EditLink({ written }: Readonly<{ written: Written }>): ReactNode {
   )
 }
 
+/** One more of what the page is of: another item of its kind and maker, or another of an organisation's. */
+function similar(page: Page): Action[] {
+  const node = site().model.nodes.get(page.id)
+  const path = `/${page.id}`
+  if (page.recordType === "organisation") return [{ label: "Add a part by this maker", href: partUrl(path, { manufacturer: page.title }), icon: "add" }]
+  if (page.recordType !== "item" || node?.kind === undefined) return []
+  const maker = typeof node.data.maker === "string" ? site().model.nodes.get(node.data.maker)?.name : undefined
+
+  return [{ label: "Add a similar item", href: partUrl(path, { category: node.kind.slice("kinds/".length), ...(maker === undefined ? {} : { manufacturer: maker }) }), icon: "add" }]
+}
+
 /** What can be done about a record: ask for a correction or an addition, and see where it is kept. */
 function recordActions(page: Page): Action[] {
   const path = `/${page.id}`
@@ -38,6 +49,7 @@ function recordActions(page: Page): Action[] {
     { label: "Suggest a correction", href: correctionUrl(page.title, path, page.files), icon: "correct" },
     { label: "Add information", href: additionUrl(page.title, path, page.files), icon: "add" },
     ...(page.recordType === "item" ? [{ label: "Report a fitment", href: issueUrl("report-a-fitment", `Fitment: ${page.title}`, { [page.host === page.id ? "host" : "part"]: page.title }), icon: "add" } satisfies Action] : []),
+    ...similar(page),
     ...fileActions(page.files),
     ...(first === undefined ? [] : [{ label: "Browse folder", href: folderUrl(first), icon: "folder" } satisfies Action]),
   ]
@@ -45,8 +57,8 @@ function recordActions(page: Page): Action[] {
 
 /** For each list of records, how one more is offered and the folder its files go in. */
 const additions: Readonly<Record<Node["type"], Readonly<{ label: string; href: (path: string) => string; directory: string }> | undefined>> = {
-  item: { label: "Add an item", href: () => issueUrl("add-a-part", "Part: "), directory: "data/items" },
-  claim: { label: "Report a fitment", href: () => issueUrl("report-a-fitment", "Fitment: "), directory: "data/items" },
+  item: { label: "Add an item", href: (path) => partUrl(path), directory: "data/items" },
+  claim: { label: "Report a fitment", href: fitmentUrl, directory: "data/items" },
   issue: { label: "Add an issue", href: (path) => additionUrl("new issue", path, []), directory: "data/items" },
   resource: { label: "Add a resource", href: (path) => additionUrl("new resource", path, []), directory: "data/resources" },
   organisation: { label: "Add an organisation", href: (path) => additionUrl("new organisation", path, []), directory: "data/organisations" },

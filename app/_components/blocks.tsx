@@ -50,6 +50,17 @@ function Referred({ source, listed }: Readonly<{ source: Source; listed: readonl
   )
 }
 
+/** The cell that asks for one fact to be changed. */
+function Fact({ page, label, value, files }: Readonly<{ page: Page; label: string; value: string; files: readonly string[] }>): ReactNode {
+  const name = `${label} of ${page.title}`
+
+  return (
+    <TableTd w={1}>
+      <RowActions name={name} correction={correctionUrl(name, `/${page.id}`, files, `${label}: ${value}`)} file={files[0]} />
+    </TableTd>
+  )
+}
+
 /** What it is: its type, its facts and what limits it. */
 export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
   return (
@@ -58,9 +69,10 @@ export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
         <TableTbody>
           <TableTr>
             <TableTh>Type</TableTh>
-            <TableTd colSpan={2}>{page.type}</TableTd>
+            <TableTd>{page.type}</TableTd>
+            <Fact page={page} label="Type" value={page.type} files={page.files} />
           </TableTr>
-          {page.facts.map(({ label, value, disputed }) => (
+          {page.facts.map(({ label, value, files, disputed }) => (
             <TableTr key={label}>
               <TableTh>{label}</TableTh>
               <TableTd>
@@ -76,17 +88,16 @@ export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
                   </List>
                 )}
               </TableTd>
-              <TableTd w={1}>
-                <RowActions name={`${label} of ${page.title}`} correction={correctionUrl(`${label} of ${page.title}`, `/${page.id}`, page.files, `${label}: ${disputed === undefined ? value : disputed.map((each) => each.value).join(" or ")}`)} file={page.files[0]} />
-              </TableTd>
+              <Fact page={page} label={label} value={disputed === undefined ? value : disputed.map((each) => each.value).join(" or ")} files={files} />
             </TableTr>
           ))}
           {page.only.length === 0 ? null : (
             <TableTr>
               <TableTh>Only</TableTh>
-              <TableTd colSpan={2}>
+              <TableTd>
                 <Phrase parts={page.only} />
               </TableTd>
+              <Fact page={page} label="Only" value={page.only.map((part) => (typeof part === "string" ? part : part.text)).join("")} files={page.onlyFiles} />
             </TableTr>
           )}
         </TableTbody>
