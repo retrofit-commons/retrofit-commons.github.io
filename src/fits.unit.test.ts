@@ -41,9 +41,9 @@ const fits = (model: Model, id: string, record = "/claims/a"): string | undefine
 
 const goes = (part: string, extra: object = {}): object => claim("fits", { part, host: skiff }, extra)
 
-void test("a record nothing limits applies to all variants", (context) => {
+void test("a record nothing limits says that no limit is recorded", (context) => {
   const model = load(context, { "claims/a.json": goes(radio) })
-  assert.equal(fits(model, skiff), "All variants")
+  assert.equal(fits(model, skiff), "No limit recorded")
   assert.equal(fits(model, `${skiff}/hull/long`), "Yes")
 })
 
@@ -98,6 +98,8 @@ void test("a page says nothing of the other hosts a record covers", (context) =>
     "issues/leak.json": issue,
   })
   assert.equal(fits(model, skiff, "/issues/leak"), "Long only")
+  const [listed] = listing(model, "issue")
+  assert.equal(listed === undefined ? undefined : words(listed.fits), "Skiff, Punt: Long, Flat")
 })
 
 void test("a requirement with its own condition is stated with it", (context) => {
@@ -133,7 +135,7 @@ void test("a part's own page names the hosts plainly, each with its own limits",
 void test("a relation that only states a condition gives no yes", (context) => {
   const offered = relation({ label: "availability", inverse: "option availability", conditionOnly: true, scope: "host", subject: "thing", object: "host", roles: { thing: { into: ["item"] }, host: { into: ["item"] } }, attributes: { status: { type: "choice", choices: ["not-offered"] } } })
   const model = load(context, { "relations/availability.json": offered, "claims/a.json": claim("availability", { thing: code, host: skiff }, { status: "not-offered", when: [`${skiff}/hull/long`] }) })
-  assert.equal(fits(model, `${skiff}/hull/long`), "All variants")
+  assert.equal(fits(model, `${skiff}/hull/long`), "No limit recorded")
   const [row] = pageModel(model, skiff).tables.flatMap(({ rows }) => rows)
   assert.deepEqual(row?.says, { Status: "not offered" })
 })

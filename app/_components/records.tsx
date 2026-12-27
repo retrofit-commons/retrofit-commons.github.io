@@ -30,7 +30,7 @@ const records: Readonly<Record<Node["type"], readonly Part[]>> = {
   claim,
   issue: [Context, Warning, Notes, Checks, Related, Compared, Sources],
   resource,
-  organisation: resource,
+  organisation: [Context, Notes, Address, Statements, Related, Compared, Sources],
   // Something research did not settle.
   note: claim,
   // A dimension value of an item, such as one of its bodies.

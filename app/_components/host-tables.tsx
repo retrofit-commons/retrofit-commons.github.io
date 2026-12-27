@@ -94,7 +94,17 @@ export function HostTables({ host, id, headings, list }: Readonly<{ host: string
 
   return (
     <>
-      {model.nodes.get(id)?.type === "configuration" ? <Switcher model={model} id={id} /> : null}
+      {model.nodes.get(id)?.type === "configuration" ? (
+        <>
+          <Text size="sm" fw={700} mt="md">
+            Other recorded configurations
+          </Text>
+          <Switcher model={model} id={id} />
+          <Text size="sm" fw={700} mt="md">
+            Your unit
+          </Text>
+        </>
+      ) : null}
       <UnitBar model={model} id={id} host={host} groups={groups} chosen={chosen} unit={unit} onChoose={choose} />
       {list ? <SectionList /> : null}
       <Tables tables={found} />
