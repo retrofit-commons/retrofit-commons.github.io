@@ -17,6 +17,10 @@
     "_lint:fix": {
       "cache": false
     },
+    "_responsive": {
+      "cache": false,
+      "dependsOn": ["_build"]
+    },
     "_test": {
       "outputs": []
     },

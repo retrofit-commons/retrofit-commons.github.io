@@ -14,4 +14,10 @@ globalStyle("th, td", { verticalAlign: "top" })
 // A link among other text must not be told apart by colour alone. Mantine's typography removes the underline, and no theme setting reaches the links within it.
 globalStyle("p a[href], li a[href]", { textDecoration: "underline" })
 
+// An address in a list has nowhere to break, and its own inline box would otherwise widen the page.
+globalStyle("li", { overflowWrap: "anywhere" })
+
+// A link is tapped by its box, which this makes at least 24px each way without moving the lines around it. Named by the attribute Mantine gives a link, to outweigh the padding it resets and leave other components' alone.
+globalStyle("a[data-underline][href]", { paddingBlock: "0.3rem", paddingInline: "1px" })
+
 export const wrapped = style({ whiteSpace: "pre-wrap" })

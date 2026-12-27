@@ -8,7 +8,7 @@ export function Phrase({ parts }: Readonly<{ parts: Parts }>): ReactNode {
     typeof part === "string" ? (
       part
     ) : (
-      <Anchor key={index} href={part.link} inherit>
+      <Anchor key={index} href={part.link} inherit underline="always">
         {part.text}
       </Anchor>
     ),
