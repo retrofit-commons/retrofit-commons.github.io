@@ -179,7 +179,8 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
                   </Table.Th>
                 )
               })}
-              <Table.Th>
+              {/* Positioned, so that the hidden text stays inside the scrolling table and does not widen the page. */}
+              <Table.Th pos="relative">
                 <VisuallyHidden>Improve</VisuallyHidden>
               </Table.Th>
             </Table.Tr>
