@@ -85,7 +85,7 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
     const sort = query.get(`${prefix}sort`)
     setState({
       filters: columns.flatMap(({ id }) => {
-        const value = query.get(`${prefix}${id}`)
+        const value = id === named ? null : query.get(`${prefix}${id}`)
 
         return value === null ? [] : [{ id, value }]
       }),
@@ -99,7 +99,8 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
     setState(next)
     const url = new URL(window.location.href)
     for (const name of [...columns.map(({ id }) => id), "sort", "page", "by"]) url.searchParams.delete(`${prefix}${name}`)
-    for (const { id, value } of next.filters) url.searchParams.set(`${prefix}${id}`, String(value))
+    // A typed name stays out of the address, which holds only choices and never free text.
+    for (const { id, value } of next.filters) if (id !== named) url.searchParams.set(`${prefix}${id}`, String(value))
     const [sorted] = next.sorting
     if (sorted !== undefined) url.searchParams.set(`${prefix}sort`, `${sorted.desc ? "-" : ""}${sorted.id}`)
     if (next.pagination.pageIndex > 0) url.searchParams.set(`${prefix}page`, String(next.pagination.pageIndex + 1))
@@ -123,13 +124,17 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
   )
   const facets = useMemo(() => columns.map((column, index) => (column.filter ? facetValues(rows, (row) => row[index]?.values ?? []) : [])), [columns, rows])
 
+  const at = columns.findIndex(({ id }) => id === conditions)
+  // An address may ask for grouping on a table whose narrowed rows have no column to group by.
+  const grouped = state.grouped && at !== -1
+
   const table = useTable<typeof features, Cell[]>({
     features,
     data: rows,
     columns: definitions,
     // A page number from the address must outlast the rows being worked out.
     autoResetPageIndex: false,
-    state: { sorting: state.grouped ? [{ id: conditions, desc: false }, ...state.sorting.filter(({ id }) => id !== conditions)] : state.sorting, columnFilters: state.filters, pagination: state.pagination },
+    state: { sorting: grouped ? [{ id: conditions, desc: false }, ...state.sorting.filter(({ id }) => id !== conditions)] : state.sorting, columnFilters: state.filters, pagination: state.pagination },
     onSortingChange: (updater) => { change({ ...state, sorting: apply(updater, state.sorting), pagination: untouched.pagination }) },
     onColumnFiltersChange: (updater) => { change({ ...state, filters: apply(updater, state.filters), pagination: untouched.pagination }) },
     onPaginationChange: (updater) => { change({ ...state, pagination: apply(updater, state.pagination) }) },
@@ -139,11 +144,10 @@ export function DataTable({ table: data, prefix = "", empty = "Nothing recorded 
   const shown = table.getRowModel().rows
   const matching = table.getPrePaginatedRowModel().rows.length
   const pages = table.getPageCount()
-  const at = columns.findIndex(({ id }) => id === conditions)
   const groupable = at !== -1 && rows.length > longList
   // Each run of rows that fit in one place is a group of its own, under that place.
   const gathered = (): { key: string; title: string | undefined; members: typeof shown }[] => {
-    if (!state.grouped) return [{ key: "all", title: undefined, members: shown }]
+    if (!grouped) return [{ key: "all", title: undefined, members: shown }]
     const groups: { key: string; title: string; members: typeof shown }[] = []
     for (const row of shown) {
       const place = row.original[at]?.values.join(", ") ?? ""
