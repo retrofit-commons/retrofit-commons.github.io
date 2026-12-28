@@ -37,6 +37,18 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W111 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W111"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/111-and-112-series-coups-1961---1971.xhtml?oid=4533"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/111-and-112-series-convertibles-1961---1971.xhtml?oid=4627"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Fintail-Mercedes-six-cylinder-models-W-111-W-112-1959---1968.xhtml?oid=4888"
     }
   ],
   "type": "item",
@@ -56,74 +68,533 @@
       "unitsProduced": "3"
     },
     "220-b-sedan-111-010": {
+      "acceleration": "4-speed manual transmission: 16 s | 4-speed manual transmission: 16 s | 4-speed manual transmission: 16 s; with RA 4.08: 15 s | 4-speed manual transmission: 16 s | 4-speed manual transmission: 16 s | 4-speed automatic transmission: 16 s; with RA 4.08: 14.6 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.010",
-      "engineType": "180.940",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111/1",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "180.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-b--W-1111-1959---1965.xhtml?oid=4897"
+              }
+            ],
+            "value": "M 180 IV / 180.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.90 | 4-speed manual transmission: 3.90 | 4-speed manual transmission: 3.90; from 09.1963: 4.08 | 4-speed manual transmission: 3.90 | 4-speed manual transmission: 3.90 | 4-speed automatic transmission: 3.90; from 09.1963: 4.08",
+      "footBrake": "hydraulic (vacuum booster optional); drum brakes front and rear; from 08.1963: dual-circuit system with front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1959-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.2 l | 4-speed manual transmission: 11.2 l | 4-speed manual transmission: 11.2 l | 4-speed manual transmission: 11.4 l | 4-speed manual transmission: 11.4 l | 4-speed automatic transmission: 11.2 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 34 PJCB downdraught carburettors",
+      "fuelTank": "in the rear / 52 l; from 1960: 65 l",
+      "gearRatios": "4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.92",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever, from 10.1964 central floor gear shift lever optional | 4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed manual transmission: as standard (3rd version) | 4-speed manual transmission: optional (1st version) | 4-speed manual transmission: optional (2nd version, up to 1962) | 4-speed automatic transmission: optional (from 08.1962)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1780 kg (with Hydrak: 1795 kg; from 09.1962: 1835 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1320 kg (with Hydrak: 1335 kg)",
+      "length": "4875 mm",
+      "maximumSpeed": "4-speed manual transmission: 155 km/h | 4-speed manual transmission: 155 km/h | 4-speed manual transmission: 155 km/h | 4-speed manual transmission: 155 km/h | 4-speed manual transmission: 155 km/h | 4-speed automatic transmission: 150 km/h",
       "name": "220 b Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1959: DM 11,500.00 04.1962: DM 12,000.00 09.1963: DM 12,160.00",
+      "productionPeriod": "05.1959 / 08.1959 - 08.1965",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "95 hp at 4800 rpm",
+      "ratedTorque": "17.2 mkg at 3200 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-b--W-1111-1959---1965.xhtml?oid=4897"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-08",
-      "unitsProduced": "69,688"
+      "track": "1470 / 1485 mm; from 08.1963: 1482 / 1485 mm",
+      "tyres": "6.70-13; from 1960: 7.25-13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "69,688"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-b--W-1111-1959---1965.xhtml?oid=4897"
+              }
+            ],
+            "value": "69,688 saloons, 3 chassis"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "220-sb-sedan-111-012": {
+      "acceleration": "4-speed manual transmission: 15 s | 4-speed manual transmission: 15 s | 4-speed manual transmission: 13.8 s | 4-speed manual transmission: 15 s | 4-speed manual transmission: 15 s | 4-speed automatic transmission: 13.6 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.012",
-      "engineType": "180.941",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111/2",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "180.941"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Sb--W-1112-1959---1965.xhtml?oid=4895"
+              }
+            ],
+            "value": "M 180 V / 180.941"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10; from 09.1963: 4.08 | 4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10 | 4-speed automatic transmission: 4.10; from 09.1963: 4.08",
+      "footBrake": "hydraulic, with vacuum booster (from 08.1963 dual-circuit system); front drum brakes, from 04.1962 disc brakes; rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1959-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l | 4-speed manual transmission: 10.9 l | 4-speed automatic transmission: 10.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 34 PAJTA compound downdraught carburettors ; from 07.1963: Zenith 35/40 INAT with automatic choke",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.92",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever, from 10.1964 central floor gear shift lever optional | 4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed manual transmission: as standard (3rd version) | 4-speed manual transmission: optional (1st version) | 4-speed manual transmission: optional (2nd version, up to 1962) | 4-speed automatic transmission: optional (from 08.1962)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1780 kg (with Hydrak: 1795 kg; from 04.1962: 1845 kg",
+      "height": "1500 mm",
+      "kerbWeight": "1330 kg (with Hydrak: 1345 kg; from 04.1962: 1345 kg",
+      "length": "4875 mm",
+      "maximumSpeed": "4-speed manual transmission: 165 km/h | 4-speed manual transmission: 165 km/h | 4-speed manual transmission: 165 km/h | 4-speed manual transmission: 165 km/h | 4-speed manual transmission: 165 km/h | 4-speed automatic transmission: 160 km/h",
       "name": "220 Sb Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1959: DM 13,250.00 04.1962: DM 13,750.00",
+      "productionPeriod": "05.1959 / 08.1959 - 07.1965",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "110 hp at 5000 rpm",
+      "ratedTorque": "17.5 mkg at 3500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Sb--W-1112-1959---1965.xhtml?oid=4895"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-07",
-      "unitsProduced": "161,119"
+      "track": "1470 / 1485 mm; from 04.1962: 1482 / 1485 mm",
+      "tyres": "6.70-13 Sport; from 1960: 7.25-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "161,119"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Sb--W-1112-1959---1965.xhtml?oid=4895"
+              }
+            ],
+            "value": "161,119 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "220-seb-cabriolet-111-023": {
+      "acceleration": "4-speed manual transmission: 13.7 s | 4-speed manual transmission: 13.7 s | 4-speed manual transmission: 13.7 s | 4-speed automatic transmission: 13.6 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.023",
-      "engineType": "127.984",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111/3",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "127.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb-Cabriolet--W-1113-1961---1965.xhtml?oid=4628"
+              }
+            ],
+            "value": "M 127 V / 127.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10; from 09.1963: 4.08 | 4-speed automatic transmission: 4.10; from 09.1963: 4.08",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels (from 08.1963 dual-circuit system); front disc brakes, rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1961-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.2 l | 4-speed manual transmission: 11.2 l | 4-speed manual transmission: 11.2 l | 4-speed automatic transmission: 11.2 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.92",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed manual transmission: as standard (3rd version) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1980 kg",
+      "height": "1445 mm",
+      "kerbWeight": "1510 kg",
+      "length": "4880 mm",
+      "maximumSpeed": "4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed automatic transmission: 165 km/h",
       "name": "220 SEb Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1961: DM 25,500.00",
+      "productionPeriod": "09.1961 - 10.1965",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "120 hp at 4800 rpm",
+      "ratedTorque": "19.3 mkg at 3900 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb-Cabriolet--W-1113-1961---1965.xhtml?oid=4628"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-10",
-      "unitsProduced": "2,729"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.50-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "2,729"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb-Cabriolet--W-1113-1961---1965.xhtml?oid=4628"
+              }
+            ],
+            "value": "2729"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 1/2 JK x 13",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1845 mm"
     },
     "220-seb-coupe-111-021": {
+      "acceleration": "4-speed manual transmission: 12.8 s | 4-speed manual transmission: 12.8 s | 4-speed manual transmission: 12.8 s | 4-speed automatic transmission: 12.7 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.021",
-      "engineType": "127.984",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111/3",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "127.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb-Coup--W-1113-1961---1965.xhtml?oid=4535"
+              }
+            ],
+            "value": "M 127 V / 127.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10; from 09.1963: 4.08 | 4-speed automatic transmission: 4.10; from 09.1963: 4.08",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels (from 08.1963 dual-circuit system); front disc brakes, rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1961-02",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed automatic transmission: 10.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.92",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed manual transmission: as standard (3rd version) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1880 kg",
+      "height": "1445 mm",
+      "kerbWeight": "1410 kg",
+      "length": "4880 mm",
+      "maximumSpeed": "4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed automatic transmission: 165 km/h",
       "name": "220 SEb Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "02.1961: DM 23,500.00",
+      "productionPeriod": "09.1960 / 02.1961 - 10.1965",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "120 hp at 4800 rpm",
+      "ratedTorque": "19.3 mkg at 3900 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb-Coup--W-1113-1961---1965.xhtml?oid=4535"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-10",
-      "unitsProduced": "14,173"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.25-13 sport",
+      "unitsProduced": "14,173",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1845 mm"
     },
     "220-seb-sedan-111-014": {
+      "acceleration": "4-speed manual transmission: 12.8 s | 4-speed manual transmission: 12.8 s | 4-speed manual transmission: 12.8 s | 4-speed manual transmission: 12.8 s | 4-speed manual transmission: 12.8 s | 4-speed automatic transmission: 12.7 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.014",
-      "engineType": "127.982",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111/3",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "127.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb--W-1113-1959---1965.xhtml?oid=4898"
+              }
+            ],
+            "value": "M 127 III / 127.982"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10; from 09.1963: 4.08 | 4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10 | 4-speed automatic transmission: 4.10; from 09.1963: 4.08",
+      "footBrake": "hydraulic, with vacuum booster (from 08.1963 dual-circuit system); front drum brakes, from 04.1962 disc brakes; rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1959-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.7 l | 4-speed automatic transmission: 10.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.36; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 3.64; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.92",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever, from 10.1964 central floor gear shift lever optional | 4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed manual transmission: as standard (3rd version) | 4-speed manual transmission: optional (1st version) | 4-speed manual transmission: optional (2nd version, up to 1961) | 4-speed automatic transmission: optional (from 04.1961)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1810 kg; from 04.1962: 1875 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1360 kg; from 04.1962: 1375 kg",
+      "length": "4875 mm",
+      "maximumSpeed": "4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed manual transmission: 170 km/h | 4-speed automatic transmission: 165 km/h",
       "name": "220 SEb Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1959: DM 14,950.00 04.1962: DM 15,450.00",
+      "productionPeriod": "08.1959 - 08.1965",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "120 hp at 4800 rpm",
+      "ratedTorque": "19.3 mkg at 3900 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb--W-1113-1959---1965.xhtml?oid=4898"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-08",
-      "unitsProduced": "66,086"
+      "track": "1470 / 1485 mm; from 04.1962: 1482 / 1485 mm",
+      "tyres": "6.70-13 Sport; from 1960: 7.25-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "66,086"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SEb--W-1113-1959---1965.xhtml?oid=4898"
+              }
+            ],
+            "value": "66,086 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "230-s-ambulance-chassis-111-000": {
       "code": "111.000",
@@ -139,6 +610,69 @@
       "to": "1968-01",
       "unitsProduced": "341"
     },
+    "230-s-chassis-for-special-purpose-bodies-111-000-ambulance-111-001-estate": {
+      "acceleration": "4-speed manual transmission: 12.5 s | 4-speed automatic transmission: 13.9 s",
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "111.000 (ambulance); 111.001 (estate)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 / I A",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 VIII / 180.947",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1965-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.2 l | 4-speed automatic transmission: 11.2 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "for ambulance: 2095 kg; for estate: 2170 kg",
+      "kerbWeight": "1180 kg",
+      "length": "4875 mm",
+      "maximumSpeed": "4-speed manual transmission: 175 km/h | 4-speed automatic transmission: 170 km/h",
+      "name": "230 S chassis for special-purpose bodies",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 11,700.00 04.1966: DM 11,950.00",
+      "productionPeriod": "07.1965 - 01.1968",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "120 hp at 5400 rpm",
+      "ratedTorque": "18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-S-chassis-for-special-purpose-bodies--W-111--I-A-1965---1968.xhtml?oid=4901"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "to": "1968-01",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "341 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
     "230-s-estate-chassis-111-001": {
       "code": "111.001",
       "engineType": "180.947",
@@ -153,158 +687,1253 @@
       "to": "1968"
     },
     "230-s-sedan-111-010": {
+      "acceleration": "4-speed manual transmission: 12.5 s | 4-speed automatic transmission: 13.9 s",
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.010",
-      "engineType": "180.947",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 / I A",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "180.947"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-S--W-111--I-A-1965---1968.xhtml?oid=4890"
+              }
+            ],
+            "value": "M 180 VIII / 180.947"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.2 l | 4-speed automatic transmission: 11.2 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1850 kg",
+      "height": "1500 mm",
+      "kerbWeight": "1350 kg",
+      "length": "4875 mm",
+      "maximumSpeed": "4-speed manual transmission: 175 km/h | 4-speed automatic transmission: 170 km/h",
       "name": "230 S Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 13,750.00 04.1966: DM 14,000.00",
+      "productionPeriod": "07.1965 - 01.1968",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "120 hp at 5400 rpm",
+      "ratedTorque": "18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-S--W-111--I-A-1965---1968.xhtml?oid=4890"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1968-01",
-      "unitsProduced": "40,766"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.25 S 13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "40,766"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-S--W-111--I-A-1965---1968.xhtml?oid=4890"
+              }
+            ],
+            "value": "40,766 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "230-s-universal-111-001": {
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "111.001",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 / I A",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 VIII / 180.947",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: ca. 11.5 l | 4-speed automatic transmission: ca. 11.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2170 kg",
+      "height": "1530 mm",
+      "kerbWeight": "1520 kg (including driver)",
+      "length": "4885 mm",
+      "maximumSpeed": "4-speed manual transmission: 175 km/h | 4-speed automatic transmission: 170 km/h",
+      "name": "230 S Universal",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1966: DM 18,600.00",
+      "productionPeriod": "1966 - 1968",
+      "ratedOutput": "120 hp at 5400 rpm",
+      "ratedTorque": "18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-S-Universal--W-111--I-A-1966---1968.xhtml?oid=4889"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "250-se-cabriolet-111-023": {
+      "acceleration": "4-speed manual transmission: 11.8 s | 4-speed automatic transmission: 12 s",
+      "boreAndStroke": "82 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.023",
-      "engineType": "129.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.3; from 09.1966: 9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 / III A",
+      "displacement": "2496 cc (tax classification: 2470 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "129.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE-Cabriolet--W-111--III-A-1965---1967.xhtml?oid=4636"
+              }
+            ],
+            "value": "M 129 I / 129.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.7 l | 4-speed automatic transmission: 11.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2045 kg",
+      "height": "1435 mm",
+      "kerbWeight": "1575 kg",
+      "length": "4880 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "250 SE Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 26,350.00 04.1966: DM 26,950.00",
+      "productionPeriod": "08.1965 / 09.1965 - 12.1967",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 hp at 5500 rpm",
+      "ratedTorque": "22.0 mkg at 4200 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE-Cabriolet--W-111--III-A-1965---1967.xhtml?oid=4636"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1967-12",
-      "unitsProduced": "954"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.75 H 14 or 195 H 14",
+      "unitsProduced": "954",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1845 mm"
     },
     "250-se-coupe-111-021": {
+      "acceleration": "4-speed manual transmission: 11.8 s | 4-speed automatic transmission: 12 s",
+      "boreAndStroke": "82 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.021",
-      "engineType": "129.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.3; from 09.1966: 9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 / III A",
+      "displacement": "2496 cc (tax classification: 2470 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "129.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE-Coup--W-111--III-A-1965---1967.xhtml?oid=4540"
+              }
+            ],
+            "value": "M 129 I / 129.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.7 l | 4-speed automatic transmission: 11.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1960 kg",
+      "height": "1420 mm",
+      "kerbWeight": "1490 kg",
+      "length": "4880 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "250 SE Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 24,350.00 04.1966: DM 24,950.00",
+      "productionPeriod": "08.1965 / 09.1965 - 12.1967",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 hp at 5500 rpm",
+      "ratedTorque": "22.0 mkg at 4200 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE-Coup--W-111--III-A-1965---1967.xhtml?oid=4540"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1967-12",
-      "unitsProduced": "5,259"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 H 14 or 185 H 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "5,259"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE-Coup--W-111--III-A-1965---1967.xhtml?oid=4540"
+              }
+            ],
+            "value": "5259"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1845 mm"
     },
     "280-se-3-5-cabriolet-111-027": {
+      "acceleration": "1: 9.4 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic clutch",
       "code": "111.027",
-      "engineType": "116.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 111 E 35/1",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "116.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35-Cabriolet--W-111-E-351-1969---1971.xhtml?oid=4630"
+              }
+            ],
+            "value": "M 116 E 35 / 116.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.69; later 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1969-11",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 13.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "1: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2120 kg",
+      "height": "1420 mm",
+      "kerbWeight": "1650 kg",
+      "length": "4905 mm",
+      "maximumSpeed": "1: 205 km/h",
       "name": "280 SE 3.5 Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1969: DM 34,132.50 08.1970: DM 35,631.00 01.1971: DM 37,351.50",
+      "productionPeriod": "08.1969 / 11.1969 - 07.1971",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp at 5800 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35-Cabriolet--W-111-E-351-1969---1971.xhtml?oid=4630"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1971-07",
-      "unitsProduced": "1,232"
+      "track": "1482 / 1485 mm",
+      "tyres": "185 V 14 (6 PR); optional: 185 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "1,232"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35-Cabriolet--W-111-E-351-1969---1971.xhtml?oid=4630"
+              }
+            ],
+            "value": "1232"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1845 mm"
     },
     "280-se-3-5-coupe-111-026": {
+      "acceleration": "4-speed manual transmission: 9.0 s | 4-speed automatic transmission: 9.4 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.026",
-      "engineType": "116.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 111 E 35/1",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "116.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35-Coup--W-111-E-351-1969---1971.xhtml?oid=4542"
+              }
+            ],
+            "value": "M 116 E 35 / 116.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69; later 3.46 | 4-speed automatic transmission: 3.69; later 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1969-11",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 4-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2040 kg",
+      "height": "1410 mm",
+      "kerbWeight": "1570 kg",
+      "length": "4905 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
       "name": "280 SE 3.5 Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1969: DM 30,636.00 08.1970: DM 32,023.50 01.1971: DM 33,688.50",
+      "productionPeriod": "08.1969 / 11.1969 - 07.1971",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp at 5800 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35-Coup--W-111-E-351-1969---1971.xhtml?oid=4542"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1971-07",
-      "unitsProduced": "3,270"
+      "track": "1482 / 1485 mm",
+      "tyres": "185 V 14 (6 PR); optional: 185 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "3,270"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35-Coup--W-111-E-351-1969---1971.xhtml?oid=4542"
+              }
+            ],
+            "value": "3270"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1845 mm"
     },
     "280-se-cabriolet-111-025": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 4-speed automatic transmission: 11.2 s | 4-speed automatic transmission: 11.2 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.025",
-      "engineType": "130.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 E 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "130.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-Cabriolet--W-111-E-28-1968---1971.xhtml?oid=4633"
+              }
+            ],
+            "value": "M 130 E 28 / 130.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed manual transmission: 3.92; later 3.69 | 5-speed manual transmission: 4.08; later 3.92 | 4-speed automatic transmission: 3.92 | 4-speed automatic transmission: 3.92; later 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1968-02",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.3 l | 4-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 4-speed automatic transmission: 12.3 l | 4-speed automatic transmission: 12.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; R. 3.72 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 05.1969) | 4-speed manual transmission: as standard (from 05.1969) | 5-speed manual transmission: optional (from 05.1969) | 4-speed automatic transmission: optional (until 05.1969) | 4-speed automatic transmission: optional (from 05.1969)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2060 kg",
+      "height": "1435 mm",
+      "kerbWeight": "1590 kg",
+      "length": "4880 mm; from 09.1969: 4905 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed manual transmission: 190 km/h | 5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "280 SE Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "01.1968: DM 28,545.00 07.1968: DM 28,804.50 09.1969: DM 29,914.50 08.1970: DM 31,302.00 01.1971: DM 32,856.00",
+      "productionPeriod": "11.1967 / 02.1968 - 05.1971",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 hp at 5500 rpm",
+      "ratedTorque": "24.5 mkg at 4250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-Cabriolet--W-111-E-28-1968---1971.xhtml?oid=4633"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1971-05",
-      "unitsProduced": "1,390"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 or 185 H 14 (6 PR)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "1,390"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-Cabriolet--W-111-E-28-1968---1971.xhtml?oid=4633"
+              }
+            ],
+            "value": "1390"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1845 mm"
     },
     "280-se-coupe-111-024": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 4-speed automatic transmission: 11.2 s | 4-speed automatic transmission: 11.2 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "111.024",
-      "engineType": "130.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 111 E 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "130.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-Coup--W-111-E-28-1968---1971.xhtml?oid=4541"
+              }
+            ],
+            "value": "M 130 E 28 / 130.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed manual transmission: 3.92; later 3.69 | 5-speed manual transmission: 4.08; later 3.92 | 4-speed automatic transmission: 3.92 | 4-speed automatic transmission: 3.92; later 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1968-02",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.3 l | 4-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 4-speed automatic transmission: 12.3 l | 4-speed automatic transmission: 12.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; R. 3.72 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 05.1969) | 4-speed manual transmission: as standard (from 05.1969) | 5-speed manual transmission: optional (from 05.1969) | 4-speed automatic transmission: optional (until 05.1969) | 4-speed automatic transmission: optional (from 05.1969)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1980 kg",
+      "height": "1420 mm",
+      "kerbWeight": "1510 kg",
+      "length": "4880 mm; from 09.1969: 4905 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed manual transmission: 190 km/h | 5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "280 SE Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "01.1968: DM 26,510.00 07.1968: DM 26,751.00 09.1969: DM 27,861.00 08.1970: DM 29,137.50 01.1971: DM 30,636.00",
+      "productionPeriod": "11.1967 / 02.1968 - 05.1971",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 hp at 5500 rpm",
+      "ratedTorque": "24.5 mkg at 4250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w111"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-Coup--W-111-E-28-1968---1971.xhtml?oid=4541"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1971-05",
-      "unitsProduced": "3,797"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 or 185 H 14 (6 PR)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w111"
+              }
+            ],
+            "value": "3,797"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-Coup--W-111-E-28-1968---1971.xhtml?oid=4541"
+              }
+            ],
+            "value": "3797"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1845 mm"
     },
     "300-se-cabriolet-112-023": {
+      "acceleration": "4-speed automatic transmission: 11.5 s; from 01.64: 11.7 s (RA 3.75/3.69) resp. 11.4 s (RA 3.92) | 4-speed manual transmission: from 01.64: 12.5 sec. (RA 3.75/3.69) or 12.4 sec. (RA 3.92) | 5-speed manual transmission ZF S 5-20: 10.9 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission ZF S 5-20: dry single-disc clutch",
       "code": "112.023",
-      "engineType": "189.985 | 189.987",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7; from 01.1964: 8.8",
+      "cylinderArrangement": "6 / in-line; light-alloy block",
+      "designName": "W 112/3",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "189.985 | 189.987"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-Cabriolet--W-1123-1962---1967.xhtml?oid=4638"
+              }
+            ],
+            "value": "M 189 I / 189.985; from 01.1964: M 189 VI / 189.987"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 4.10; 4.08; 3.92; from 01.1964: 3.75; from 08.1965: 3.69; (3.92 optional) | 4-speed manual transmission: 3.92; later 3.75; from 08.1965: 3.69; 3.92 optional | 5-speed manual transmission ZF S 5-20: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1962-02",
+      "frontSprings": "air-spring bellows, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 13 l; from 01.1964: 13 l (RA 3.75 / 3.69) resp. 13.7 l (RA 3.92) | 4-speed manual transmission: 13 l; from 01.1964: 11.8 l (RA 3.75 / 3.69) resp. 12.5 l (RA 3.92)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump, from 01.1964: Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 65 l; from 01.1963: 82 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 5-speed manual transmission ZF S 5-20: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49",
+      "gearShift": "4-speed automatic transmission: steering-column selector | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission ZF S 5-20: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard | 4-speed manual transmission: optional | 5-speed manual transmission ZF S 5-20: optional",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear | 5-speed manual transmission ZF S 5-20: change-speed gear",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission ZF S 5-20: 5-speed manual transmission ZF S 5-20",
+      "grossWeight": "2160 kg; from 08.1965: 2185 kg",
+      "height": "1400 mm",
+      "kerbWeight": "1690 kg; from 08.1965: 1715 kg",
+      "length": "4880 mm",
+      "maximumSpeed": "4-speed automatic transmission: 175 km/h (RA 4.10/4.08) resp. 180 km/h (RA 3.92); from 01.1964: 195 km/h (RA 3.75/3.69) resp. 185 km/h (RA 3.92) | 4-speed manual transmission: 185 km/h; from 01.1964: 200 km/h (RA 3.75/3.69) resp. 190 km/h (RA 3.92) | 5-speed manual transmission ZF S 5-20: 200 km/h",
       "name": "300 SE Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "04.1962: DM 34,750.00 (with automatic transmission) or DM 33,350.00 (with manual transmission, from 02.1963) 04.1966: DM 35,350.00 (with automatic transmission) or DM 33,950.00 (with manual transmission)",
+      "productionPeriod": "02.1962 - 12.1967",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "160 hp at 5000 rpm; from 01.1964: 170 hp at 5400 rpm",
+      "ratedTorque": "25.6 mkg at 3800 rpm; from 01.1964: 25.4 mkg at 4000 rpm",
+      "rearSprings": "air-spring bellows, torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w112"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-Cabriolet--W-1123-1962---1967.xhtml?oid=4638"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1967-12",
-      "unitsProduced": "708 | combined *"
+      "track": "1482 / 1490 mm",
+      "tyres": "7.50 H 13; from 08.1965: 7.75 H 14 or 195 H 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "708 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-Cabriolet--W-1123-1962---1967.xhtml?oid=4638"
+              }
+            ],
+            "value": "708"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 1/2 K x 13 B; from 08.1965: 6 J X 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1845 mm"
     },
     "300-se-coupe-112-021": {
+      "acceleration": "4-speed automatic transmission: 11.5 s; from 01.64: 11.4 s (RA 3.75/3.69) resp. 11.1 s (RA 3.92) | 4-speed manual transmission: from 01.64: 12.2 sec. (RA 3.75/3.69) or 12.0 sec. (RA 3.92) | 5-speed manual transmission ZF S 5-20: 10.9 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission ZF S 5-20: dry single-disc clutch",
       "code": "112.021",
-      "engineType": "189.985 | 189.987",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7; from 01.1964: 8.8",
+      "cylinderArrangement": "6 / in-line; light-alloy block",
+      "designName": "W 112/3",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "189.985 | 189.987"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-Coup--W-1123-1962---1967.xhtml?oid=4534"
+              }
+            ],
+            "value": "M 189 I / 189.985; from 01.1964: M 189 VI / 189.987"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 4.10; 4.08; 3.92; from 01.1964: 3.75; from 08.1965: 3.69; (3.92 optional) | 4-speed manual transmission: 3.92; later 3.75; from 08.1965: 3.69; 3.92 optional | 5-speed manual transmission ZF S 5-20: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1962-02",
+      "frontSprings": "air-spring bellows, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 13 l; from 01.1964: 13 l (RA 3.75 / 3.69) resp. 13.7 l (RA 3.92) | 4-speed manual transmission: 13 l; from 01.1964: 11.8 l (RA 3.75 / 3.69) resp. 12.5 l (RA 3.92)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump, from 01.1964: Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 65 l; from 01.1963: 82 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 5-speed manual transmission ZF S 5-20: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49",
+      "gearShift": "4-speed automatic transmission: steering-column selector | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission ZF S 5-20: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard | 4-speed manual transmission: optional | 5-speed manual transmission ZF S 5-20: optional",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear | 5-speed manual transmission ZF S 5-20: change-speed gear",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission ZF S 5-20: 5-speed manual transmission ZF S 5-20",
+      "grossWeight": "2060 kg; from 08.1965: 2120 kg",
+      "height": "1395 mm",
+      "kerbWeight": "1590 kg; from 08.1965: 1650 kg",
+      "length": "4880 mm",
+      "maximumSpeed": "4-speed automatic transmission: 175 km/h (RA 4.10/4.08) resp. 180 km/h (RA 3.92); from 01.1964: 195 km/h (RA 3.75/3.69) resp. 185 km/h (RA 3.92) | 4-speed manual transmission: 185 km/h; from 01.1964: 200 km/h (RA 3.75/3.69) resp. 190 km/h (RA 3.92) | 5-speed manual transmission ZF S 5-20: 200 km/h",
       "name": "300 SE Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "04.1962: DM 32,750.00 (with automatic transmission) or DM 31,350.00 (with manual transmission, from 02.1963) 04.1966: DM 33,350.00 (with automatic transmission) or DM 31,950.00 (with manual transmission)",
+      "productionPeriod": "02.1962 - 12.1967",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "160 hp at 5000 rpm; from 01.1964: 170 hp at 5400 rpm",
+      "ratedTorque": "25.6 mkg at 3800 rpm; from 01.1964: 25.4 mkg at 4000 rpm",
+      "rearSprings": "air-spring bellows, torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w112"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-Coup--W-1123-1962---1967.xhtml?oid=4534"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1967-12",
-      "unitsProduced": "2,419 | combined *"
+      "track": "1482 / 1490 mm",
+      "tyres": "7.50 H 13; from 08.1965: 7.35 H 14 or 185 H 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "2,419 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-Coup--W-1123-1962---1967.xhtml?oid=4534"
+              }
+            ],
+            "value": "2419"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 1/2 K x 13 B; from 08.1965: 6 J X 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1845 mm"
     },
     "300-se-lwb-112-015": {
+      "acceleration": "4-speed automatic transmission: 11.5 s; from 01.64: 10.7 s (RA 3.92) resp. 10.8 s (RA 3.75) | 4-speed manual transmission: 11.4 s (170 hp / RA 3.92) resp. 11.5 s (170 hp / RA 3.75) | 5-speed manual transmission ZF S 5-20: 10.9 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission ZF S 5-20: dry single-disc clutch",
       "code": "112.015",
-      "engineType": "189.984 | 189.986",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7; from 01.1964: 8.8",
+      "cylinderArrangement": "6 / in-line; light-alloy block",
+      "designName": "W 112/3",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "189.984 | 189.986"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-long-wheelbase--W-1123-1963---1965.xhtml?oid=4899"
+              }
+            ],
+            "value": "M 189 I / 189.984; from 01.1964: M 189 V / 189.986"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 3.92 (3.75 optional) | 4-speed manual transmission: 3.92 (3.75 optional) | 5-speed manual transmission ZF S 5-20: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1963-03",
+      "frontSprings": "air-spring bellows, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 14.5 l; from 01.1964: 13.7 l (RA 3.92) resp. 13.0 l (RA 3.75) | 4-speed manual transmission: 12.5 l (170 hp / RA 3.92) resp. 11.8 l (170 hp / RA 3.75)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump, from 01.1964: Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 5-speed manual transmission ZF S 5-20: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49",
+      "gearShift": "4-speed automatic transmission: steering-column selector | 4-speed manual transmission: steering-column shift lever, from 10.1964 central floor gear shift lever optional | 5-speed manual transmission ZF S 5-20: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard | 4-speed manual transmission: optional | 5-speed manual transmission ZF S 5-20: optional",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear | 5-speed manual transmission ZF S 5-20: change-speed gear",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission ZF S 5-20: 5-speed manual transmission ZF S 5-20",
+      "grossWeight": "2115 kg",
+      "height": "1455 mm",
+      "kerbWeight": "1615 kg",
+      "length": "4975 mm",
+      "maximumSpeed": "4-speed automatic transmission: 180 km/h; from 01.1964: 185 km/h (RA 3.92) resp. 195 km/h (RA 3.75) | 4-speed manual transmission: 185 km/h; from 01.1964: 190 km/h (RA 3.92) resp. 200 km/h (RA 3.75) | 5-speed manual transmission ZF S 5-20: 200 km/h",
       "name": "300 SE LWB",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "02.1963: DM 27,800.00 (with manual transmission) or DM 26,400.00 (with automatic transmission)",
+      "productionPeriod": "12.1962 / 03.1963 - 08.1965",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 hp at 5000 rpm; from 01.1964: 170 hp at 5400 rpm",
+      "ratedTorque": "25.6 mkg at 3800 rpm; from 01.1964: 25.4 mkg at 4000 rpm",
+      "rearSprings": "air-spring bellows, torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w112"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-long-wheelbase--W-1123-1963---1965.xhtml?oid=4899"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-08",
-      "unitsProduced": "1,546 | combined *"
+      "track": "1482 / 1490 mm",
+      "tyres": "7.50 H 13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "1,546 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE-long-wheelbase--W-1123-1963---1965.xhtml?oid=4899"
+              }
+            ],
+            "value": "1546 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 1/2 JK x 13 B",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "300-se-sedan-112-014": {
+      "acceleration": "4-speed automatic transmission: 11.5 s; from 01.64: 10.7 s (RA 3.92) resp. 10.8 s (RA 3.75) | 4-speed manual transmission: 11.4 s (170 hp / RA 3.92) resp. 11.5 s (170 hp / RA 3.75) | 5-speed manual transmission ZF S 5-20: 10.9 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission ZF S 5-20: dry single-disc clutch",
       "code": "112.014",
-      "engineType": "189.984 | 189.986",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7; from 01.1964: 8.8",
+      "cylinderArrangement": "6 / in-line; light-alloy block",
+      "designName": "W 112/3",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "189.984 | 189.986"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE--W-1123-1961---1965.xhtml?oid=4893"
+              }
+            ],
+            "value": "M 189 I / 189.984; from 01.1964: M 189 V / 189.986"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 4.10; later 4.08 and 3.92; (3.75 optional) | 4-speed manual transmission: 3.92 (3.75 optional) | 5-speed manual transmission ZF S 5-20: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1961-04",
+      "frontSprings": "air-spring bellows, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 14.5 l; from 01.1964: 13.7 l (RA 3.92) resp. 13.0 l (RA 3.75) | 4-speed manual transmission: 13 l; from 01.1964: 12.5 l (RA 3.92) resp. 11.8 l (RA 3.75)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump, from 01.1964: Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 65 l; from 01.1963: 82 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 5-speed manual transmission ZF S 5-20: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49",
+      "gearShift": "4-speed automatic transmission: steering-column selector | 4-speed manual transmission: steering-column shift lever, from 10.1964 central floor gear shift lever optional | 5-speed manual transmission ZF S 5-20: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard | 4-speed manual transmission: optional | 5-speed manual transmission ZF S 5-20: optional",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear | 5-speed manual transmission ZF S 5-20: change-speed gear",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission ZF S 5-20: 5-speed manual transmission ZF S 5-20",
+      "grossWeight": "2010 kg; from 01.1963: 2065 kg",
+      "height": "1455 mm",
+      "kerbWeight": "1530 kg; from 01.1963: 1565 kg",
+      "length": "4875 mm",
+      "maximumSpeed": "4-speed automatic transmission: 175 km/h (RA 4.08) resp. 180 km/h (RA 3.92); from 01.1964: 185 km/h (RA 3.92) resp. 195 km/h (RA 3.75) | 4-speed manual transmission: 185 km/h (RA 3.92); from 01.1964: 190 km/h (RA 3.92) resp. 200 km/h (RA 3.75) | 5-speed manual transmission ZF S 5-20: 200 km/h",
       "name": "300 SE Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1961: DM 24,150.00 02.1963: DM 24,500.00 (with automatic transmission) or DM 23,100.00 (with four-speed manual transmission)",
+      "productionPeriod": "04.1961 - 07.1965",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "160 hp at 5000 rpm; from 01.1964: 170 hp at 5400 rpm",
+      "ratedTorque": "25.6 mkg at 3800 rpm; from 01.1964: 25.4 mkg at 4000 rpm",
+      "rearSprings": "air-spring bellows, torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w112"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE--W-1123-1961---1965.xhtml?oid=4893"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1965-07",
-      "unitsProduced": "5,202 | combined *"
+      "track": "1482 / 1490 mm",
+      "tyres": "7.50 H 13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w112"
+              }
+            ],
+            "value": "5,202 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE--W-1123-1961---1965.xhtml?oid=4893"
+              }
+            ],
+            "value": "5202 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 1/2 JK x 13 B",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     }
   }
 }

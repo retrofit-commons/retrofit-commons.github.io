@@ -37,163 +37,1200 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W108/W109 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W108/W109"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Types-250-S---300-SEL-63-108-109-series-1965---1972.xhtml?oid=4902"
     }
   ],
   "type": "item",
   "variant": {
     "250-s-108-012": {
+      "acceleration": "4-speed manual transmission: 12.8 s | 4-speed automatic transmission: 12.9 s",
+      "boreAndStroke": "82 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.012",
-      "engineType": "108.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 108 II",
+      "displacement": "2496 cc (tax classification: 2470 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "108.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-S--W-108-II-1965---1969.xhtml?oid=4918"
+              }
+            ],
+            "value": "M 108 I / 108.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.7 l | 4-speed automatic transmission: 11.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1940 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1440 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "4-speed manual transmission: 180 km/h | 4-speed automatic transmission: 175 km/h",
       "name": "250 S",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 15,300.00 04.1966: DM 15,800.00 01.1968: DM 16,115.00 07.1968: DM 16,261.50",
+      "productionPeriod": "07.1965 / 09.1965 - 03.1969",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "130 hp at 5400 rpm",
+      "ratedTorque": "19.8 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-S--W-108-II-1965---1969.xhtml?oid=4918"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1969-03",
-      "unitsProduced": "74,677"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 H 14 or 185 H 14",
+      "unitsProduced": "74,677",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1810 mm"
     },
     "250-se-108-014": {
+      "acceleration": "4-speed manual transmission: 11.8 s | 4-speed automatic transmission: 12 s",
+      "boreAndStroke": "82 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.014",
-      "engineType": "129.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.3; from 09.1966: 9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 108 III",
+      "displacement": "2496 cc (tax classification: 2470 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "129.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE--W-108-III-1965---1968.xhtml?oid=4907"
+              }
+            ],
+            "value": "M 129 I / 129.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.7 l | 4-speed automatic transmission: 11.7 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1980 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1480 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "250 SE",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 16,850.00 04.1966: DM 17,350.00",
+      "productionPeriod": "08.1965 / 09.1965 - 01.1968",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 hp at 5500 rpm",
+      "ratedTorque": "22.0 mkg at 4200 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-SE--W-108-III-1965---1968.xhtml?oid=4907"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1968-01",
-      "unitsProduced": "55,181"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 H 14 or 185 H 14",
+      "unitsProduced": "55,181",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1810 mm"
     },
     "280-s-108-016": {
+      "acceleration": "4-speed manual transmission: 12.5 s | 4-speed manual transmission: 12.5 s | 5-speed manual transmission: 12.5 s | 4-speed automatic transmission: 12.5 s | 4-speed automatic transmission: 12.5 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.016",
-      "engineType": "130.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 108 V 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "130.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-108-V-28-1968---1972.xhtml?oid=4910"
+              }
+            ],
+            "value": "M 130 V 28 / 130.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed manual transmission: 3.92 | 5-speed manual transmission: 4.08; later 3.92 | 4-speed automatic transmission: 3.92 | 4-speed automatic transmission: 3.92; later 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1968-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.3 l | 4-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 4-speed automatic transmission: 12.3 l | 4-speed automatic transmission: 12.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors with automatic choke",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; R. 3.72 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 05.1969) | 4-speed manual transmission: as standard (from 05.1969) | 5-speed manual transmission: optional (from 05.1969) | 4-speed automatic transmission: optional (until 05.1969) | 4-speed automatic transmission: optional (from 05.1969)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1970 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1470 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "4-speed manual transmission: 185 km/h | 4-speed manual transmission: 185 km/h | 5-speed manual transmission: 185 km/h | 4-speed automatic transmission: 180 km/h | 4-speed automatic transmission: 180 km/h",
       "name": "280 S",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "01.1968: DM 16,995.00 07.1968: DM 17,149.50 11.1969: DM 18,037.50 08.1970: DM 18,814.50 01.1971: DM 19,758.00 01.1972: DM 20,590.50 05.1972: DM 21,223.20",
+      "productionPeriod": "11.1967 / 01.1968 - 09.1972",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "140 hp at 5200 rpm",
+      "ratedTorque": "22.8 mkg at 3600 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-108-V-28-1968---1972.xhtml?oid=4910"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1972-09",
-      "unitsProduced": "93,666"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 or 185 H 14 (6 PR)",
+      "unitsProduced": "93,666",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1810 mm"
     },
     "280-se-108-018": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 | 4-speed automatic transmission: 11.2 s | 4-speed automatic transmission: 11.2 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.018",
-      "engineType": "130.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 108 E 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "130.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-108-E-28-1968---1972.xhtml?oid=4923"
+              }
+            ],
+            "value": "M 130 E 28 / 130.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed manual transmission: 3.92; later 3.69 | 5-speed manual transmission: 4.08; later 3.92 | 4-speed automatic transmission: 3.92 | 4-speed automatic transmission: 3.92; later 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1968-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.3 l | 4-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 4-speed automatic transmission: 12.3 l | 4-speed automatic transmission: 12.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; R. 3.72 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 05.1969) | 4-speed manual transmission: as standard (from 05.1969) | 5-speed manual transmission: optional (from 05.1969) | 4-speed automatic transmission: optional (until 05.1969) | 4-speed automatic transmission: optional (from 05.1969)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1995 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1495 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed manual transmission: 190 km/h | 5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "280 SE",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "01.1968: DM 18,590.00 07.1968: DM 18,759.00 11.1969: DM 19,647.00 08.1970: DM 20,535.00 01.1971: DM 21,589.50 01.1972: DM 22,477.50 05.1972: DM 23,110.20",
+      "productionPeriod": "11.1967 / 01.1968 - 09.1972",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 hp at 5500 rpm",
+      "ratedTorque": "24.5 mkg at 4250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-108-E-28-1968---1972.xhtml?oid=4923"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1972-09",
-      "unitsProduced": "91,051"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 or 185 H 14 (6 PR)",
+      "unitsProduced": "91,051",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1810 mm"
     },
     "280-se-3-5-108-057": {
+      "acceleration": "4-speed manual transmission: 9.0 s | 4-speed automatic transmission: 9.4 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.057",
-      "engineType": "116.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 108 E 35/1",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "116.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35--W-108-E-351-1971---1972.xhtml?oid=4909"
+              }
+            ],
+            "value": "M 116 E 35 / 116.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1971-03",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 4-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2055 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1555 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
       "name": "280 SE 3.5",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "02.1971: DM 24,919.50 01.1972: DM 25,974.00",
+      "productionPeriod": "07.1970 / 03.1971 - 09.1972",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp at 5800 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-35--W-108-E-351-1971---1972.xhtml?oid=4909"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-09",
-      "unitsProduced": "11,309"
+      "track": "1482 / 1485 mm",
+      "tyres": "185 V 14 (6 PR); optional: 185 VR 14",
+      "unitsProduced": "11,309",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1810 mm"
     },
     "280-se-4-5-108-067": {
+      "acceleration": "1: 10.1 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "108.067",
-      "engineType": "117.984",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8,0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 108 E 45",
+      "displacement": "4520 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "117.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-45--W-108-E-45-1971---1972.xhtml?oid=4916"
+              }
+            ],
+            "value": "M 117 E 45 / 117.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.23",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1971-05",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 15.0 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 3-speed automatic transmission",
+      "grossWeight": "2141 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1675 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "1: 200 km/h",
       "name": "280 SE 4.5",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "04.1971 / 05.1971 - 11.1972",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "198 hp at 4500 rpm",
+      "ratedTorque": "36.5 mkg at 3000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-45--W-108-E-45-1971---1972.xhtml?oid=4916"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-11",
-      "unitsProduced": "13,527"
+      "track": "1482 / 1485 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "7.35 V 14 (6 PR)",
+      "unitsProduced": "13,527",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1810 mm"
     },
     "280-sel-108-019": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 4-speed automatic transmission: 11.2 s | 4-speed automatic transmission: 11.2 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.019",
-      "engineType": "130.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 108 E 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "130.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-long-wheelbase-from-091969-280-SEL--W-108-E-28-1968---1971.xhtml?oid=4921"
+              }
+            ],
+            "value": "M 130 E 28 / 130.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed manual transmission: 3.92; later 3.69 | 5-speed manual transmission: 4.08; later 3.92 | 4-speed automatic transmission: 3.92 | 4-speed automatic transmission: 3.92; later 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1968-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.3 l | 4-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 4-speed automatic transmission: 12.3 l | 4-speed automatic transmission: 12.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; R. 3.72 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 05.1969) | 4-speed manual transmission: as standard (from 05.1969) | 5-speed manual transmission: optional (from 05.1969) | 4-speed automatic transmission: optional (until 05.1969) | 4-speed automatic transmission: optional (from 05.1969)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2025 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1525 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed manual transmission: 190 km/h | 5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "280 SEL",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "01.1968: DM 21,230.00 07.1968: DM 21,423.00 11.1969: DM 22,422.00 08.1970: DM 23,421.00 01.1971: DM 24,586.50",
+      "productionPeriod": "01.1968 - 04.1971",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "160 hp at 5500 rpm",
+      "ratedTorque": "24.5 mkg at 4250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-long-wheelbase-from-091969-280-SEL--W-108-E-28-1968---1971.xhtml?oid=4921"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1971-04",
-      "unitsProduced": "8,250"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 or 185 H 14 (6 PR)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "8,250"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE-long-wheelbase-from-091969-280-SEL--W-108-E-28-1968---1971.xhtml?oid=4921"
+              }
+            ],
+            "value": "8250"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1810 mm"
     },
     "280-sel-3-5-108-058": {
+      "acceleration": "4-speed automatic transmission: 9.4 s | 4-speed manual transmission: 9.0 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic clutch | 4-speed manual transmission: dry single-disc clutch",
       "code": "108.058",
-      "engineType": "116.980",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 108 E 35/1",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "116.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL-35--W-108-E-351-1971---1972.xhtml?oid=4919"
+              }
+            ],
+            "value": "M 116 E 35 / 116.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 3.46 | 4-speed manual transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1971-03",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 13.0 l | 4-speed manual transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: optional | 4-speed manual transmission: as standard",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "2085 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1585 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "4-speed automatic transmission: 205 km/h | 4-speed manual transmission: 210 km/h",
       "name": "280 SEL 3.5",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "02.1971: DM 27,306.00 01.1972: DM 28,416.00",
+      "productionPeriod": "07.1970 / 03.1971 - 08.1972",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp at 5800 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL-35--W-108-E-351-1971---1972.xhtml?oid=4919"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-08",
-      "unitsProduced": "951"
+      "track": "1482 / 1485 mm",
+      "tyres": "185 V 14 (6 PR); optional: 185 VR 14",
+      "unitsProduced": "951",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1810 mm"
+    },
+    "280-sel-3-5-special-protection-version-108-058": {
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "108.058",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 108 E 35/1",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 35 / 116.980",
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1971-05",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1440 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5000 mm",
+      "name": "280 SEL 3.5 (special protection version)",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "05.1971 - 08.1972",
+      "ratedOutput": "200 hp at 5800 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL-35-special-protection-version--W-108-E-351-1971---1972.xhtml?oid=4922"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1972-08",
+      "track": "1482 / 1485 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": "28",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "drop center rim 6 1/2 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1810 mm"
     },
     "280-sel-4-5-108-068": {
+      "acceleration": "1: 10.1 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "108.068",
-      "engineType": "117.984",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8,0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 108 E 45",
+      "displacement": "4520 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "117.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL-45--W-108-E-45-1971---1972.xhtml?oid=4915"
+              }
+            ],
+            "value": "M 117 E 45 / 117.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.23",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1971-05",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 15.0 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 3-speed automatic transmission",
+      "grossWeight": "2168 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1705 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "1: 200 km/h",
       "name": "280 SEL 4.5",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "05.1971 - 11.1972",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "198 hp at 4500 rpm",
+      "ratedTorque": "36.5 mkg at 3000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL-45--W-108-E-45-1971---1972.xhtml?oid=4915"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-11",
-      "unitsProduced": "8,173"
+      "track": "1482 / 1485 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "7.35 V 14 (6 PR)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "8,173"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL-45--W-108-E-45-1971---1972.xhtml?oid=4915"
+              }
+            ],
+            "value": "8173"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1810 mm"
     },
     "300-seb-108-015": {
+      "acceleration": "4-speed manual transmission: 11.2 s (RA 3.92) resp. 11.3 s (RA 3.69) | 5-speed manual transmission: 10.9 s | 4-speed automatic transmission: 11.2 s (RA 3.92) resp. 11.3 s (RA 3.69)",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "108.015",
-      "engineType": "189.989",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "6 / in-line; light-alloy block",
+      "designName": "W 108 IV",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "189.989"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEb--W-108-IV-1965---1967.xhtml?oid=4917"
+              }
+            ],
+            "value": "M 189 VIII / 189.989"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 (3.69 optional) | 5-speed manual transmission: 4.08 | 4-speed automatic transmission: 3.92 (3.69 optional)",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l (RA 3.92) resp. 11.8 l (RA 3.69) | 4-speed automatic transmission: 12.5 l (RA 3.92) resp. 11.8 l (RA 3.69)",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 5-speed manual transmission: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: ZF S 5-20 change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2060 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1560 kg",
+      "length": "4900 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h (RA 3.92) resp. 200 km/h (RA 3.69) | 5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 185 km/h (RA 3.92) resp. 195 km/h (RA 3.69)",
       "name": "300 SEb",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 21,500.00 04.1966: DM 22,100.00",
+      "productionPeriod": "08.1965 - 12.1967",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "170 hp at 5400 rpm",
+      "ratedTorque": "25.4 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w108"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEb--W-108-IV-1965---1967.xhtml?oid=4917"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1967-12",
-      "unitsProduced": "2,737"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 H 14 or 185 H 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w108"
+              }
+            ],
+            "value": "2,737"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEb--W-108-IV-1965---1967.xhtml?oid=4917"
+              }
+            ],
+            "value": "2737"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1810 mm"
     },
     "300-sel-109-015": {
+      "acceleration": "4-speed manual transmission: 11.2 s (RA 3.92) resp. 11.3 s (RA 3.69) | 5-speed manual transmission: 10.9 s | 4-speed automatic transmission: 11.2 s (RA 3.92) resp. 11.3 s (RA 3.69)",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "109.015",
-      "engineType": "189.988",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "6 / in-line; light-alloy block",
+      "designName": "W 109 III",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "189.988"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL--W-109-III-1966---1967.xhtml?oid=4911"
+              }
+            ],
+            "value": "M 189 VII / 189.988"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 (3.69 optional) | 5-speed manual transmission: 4.08 | 4-speed automatic transmission: 3.92 (3.69 optional)",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1966-03",
+      "frontSprings": "air-spring bellows, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l (RA 3.92) resp. 11.8 (RA 3.69) | 4-speed automatic transmission: 13.7 l (RA 3.92) resp. 13.0 l (RA 3.69)",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 5-speed manual transmission: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: ZF S 5-20 change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2140 kg",
+      "height": "1415 mm",
+      "kerbWeight": "1640 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h (RA 3.92) resp. 200 km/h (RA 3.69) | 5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 185 km/h (RA 3.92) resp. 195 km/h (RA 3.69)",
       "name": "300 SEL",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 28,000.00 (with manual transmission) or DM 29,400.00 (with automatic transmission) 04.1966: DM 28,600.00 (with manual transmission) or DM 30,000.00 (with automatic transmission)",
+      "productionPeriod": "09.1965 / 03.1966 - 12.1967",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "170 hp at 5400 rpm",
+      "ratedTorque": "25.4 mkg at 4000 rpm",
+      "rearSprings": "air-spring bellows, torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w109"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL--W-109-III-1966---1967.xhtml?oid=4911"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1967-12",
-      "unitsProduced": "2,369"
+      "track": "1482 / 1490 mm",
+      "tyres": "7.35 H 14 or 185 H 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "2,369"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL--W-109-III-1966---1967.xhtml?oid=4911"
+              }
+            ],
+            "value": "2369"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1810 mm"
+    },
+    "300-sel-109-016": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 4-speed automatic transmission: 11.2 s | 4-speed automatic transmission: 11.2 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "109.016",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 109 E 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 130 E 28 / 130.981",
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed manual transmission: 3.92; later 3.69 | 5-speed manual transmission: 4.08 | 5-speed manual transmission: 4.08; later 3.92 | 4-speed automatic transmission: 3.92 | 4-speed automatic transmission: 3.92; later 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1968-02",
+      "frontSprings": "air-spring bellows, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.3 l | 4-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 5-speed manual transmission: 12.3 l | 4-speed automatic transmission: 12.3 l | 4-speed automatic transmission: 12.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.23; III. 1.40; IV. 1.0; R. 3.58 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; R. 3.72 | 5-speed manual transmission: I. 3.92; II. 2.22; III. 1.42; IV. 1.0; V. 0.85; R. 3.49 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 05.1969) | 4-speed manual transmission: as standard (from 05.1969) | 5-speed manual transmission: optional (until 05.1969) | 5-speed manual transmission: optional (from 05.1969) | 4-speed automatic transmission: optional (until 05.1969) | 4-speed automatic transmission: optional (from 05.1969)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: ZF S 5-20 change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2130 kg",
+      "height": "1410 mm",
+      "kerbWeight": "1630 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "4-speed manual transmission: 195 km/h | 4-speed manual transmission: 195 km/h | 5-speed manual transmission: 195 km/h | 5-speed manual transmission: 195 km/h | 4-speed automatic transmission: 190 km/h | 4-speed automatic transmission: 190 km/h",
+      "name": "300 SEL",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "01.1968: DM 25,740.00 (with manual transmission) or DM 27,170.00 (with automatic transmission) 07.1968: DM 25,974.00 (with manual transmission) or DM 27,417.00 (with automatic transmission)",
+      "productionPeriod": "12.1967 / 02.1968 - 01.1970",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "170 hp at 5750 rpm",
+      "ratedTorque": "24.5 mkg at 4500 rpm",
+      "rearSprings": "air-spring bellows, torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL--W-109-E-28-1968---1970.xhtml?oid=4906"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1970-01",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.35 or 185 H 14 (6 PR)",
+      "unitsProduced": "2519",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1810 mm"
     },
     "300-sel-2-8-109-016": {
       "code": "109.016",
@@ -210,46 +1247,335 @@
       "unitsProduced": "2,519"
     },
     "300-sel-3-5-109-056": {
+      "acceleration": "4-speed manual transmission: 9.0 s | 4-speed automatic transmission: 9.4 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "109.056",
-      "engineType": "116.981",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 109 E 35/1",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "116.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-35--W-109-E-351-1969---1972.xhtml?oid=4912"
+              }
+            ],
+            "value": "M 116 E 35 / 116.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69; later 3.46 | 4-speed automatic transmission: 3.69; later 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1969-11",
+      "frontSprings": "air-spring bellows, supplementary rubber susp., torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 4-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2170 kg",
+      "height": "1410 mm",
+      "kerbWeight": "1670 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
       "name": "300 SEL 3.5",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1969: DM 28,194.00 (with manual transmission) 01.1970: DM 29,637.00 (with automatic transmission) 08.1970: DM 31,024.50 01.1971: DM 32,634.00 01.1972: DM 34,077.00",
+      "productionPeriod": "08.1969 / 11.1969 - 09.1972",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp at 5800 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm",
+      "rearSprings": "air-spring bellows, supplementary rubber susp., torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w109"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-35--W-109-E-351-1969---1972.xhtml?oid=4912"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-09",
-      "unitsProduced": "9,583"
+      "track": "1482 / 1485 mm",
+      "tyres": "185 V 14 (6 PR); optional: 185 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "9,583"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-35--W-109-E-351-1969---1972.xhtml?oid=4912"
+              }
+            ],
+            "value": "9583"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1810 mm"
     },
     "300-sel-4-5-109-057": {
+      "acceleration": "1: 10.1 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "109.057",
-      "engineType": "117.981",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8,0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 109 E 45",
+      "displacement": "4520 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "117.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-45--W-109-E-45-1971---1972.xhtml?oid=4914"
+              }
+            ],
+            "value": "M 117 E 45 / 117.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.23",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1971-05",
+      "frontSprings": "air-spring bellows, supplementary rubber susp., torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 15.0 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic)",
+      "fuelTank": "in the rear / 82 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 3-speed automatic transmission",
+      "grossWeight": "2222 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1755 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "1: 200 km/h",
       "name": "300 SEL 4.5",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "05.1971 - 10.1972",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "198 hp at 4500 rpm",
+      "ratedTorque": "36.5 mkg at 3000 rpm",
+      "rearSprings": "air-spring bellows, supplementary rubber susp., torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w109"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-45--W-109-E-45-1971---1972.xhtml?oid=4914"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-10",
-      "unitsProduced": "2,553"
+      "track": "1482 / 1485 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "7.35 V 14 (6 PR)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "2,553"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-45--W-109-E-45-1971---1972.xhtml?oid=4914"
+              }
+            ],
+            "value": "2553"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 J x 14 HB",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1810 mm"
     },
     "300-sel-6-3-109-018": {
+      "acceleration": "1: 6.5 s",
+      "boreAndStroke": "103 x 95 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic clutch",
       "code": "109.018",
-      "engineType": "100.981",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 109 E 63",
+      "displacement": "6332 cc (tax classification: 6289 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "100.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-63--W-109-E-63-1967---1972.xhtml?oid=4903"
+              }
+            ],
+            "value": "M 100 E 63 / 100.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.85",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1967-12",
+      "frontSprings": "air-spring bellows, supplementary rubber susp., torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 15.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 8-plunger injection pump",
+      "fuelTank": "in the rear / 105 l",
+      "gearRatios": "1: I. 3.98; II. 2.46; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2280 kg",
+      "height": "1420 mm",
+      "kerbWeight": "1780 kg",
+      "length": "5000 mm",
+      "maximumSpeed": "1: 220 km/h",
       "name": "300 SEL 6.3",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "05.1968: DM 39,160.00 07.1968: DM 39,516.00 11.1969: DM 41,181.00 08.1970: DM 43,179.00 01.1971: DM 45,399.00 01.1972: DM 47,397.00",
+      "productionPeriod": "12.1967 - 09.1972",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "250 hp at 4000 rpm",
+      "ratedTorque": "51 mkg at 2800 rpm",
+      "rearSprings": "air-spring bellows, supplementary rubber susp., torsion bar stabiliser",
+      "rearSuspension": "single-joint swing axle with level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w109"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-63--W-109-E-63-1967---1972.xhtml?oid=4903"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1972-09",
-      "unitsProduced": "6,526"
+      "track": "1490 / 1485 mm",
+      "tyres": "195 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w109"
+              }
+            ],
+            "value": "6,526"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL-63--W-109-E-63-1967---1972.xhtml?oid=4903"
+              }
+            ],
+            "value": "6526"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 6 1/2 J x 14 HB",
+      "wheelbase": "2860 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional from 08.1970)",
+      "width": "1810 mm"
     }
   }
 }

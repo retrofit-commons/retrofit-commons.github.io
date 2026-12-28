@@ -25,114 +25,947 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz 190 (W201) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_190_(W201)"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/201-series-compact-class-saloons-1988---1993.xhtml?oid=5501"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/201-series-compact-class-saloons-1982---1988.xhtml?oid=5474"
     }
   ],
   "type": "item",
   "variant": {
     "190-201-022": {
+      "acceleration": "4-speed manual transmission: 13.2 s | 4-speed manual transmission: 13.2 s | 5-speed manual transmission: 13.2 s | 4-speed automatic transmission: 13.8 s",
+      "boreAndStroke": "89.0 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.022",
-      "engineType": "102.921",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 V 20",
+      "displacement": "1997 cc (tax classification: 1977 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.921"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-20-1982---1984.xhtml?oid=5479"
+              }
+            ],
+            "value": "M 102 V 20 / 102.921"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.23 | 4-speed manual transmission: 3.23 | 5-speed manual transmission: 3.23 | 4-speed automatic transmission: 3.23",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1982-10",
-      "gearing": "716.212",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "4-speed manual transmission: 6.5 / 8.4 / 10.7 l | 4-speed manual transmission: 6.5 / 8.4 / 10.7 l | 5-speed manual transmission: 5.8 / 7.8 / 10.7 l | 4-speed automatic transmission: 7.0 / 8.0 / 10.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1 Stromberg 175 CDT horizontal-draught carburettor",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "4-speed manual transmission: I. 3.91; II. 2.32; III. 1.42; IV. 1.0; R. 3.78 | 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 08.1983) | 4-speed manual transmission: as standard (from 09.1983) | 5-speed manual transmission: optional | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "716.212"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-20-1982---1984.xhtml?oid=5479"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1580 kg",
+      "height": "1383 mm",
+      "kerbWeight": "1180 kg",
+      "length": "4420 mm",
+      "maximumSpeed": "4-speed manual transmission: 175 km/h | 4-speed manual transmission: 175 km/h | 5-speed manual transmission: 175 km/h | 4-speed automatic transmission: 170 km/h",
       "name": "190",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "12.1982: DM 25,538.00 07.1983: DM 25,764.00 08.1983: DM 26,026.20 01.1984: DM 26,470.80",
+      "productionPeriod": "02.1982 / 10.1982 - 09.1984",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "90 hp / 66 kW at 5000 rpm",
+      "ratedTorque": "165 Nm at 2500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional since 09.1983)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-20-1982---1984.xhtml?oid=5479"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1984-09",
-      "unitsProduced": "35,021"
+      "torqueNm": 165,
+      "torqueRpm": "2500",
+      "track": "1428 / 1415 mm",
+      "tyres": "175/70 R 14 82 T",
+      "unitsProduced": "35,021",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "5 J x 14 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1678 mm"
     },
     "190-201-023": {
+      "acceleration": "1982-1988: 4-speed manual transmission: 12.4 s (with catalyst 12.8 s) | 5-speed manual transmission: 12.4 s (with catalyst 12.8 s) | 4-speed automatic transmission: 12.7 s (with catalyst 13.1 s) | 1988-1993: 4-speed manual transmission: 12.4 s (with catalyst 12.8 s) | 5-speed manual transmission: 12.4 s (with catalyst 12.8 s) | 5-speed manual transmission: 12.4 s (with catalyst 12.8 s) | 4-speed automatic transmission: 12.7 s (with catalyst 13.1 s)",
+      "boreAndStroke": "1982-1988: 89.0 x 80.25 mm | 1988-1993: 89.0 x 80.2 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "1982-1988: 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 1988-1993: 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.023",
-      "engineType": "102.924",
+      "combustionPrinciple": "1982-1988: four-stroke petrol (from 09.1986: emission control system with closed-loop 3-way catalyst) | 1988-1993: four-stroke petrol (emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.1",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 V 20/1",
+      "displacement": "1982-1988: 1997 cc (tax classification: 1977 cc) | 1988-1993: 1996 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.924"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1984---1988.xhtml?oid=5483"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1988---1991.xhtml?oid=5509"
+              }
+            ],
+            "value": "M 102 V 20 / 102.924"
+          }
+        ]
+      },
+      "finalDriveRatio": "1982-1988: 4-speed manual transmission: 3.23 | 5-speed manual transmission: 3.23 | 4-speed automatic transmission: 3.23 | 1988-1993: 4-speed manual transmission: 3.46 | 5-speed manual transmission: 3.46 | 5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1984-10",
-      "gearing": "716.216",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1982-1988: 4-speed manual transmission: 6.5 / 8.3 / 10.4 l (with catalyst 6.8 / 8.7 / 10.8 l) | 5-speed manual transmission: 5.9 / 7.7 / 10.4 l (with catalyst 6.2 / 8.1 / 10.8 l) | 4-speed automatic transmission: 6.9 / 8.7 / 10.2 l (with catalyst 7.2 / 9.1 / 10.6 l) | 1988-1993: 4-speed manual transmission: 6.8 / 8.6 / 11.5 l (with catalyst 7.0 / 8.9 / 11.5 l) | 5-speed manual transmission: 6.2 / 8.0 / 11.5 l (with catalyst 6.4 / 8.3 / 11.5 l) | 5-speed manual transmission: 6.2 / 8.0 / 11.5 l (with catalyst 6.4 / 8.3 / 11.5 l) | 4-speed automatic transmission: 7.1 / 9.0 / 11.3 l (with catalyst 7.4 / 9.3 / 11.3 l)",
+      "fuelConsumptionBasis": "1982-1988: 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1988-1993: 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1982-1988: 1 Stromberg 175 CDT horizontal-draught carburettor (ECE version); from 09.1986: 1 Pierburg 2 E-E compound downdraught carburettor | 1988-1993: 1 Pierburg 2 E-E compound downdraught carburettor",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "1982-1988: 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 1988-1993: 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "1982-1988: 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 1988-1993: 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1982-1988: 4-speed manual transmission: as standard | 5-speed manual transmission: optional | 4-speed automatic transmission: optional | 1988-1993: 4-speed manual transmission: as standard | 5-speed manual transmission: optional (until 08.1989) | 5-speed manual transmission: optional (from 09.1989) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "1982-1988: 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 1988-1993: 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "716.216"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1984---1988.xhtml?oid=5483"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1988---1991.xhtml?oid=5509"
+              }
+            ],
+            "value": "1982-1988: 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 1988-1993: 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1982-1988: 1580 kg; from 01.1985: 1610 kg; from 09.1985: 1630 kg | 1988-1993: 1660 kg",
+      "height": "1982-1988: 1383 mm; from 01.1985: 1390 mm | 1988-1993: 1375 mm (",
+      "kerbWeight": "1982-1988: 1080 kg; from 01.1985: 1110 kg; from 09.1985: 1130 kg | 1988-1993: 1160 kg",
+      "length": "1982-1988: 4420 mm | 1988-1993: 4448 mm",
+      "maximumSpeed": "1982-1988: 4-speed manual transmission: 185 km/h (with catalyst 183 km/h) | 5-speed manual transmission: 185 km/h (with catalyst 183 km/h) | 4-speed automatic transmission: 180 km/h (with catalyst 178 km/h) | 1988-1993: 4-speed manual transmission: 185 km/h (with catalyst 183 km/h) | 5-speed manual transmission: 185 km/h (with catalyst 183 km/h) | 5-speed manual transmission: 185 km/h (with catalyst 183 km/h) | 4-speed automatic transmission: 180 km/h (with catalyst 178 km/h)",
       "name": "190",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "1982-1988: 09.1984: DM 27,417.00 04.1985: DM 28,158.00 09.1985: DM 29,070.00 12.1985: DM 29,605.80 09.1986: DM 31,692.00 06.1987: DM 32,547.00 02.1988: DM 32,946.00 | 1988-1993: 09.1988: DM 33,972.00 02.1989: DM 34,542.00 01.1990: DM 35,226.00",
+      "productionPeriod": "1982-1988: 08.1984 / 10.1984 - 08.1988 | 1988-1993: 09.1988 - 01.1991",
+      "productionPeriodNote": "1982-1988: production start-up pre-production series / standard production - end of production | 1988-1993: production standard production - end of production",
+      "ratedOutput": "1982-1988: 105 hp / 77 kW at 5200 rpm (ECE version); from 09.1986: 105 hp / 77 kW (with catalyst 102 hp / 75 kW) at 5500 rpm | 1988-1993: 102 hp / 75 kW (RÜF version: 105 hp / 77 kW at 5500 rpm; from 09.1989: 105 hp / 77 kW at 5700 rpm",
+      "ratedTorque": "1982-1988: 170 Nm at 2500 rpm (ECE version); from 09.1986: 165 Nm (with catalyst 160 Nm) at 3000 rpm | 1988-1993: 160 Nm (RÜF version: 165 Nm) at 3000 rpm; from 09.1989: 158 Nm at 3500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1984---1988.xhtml?oid=5483"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1988---1991.xhtml?oid=5509"
         }
       ],
+      "steering": "1982-1988: recirculating-ball st. (power st. optional, from 09.1985 as standard) | 1988-1993: recirculating-ball power steering",
       "to": "1991-01",
-      "unitsProduced": "83,540 | combined *"
+      "track": "1982-1988: 1428 / 1415 mm; from 01.1985: 1437 / 1418 mm | 1988-1993: 1441 / 1421 mm (",
+      "tyres": "1982-1988: 175/70 R 14 82 T; from 01.1985: 185/65 R 15 87 H | 1988-1993: 185/65 R 15 87 H; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "83,540 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1984---1988.xhtml?oid=5483"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190--W-201-V-201-1988---1991.xhtml?oid=5509"
+              }
+            ],
+            "value": "1982-1988: a total of 83,540 (until 01.1991) | 1988-1993: a total of 83,540 (from 08.1984)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1982-1988: 5 J x 14 H 2; from 01.1985: 6 J x 15 H 2 | 1988-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1982-1988: 1678 mm | 1988-1993: 1690 mm"
     },
     "190-d-2-2-201-122": {
+      "acceleration": "5-speed manual transmission: 18.4 s | 4-speed automatic transmission: 19.1 s",
+      "boreAndStroke": "87.0 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.122",
-      "engineType": "601.921",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 D 22",
+      "displacement": "2197 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "601.921"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-22--W-201-D-22-1983---1985.xhtml?oid=5482"
+              }
+            ],
+            "value": "OM 601 D 22 / 601.921"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.42 | 4-speed automatic transmission: 3.42",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1983-11",
-      "gearing": "716.213",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "5-speed manual transmission: I. 4.23; II. 2.36; III. 1.49; IV. 1.0; V. 0.84; R. 4.63 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "716.213"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-22--W-201-D-22-1983---1985.xhtml?oid=5482"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1680 kg; from 10.1984: 1725 kg; from 01.1985: 1735 kg",
+      "height": "1383 mm; from 01.1985: 1390 mm",
+      "kerbWeight": "1200 kg; from 10.1984: 1225 kg; from 01.1985: 1235 kg",
+      "length": "4445 mm",
+      "maximumSpeed": "5-speed manual transmission: 160 km/h | 4-speed automatic transmission: 150 km/h",
       "name": "190 D 2.2",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "02.1983 / 11.1983 - 08.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "73 hp / 54 kW at 4200 rpm",
+      "ratedTorque": "130 Nm at 2800 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-22--W-201-D-22-1983---1985.xhtml?oid=5482"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1985-08",
-      "unitsProduced": "10,560"
+      "torqueNm": 130,
+      "torqueRpm": "2800",
+      "track": "1430 / 1415 mm; from 01.1985: 1437 / 1418 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "175/70 R 14 82 T; from 01.1985: 185/65 R 15 87 T",
+      "unitsProduced": "10,560",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "5 J x 14 H 2; from 01.1985: 6 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1678 mm"
     },
     "190-d-2-5-201-126": {
+      "acceleration": "1982-1988: 5-speed manual transmission: 14.8 s | 4-speed automatic transmission: 16.0 s | 1988-1993: 5-speed manual transmission: 15.1 s | 5-speed manual transmission: 15.1 s | 4-speed automatic transmission: 16.1 s",
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1982-1988: 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 1988-1993: 5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.126",
-      "engineType": "602.911",
+      "combustionPrinciple": "1982-1988: four-stroke Diesel (with indirect injection) | 1988-1993: four-stroke diesel (with indirect injection; emission control device with oxidising catalyst optional from 10.1990)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "W 201 D 25",
+      "displacement": "1982-1988: 2497 cc (tax classification: 2479 cc) | 1988-1993: 2497 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "602.911"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1985---1988.xhtml?oid=5481"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1988---1993.xhtml?oid=5517"
+              }
+            ],
+            "value": "OM 602 D 25 / 602.911"
+          }
+        ]
+      },
+      "finalDriveRatio": "1982-1988: 5-speed manual transmission: 3.64 | 4-speed automatic transmission: 3.07 | 1988-1993: 5-speed manual transmission: 3.64 | 5-speed manual transmission: 3.64 | 4-speed automatic transmission: 3.07",
+      "footBrake": "1982-1988: hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes | 1988-1993: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 01.1991 as standard); four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1985-06",
-      "gearing": "717.411",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1982-1988: 5-speed manual transmission: 5.5 / 7.1 / 8.6 s | 4-speed automatic transmission: 6.0 / 7.7 / 8.3 s | 1988-1993: 5-speed manual transmission: 5.5 / 7.1 / 8.6 l | 5-speed manual transmission: 5.5 / 7.1 / 8.6 l | 4-speed automatic transmission: 6.0 / 7.7 / 8.3 l",
+      "fuelConsumptionBasis": "1982-1988: 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1988-1993: 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 5-plunger injection pump",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "1982-1988: 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 1988-1993: 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "1982-1988: 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 1988-1993: 5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1982-1988: 5-speed manual transmission: as standard | 4-speed automatic transmission: optional | 1988-1993: 5-speed manual transmission: as standard (until 08.1989) | 5-speed manual transmission: as standard (from 09.1989) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "1982-1988: 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 1988-1993: 5-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "717.411"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1985---1988.xhtml?oid=5481"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1988---1993.xhtml?oid=5517"
+              }
+            ],
+            "value": "1982-1988: 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 1988-1993: 5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1982-1988: 1675 kg; from 10.1986: 1700 kg | 1988-1993: 1730 kg; from 01.1991: 1750 kg; from 01.1992: 1800 kg",
+      "height": "1982-1988: 1390 mm | 1988-1993: 1375 mm (",
+      "kerbWeight": "1982-1988: 1175 kg; from 10.1986: 1200 kg | 1988-1993: 1230 kg; from 01.1991: 1250 kg",
+      "length": "1982-1988: 4420 mm | 1988-1993: 4448 mm",
+      "maximumSpeed": "1982-1988: 5-speed manual transmission: 174 km/h | 4-speed automatic transmission: 170 km/h | 1988-1993: 5-speed manual transmission: 174 km/h | 5-speed manual transmission: 174 km/h | 4-speed automatic transmission: 170 km/h",
       "name": "190 D 2.5",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "1982-1988: 04.1985: DM 33,915.00 12.1985: DM 34,542.00 09.1986: DM 35,397.00 06.1987: DM 36,423.00 02.1988: DM 36,936.00 | 1988-1993: 09.1988: DM 37,962.00 02.1989: DM 38,646.00 01.1990: DM 39,387.00 10.1990: DM 40,584.00 01.1991: DM 41,610.00 06.1991: DM 42,807.00 02.1992: DM 44,118.00 10.1992: DM 45,600.00 01.1993: DM 47,380.00",
+      "productionPeriod": "1982-1988: 08.1984 / 06.1985 - 08.1988 | 1988-1993: 09.1988 - 08.1993",
+      "productionPeriodNote": "1982-1988: production start-up pre-production series / standard production - end of production | 1988-1993: production standard production - end of production",
+      "ratedOutput": "1982-1988: 90 hp / 66 kW at 4600 rpm | 1988-1993: 90 hp / 66 kW at 4600 rpm; from 03.1989: 94 hp / 69 kW at 4600 rpm (with catalyst 90 hp / 66 kW at 4600 rpm)",
+      "ratedTorque": "1982-1988: 154 Nm at 2800 rpm | 1988-1993: 154 Nm at 2800 rpm; from 03.1989: 158 Nm at 2600 - 3100 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1985---1988.xhtml?oid=5481"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1988---1993.xhtml?oid=5517"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1993-08",
-      "unitsProduced": "147,502 | combined *"
+      "torqueNm": 154,
+      "torqueRpm": "2800",
+      "track": "1982-1988: 1437 / 1418 mm | 1988-1993: 1441 / 1421 mm (",
+      "tyres": "1982-1988: 185/65 R 15 87 T | 1988-1993: 185/65 R 15 87 T; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "147,502 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1985---1988.xhtml?oid=5481"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25--W-201-D-25-1988---1993.xhtml?oid=5517"
+              }
+            ],
+            "value": "1982-1988: a total of 147,502 (until 08.1993) | 1988-1993: a total of 147,502 (from 08.1984)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1982-1988: 6 J x 15 H 2 | 1988-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1982-1988: 1678 mm | 1988-1993: 1690 mm"
     },
     "190-d-2-5-turbo-201-128": {
+      "acceleration": "1982-1988: 1: 11.5 s | 1988-1993: 4-speed automatic transmission: 11.5 s | 5-speed manual transmission: 11.5 s",
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1982-1988: 1: hydraulic torque converter in automatic transmission | 1988-1993: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed manual transmission: dry single-disc clutch",
       "code": "201.128",
-      "engineType": "602.961",
+      "combustionPrinciple": "1982-1988: four-stroke Diesel (with indirect injection and exhaust turbocharger) | 1988-1993: four-stroke diesel (with indirect injection and exhaust TC; emission control device with oxidising catalyst optional from 04.1991)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "5 / in line; 15° inclination to the right",
+      "designName": "W 201 D 25 A",
+      "displacement": "1982-1988: 2497 cc (tax classification: 2479 cc) | 1988-1993: 2497 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "602.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1986---1988.xhtml?oid=5478"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1988---1993.xhtml?oid=5512"
+              }
+            ],
+            "value": "OM 602 D 25 A / 602.961"
+          }
+        ]
+      },
+      "finalDriveRatio": "1982-1988: 1: 2.65 | 1988-1993: 4-speed automatic transmission: 2.65 | 5-speed manual transmission: 3.46",
+      "footBrake": "1982-1988: hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear | 1988-1993: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 01.1991 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1986-02",
-      "gearing": "722.413 | 717.437",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1982-1988: 1: 6.0 / 7.9 / 8.5 l | 1988-1993: 4-speed automatic transmission: 6.0 / 7.9 / 8.5 l | 5-speed manual transmission: 5.6 / 7.6 / 9.3 l",
+      "fuelConsumptionBasis": "1982-1988: 1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1988-1993: 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 5-plunger injection pump / exhaust-gas turbocharger",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "1982-1988: 1: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 1988-1993: 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.75; R. 4.22",
+      "gearShift": "1982-1988: 1: central floor gear shift lever | 1988-1993: 4-speed automatic transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "1982-1988: 1: as standard | 1988-1993: 4-speed automatic transmission: as standard (from 09.1989 optional) | 5-speed manual transmission: as standard (from 09.1989)",
+      "gearboxDesign": "1982-1988: 1: planetary gear system | 1988-1993: 4-speed automatic transmission: planetary gear system | 5-speed manual transmission: change-speed gear",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "722.413 | 717.437"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1986---1988.xhtml?oid=5478"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1988---1993.xhtml?oid=5512"
+              }
+            ],
+            "value": "1982-1988: 1: 4-speed automatic transmission | 1988-1993: 4-speed automatic transmission: 4-speed automatic transmission | 5-speed manual transmission: 5-speed manual transmission"
+          }
+        ]
+      },
+      "grossWeight": "1982-1988: 1750 kg | 1988-1993: 1800 kg; from 01.1992: 1820 kg",
+      "height": "1982-1988: 1390 mm | 1988-1993: 1375 mm (",
+      "kerbWeight": "1982-1988: 1250 kg | 1988-1993: 1300 kg",
+      "length": "1982-1988: 4420 mm | 1988-1993: 4448 mm",
+      "maximumSpeed": "1982-1988: 1: 192 km/h | 1988-1993: 4-speed automatic transmission: 192 km/h | 5-speed manual transmission: 195 km/h",
       "name": "190 D 2.5 Turbo",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "1982-1988: not available in Germany before 09.1987 09.1987: DM 43,719.00 02.1988: DM 44,346.00 | 1988-1993: 09.1988: DM 45,372.00 (with 4-speed automatic transmission) 02.1989: DM 46,170.00 (with 4-speed automatic transmission) 09.1989: DM 43,548.00 (with 5-speed manual transmission) 01.1990: DM 44,403.00 (with 5-speed manual transmission) 10.1990: DM 45,771.00 (with 5-speed manual transmission) 01.1991: DM 46,797.00 (with 5-speed manual transmission) 06.1991: DM 48,165.00 (with 5-speed manual transmission) 02.1992: DM 49,590.00 (with 5-speed manual transmission) 10.1992: DM 51,072.00 (with 5-speed manual transmission) 01.1993: DM 53,072.50 (with 5-speed manual transmission)",
+      "productionPeriod": "1982-1988: 02.1986 - 08.1988 | 1988-1993: 09.1988 - 08.1993",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "1982-1988: 122 hp / 90 kW at 4600 rpm | 1988-1993: 122 hp / 90 kW at 4600 rpm; from 09.1988: 126 hp / 93 kW at 4600 rpm",
+      "ratedTorque": "1982-1988: 225 Nm at 2400 rpm | 1988-1993: 225 Nm at 2400 rpm; from 09.1988: 231 Nm at 2400 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1986---1988.xhtml?oid=5478"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1988---1993.xhtml?oid=5512"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1993-08",
-      "unitsProduced": "20,915 | combined *"
+      "torqueNm": 225,
+      "torqueRpm": "2400",
+      "track": "1982-1988: 1437 / 1418 mm | 1988-1993: 1441 / 1421 mm (",
+      "typeRemark": "until 08.1987 only available for export to North America",
+      "tyres": "1982-1988: 185/65 R 15 87 H | 1988-1993: 185/65 R 15 87 H; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "20,915 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1986---1988.xhtml?oid=5478"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D-25-Turbo--W-201-D-25-A-1988---1993.xhtml?oid=5512"
+              }
+            ],
+            "value": "1982-1988: a total of 20,915 (until 08.1993) | 1988-1993: a total of 20,915 (from 02.1986)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1982-1988: 6 J x 15 H 2 | 1988-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1982-1988: 1678 mm | 1988-1993: 1690 mm"
     },
     "190-d-201-122": {
+      "acceleration": "1982-1988: 4-speed manual transmission: 18.1 s | 5-speed manual transmission: 18.1 s | 5-speed manual transmission: 18.1 s | 4-speed automatic transmission: 18.6 s | 1988-1993: 4-speed manual transmission: 18.1 s | 5-speed manual transmission: 17.9 s | 5-speed manual transmission: 17.9 s | 4-speed automatic transmission: 18.6 s",
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.122",
-      "engineType": "601.911",
+      "combustionPrinciple": "1982-1988: four-stroke Diesel (with indirect injection) | 1988-1993: four-stroke diesel (with indirect injection; emission control device with oxidising catalyst optional from 10.1990)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 D 20",
+      "displacement": "1982-1988: 1997 cc (tax classification: 1983 cc) | 1988-1993: 1997 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "601.911"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1983---1988.xhtml?oid=5477"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1988---1993.xhtml?oid=5513"
+              }
+            ],
+            "value": "OM 601 D 20 / 601.911"
+          }
+        ]
+      },
+      "finalDriveRatio": "1982-1988: 4-speed manual transmission: 3.23 | 5-speed manual transmission: 3.23 | 5-speed manual transmission: 3.91 | 4-speed automatic transmission: 3.23 | 1988-1993: 4-speed manual transmission: 3.23 | 5-speed manual transmission: 3.91 | 5-speed manual transmission: 3.91 | 4-speed automatic transmission: 3.23",
+      "footBrake": "1982-1988: hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes | 1988-1993: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 10.1992 as standard); four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1983-11",
-      "gearing": "716.213",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1982-1988: 4-speed manual transmission: 5.3 / 6.9 / 7.5 l | 5-speed manual transmission: 5.3 / 6.9 / 7.9 l | 5-speed manual transmission: 5.3 / 6.9 / 7.9 l | 4-speed automatic transmission: 5.6 / 7.3 / 7.6 l | 1988-1993: 4-speed manual transmission: 5.3 / 6.9 / 7.7 l | 5-speed manual transmission: 5.3 / 6.9 / 8.2 l | 5-speed manual transmission: 5.3 / 6.9 / 8.2 l | 4-speed automatic transmission: 5.6 / 7.3 / 7.6 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "1982-1988: 4-speed manual transmission: I. 4.23; II. 2.36; III. 1.49; IV. 1.0; R. 4.10 | 5-speed manual transmission: I. 4.23; II. 2.36; III. 1.49; IV. 1.0; V. 0.84; R. 4.63 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 1988-1993: 4-speed manual transmission: I. 4.23; II. 2.36; III. 1.49; IV. 1.0; R. 4.10 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1982-1988: 4-speed manual transmission: as standard | 5-speed manual transmission: optional (until 10.1985) | 5-speed manual transmission: optional (from 11.1985) | 4-speed automatic transmission: optional | 1988-1993: 4-speed manual transmission: as standard | 5-speed manual transmission: optional (until 08.1989) | 5-speed manual transmission: optional (from 09.1989) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "716.213"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1983---1988.xhtml?oid=5477"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1988---1993.xhtml?oid=5513"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1982-1988: 1610 kg; from 01.1985: 1630 kg; from 09.1985: 1640 kg | 1988-1993: 1680 kg; from 01.1992: 1730 kg",
+      "height": "1982-1988: 1383 mm; from 01.1985: 1390 mm | 1988-1993: 1375 mm (",
+      "kerbWeight": "1982-1988: 1110 kg; from 01.1985: 1130 kg; from 09.1985: 1140 kg | 1988-1993: 1180 kg",
+      "length": "1982-1988: 4420 mm | 1988-1993: 4448 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 5-speed manual transmission: 160 km/h | 5-speed manual transmission: 160 km/h | 4-speed automatic transmission: 156 km/h",
       "name": "190 D",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "1982-1988: 09.1983: DM 26,938.20 01.1984: DM 27,496.80 09.1984: DM 28,306.20 04.1985: DM 29,127.00 09.1985: DM 30,039.00 12.1985: DM 30,586.20 09.1986: DM 31,293.00 06.1987: DM 32,148.00 02.1988: DM 32,547.00 | 1988-1993: 09.1988: DM 33,573.00 02.1989: DM 34,143.00 01.1990: DM 34,770.00 10.1990: DM 35,796.00 06.1991: DM 36,822.00 02.1992: DM 37,563.00 10.1992: DM 40,527.00 01.1993: DM 42,090.00",
+      "productionPeriod": "1982-1988: 08.1982 / 11.1983 - 08.1988 | 1988-1993: 09.1988 - 08.1993",
+      "productionPeriodNote": "1982-1988: production start-up pre-production series / standard production - end of production | 1988-1993: production standard production - end of production",
+      "ratedOutput": "1982-1988: 72 hp / 53 kW at 4600 rpm | 1988-1993: 72 hp / 53 kW at 4600 rpm; from 03.1989: 75 hp / 55 kW at 4600 rpm",
+      "ratedTorque": "1982-1988: 123 Nm at 2800 rpm | 1988-1993: 123 Nm at 2800 rpm; from 03.1989: 126 Nm at 2700 - 3550 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1983---1988.xhtml?oid=5477"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1988---1993.xhtml?oid=5513"
         }
       ],
+      "steering": "1982-1988: recirculating-ball st. (power st. optional, from 09.1985 as standard) | 1988-1993: recirculating-ball power steering",
       "to": "1993-08",
-      "unitsProduced": "452,806 | combined *"
+      "torqueNm": 123,
+      "torqueRpm": "2800",
+      "track": "1982-1988: 1428 / 1415 mm; from 01.1985: 1437 / 1418 mm | 1988-1993: 1441 / 1421 mm (",
+      "tyres": "1982-1988: 175/70 R 14 82 S; from 01.1985: 185/65 R 15 87 S | 1988-1993: 185/65 R 15 87 T; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "452,806 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1983---1988.xhtml?oid=5477"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-D--W-201-D-20-1988---1993.xhtml?oid=5513"
+              }
+            ],
+            "value": "1982-1988: a total of 452,806 (until 08.1993) | 1988-1993: a total of 452,806 (from 08.1982)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1982-1988: 5 J x 14 H 2; from 01.1985: 6 J x 15 H 2 | 1988-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1982-1988: 1678 mm | 1988-1993: 1690 mm"
     },
     "190-e-1-8-201-018": {
+      "acceleration": "4-speed manual transmission: 12.3 s (with catalyst) | 5-speed manual transmission: 12.3 s (with catalyst) | 4-speed automatic transmission: 13.0 s (with catalyst)",
+      "boreAndStroke": "89.0 x 72.2 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.018",
-      "engineType": "102.910",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 18",
+      "displacement": "1797 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.910"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-18--W-201-E-18-1990---1993.xhtml?oid=5507"
+              }
+            ],
+            "value": "M 102 E 18 / 102.910"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 5-speed manual transmission: 3.64 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 10.1992 as standard); four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1990-03",
-      "gearing": "716.217",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "4-speed manual transmission: 7.0 / 8.8 / 11.0 l (with catalyst) | 5-speed manual transmission: 6.7 / 8.7 / 11.3 l (with catalyst) | 4-speed automatic transmission: 7.5 / 9.3 / 11.0 l (with catalyst)",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "716.217"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-18--W-201-E-18-1990---1993.xhtml?oid=5507"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1660 kg; from 01.1991: 1670 kg; from 01.1992: 1720 kg",
+      "height": "1375 mm (\"Sportline\": 1353 mm)",
+      "kerbWeight": "1160 kg; from 01.1991: 1170 kg",
+      "length": "4448 mm",
+      "maximumSpeed": "4-speed manual transmission: 185 km/h (with catalyst) | 5-speed manual transmission: 185 km/h (with catalyst) | 4-speed automatic transmission: 180 km/h (with catalyst)",
       "name": "190 E 1.8",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "02.1990: DM 33,117.00 10.1990: DM 34,143.00 06.1991: DM 35,169.00 02.1992: DM 35,910.00 10.1992: DM 38,874.00 01.1993: DM 40,365.00",
+      "productionPeriod": "01.1990 / 03.1990 - 08.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "109 hp / 80 kW at 5500 rpm",
+      "ratedTorque": "150 Nm at 3700 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-18--W-201-E-18-1990---1993.xhtml?oid=5507"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1993-08",
-      "unitsProduced": "173,354"
+      "torqueNm": 150,
+      "torqueRpm": "3700",
+      "track": "1441 1421 mm (\"Sportline\": 1452 / 1432 mm",
+      "tyres": "185/65 R 15 87 H; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": "173,354",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1690 mm"
     },
     "190-e-2-0-201-024": {
       "code": "201.024",
@@ -150,19 +983,114 @@
       "unitsProduced": "combined *"
     },
     "190-e-2-3-16-201-034": {
+      "acceleration": "5-speed manual transmission: 7.5 (ECE version); from 09.85: 8.2 s (with catalyst 8.5 s) | 4-speed automatic transmission: 7.8 s (ECE version); from 09.85: 8.2 s (with catalyst 8.5 s)",
+      "boreAndStroke": "95.5 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.034",
-      "engineType": "102.983",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option from 09.1985, as standard from 09.1986)",
+      "compressionRatio": "10.5 (ECE version); from 09.1985: 9.7",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 23/2",
+      "displacement": "2299 cc (tax classification: 2276 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23-16--W-201-E-232-1984---1988.xhtml?oid=5476"
+              }
+            ],
+            "value": "M 102 E 23/2 / 102.983"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.07 (ECE version, until 01.1987); from 09.1985: 3.27 | 4-speed automatic transmission: 3.07 (ECE version, until 01.1987); from 09.1985: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1984-09",
-      "gearing": "717.404",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut (level control optional)",
+      "fuelConsumption": "5-speed manual transmission: 6.2 / 7.9 / 11.6 l (ECE version); from 09.1985: 6.6 / 8.2 / 12.1 l (with catalyst 7.0 / 8.7 / 12.5 l) | 4-speed automatic transmission: 6.8 / 8.2 / 11.5 l (ECE version); from 09.1985: 7.0 / 8.6 / 12.0 l (with catalyst 7.5 / 9.2 / 12.4 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 4.08; II. 2.52; III. 1.77; IV. 1.26; V. 1.0; R. 4.16 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional (from 03.1986)",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "717.404"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23-16--W-201-E-232-1984---1988.xhtml?oid=5476"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1760 kg; from 10.1986: 1770 kg",
+      "height": "1361 mm",
+      "kerbWeight": "1260 kg",
+      "length": "4430 mm",
+      "maximumSpeed": "5-speed manual transmission: 230 km/h (ECE version); from 09.1985: 225 km/h (with catalyst 220 km/h) | 4-speed automatic transmission: 225 km/h (ECE-Version); from 09.1985: 220 km/h (with catalyst 215 km/h)",
       "name": "190 E 2.3-16",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "09.1984: DM 52,212.00 12.1984: DM 55,158.90 04.1985: DM 57,114.00 12.1985: DM 58,140.00 09.1986: DM 60,990.00 06.1987: DM 62,700.00 02.1988: DM 63,612.00",
+      "productionPeriod": "09.1983 / 09.1984 - 06.1988",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 6200 rpm (ECE version. bis 01.1987); from 09.1985: 177 hp / 130 kW (with catalyst 170 hp / 125 kW) at 5800 rpm",
+      "ratedTorque": "235 Nm at 4500 rpm (ECE version, until 01.1987); from 09.1985: 230 Nm (with catalyst 220 Nm) at 4750 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23-16--W-201-E-232-1984---1988.xhtml?oid=5476"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1988-06",
-      "unitsProduced": "19,487"
+      "track": "1445 / 1429 mm",
+      "tyres": "205/55 VR 15",
+      "unitsProduced": "19,487",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1706 mm"
     },
     "190-e-2-3-201-024": {
       "code": "201.024",
@@ -179,92 +1107,831 @@
       "to": "1984-09",
       "unitsProduced": "186,610"
     },
-    "190-e-2-3-201-028": {
-      "code": "201.028",
-      "engineType": "102.961 | 102.985",
-      "from": "1984-09",
-      "gearing": "717.412",
+    "190-e-2-3-201-024-from-09-1984-201-028": {
+      "acceleration": "5-speed manual transmission: 10.3 s (with catalyst 10.6 s) | 4-speed automatic transmission: 10.3 s (with catalyst 10.7 s)",
+      "boreAndStroke": "95.5 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "201.024; from 09.1984: 201.028",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 23",
+      "displacement": "2299 cc (tax classification: 2276 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 102 E 23 / 102.961; from 09.1985: 102.985",
+      "finalDriveRatio": "5-speed manual transmission: 3.27 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1983-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.3 / 7.7 / 11.0 l (with catalyst 6.5 / 8.2 / 11.0 l) | 4-speed automatic transmission: 7.3 / 8.9 / 10.9 l (with catalyst 7.8 / 9.3 / 11.3 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1690 kg",
+      "height": "1390 mm",
+      "kerbWeight": "1090 kg",
+      "length": "4420 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h (with catalyst 197 km/h) | 4-speed automatic transmission: 195 km/h (with catalyst 192 km/h)",
       "name": "190 E 2.3",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "not available in Germany before 09.1986 12.1985: DM 34,770.00 09.1986: DM 36,993.00 06.1987: DM 38,076.00 02.1988: DM 38,589.00",
+      "productionPeriod": "03.1983 / 09.1983 - 08.1988",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW (with catalyst 132 hp / 97 kW) at 5100 rpm",
+      "ratedTorque": "205 Nm (with catalyst 198 Nm) at 3500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23--W-201-E-23-1983---1988.xhtml?oid=5484"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1988-08",
+      "track": "1437 / 1418 mm",
+      "typeRemark": "until 08.1986 only available for export to North America",
+      "tyres": "185/65 R 15 87 H",
+      "unitsProduced": "a total of 186,610 (until 08.1993)",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1678 mm"
+    },
+    "190-e-2-3-201-028": {
+      "acceleration": "5-speed manual transmission: 10.3 s (with catalyst 10.6 s) | 5-speed manual transmission: 10.3 s (with catalyst 10.6 s) | 4-speed automatic transmission: 10.3 s (with catalyst 10.7 s)",
+      "boreAndStroke": "95.5 x 80.2 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "201.028",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 23",
+      "displacement": "2298 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.961 | 102.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23--W-201-E-23-1988---1993.xhtml?oid=5510"
+              }
+            ],
+            "value": "M 102 E 23 / 102.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.27 | 5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 01.1991 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "1984-09"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23--W-201-E-23-1988---1993.xhtml?oid=5510"
+              }
+            ],
+            "value": "1988-09"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.7 / 8.1 / 11.3 l (with catalyst 6.9 / 8.6 / 11.7 l) | 5-speed manual transmission: 6.7 / 8.1 / 11.3 l (with catalyst 6.9 / 8.6 / 11.7 l) | 4-speed automatic transmission: 7.3 / 8.9 / 10.9 l (with catalyst 7.8 / 9.3 / 11.3 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard (until 08.1989) | 5-speed manual transmission: as standard (from 09.1989) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "717.412"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23--W-201-E-23-1988---1993.xhtml?oid=5510"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1720 kg; from 01.1991: 1740 kg; from 01.1992: 1790 kg",
+      "height": "1375 mm (",
+      "kerbWeight": "1220 kg; from 01.1991: 1240 kg",
+      "length": "4448 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h (with catalyst 197 km/h) | 5-speed manual transmission: 200 km/h (with catalyst 197 km/h), from 01.1991: 200 km/h) | 4-speed automatic transmission: 195 km/h (with catalyst 192 km/h), from 01.1991: 195 km/h)",
+      "name": "190 E 2.3",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "09.1988: DM 39,615.00 02.1989: DM 40,299.00 01.1990: DM 41,040.00 10.1990: DM 42,294.00 01.1991: DM 43,320.00 06.1991: DM 44,574.00 02.1992: DM 45,885.00 10.1992: DM 47,367.00 01.1993: DM 49,220.00",
+      "productionPeriod": "09.1988 - 08.1993",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "132 hp / 97 kW (RÜF version: 136 hp / 100 kW at 5100 rpm; from 01.1991: 136 hp / 100 kW at 5200 rpm",
+      "ratedTorque": "198 Nm (RÜF version: 205 Nm) at 3500 rpm; from 01.1991: 200 Nm at 3500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-23--W-201-E-23-1988---1993.xhtml?oid=5510"
         }
       ],
-      "to": "1993-08"
+      "steering": "recirculating-ball power steering",
+      "to": "1993-08",
+      "track": "1441 / 1421 mm (",
+      "tyres": "185/65 R 15 87 H; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": "a total of 186,610 (from 03.1983)",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1690 mm"
     },
     "190-e-2-5-16-201-035": {
+      "acceleration": "5-speed manual transmission: 7.5 s (with catalyst 7.7 s) | 4-speed automatic transmission: 7.8 s (with catalyst 8.1 s)",
+      "boreAndStroke": "95.5 x 87.2 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.035",
-      "engineType": "102.990",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.7",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 25/2",
+      "displacement": "2498 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.990"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16--W-201-E-252-1988---1993.xhtml?oid=5511"
+              }
+            ],
+            "value": "M 102 E 25/2 / 102.990"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.07 | 4-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1988-07",
-      "gearing": "717.404",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut (level control optional)",
+      "fuelConsumption": "5-speed manual transmission: 7.0 / 8.6 / 12.9 l (with catalyst 7.3 / 9.0 / 13.3 l) | 4-speed automatic transmission: 7.4 / 9.0 / 12.6 l (with catalyst 7.8 / 9.4 / 13.0 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 4.08; II. 2.52; III. 1.77; IV. 1.26; V. 1.0; R. 4.16 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "717.404"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16--W-201-E-252-1988---1993.xhtml?oid=5511"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1800 kg",
+      "height": "1361 mm",
+      "kerbWeight": "1300 kg",
+      "length": "4430 mm",
+      "maximumSpeed": "5-speed manual transmission: 235 km/h (with catalyst 230 km/h) | 4-speed automatic transmission: 230 km/h (with catalyst 225 km/h)",
       "name": "190 E 2.5-16",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "09.1988: DM 67,944.00 02.1989: DM 69,084.00 01.1990: DM 70,395.00 10.1990: DM 72,504.00 06.1991: DM 74,613.00 02.1992: DM 76,836.00 10.1992: DM 77,634.00 01.1993: DM 80,672.50",
+      "productionPeriod": "07.1988 - 06.1993",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "195 hp / 143 kW (RÜF version: 204 hp / 150 kW) at 6750 rpm",
+      "ratedTorque": "235 Nm (RÜF version: 240 Nm) at 5000 - 5500 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16--W-201-E-252-1988---1993.xhtml?oid=5511"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1993-06",
-      "unitsProduced": "5,743"
+      "track": "1446 / 1431 mm",
+      "tyres": "205/55 ZR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "5,743"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16--W-201-E-252-1988---1993.xhtml?oid=5511"
+              }
+            ],
+            "value": "5743"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1706 mm"
     },
     "190-e-2-5-16-evolution-201-036": {
+      "acceleration": "1: 7.7 s (no catalyst 7.5 s)",
+      "boreAndStroke": "97.3 x 82.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: dry single-disc clutch",
       "code": "201.036",
-      "engineType": "102.991",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.7",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 25/2",
+      "displacement": "2463 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.991"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16-Evolution--W-201-E-252-1989.xhtml?oid=5515"
+              }
+            ],
+            "value": "M 102 E 25/2 / 102.991"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1989-03",
+      "frontSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "frontSuspension": "A-arm / spring strut with hydropneumatic level control",
+      "fuelConsumption": "1: 7.3 / 9.0 / 13.3 l (with catalyst 7.0 / 8.6 / 12.9 l)",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "1: I. 4.08; II. 2.52; III. 1.77; IV. 1.26; V. 1.0; R. 4.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 5-speed manual transmission",
+      "grossWeight": "1820 kg",
+      "height": "1342 mm",
+      "kerbWeight": "1320 kg",
+      "length": "4430 mm",
+      "maximumSpeed": "1: 230 km/h (without catalyst 235 km/h)",
       "name": "190 E 2.5-16 Evolution",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "03.1989: DM 87,204.30",
+      "productionPeriod": "02.1989 / 03.1989 - 05.1989",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "195 hp / 143 kW at 6800 rpm (without Katalysator 204 hp / 150 kW at 6750 rpm)",
+      "ratedTorque": "235 Nm (without catalyst 240 Nm) at 5000 - 5500 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "hydropneumatic spring struts",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16-Evolution--W-201-E-252-1989.xhtml?oid=5515"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1989-05",
-      "unitsProduced": "502"
+      "track": "1478 / 1453 mm",
+      "tyres": "225/50 ZR 16",
+      "unitsProduced": "502",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "8 J x 16 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1720 mm"
     },
     "190-e-2-5-16-evolution-ii-201-036": {
+      "acceleration": "1: 7.1 s (with catalyst)",
+      "boreAndStroke": "97.3 x 82.8 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "1: dry single-disc clutch",
       "code": "201.036",
-      "engineType": "102.992",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.7",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 25/2",
+      "displacement": "2463 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16-Evolution-II--W-201-E-252-1990.xhtml?oid=5505"
+              }
+            ],
+            "value": "M 102 E 25/2 / 102.992"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1990-05",
+      "frontSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "frontSuspension": "A-arm / spring strut with hydropneumatic level control",
+      "fuelConsumption": "1: 7.3 / 9.0 / 13.3 l (with catalyst)",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "1: I. 4.08; II. 2.52; III. 1.77; IV. 1.26; V. 1.0; R. 4.16",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 5-speed manual transmission",
+      "grossWeight": "1840 kg",
+      "height": "1342 mm",
+      "kerbWeight": "1340 kg",
+      "length": "4543 mm",
+      "maximumSpeed": "1: 250 km/h (with catalyst)",
       "name": "190 E 2.5-16 Evolution II",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "03.1990: DM 115,259.70 (with air conditioning DM 119,717.10)",
+      "productionPeriod": "01.1990 / 05.1990 - 07.1990",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "235 hp / 173 kW at 7200 rpm",
+      "ratedTorque": "245 Nm at 5000 - 6000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "hydropneumatic spring struts",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-25-16-Evolution-II--W-201-E-252-1990.xhtml?oid=5505"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1990-07",
-      "unitsProduced": "502"
+      "torqueNm": 245,
+      "torqueRpm": "5000 - 6000",
+      "track": "1474 / 1453 mm",
+      "tyres": "245/40 ZR 17",
+      "unitsProduced": "502",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "8 1/4 J x 17 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1720 mm"
     },
     "190-e-2-6-201-029": {
+      "acceleration": "1982-1988: 5-speed manual transmission: 8.2 s (with catalyst 8.5 s) | 4-speed automatic transmission: 8.9 s (with catalyst 9.2 s) | 1988-1993: 5-speed manual transmission: 8.9 s (with catalyst 9.2 s) | 4-speed automatic transmission: 9.0 s (with catalyst 9.5 s)",
+      "boreAndStroke": "1982-1988: 82.9 x 80.25 mm | 1988-1993: 82.9 x 80.2 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.029",
-      "engineType": "103.942",
+      "combustionPrinciple": "1982-1988: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard) | 1988-1993: four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.2",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 26",
+      "displacement": "1982-1988: 2599 cc (tax classification: 2548 cc) | 1988-1993: 2597 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "103.942"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1986---1988.xhtml?oid=5475"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1988---1993.xhtml?oid=5502"
+              }
+            ],
+            "value": "M 103 E 26 / 103.942"
+          }
+        ]
+      },
+      "finalDriveRatio": "1982-1988: 5-speed manual transmission: 3.27 | 4-speed automatic transmission: 3.07 | 1988-1993: 5-speed manual transmission: 3.27; from 09.1989: 3.92 | 4-speed automatic transmission: 3.07",
+      "footBrake": "1982-1988: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 09.1986 as standard); disc brakes front (internally ventilated) and rear | 1988-1993: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1986-04",
-      "gearing": "717.435 / 722.409 | 717.432",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1982-1988: 5-speed manual transmission: 6.7 / 8.5 / 12.5 l (with catalyst 7.0 / 8.9 / 13.0 l) | 4-speed automatic transmission: 7.8 / 9.7 / 11.9 l (with catalyst 8.2 / 10.2 / 12.4 l) | 1988-1993: 5-speed manual transmission: 7.7 / 9.7 / 14.1 l (with catalyst 8.0 / 10.0 / 14.6 l) | 4-speed automatic transmission: 7.8 / 9.7 / 11.9 l (with catalyst 8.2 / 10.2 / 12.4 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "717.435 / 722.409 | 717.432"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1986---1988.xhtml?oid=5475"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1988---1993.xhtml?oid=5502"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1982-1988: 1720 kg | 1988-1993: 1720 kg; from 01.1991: 1790 kg; from 01.1992: 1830 kg",
+      "height": "1982-1988: 1390 mm | 1988-1993: 1375 mm (",
+      "kerbWeight": "1982-1988: 1220 kg | 1988-1993: 1220 kg; from 01.1991: 1290 kg",
+      "length": "1982-1988: 4428 mm | 1988-1993: 4448 mm",
+      "maximumSpeed": "5-speed manual transmission: 215 km/h (with catalyst 212 km/h) | 4-speed automatic transmission: 210 km/h (with catalyst 207 km/h)",
       "name": "190 E 2.6",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "1982-1988: 09.1985: DM 39,102.00 09.1986: DM 44,289.00 06.1987: DM 45,543.00 02.1988: DM 46,170.00 | 1988-1993: 09.1988: DM 47,196.00 02.1989: DM 47,994.00 01.1990: DM 48,906.00 10.1990: DM 50,388.00 06.1991: DM 51,870.00 02.1992: DM 53,409.00 10.1992: DM 54,207.00 01.1993: DM 56,350.00",
+      "productionPeriod": "1982-1988: 04.1986 - 08.1988 | 1988-1993: 09.1988 - 08.1993",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "1982-1988: 166 hp / 122 kW (with catalyst 160 hp / 118 kW) at 5800 rpm | 1988-1993: 160 hp / 118 kW (RÜF version: 166 hp / 122 kW) at 5800 rpm",
+      "ratedTorque": "1982-1988: 228 Nm (with catalyst 220 Nm) at 4600 rpm | 1988-1993: 220 Nm (RÜF version: 228 Nm) at 4600 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1986---1988.xhtml?oid=5475"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1988---1993.xhtml?oid=5502"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1993-08",
-      "unitsProduced": "104,907 | combined *"
+      "track": "1982-1988: 1437 / 1418 mm | 1988-1993: 1441 / 1421 mm (",
+      "tyres": "1982-1988: 185/65 VR 15 | 1988-1993: 185/65 R 15 V; with sports suspension: 205/55 ZR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "104,907 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1986---1988.xhtml?oid=5475"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-26--W-201-E-26-1988---1993.xhtml?oid=5502"
+              }
+            ],
+            "value": "1982-1988: a total of 104,907 (until 08.1993) | 1988-1993: a total of 104,907 (from 04.1986)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1982-1988: 6 J x 15 H 2 | 1988-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1982-1988: 1678 mm | 1988-1993: 1690 mm"
     },
     "190-e-201-024": {
+      "acceleration": "1982-1988: 4-speed manual transmission: 10.5 s (with catalyst 11.0 s) | 4-speed manual transmission: 10.5 s (with catalyst 11.0 s) | 5-speed manual transmission: 10.5 s (with catalyst 11.0 s) | 4-speed automatic transmission: 11.0 s (with catalyst 11.2 s) | 1988-1993: 4-speed manual transmission: 10.5 s (with catalyst 10.9 s) | 5-speed manual transmission: 10.5 s (with catalyst 10.9 s) | 5-speed manual transmission: 10.5 s (with catalyst 10.9 s) | 4-speed automatic transmission: 11.0 s (with catalyst 11.5 s)",
+      "boreAndStroke": "1982-1988: 89.0 x 80.25 mm | 1988-1993: 89.0 x 80.2 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "1982-1988: 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 1988-1993: 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "201.024",
-      "engineType": "102.962",
+      "combustionPrinciple": "1982-1988: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option from 09.1985, as standard from 09.1986) | 1988-1993: four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.1",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 201 E 20",
+      "displacement": "1982-1988: 1997 cc (tax classification: 1977 cc) | 1988-1993: 1996 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "102.962"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E--W-201-E-20-1982---1988.xhtml?oid=5480"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-from-011991-190-E-20--W-201-E-20-1988---1993.xhtml?oid=5514"
+              }
+            ],
+            "value": "M 102 E 20 / 102.962"
+          }
+        ]
+      },
+      "finalDriveRatio": "1982-1988: 4-speed manual transmission: 3.23 | 4-speed manual transmission: 3.23 | 5-speed manual transmission: 3.23 | 4-speed automatic transmission: 3.23 | 1988-1993: 4-speed manual transmission: 3.23 | 5-speed manual transmission: 3.46 | 5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.23",
+      "footBrake": "1982-1988: hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes | 1988-1993: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 01.1991 as standard); four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1982-10",
-      "gearing": "716.212 | 716.216",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1982-1988: 4-speed manual transmission: 6.4 / 8.3 / 10.3 l | 4-speed manual transmission: 6.4 / 8.3 / 10.3 l (with catalyst 6.8 / 8.7 / 10.7 l) | 5-speed manual transmission: 5.8 / 7.8 / 10.3 l (with catalyst 6.2 / 8.0 / 10.7 l) | 4-speed automatic transmission: 6.9 / 8.7 / 10.6 l (with catalyst 7.3 / 9.1 / 10.9 l) | 1988-1993: 4-speed manual transmission: 6.4 / 8.3 / 10.9 l (with catalyst 6.8 / 8.7 / 11.1 l) | 5-speed manual transmission: 6.2 / 8.1 / 11.2 l (with catalyst 6.6 / 8.3 / 11.4 l) | 5-speed manual transmission: 6.2 / 8.1 / 11.2 l (with catalyst 6.6 / 8.3 / 11.4 l) | 4-speed automatic transmission: 6.9 / 8.7 / 10.6 l (with catalyst 7.3 / 9.1 / 10.9 l)",
+      "fuelConsumptionBasis": "1982-1988: 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1988-1993: 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 55 l",
+      "gearRatios": "1982-1988: 4-speed manual transmission: I. 3.91; II. 2.32; III. 1.42; IV. 1.0; R. 3.78 | 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67 | 1988-1993: 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.78; R. 4.27 | 5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "1982-1988: 4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 1988-1993: 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1982-1988: 4-speed manual transmission: as standard (until 08.1983) | 4-speed manual transmission: as standard (from 08.1983) | 5-speed manual transmission: optional | 4-speed automatic transmission: optional | 1988-1993: 4-speed manual transmission: as standard | 5-speed manual transmission: optional (until 08.1989) | 5-speed manual transmission: optional (from 09.1989) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "1982-1988: 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 1988-1993: 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "716.212 | 716.216"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E--W-201-E-20-1982---1988.xhtml?oid=5480"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-from-011991-190-E-20--W-201-E-20-1988---1993.xhtml?oid=5514"
+              }
+            ],
+            "value": "1982-1988: 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 1988-1993: 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1982-1988: 1600 kg; from 01.1985: 1630 kg; from 09.1985: 1640 kg | 1988-1993: 1670 kg; from 01.1991: 1680 kg; from 01.1992: 1730 kg",
+      "height": "1982-1988: 1383 mm; from 01.1985: 1390 mm | 1988-1993: 1375 mm (",
+      "kerbWeight": "1982-1988: 1100 kg; from 01.1985: 1130 kg; from 09.1985: 1140 kg | 1988-1993: 1170 kg; from 01.1991: 1180 kg",
+      "length": "1982-1988: 4420 mm | 1988-1993: 4448 mm",
+      "maximumSpeed": "1982-1988: 4-speed manual transmission: 195 km/h (with catalyst 190 km/h) | 4-speed manual transmission: 195 km/h (with catalyst 190 km/h) | 5-speed manual transmission: 195 km/h (with catalyst 190 km/h) | 4-speed automatic transmission: 190 km/h (with catalyst 185 km/h) | 1988-1993: 4-speed manual transmission: 195 km/h (with catalyst 190 km/h); from 01.1991: 197 km/h (with catalyst 195 km/h) | 5-speed manual transmission: 193 km/h (with catalyst 188 km/h) | 5-speed manual transmission: 193 km/h (with catalyst 188 km/h); from 01.1991: 195 km/h (with catalyst 193 km/h) | 4-speed automatic transmission: 190 km/h (with catalyst 185 km/h); from 01.1991: 192 km/h (with catalyst 190 km/h)",
       "name": "190 E",
+      "parkingBrake": "mechanical (manually operated), acting on rear wheels",
+      "prices": "1982-1988: 12.1982: DM 27,741.50 07.1983: DM 27,987.00 08.1983: DM 28,785.00 01.1984: DM 29,377.80 09.1984: DM 30,244.20 04.1985: DM 31,122.00 09.1985: DM 32,034.00 12.1985: DM 32,626.80 09.1986: DM 34,656.00 06.1987: DM 35,625.00 02.1988: DM 36,081.00 | 1988-1993: 09.1988: DM 37,107.00 02.1989: DM 37,734.00 01.1990: DM 38,475.00 10.1990: DM 39,273.00 01.1991: DM 40,299.00 06.1991: DM 41,496.00 02.1992: DM 42,579.00 10.1992: DM 44,061.00 01.1993: DM 45,770.00",
+      "productionPeriod": "1982-1988: 02.1982 / 10.1982 - 08.1988 | 1988-1993: 09.1988 - 08.1993",
+      "productionPeriodNote": "1982-1988: production start-up pre-production series / standard production - end of production | 1988-1993: production standard production - end of production",
+      "ratedOutput": "1982-1988: 122 hp / 90 kW (with catalyst 118 hp / 87 kW) at 5100 rpm | 1988-1993: 118 hp / 87 kW (RÜF version: 122 hp / 90 kW at 5100 rpm; from 01.1991: 122 hp / 90 kW at 5300 rpm",
+      "ratedTorque": "1982-1988: 178 Nm (with catalyst 172 Nm) at 3500 rpm | 1988-1993: 172 Nm (RÜF version: 178 Nm) bei 3500 /min; from 01.1991: 175 Nm at 3500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "1982-1988: multilink suspension (hydropneumatic level control optional since 09.1983) | 1988-1993: multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w201"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E--W-201-E-20-1982---1988.xhtml?oid=5480"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-from-011991-190-E-20--W-201-E-20-1988---1993.xhtml?oid=5514"
         }
       ],
-      "to": "1991-01",
-      "unitsProduced": "638,180 | combined *"
+      "steering": "1982-1988: recirculating-ball st. (power st. optional, from 09.1985 as standard) | 1988-1993: recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "1991-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E--W-201-E-20-1982---1988.xhtml?oid=5480"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-from-011991-190-E-20--W-201-E-20-1988---1993.xhtml?oid=5514"
+              }
+            ],
+            "value": "1993-08"
+          }
+        ]
+      },
+      "track": "1982-1988: 1428 / 1415 mm; from 01.1985: 1437 / 1418 mm | 1988-1993: 1441 / 1421 mm (",
+      "tyres": "1982-1988: 175/70 R 14 82 H; from 01.1985: 185/65 R 15 87 H | 1988-1993: 185/65 R 15 87 H; with sports suspension: 205/55 R 15 87 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w201"
+              }
+            ],
+            "value": "638,180 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E--W-201-E-20-1982---1988.xhtml?oid=5480"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-E-from-011991-190-E-20--W-201-E-20-1988---1993.xhtml?oid=5514"
+              }
+            ],
+            "value": "1982-1988: a total of 638,180 (until 08.1993) | 1988-1993: a total of 638,180 (from 02.1982)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1982-1988: 5 J x 14 H 2; from 01.1985: 6 J x 15 H 2 | 1988-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2665 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1982-1988: 1678 mm | 1988-1993: 1690 mm"
     }
   }
 }

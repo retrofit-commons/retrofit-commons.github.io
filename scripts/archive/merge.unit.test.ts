@@ -98,3 +98,15 @@ void test("an engine's size, the 1993 renaming, an AMG supercharger and German p
   assert.equal(matchVariant(variants, "R 30 Guard (Sonderschutz-Ausführung B6/B7)", "4"), "d")
   assert.equal(matchVariant(variants, "R 20 (3.4-liter engine)", "1"), undefined)
 })
+
+void test("a name is matched with or without its accents", () => {
+  assert.equal(matchVariant({ a: { code: "140.063", name: "S 420 Coupé" } }, "S 420 Coupe, 1994 - 1996", "140.063"), "a")
+})
+
+void test("the archive's other spellings of a recorded name are matched", () => {
+  const variants = { a: { name: "200 Sedan", code: "1" }, b: { name: "R 20 Cabriolet", code: "2" }, c: { name: "R 30", code: "3" } }
+  assert.equal(matchVariant(variants, "200/8, 1973 - 1976", "1"), "a")
+  assert.equal(matchVariant(variants, "R 20 Convertible, 1961 - 1965", "2"), "b")
+  assert.equal(matchVariant(variants, "R 30; from 06.1993: S 30, 1991 - 1994", "3"), "c")
+  assert.equal(titleName("R 50, from 1926: R 55, 1921 - 1927"), "R 50, from 1926: R 55")
+})
