@@ -66,6 +66,26 @@ const titleNames = (title: string): string[] => [titleName(title), ...[renamed.e
 const bare = (name: string): string => bodyWord.test(name) ? name.replace(bodyWord, "").replace(/\s*\(\d\.\d-liter engine\)/u, "") : name
 
 /**
+ * A name with every word dropped or respelt that a type code shared with the recorded car already accounts for: the body, the engine family, the wheelbase, the economy label and the German or older spelling. Only for the last attempt, since it folds more than the others.
+ */
+const loose = (name: string): string => normalisedName(unaccented(english(name))
+  .replace(/fahrgestell mit verlangertem radstand/u, "lwb chassis")
+  .replace(/special version with long wheelbase/u, "special lwb")
+  .replace(/long[ -]wheelbase/u, "lwb")
+  .replace(/\blong$/u, "lwb")
+  .replace(/\brolling chassis\b/u, "chassis")
+  .replace(/\s*\((?:m \d{3}|v\d) engine\)|\s*\((?:ece version|production in [^()]*)\)/u, "")
+  .replace(/\((\d\.\d)-liter engine\)/u, "$1")
+  .replace(/\bblueefficiency\b/u, "")
+  .replace(/\bklasse\b/u, "class")
+  .replace(/\bturbodiesel\b/u, "turbo")
+  .replace(/\bdiesel\b/u, "d")
+  .replace(/\b(cabriolet|convertible) [a-f]$/u, "$1")
+  .replace(/\s+(?:coupe|roadster|cabriolet|convertible|station wagon|wagon|estate|t|[35]-door)(?![a-z])/gu, "")
+  // A chassis keeps its wheelbase, which tells it from the finished car of the same code.
+  .replace(/\blwb\b(?!.*chassis)/u, ""))
+
+/**
  * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so a name has to agree too. A recorded name may give two, separated by a slash.
  */
 export const matchVariant = (variants: Readonly<Record<string, Variant>>, title: string, code: string | number | undefined): string | undefined => {
@@ -87,7 +107,14 @@ export const matchVariant = (variants: Readonly<Record<string, Variant>>, title:
   ]
 
   // Each is tried only where those before it found nothing.
-  return attempts.reduce<string | undefined>((key, attempt) => key ?? attempt(), undefined)
+  const strict = attempts.reduce<string | undefined>((key, attempt) => key ?? attempt(), undefined)
+  if (strict !== undefined) return strict
+
+  // Where the loose form fits several records it says nothing about which, so none is chosen.
+  const wanted = new Set(names.map(loose))
+  const fitting = coded.filter(([, variant]) => !variant.name.includes(" / ") && wanted.has(loose(variant.name)) && protectedAlike(title, variant.name))
+
+  return fitting.length === 1 ? fitting[0]?.[0] : undefined
 }
 
 export type PageSource = Exclude<Source, string>

@@ -1316,21 +1316,6 @@
       "width": "1854 mm"
     },
     "e-200-cgi-212-048": {
-      "code": "212.048",
-      "engineType": "271.860",
-      "from": "2009-07",
-      "gearing": "722.997",
-      "name": "E 200 CGI",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w212"
-        }
-      ],
-      "to": "2013-03",
-      "unitsProduced": "77,049"
-    },
-    "e-200-cgi-blueefficiency-212-048": {
       "acceleration": "8.5 s | 8.2 s | 7.9 s",
       "bore": "82.0 mm",
       "camshaftDrive": "single roller chain",
@@ -1346,7 +1331,28 @@
       "drivenWheels": "rear wheel drive",
       "engineLayout": "in front",
       "engineOrientation": "longitudinally; above the axis",
-      "engineType": "M 271 DE 18 LA / 271.860",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w212"
+              }
+            ],
+            "value": "271.860"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-CGI-BlueEFFICIENCY-2009---2013-from-072011-E-200-BlueEFFICIENCY.xhtml?oid=188539289"
+              }
+            ],
+            "value": "M 271 DE 18 LA / 271.860"
+          }
+        ]
+      },
       "exhaustTreatment": "catalytic converter",
       "finalDriveRatio": "3.07 | 3.27 | 3.07",
       "forwardGears": "6 | 5 | 7",
@@ -1369,7 +1375,28 @@
       "gearboxAvailability": "as standard | optional | optional (from approx. 07.2011)",
       "gearboxDesign": "2-shaft transmission | epicyclic gear system | epicyclic gear system",
       "gearboxType": "5-speed automatic with tipping shift | 7G-TRONIC PLUS",
-      "gearing": "manual | automatic | automatic",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w212"
+              }
+            ],
+            "value": "722.997"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-CGI-BlueEFFICIENCY-2009---2013-from-072011-E-200-BlueEFFICIENCY.xhtml?oid=188539289"
+              }
+            ],
+            "value": "manual | automatic | automatic"
+          }
+        ]
+      },
       "generator": "three-phase AC / 2100 w",
       "grossWeight": "2150 kg",
       "height": "1471 mm",
@@ -1379,7 +1406,7 @@
       "kerbWeight": "1615 kg",
       "length": "4868 mm",
       "maximumSpeed": "232 km/h | 230 km/h | 232 km/h",
-      "name": "E 200 CGI BlueEFFICIENCY",
+      "name": "E 200 CGI",
       "oilChangeQuantity": "5.5 l",
       "parkingBrake": "mechanically, foot-operated parking brake (manual release)",
       "payload": "535 kg",
@@ -1402,7 +1429,11 @@
       "rearTyres": "205/60 R16",
       "sources": [
         {
-          "retrieved": "2026-12-25",
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w212"
+        },
+        {
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-CGI-BlueEFFICIENCY-2009---2013-from-072011-E-200-BlueEFFICIENCY.xhtml?oid=188539289"
         }
       ],

@@ -176,34 +176,6 @@
       "width": "1838 mm"
     },
     "300-b-cabriolet-186-014": {
-      "code": "186.014",
-      "engineType": "186.920",
-      "from": "1954-04",
-      "name": "300 b Cabriolet",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w186"
-        }
-      ],
-      "to": "1955-08",
-      "unitsProduced": "136"
-    },
-    "300-b-chassis-186-011": {
-      "code": "186.011",
-      "engineType": "186.920",
-      "from": "1954-03",
-      "name": "300 b Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w186"
-        }
-      ],
-      "to": "1955-08",
-      "unitsProduced": "10"
-    },
-    "300-b-convertible-d-186-014": {
       "acceleration": "1: 17 s",
       "boreAndStroke": "85 x 88 mm",
       "camshaftDrive": "double roller chain",
@@ -218,7 +190,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 186 II / 186.920",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w186"
+              }
+            ],
+            "value": "186.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-b-Convertible-D--W-186-III-1954---1955.xhtml?oid=5033"
+              }
+            ],
+            "value": "M 186 II / 186.920"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 4.67",
       "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
       "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
@@ -239,7 +232,7 @@
       "kerbWeight": "1820 kg",
       "length": "5055 mm",
       "maximumSpeed": "1: 160 km/h",
-      "name": "300 b Convertible D",
+      "name": "300 b Cabriolet",
       "parkingBrake": "mechanical, acting on rear wheels",
       "prices": "02.1954: DM 24,700.00",
       "productionPeriod": "04.1954 - 08.1955",
@@ -250,6 +243,10 @@
       "rearSuspension": "swing axle",
       "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-b-Convertible-D--W-186-III-1954---1955.xhtml?oid=5033"
@@ -267,6 +264,20 @@
       "wheelbase": "3050 mm",
       "wheels": "sheet-steel disc wheels",
       "width": "1838 mm"
+    },
+    "300-b-chassis-186-011": {
+      "code": "186.011",
+      "engineType": "186.920",
+      "from": "1954-03",
+      "name": "300 b Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1955-08",
+      "unitsProduced": "10"
     },
     "300-b-sedan-186-011": {
       "code": "186.011",
@@ -361,18 +372,94 @@
       "width": "1838 mm"
     },
     "300-c-cabriolet-186-033": {
+      "acceleration": "4-speed manual transmission: 17 s | 3-speed automatic transmission: 18 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1180 kg; with automatic transmission 1230 kg",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "186.033",
-      "engineType": "186.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.4 - 7/5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 186 IV",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w186"
+              }
+            ],
+            "value": "186.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-c-Convertible-D--W-186-IV-1955---1956.xhtml?oid=5041"
+              }
+            ],
+            "value": "M 186 II / 186.920, with automatic transmission: 186.921"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.67 | 3-speed automatic transmission: 4.67",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
       "from": "1955-12",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l | 3-speed automatic transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 32 PAIAT compound downdraught carburettors with automatic choke",
+      "fuelTank": "in the rear / 72 l",
+      "gearRatios": "4-speed manual transmission: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08 | 3-speed automatic transmission: I: 2.303; II: 1.435; III: 1.0; R: 2.01",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 3-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission",
+      "grossWeight": "2360 kg",
+      "height": "1600 mm",
+      "kerbWeight": "1940 kg, with automatic transmission 1990 kg",
+      "length": "5055 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 3-speed automatic transmission: 155 km/h",
       "name": "300 c Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1955: DM 24,700.00 (with manual transmission) or DM 26,200.00 (with automatic transmission)",
+      "productionPeriod": "09.1955 / 12.1955 - 06.1956",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "125 hp at 4500 rpm",
+      "ratedTorque": "22.5 mkg at 2600 rpm",
+      "rearSprings": "double coil springs, electrically engageable torsion-bar suspension",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w186"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-c-Convertible-D--W-186-IV-1955---1956.xhtml?oid=5041"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1956-06",
-      "unitsProduced": "51"
+      "track": "1480 / 1525 mm",
+      "tyres": "7.60 S 15 (6 PR)",
+      "unitsProduced": "51",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 5 1/2 K x 15",
+      "wheelbase": "3050 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1838 mm"
     },
     "300-c-cabriolet-automatic-186-033": {
       "code": "186.033",
@@ -401,71 +488,6 @@
       ],
       "to": "1957-07",
       "unitsProduced": "3"
-    },
-    "300-c-convertible-d-186-033": {
-      "acceleration": "4-speed manual transmission: 17 s | 3-speed automatic transmission: 18 s",
-      "boreAndStroke": "85 x 88 mm",
-      "camshaftDrive": "double roller chain",
-      "chassisWeight": "1180 kg; with automatic transmission 1230 kg",
-      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "186.033",
-      "combustionPrinciple": "four-stroke petrol",
-      "compressionRatio": "7.4 - 7/5",
-      "cylinderArrangement": "6 / in-line",
-      "designName": "W 186 IV",
-      "displacement": "2996 cc (tax classification: 2975 cc)",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 186 II / 186.920, with automatic transmission: 186.921",
-      "finalDriveRatio": "4-speed manual transmission: 4.67 | 3-speed automatic transmission: 4.67",
-      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
-      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
-      "from": "1955-12",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "4-speed manual transmission: 12.5 l | 3-speed automatic transmission: 12.5 l",
-      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
-      "fuelSystem": "2 Solex 32 PAIAT compound downdraught carburettors with automatic choke",
-      "fuelTank": "in the rear / 72 l",
-      "gearRatios": "4-speed manual transmission: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08 | 3-speed automatic transmission: I: 2.303; II: 1.435; III: 1.0; R: 2.01",
-      "gearShift": "4-speed manual transmission: steering-column shift lever | 3-speed automatic transmission: steering-column selector",
-      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
-      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
-      "gearing": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission",
-      "grossWeight": "2360 kg",
-      "height": "1600 mm",
-      "kerbWeight": "1940 kg, with automatic transmission 1990 kg",
-      "length": "5055 mm",
-      "maximumSpeed": "4-speed manual transmission: 160 km/h | 3-speed automatic transmission: 155 km/h",
-      "name": "300 c Convertible D",
-      "parkingBrake": "mechanical, acting on rear wheels",
-      "prices": "09.1955: DM 24,700.00 (with manual transmission) or DM 26,200.00 (with automatic transmission)",
-      "productionPeriod": "09.1955 / 12.1955 - 06.1956",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "125 hp at 4500 rpm",
-      "ratedTorque": "22.5 mkg at 2600 rpm",
-      "rearSprings": "double coil springs, electrically engageable torsion-bar suspension",
-      "rearSuspension": "single-joint swing axle",
-      "shockAbsorbers": "telescopic shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-c-Convertible-D--W-186-IV-1955---1956.xhtml?oid=5041"
-        }
-      ],
-      "steering": "recirculating-ball steering",
-      "to": "1956-06",
-      "track": "1480 / 1525 mm",
-      "tyres": "7.60 S 15 (6 PR)",
-      "unitsProduced": "51",
-      "valveOperation": "1 overhead camshaft",
-      "valves": "1 intake, 1 exhaust / overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "drop center rim 5 1/2 K x 15",
-      "wheelbase": "3050 mm",
-      "wheels": "sheet-steel disc wheels",
-      "width": "1838 mm"
     },
     "300-c-long-wheelbase-186-016-with-sliding-roof-186-017": {
       "acceleration": "4-speed manual transmission: 17 s | 3-speed automatic transmission: 18 s",
@@ -637,34 +659,6 @@
       "to": "1957-07"
     },
     "300-cabriolet-186-014": {
-      "code": "186.014",
-      "engineType": "186.920",
-      "from": "1952-03",
-      "name": "300 Cabriolet",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w186"
-        }
-      ],
-      "to": "1954-04",
-      "unitsProduced": "455"
-    },
-    "300-chassis-186-011": {
-      "code": "186.011",
-      "engineType": "186.920",
-      "from": "1951-11",
-      "name": "300 Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w186"
-        }
-      ],
-      "to": "1954-04",
-      "unitsProduced": "2"
-    },
-    "300-convertible-d-186-014": {
       "acceleration": "1: 18 s",
       "boreAndStroke": "85 x 88 mm",
       "camshaftDrive": "double roller chain",
@@ -679,7 +673,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 186 I / 186.920",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w186"
+              }
+            ],
+            "value": "186.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Convertible-D--W-186-II-1952---1954.xhtml?oid=5035"
+              }
+            ],
+            "value": "M 186 I / 186.920"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 4.44",
       "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes",
       "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
@@ -700,7 +715,7 @@
       "kerbWeight": "1820 kg",
       "length": "4950 mm",
       "maximumSpeed": "1: 155 km/h",
-      "name": "300 Convertible D",
+      "name": "300 Cabriolet",
       "parkingBrake": "mechanical, acting on rear wheels",
       "prices": "03.1951: DM 21,600.00 (not including tyres) 02.1952: DM 23,700.00 (including tyres)",
       "productionPeriod": "04.1951 / 03.1952 - 04.1954",
@@ -711,6 +726,10 @@
       "rearSuspension": "swing axle",
       "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Convertible-D--W-186-II-1952---1954.xhtml?oid=5035"
@@ -728,6 +747,20 @@
       "wheelbase": "3050 mm",
       "wheels": "sheet-steel disc wheels",
       "width": "1838 mm"
+    },
+    "300-chassis-186-011": {
+      "code": "186.011",
+      "engineType": "186.920",
+      "from": "1951-11",
+      "name": "300 Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w186"
+        }
+      ],
+      "to": "1954-04",
+      "unitsProduced": "2"
     },
     "300-d-189-010-with-sliding-roof-189-011": {
       "acceleration": "3-speed automatic transmission: 18 s | 4-speed manual transmission: 17 s",
@@ -795,18 +828,94 @@
       "width": "1860 mm"
     },
     "300-d-cabriolet-189-033": {
+      "acceleration": "3-speed automatic transmission: 18 s | 4-speed manual transmission: 17 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1220 kg; with automatic transmission 1270 kg",
+      "clutch": "3-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed manual transmission: dry single-disc clutch",
       "code": "189.033",
-      "engineType": "189.981",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 189",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w189"
+              }
+            ],
+            "value": "189.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-d-Convertible-D--W-189-1958---1962.xhtml?oid=5027"
+              }
+            ],
+            "value": "M 189 I / 189.981, with automatic transmission: 189.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "3-speed automatic transmission: 4.67 (for USA: 5.125) | 4-speed manual transmission: 4.67",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
       "from": "1958-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "3-speed automatic transmission: 15.8 l | 4-speed manual transmission: 15.8 l",
+      "fuelConsumptionBasis": "3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold-injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 72 l; from 07.1958: 78 l",
+      "gearRatios": "3-speed automatic transmission: I: 2.303; II: 1.435; III: 1.0; R: 2.01 | 4-speed manual transmission: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08",
+      "gearShift": "3-speed automatic transmission: steering-column selector | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "3-speed automatic transmission: as standard | 4-speed manual transmission: optional",
+      "gearboxDesign": "3-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear",
+      "gearing": "3-speed automatic transmission: 3-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "2480 kg",
+      "height": "1620 mm",
+      "kerbWeight": "2030 kg, with automatic transmission 2080 kg",
+      "length": "5190 mm",
+      "maximumSpeed": "3-speed automatic transmission: 165 km/h; with rear axle ratio 5.125: 160 km/h | 4-speed manual transmission: 170 km/h",
       "name": "300 d Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "12.1958: DM 37,000.00 (with automatic transmission) or DM 35,500.00 (with manual transmission)",
+      "productionPeriod": "07.1958 - 02.1962",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "160 hp at 5300 rpm",
+      "ratedTorque": "24.2 mkg at 4200 rpm",
+      "rearSprings": "double coil springs, electrically engageable torsion-bar suspension",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w189"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-d-Convertible-D--W-189-1958---1962.xhtml?oid=5027"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1962-02",
-      "unitsProduced": "65"
+      "track": "1480 / 1525 mm",
+      "tyres": "7.60 S 15 (6 PR)",
+      "unitsProduced": "65",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 5 1/2 K x 15",
+      "wheelbase": "3150 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1860 mm"
     },
     "300-d-cabriolet-automatic-189-033": {
       "code": "189.033",
@@ -835,71 +944,6 @@
       ],
       "to": "1962-03",
       "unitsProduced": "1"
-    },
-    "300-d-convertible-d-189-033": {
-      "acceleration": "3-speed automatic transmission: 18 s | 4-speed manual transmission: 17 s",
-      "boreAndStroke": "85 x 88 mm",
-      "camshaftDrive": "double roller chain",
-      "chassisWeight": "1220 kg; with automatic transmission 1270 kg",
-      "clutch": "3-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed manual transmission: dry single-disc clutch",
-      "code": "189.033",
-      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
-      "compressionRatio": "8,55",
-      "cylinderArrangement": "6 / in-line",
-      "designName": "W 189",
-      "displacement": "2996 cc (tax classification: 2975 cc)",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 189 I / 189.981, with automatic transmission: 189.980",
-      "finalDriveRatio": "3-speed automatic transmission: 4.67 (for USA: 5.125) | 4-speed manual transmission: 4.67",
-      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
-      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
-      "from": "1958-07",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "3-speed automatic transmission: 15.8 l | 4-speed manual transmission: 15.8 l",
-      "fuelConsumptionBasis": "3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
-      "fuelSystem": "manifold-injection, mechanically controlled; Bosch 6-plunger injection pump",
-      "fuelTank": "in the rear / 72 l; from 07.1958: 78 l",
-      "gearRatios": "3-speed automatic transmission: I: 2.303; II: 1.435; III: 1.0; R: 2.01 | 4-speed manual transmission: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08",
-      "gearShift": "3-speed automatic transmission: steering-column selector | 4-speed manual transmission: steering-column shift lever",
-      "gearboxAvailability": "3-speed automatic transmission: as standard | 4-speed manual transmission: optional",
-      "gearboxDesign": "3-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear",
-      "gearing": "3-speed automatic transmission: 3-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission",
-      "grossWeight": "2480 kg",
-      "height": "1620 mm",
-      "kerbWeight": "2030 kg, with automatic transmission 2080 kg",
-      "length": "5190 mm",
-      "maximumSpeed": "3-speed automatic transmission: 165 km/h; with rear axle ratio 5.125: 160 km/h | 4-speed manual transmission: 170 km/h",
-      "name": "300 d Convertible D",
-      "parkingBrake": "mechanical, acting on rear wheels",
-      "prices": "12.1958: DM 37,000.00 (with automatic transmission) or DM 35,500.00 (with manual transmission)",
-      "productionPeriod": "07.1958 - 02.1962",
-      "productionPeriodNote": "production standard production - end of production",
-      "ratedOutput": "160 hp at 5300 rpm",
-      "ratedTorque": "24.2 mkg at 4200 rpm",
-      "rearSprings": "double coil springs, electrically engageable torsion-bar suspension",
-      "rearSuspension": "single-joint swing axle",
-      "shockAbsorbers": "telescopic shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-d-Convertible-D--W-189-1958---1962.xhtml?oid=5027"
-        }
-      ],
-      "steering": "recirculating-ball steering",
-      "to": "1962-02",
-      "track": "1480 / 1525 mm",
-      "tyres": "7.60 S 15 (6 PR)",
-      "unitsProduced": "65",
-      "valveOperation": "1 overhead camshaft",
-      "valves": "1 intake, 1 exhaust / overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "drop center rim 5 1/2 K x 15",
-      "wheelbase": "3150 mm",
-      "wheels": "sheet-steel disc wheels",
-      "width": "1860 mm"
     },
     "300-d-sedan-189-010": {
       "code": "189.010",
@@ -956,20 +1000,6 @@
       "to": "1962-03"
     },
     "300-d-special-lwb-189-010": {
-      "code": "189.010",
-      "engineType": "189.980",
-      "from": "1960-12",
-      "name": "300 d Special LWB",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w189"
-        }
-      ],
-      "to": "1961-02",
-      "unitsProduced": "3"
-    },
-    "300-d-special-version-with-long-wheelbase-189-010": {
       "boreAndStroke": "85 x 88 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter in automatic transmission",
@@ -982,7 +1012,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 189 I / 189.980",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w189"
+              }
+            ],
+            "value": "189.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-d-special-version-with-long-wheelbase--W-189-1960---1961.xhtml?oid=5044"
+              }
+            ],
+            "value": "M 189 I / 189.980"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 5.125",
       "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
       "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
@@ -999,7 +1050,7 @@
       "height": "1720 mm",
       "kerbWeight": "2365 kg",
       "length": "5640 mm",
-      "name": "300 d special version with long wheelbase",
+      "name": "300 d Special LWB",
       "parkingBrake": "mechanical, acting on rear wheels",
       "prices": "no list price",
       "productionPeriod": "12.1960 - 02.1961",
@@ -1010,6 +1061,10 @@
       "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w189"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-d-special-version-with-long-wheelbase--W-189-1960---1961.xhtml?oid=5044"
         }
@@ -1018,7 +1073,28 @@
       "to": "1961-02",
       "track": "1480 / 1525 mm",
       "tyres": "8.00-15 extra special",
-      "unitsProduced": "1 saloon, 2 landaulets",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w189"
+              }
+            ],
+            "value": "3"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-d-special-version-with-long-wheelbase--W-189-1960---1961.xhtml?oid=5044"
+              }
+            ],
+            "value": "1 saloon, 2 landaulets"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",

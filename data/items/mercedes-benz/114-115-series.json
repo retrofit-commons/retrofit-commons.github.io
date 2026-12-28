@@ -2586,71 +2586,6 @@
       "wheels": "sheet-steel disc wheels",
       "width": "1770 mm"
     },
-    "250-2-8-liter-engine-114-011": {
-      "acceleration": "4-speed manual transmission: 11.5 s | 5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 11.5 s",
-      "boreAndStroke": "86.5 x 78.8 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
-      "code": "114.011",
-      "combustionPrinciple": "four-stroke petrol",
-      "compressionRatio": "8.7",
-      "cylinderArrangement": "6 / in-line",
-      "designName": "W 114 V 28",
-      "displacement": "2778 cc (tax classification: 2748 cc)",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 130 V 28 / 130.923",
-      "finalDriveRatio": "4-speed manual transmission: 3.92; from 10.1969: 3.69 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92; from 10.1969: 3.69",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
-      "frame": "steel unit body",
-      "from": "1970-07",
-      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "4-speed manual transmission: 12.5 l | 5-speed manual transmission: 12.5 l | 4-speed automatic transmission: 12.5 l",
-      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
-      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors with automatic choke",
-      "fuelTank": "under the rear floor / 65 l; from 05.1972: 78 l",
-      "gearRatios": "4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
-      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional (from 05.1972) | 4-speed automatic transmission: optional",
-      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1915 kg",
-      "height": "1440 mm",
-      "kerbWeight": "1395 kg",
-      "length": "4680 mm",
-      "maximumSpeed": "4-speed manual transmission: 180 km/h | 5-speed manual transmission: 180 km/h | 4-speed automatic transmission: 175 km/h",
-      "name": "250 (2.8-liter engine)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "not available in Germany before 05.1972 05.1972: DM 17,871.00 03.1973: DM 18,759.00",
-      "productionPeriod": "03.1970 / 07.1970 - 08.1973",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "130 hp / 96 kW at 5000 rpm",
-      "ratedTorque": "22 mkg at 3200 rpm",
-      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
-      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
-      "shockAbsorbers": "telescopic shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-28-liter-engine--W-114-V-28-1970---1973.xhtml?oid=5251"
-        }
-      ],
-      "steering": "recirculating-ball steering (power steering optional)",
-      "to": "1973-08",
-      "track": "1444 / 1440 mm; from 04.1972: 1448 / 1440 mm",
-      "typeRemark": "until 04.1972 only available for export to North America",
-      "tyres": "6.95 or 175 H 14 (6 PR); 175 SR 14 optional",
-      "unitsProduced": "22,624",
-      "valveOperation": "1 overhead camshaft",
-      "valves": "1 intake, 1 exhaust / overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "drop-centre rim 5 1/2 J x 14 HB",
-      "wheelbase": "2750 mm",
-      "wheels": "sheet-steel disc wheels",
-      "width": "1770 mm"
-    },
     "250-2-8-liter-engine-114-611": {
       "acceleration": "4-speed manual transmission: 11.5 s | 5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 11.5 s",
       "boreAndStroke": "86.5 x 78.8 mm",
@@ -2715,51 +2650,117 @@
       "width": "1770 mm"
     },
     "250-2-8-sedan-114-011": {
+      "acceleration": "4-speed manual transmission: 11.5 s | 5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 11.5 s",
+      "boreAndStroke": "86.5 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "114.011",
-      "engineType": "130.923",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 114 V 28",
+      "displacement": "2778 cc (tax classification: 2748 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w114"
+              }
+            ],
+            "value": "130.923"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-28-liter-engine--W-114-V-28-1970---1973.xhtml?oid=5251"
+              }
+            ],
+            "value": "M 130 V 28 / 130.923"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92; from 10.1969: 3.69 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92; from 10.1969: 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1970-07",
-      "gearing": "722.104",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l | 5-speed manual transmission: 12.5 l | 4-speed automatic transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors with automatic choke",
+      "fuelTank": "under the rear floor / 65 l; from 05.1972: 78 l",
+      "gearRatios": "4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.43; IV. 1.0; V. 0.87; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional (from 05.1972) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w114"
+              }
+            ],
+            "value": "722.104"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-28-liter-engine--W-114-V-28-1970---1973.xhtml?oid=5251"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1915 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1395 kg",
+      "length": "4680 mm",
+      "maximumSpeed": "4-speed manual transmission: 180 km/h | 5-speed manual transmission: 180 km/h | 4-speed automatic transmission: 175 km/h",
       "name": "250 2.8 Sedan",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany before 05.1972 05.1972: DM 17,871.00 03.1973: DM 18,759.00",
+      "productionPeriod": "03.1970 / 07.1970 - 08.1973",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "130 hp / 96 kW at 5000 rpm",
+      "ratedTorque": "22 mkg at 3200 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w114"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-28-liter-engine--W-114-V-28-1970---1973.xhtml?oid=5251"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1973-08",
-      "unitsProduced": "22,624"
+      "track": "1444 / 1440 mm; from 04.1972: 1448 / 1440 mm",
+      "typeRemark": "until 04.1972 only available for export to North America",
+      "tyres": "6.95 or 175 H 14 (6 PR); 175 SR 14 optional",
+      "unitsProduced": "22,624",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 1/2 J x 14 HB",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1770 mm"
     },
     "250-c-2-8-coupe-114-023": {
-      "code": "114.023",
-      "engineType": "130.923",
-      "from": "1969-07",
-      "gearing": "722.104",
-      "name": "250 C 2.8 Coupé",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w114"
-        }
-      ],
-      "to": "1973-08",
-      "unitsProduced": "10,527"
-    },
-    "250-c-2-8-coupe-114-623": {
-      "code": "114.623",
-      "engineType": "130.923",
-      "from": "1973-08",
-      "gearing": "722.104",
-      "name": "250 C 2.8 Coupé",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w114"
-        }
-      ],
-      "to": "1976-06",
-      "unitsProduced": "1,241"
-    },
-    "250-c-2-8-liter-engine-114-023": {
       "acceleration": "4-speed manual transmission: 11.5 s | 5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 11.5 s",
       "boreAndStroke": "86.5 x 78.8 mm",
       "camshaftDrive": "double roller chain",
@@ -2773,7 +2774,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 130 V 28 / 130.923",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w114"
+              }
+            ],
+            "value": "130.923"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-C-28-liter-engine--W-114-V-28-1969---1973.xhtml?oid=4585"
+              }
+            ],
+            "value": "M 130 V 28 / 130.923"
+          }
+        ]
+      },
       "finalDriveRatio": "4-speed manual transmission: 3.92; from 10.1969: 3.69 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92; from 10.1969: 3.69",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
       "frame": "steel unit body",
@@ -2788,13 +2810,34 @@
       "gearShift": "4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
       "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional (from 05.1972) | 4-speed automatic transmission: optional",
       "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w114"
+              }
+            ],
+            "value": "722.104"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-C-28-liter-engine--W-114-V-28-1969---1973.xhtml?oid=4585"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
       "grossWeight": "1915 kg",
       "height": "1395 mm",
       "kerbWeight": "1395 kg",
       "length": "4680 mm",
       "maximumSpeed": "4-speed manual transmission: 180 km/h | 5-speed manual transmission: 180 km/h | 4-speed automatic transmission: 175 km/h",
-      "name": "250 C (2.8-liter engine)",
+      "name": "250 C 2.8 Coupé",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "not available in Germany before 05.1972 05.1972: DM 20,313.00 03.1973: DM 21,312.00",
       "productionPeriod": "07.1969 - 08.1973",
@@ -2805,6 +2848,10 @@
       "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
       "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-C-28-liter-engine--W-114-V-28-1969---1973.xhtml?oid=4585"
@@ -2824,7 +2871,7 @@
       "wheels": "sheet-steel disc wheels",
       "width": "1790 mm"
     },
-    "250-c-2-8-liter-engine-114-623": {
+    "250-c-2-8-coupe-114-623": {
       "acceleration": "4-speed automatic transmission: 11.5 s | 4-speed manual transmission: 11.5 s | 5-speed manual transmission: 11.5 s",
       "boreAndStroke": "86.5 x 78.8 mm",
       "camshaftDrive": "double roller chain",
@@ -2838,7 +2885,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 130 V 28 / 130.923",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w114"
+              }
+            ],
+            "value": "130.923"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-C-28-liter-engine--W-114-V-28-1973---1976.xhtml?oid=4557"
+              }
+            ],
+            "value": "M 130 V 28 / 130.923"
+          }
+        ]
+      },
       "finalDriveRatio": "4-speed automatic transmission: 3.69 | 4-speed manual transmission: 3.69 | 5-speed manual transmission: 3.92",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; four-wheel disc brakes",
       "frame": "steel unit body",
@@ -2853,13 +2921,34 @@
       "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed manual transmission: steering-column shift lever or central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever",
       "gearboxAvailability": "4-speed automatic transmission: optional | 4-speed manual transmission: as standard | 5-speed manual transmission: optional",
       "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear",
-      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w114"
+              }
+            ],
+            "value": "722.104"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-C-28-liter-engine--W-114-V-28-1973---1976.xhtml?oid=4557"
+              }
+            ],
+            "value": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission"
+          }
+        ]
+      },
       "grossWeight": "1915 kg",
       "height": "1395 mm",
       "kerbWeight": "1395 kg",
       "length": "4680 mm",
       "maximumSpeed": "4-speed automatic transmission: 175 km/h | 4-speed manual transmission: 180 km/h | 5-speed manual transmission: 180 km/h",
-      "name": "250 C (2.8-liter engine)",
+      "name": "250 C 2.8 Coupé",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "08.1973: DM 21,312.00 02.1974: DM 22,277.70 06.1974: DM 23,221.20 02.1975: DM 24,564.30",
       "productionPeriod": "08.1973 - 06.1976",
@@ -2869,6 +2958,10 @@
       "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
       "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w114"
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-C-28-liter-engine--W-114-V-28-1973---1976.xhtml?oid=4557"
