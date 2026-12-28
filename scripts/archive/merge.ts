@@ -66,7 +66,7 @@ const titleNames = (title: string): string[] => [titleName(title), ...[renamed.e
 const bare = (name: string): string => bodyWord.test(name) ? name.replace(bodyWord, "").replace(/\s*\(\d\.\d-liter engine\)/u, "") : name
 
 /**
- * A name with every word dropped or respelt that a type code shared with the recorded car already accounts for: the body, the engine family, the wheelbase, the economy label and the German or older spelling. Only for the last attempt, since it folds more than the others.
+ * A name with what differs only in wording respelt or dropped: the body word, which the type code already says, and the German or older spelling. A word that names a different specification, such as a long wheelbase, an economy label or a market version, is kept. Only for the last attempt, since it folds more than the others.
  */
 const loose = (name: string): string => normalisedName(unaccented(english(name))
   .replace(/fahrgestell mit verlangertem radstand/u, "lwb chassis")
@@ -74,16 +74,12 @@ const loose = (name: string): string => normalisedName(unaccented(english(name))
   .replace(/long[ -]wheelbase/u, "lwb")
   .replace(/\blong$/u, "lwb")
   .replace(/\brolling chassis\b/u, "chassis")
-  .replace(/\s*\((?:m \d{3}|v\d) engine\)|\s*\((?:ece version|production in [^()]*)\)/u, "")
   .replace(/\((\d\.\d)-liter engine\)/u, "$1")
-  .replace(/\bblueefficiency\b/u, "")
   .replace(/\bklasse\b/u, "class")
   .replace(/\bturbodiesel\b/u, "turbo")
   .replace(/\bdiesel\b/u, "d")
   .replace(/\b(cabriolet|convertible) [a-f]$/u, "$1")
-  .replace(/\s+(?:coupe|roadster|cabriolet|convertible|station wagon|wagon|estate|t|[35]-door)(?![a-z])/gu, "")
-  // A chassis keeps its wheelbase, which tells it from the finished car of the same code.
-  .replace(/\blwb\b(?!.*chassis)/u, ""))
+  .replace(/\s+(?:coupe|roadster|cabriolet|convertible|station wagon|wagon|estate|t|[35]-door)(?![a-z])/gu, ""))
 
 /**
  * The key of the variant a page is about, among those recorded; undefined when none is. Several variants share a type code, so a name has to agree too. A recorded name may give two, separated by a slash.
