@@ -10,7 +10,7 @@
   "date": "2016-12",
   "evidence": "official",
   "name": "power train: axle assembly (US 16V900000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GL63, GL350, GL450, GL550, model years 2015, 2016. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GL63, GL350, GL450, GL550, ML250, ML350, ML400, model years 2015, 2016. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA will notify owners, and dealers will replace the axle carrier bolts, free of charge.  The recall is began February 2017.  Owners may contact MBUSA customer service at 1-800-367-6372.",
   "sources": [
     {
@@ -20,10 +20,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 2015,
-      "of": "items/mercedes-benz/gl-class-x166/model-year",
-      "to": 2016
-    }
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-166"
   ]
 }

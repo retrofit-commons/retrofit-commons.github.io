@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC. (MBUSA) is recalling certain model year 2016 GLE450 AMG 4Matic coupes and GLE63 AMG S 4Matic coupes manufactured December 10, 2014, to April 29, 2015.  The affected vehicles may be equipped with rear drive shaft bolt fasteners that may loosen and result in the rear drive shaft separating from the transmission or the rear axle differential."
+  ],
+  "code": "15V709000",
+  "consequence": "If the drive shaft separates, the vehicle will stall, increasing the risk of a vehicle crash.",
+  "date": "2015-10",
+  "evidence": "official",
+  "name": "power train: driveline (US 15V709000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLE63, GLE450, model years 2016. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the bolt fasteners, tightening them as necessary, free of charge.  The recall is expected to begin in mid-November 2015.  Owners may contact MBUSA customer service at 1-800-367-6372.",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=15V709000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/m-class-166/model-year",
+      "to": 2016
+    }
+  ]
+}

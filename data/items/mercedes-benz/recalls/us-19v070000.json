@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (Daimler Vans) is recalling certain 2019 Mercedes-Benz Sprinter VS30 vehicles.  The steering shaft that connects to the steering gear may disconnect without warning."
+  ],
+  "code": "19V070000",
+  "consequence": "The steering shaft disconnecting from the steering gear can cause a sudden loss of steering control, increasing risk of a crash.",
+  "date": "2019-01",
+  "evidence": "official",
+  "name": "steering: gear box (US 19V070000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER (VS30), model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "Daimler Vans will notify owners, advising them to stop driving the vehicle immediately.  Dealers will inspect the bolts connecting the steering shaft to the steering gear, fully tightening and/or adjusting them, as necessary, free of charge.  The recall began February 15, 2019. Owners may contact Daimler Van's customer service at 1-800-367-6372.  Daimler Van's number for this recall is 2019010006.",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=19V070000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

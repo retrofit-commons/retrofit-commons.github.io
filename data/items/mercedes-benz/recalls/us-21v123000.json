@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2018 GLE350, GLE43 AMG, and GLE400 vehicles equipped with Continental tires.  The affected tires were cured for too long during production."
+  ],
+  "code": "21V123000",
+  "consequence": "Over cured tires may develop a break in the sidewall, resulting in sudden air loss or belt edge separation which could lead to tread/belt loss.  Either condition can cause a loss of vehicle control, increasing the risk of a crash.",
+  "date": "2021-02",
+  "evidence": "official",
+  "name": "tires (US 21V123000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLE43, GLE 350, GLE 400, model years 2018. NHTSA names models and model years, not body codes.",
+  "remedy": "MBUSA will notify owners, and dealers will inspect the tires, and replace them as necessary, free of charge.  The recall began April 23, 2021.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2021030008.",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=21V123000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/m-class-166/model-year",
+      "to": 2018
+    }
+  ]
+}

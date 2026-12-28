@@ -10,7 +10,7 @@
   "date": "2017-02",
   "evidence": "official",
   "name": "suspension: front (US 17V081000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GL450, model years 2016. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for GL450, GLE350, GLE450, model years 2016. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA will notify owners, and dealers will inspect the tightness of the bolt connecting the upper control arm and the axle stub on the affected vehicles, replacing the upper control arm if necessary, free of charge.  The recall began March 2017.  Owners may contact MBUSA customer service at 1-800-367-6372.",
   "sources": [
     {
@@ -20,10 +20,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 2016,
-      "of": "items/mercedes-benz/gl-class-x166/model-year",
-      "to": 2016
-    }
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-166"
   ]
 }
