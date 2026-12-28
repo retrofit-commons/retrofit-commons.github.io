@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process"
-import { copyFileSync, existsSync, globSync, mkdirSync, readFileSync, rmSync } from "node:fs"
+import { copyFileSync, existsSync, globSync, mkdirSync, readFileSync, rmSync, statSync } from "node:fs"
 import { basename, join } from "node:path"
 import { generateSW } from "workbox-build"
 import { headProblems } from "../src/head-check.ts"
@@ -73,3 +73,9 @@ const { count, size, warnings } = await generateSW({
 })
 if (warnings.length > 0) throw new Error(warnings.join("\n"))
 console.log(`offline: ${String(count)} files, ${String(size)} bytes`)
+
+/* GitHub Pages publishes a site of at most 1 GB, and a build past it may be refused without warning. */
+const publishedLimit = 1_000_000_000
+const published = globSync("**/*", { cwd: out, withFileTypes: true }).reduce((bytes, entry) => bytes + (entry.isFile() ? statSync(join(entry.parentPath, entry.name)).size : 0), 0)
+console.log(`published: ${String(published)} of ${String(publishedLimit)} bytes`)
+if (published > publishedLimit) throw new Error(`the built site is ${String(published)} bytes, over GitHub Pages' limit of ${String(publishedLimit)}`)
