@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "06.10.1912",
+  "designation": "Course de cote de Gaillon",
+  "kind": "kinds/motorsport-event",
+  "location": "Gaillon/France",
+  "name": "Gaillon hillclimb race, 06.10.1912",
+  "raceDistance": "1.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Gaillon-hillclimb-race-1912.xhtml?oid=28975412"
+    }
+  ],
+  "type": "item",
+  "winnersAverageSpeed": "163.6 km/h"
+}

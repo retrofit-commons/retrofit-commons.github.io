@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kind.schema.json",
+  "fields": {
+    "date": {
+      "type": "text"
+    },
+    "designation": {
+      "type": "text"
+    },
+    "lapLength": {
+      "type": "text"
+    },
+    "location": {
+      "type": "text"
+    },
+    "raceDistance": {
+      "type": "text"
+    },
+    "track": {
+      "type": "text"
+    },
+    "winnersAverageSpeed": {
+      "type": "text"
+    }
+  },
+  "name": "Motorsport event",
+  "sourced": true,
+  "type": "kind"
+}

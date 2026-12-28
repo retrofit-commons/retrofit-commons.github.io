@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "02.07.1907",
+  "designation": "II. Grand Prix de l'A.C.F.",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "76.988 km",
+  "name": "French Grand Prix, 02.07.1907",
+  "raceDistance": "769.88 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/French-Grand-Prix-1907.xhtml?oid=7454"
+    }
+  ],
+  "track": "Triangular circuit de la Seine-Inférieure near Dieppe/France",
+  "type": "item"
+}

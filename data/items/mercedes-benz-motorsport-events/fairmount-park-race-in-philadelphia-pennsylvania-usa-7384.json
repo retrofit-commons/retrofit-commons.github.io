@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "09.10.1911",
+  "designation": "Philadelphia Races",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "8.1 miles (13.04 km)",
+  "location": "Fairmount Park in Philadelphia, Pennsylvania/USA",
+  "name": "Fairmount Park race in Philadelphia, Pennsylvania/USA, 09.10.1911",
+  "raceDistance": "202.5 miles (325.9 km)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Fairmount-Park-race-1911.xhtml?oid=7384"
+    }
+  ],
+  "type": "item",
+  "winnersAverageSpeed": "98.4 km/h"
+}

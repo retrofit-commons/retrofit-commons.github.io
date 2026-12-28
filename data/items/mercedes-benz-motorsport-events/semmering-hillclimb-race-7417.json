@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "25.09.1904",
+  "designation": "VI. Bergfahrt Schottwien – Semmering",
+  "kind": "kinds/motorsport-event",
+  "name": "Semmering hillclimb race, 25.09.1904",
+  "raceDistance": "10.00 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Semmering-hillclimb-race-1904.xhtml?oid=7417"
+    }
+  ],
+  "track": "Schottwien – Semmering near Vienna/Austria",
+  "type": "item",
+  "winnersAverageSpeed": "73.2 km/h"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "13.06.1907 - 14.06.1907",
+  "designation": "Kaiserpreis Internationales Rennen für Tourenmaschinen im Taunus",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "118 km",
+  "name": "Kaiserpreis race, 13.06.1907 - 14.06.1907",
+  "raceDistance": "472 km (elimination races: 236 km each)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Kaiserpreis-race-1907.xhtml?oid=190789628"
+    }
+  ],
+  "track": "Kloster Thron – Saalburg – Homburg v. d. H. – Oberursel – Königstein – Glashütten – Esch – Riedelbach – Weilburg – Grävenwiesbach – Usingen – Kloster Thron",
+  "type": "item"
+}
