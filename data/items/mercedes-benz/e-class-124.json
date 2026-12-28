@@ -234,159 +234,18 @@
       "width": "1740 mm"
     },
     "200-ce-124-040": {
-      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.040",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "C 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/c124"
-              }
-            ],
-            "value": "102.963 | 111.940"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
-              }
-            ],
-            "value": "M 111 E 20 / 111.940"
-          }
-        ]
-      },
-      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/c124"
-              }
-            ],
-            "value": "1990"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
-              }
-            ],
-            "value": "1992-09"
-          }
-        ]
-      },
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.6 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1880 kg",
-      "height": "1394 mm (\"Sportline\": 1375 mm)",
-      "kerbWeight": "1380 kg",
-      "length": "4655 mm",
-      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
+      "engineType": "102.963 | 111.940",
+      "from": "1990",
       "name": "200 CE",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "not available in Germany",
-      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c124"
-        },
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
         }
       ],
-      "steering": "recirculating-ball power steering",
-      "to": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/c124"
-              }
-            ],
-            "value": "1993"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
-              }
-            ],
-            "value": "1993-07"
-          }
-        ]
-      },
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "typeRemark": "export model for Italy, Greece and Portugal",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/c124"
-              }
-            ],
-            "value": "5,912 | 7,848"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
-              }
-            ],
-            "value": "a total of 7,848 (until 03.1996)"
-          }
-        ]
-      },
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2715 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
+      "to": "1993",
+      "unitsProduced": "5,912 | 7,848"
     },
     "200-ce-124-041": {
       "acceleration": "5-speed manual transmission: 12.0 s (with catalyst 12.5 s) | 4-speed automatic transmission: 12.3 s (with catalyst 12.8 s)",
@@ -447,6 +306,73 @@
       "unitsProduced": "5,921",
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
+    },
+    "200-ce-m-111-engine-124-040": {
+      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "124.040",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 111 E 20 / 111.940",
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1992-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.6 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1880 kg",
+      "height": "1394 mm (\"Sportline\": 1375 mm)",
+      "kerbWeight": "1380 kg",
+      "length": "4655 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
+      "name": "200 CE (M 111 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1993-07",
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 7,848 (until 03.1996)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
       "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
       "wheelbase": "2715 mm",
@@ -578,116 +504,18 @@
       "width": "1740 mm"
     },
     "200-e-124-019": {
-      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.019",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "W 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/w124"
-              }
-            ],
-            "value": "111.940"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
-              }
-            ],
-            "value": "M 111 E 20 / 111.940"
-          }
-        ]
-      },
-      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
+      "engineType": "111.940",
       "from": "1992-09",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.3 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1930 kg",
-      "height": "1428 mm (\"Sportline\": 1411 mm)",
-      "kerbWeight": "1360 kg",
-      "length": "4740 mm",
-      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "200 E",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "10.1992: DM 49,989.00 01.1993: DM 50,427.50",
-      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w124"
-        },
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
         }
       ],
-      "steering": "recirculating-ball power steering",
       "to": "1993-07",
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/w124"
-              }
-            ],
-            "value": "82,588"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
-              }
-            ],
-            "value": "a total of 82,588 (until 08.1995)"
-          }
-        ]
-      },
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2800 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
+      "unitsProduced": "82,588"
     },
     "200-e-124-021": {
       "acceleration": "1984-1989: 4-speed manual transmission: 11.4 s (with catalyst 12.0 s) | 5-speed manual transmission: 11.4 s (with catalyst 12.0 s) | 4-speed automatic transmission: 11.8 s (with catalyst 12.3 s) | 1989-1993: 4-speed manual transmission: 12.0 s | 5-speed manual transmission: 12.0 s | 4-speed automatic transmission: 12.3 s",
@@ -810,6 +638,72 @@
       "valves": "1 intake, 1 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
       "wheelRims": "1984-1989: 6 1/2 J x 15 H 2 | 1989-1993: 6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2800 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
+    },
+    "200-e-m-111-engine-124-019": {
+      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "124.019",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 111 E 20 / 111.940",
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1992-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.3 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1930 kg",
+      "height": "1428 mm (\"Sportline\": 1411 mm)",
+      "kerbWeight": "1360 kg",
+      "length": "4740 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
+      "name": "200 E (M 111 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "10.1992: DM 49,989.00 01.1993: DM 50,427.50",
+      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1993-07",
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 82,588 (until 08.1995)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
@@ -1163,158 +1057,18 @@
       "width": "1740 mm"
     },
     "200-te-124-079": {
-      "acceleration": "5-speed manual transmission: 11.6 s | 4-speed automatic transmission: 12.1 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.079",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "S 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/s124"
-              }
-            ],
-            "value": "111.940"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
-              }
-            ],
-            "value": "M 111 E 20 / 111.940"
-          }
-        ]
-      },
-      "finalDriveRatio": "5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.46",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/s124"
-              }
-            ],
-            "value": "1992"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
-              }
-            ],
-            "value": "1992-09"
-          }
-        ]
-      },
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 7.0 / 8.8 / 11.9 l | 4-speed automatic transmission: 7.6 / 9.6 / 11.7 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "behind the rear axle / 72 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "2120 kg",
-      "height": "1489 mm (\"Sportline\": 1458 mm)",
-      "kerbWeight": "1470 kg",
-      "length": "4765 mm",
-      "maximumSpeed": "5-speed manual transmission: 188 km/h | 4-speed automatic transmission: 183 km/h",
+      "engineType": "111.940",
+      "from": "1992",
       "name": "200 TE",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "10.1992: DM 57,171.00 01.1993: DM 57,787.50",
-      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension with hydropneumatic level control",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s124"
-        },
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
         }
       ],
-      "steering": "recirculating-ball power steering",
-      "to": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/s124"
-              }
-            ],
-            "value": "1993"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
-              }
-            ],
-            "value": "1993-07"
-          }
-        ]
-      },
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-24",
-                "url": "https://sportlichleicht.com/models/s124"
-              }
-            ],
-            "value": "15,279"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
-              }
-            ],
-            "value": "a total of 15,279 (until 02.1996)"
-          }
-        ]
-      },
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2800 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
+      "to": "1993",
+      "unitsProduced": "15,279"
     },
     "200-te-124-081": {
       "acceleration": "1985-1989: 4-speed manual transmission: 12.9 s (RÜF version: 12.4 s) | 5-speed manual transmission: 12.9 s (RÜF version: 12.4 s) | 4-speed automatic transmission: 13.1 s (RÜF version: 12.5 s) | 1989-1993: 4-speed manual transmission: 12.9 s | 5-speed manual transmission: 12.9 s | 4-speed automatic transmission: 13.1 s",
@@ -1486,6 +1240,72 @@
       "valves": "1 intake, 1 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
       "wheelRims": "1985-1989: 6 1/2 J x 15 H 2 | 1989-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2800 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
+    },
+    "200-te-m-111-engine-124-079": {
+      "acceleration": "5-speed manual transmission: 11.6 s | 4-speed automatic transmission: 12.1 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "124.079",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 111 E 20 / 111.940",
+      "finalDriveRatio": "5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1992-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 7.0 / 8.8 / 11.9 l | 4-speed automatic transmission: 7.6 / 9.6 / 11.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "behind the rear axle / 72 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2120 kg",
+      "height": "1489 mm (\"Sportline\": 1458 mm)",
+      "kerbWeight": "1470 kg",
+      "length": "4765 mm",
+      "maximumSpeed": "5-speed manual transmission: 188 km/h | 4-speed automatic transmission: 183 km/h",
+      "name": "200 TE (M 111 engine)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "10.1992: DM 57,171.00 01.1993: DM 57,787.50",
+      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1993-07",
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 15,279 (until 02.1996)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"

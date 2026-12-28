@@ -666,6 +666,21 @@
       "width": "1719 mm"
     },
     "a-140-168-131": {
+      "code": "168.131",
+      "from": "2001-03",
+      "name": "A 140",
+      "powerKw": 60,
+      "powerPs": 82,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 130
+    },
+    "a-140-long-wheelbase-168-131": {
       "acceleration": "13.2 s | 13.2 s | 14.6 s",
       "batteryCapacity": "46 Ah (with automatic transmission: 62 Ah)",
       "bore": "80.0 mm",
@@ -715,7 +730,7 @@
       "kerbWeight": "1135 kg",
       "length": "3776 mm",
       "maximumSpeed": "170 km/h | 170 km/h | 167 km/h",
-      "name": "A 140",
+      "name": "A 140 long wheelbase",
       "oilChangeQuantity": "4.5 l",
       "parkingBrake": "mechanical (manually operated)",
       "payload": "445 kg",
@@ -737,11 +752,7 @@
       "rearTyres": "195/50 R 15",
       "sources": [
         {
-          "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v168"
-        },
-        {
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-140-long-wheelbase-2001---2004.xhtml?oid=194914948"
         }
       ],
@@ -752,7 +763,6 @@
       "structure": "Saloon",
       "supplyVoltage": "12 v",
       "to": "2004-04",
-      "torqueNm": 130,
       "trailerLoad": "400 / 1000 kg",
       "turningCircle": "11.35 m",
       "unitsProduced": "38,113",
@@ -770,32 +780,7 @@
       "code": "168.033",
       "combustionPrinciple": "four-stroke petrol engine",
       "compressionRatio": "11.0",
-      "coolantCapacity": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "4.9 l (from approx. 05.2000: 5.5 l)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 4.9 l (from approx. 05.2000: 5.5 l) | 2001-2005: 5.5 l"
-          }
-        ]
-      },
+      "coolantCapacity": "4.9 l (from approx. 05.2000: 5.5 l)",
       "cylinderArrangement": "4 / in-line",
       "designName": "W 168 E 16",
       "displacement": "1598 cc",
@@ -809,233 +794,33 @@
       "forwardGears": "5 | 5 | 5",
       "from": "1997-09",
       "frontAxle": "McPherson struts and wishbones",
-      "frontAxleLoad": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "735 kg (from approx. 02.1998: 745 kg)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 735 kg (from approx. 02.1998: 745 kg) | 2001-2005: 745 kg"
-          }
-        ]
-      },
+      "frontAxleLoad": "735 kg (from approx. 02.1998: 745 kg)",
       "frontBrakeCaliper": "sliding caliper",
       "frontBrakeDiameter": "260 mm",
       "frontBrakes": "discs",
       "frontRims": "5.5 J x 15",
       "frontSuspension": "independent suspension",
       "frontTrack": "1503 mm",
-      "frontTyres": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "175/65 R 15 (from approx. 02.1998: 195/50 R 15)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 175/65 R 15 (from approx. 02.1998: 195/50 R 15) | 2001-2005: 195/50 R 15"
-          }
-        ]
-      },
-      "fuelConsumption": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "9.6-9.9 / 5.3-5.7 / 6.9-7.2 l per 100 km (premium petrol) | 9.9 / 5.7 / 7.2 l per 100 km (premium petrol) | 10.4 / 5.9-6.1 / 7.2-7.7 l per 100 km (premium petrol)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 9.6-9.9 / 5.3-5.7 / 6.9-7.2 l per 100 km (premium petrol) | 9.9 / 5.7 / 7.2 l per 100 km (premium petrol) | 10.4 / 5.9-6.1 / 7.2-7.7 l per 100 km (premium petrol) | 2001-2005: 10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.6 / 6.1 / 7.7 l per 100 km (premium petrol)"
-          }
-        ]
-      },
+      "frontTyres": "175/65 R 15 (from approx. 02.1998: 195/50 R 15)",
+      "fuelConsumption": "9.6-9.9 / 5.3-5.7 / 6.9-7.2 l per 100 km (premium petrol) | 9.9 / 5.7 / 7.2 l per 100 km (premium petrol) | 10.4 / 5.9-6.1 / 7.2-7.7 l per 100 km (premium petrol)",
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
       "fuelTank": "in front of rear axle",
       "fuelTankCapacity": "54 / 6.0 l",
       "gearRatios": "I. 3.27; II. 1.92; III. 1.26; IV. 0.88; V. 0.70; R. 3.29 | I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67",
       "gearShift": "manual with cable bull | manual with cable bull | electrohydraulic",
-      "gearboxAvailability": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "as standard | optional (from approx. 09.1999) | optional (from approx. 07.1998)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: as standard | optional (from approx. 09.1999) | optional (from approx. 07.1998) | 2001-2005: as standard | as standard | optional"
-          }
-        ]
-      },
+      "gearboxAvailability": "as standard | optional (from approx. 09.1999) | optional (from approx. 07.1998)",
       "gearboxDesign": "2-shaft transmission | 2-shaft transmission | planetary gear group",
       "gearboxType": "SG 150 | SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)",
       "gearing": "manual | manual | automatic",
       "generator": "three-phase AC / 1260 W",
-      "grossWeight": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "1480 kg (from approx 02.1998: 1500 kg)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 1480 kg (from approx 02.1998: 1500 kg) | 2001-2005: 1500 kg"
-          }
-        ]
-      },
+      "grossWeight": "1480 kg (from approx 02.1998: 1500 kg)",
       "height": "1575 mm",
       "ignitionSystem": "electronic mapped ignition",
       "injectionLocation": "intake duct",
       "injectionPumpType": "electric delivery pump",
-      "kerbWeight": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "1095 kg (from approx. 02.1998: 1115 kg)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 1095 kg (from approx. 02.1998: 1115 kg) | 2001-2005: 1115 kg"
-          }
-        ]
-      },
-      "length": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "3575 mm"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 3575 mm | 2001-2005: 3606 mm"
-          }
-        ]
-      },
-      "maximumSpeed": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "180 - 182 km/h | 180 - 182 km/h | 180 km/h"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 180 - 182 km/h | 180 - 182 km/h | 180 km/h | 2001-2005: 180 km/h | 180 km/h | 178 km/h"
-          }
-        ]
-      },
+      "kerbWeight": "1095 kg (from approx. 02.1998: 1115 kg)",
+      "length": "3575 mm",
+      "maximumSpeed": "180 - 182 km/h | 180 - 182 km/h | 180 km/h",
       "name": "A 160",
       "oilChangeQuantity": "4.5 l",
       "parkingBrake": "mechanical (manually operated)",
@@ -1043,144 +828,19 @@
       "powerKw": 75,
       "powerPs": 102,
       "powerRpm": "5250",
-      "prices": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "05.1997: DM 32,430.00 04.1998: DM 33,060.00 02.1999: DM 33,408.00 01.2000: DM 33,814.00"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 05.1997: DM 32,430.00 04.1998: DM 33,060.00 02.1999: DM 33,408.00 01.2000: DM 33,814.00 | 2001-2005: 01.2001: DM 34,598.63 01.2002: EUR 17,922.00 02.2003: EUR 18,154.00 02.2004: EUR 18,386.00"
-          }
-        ]
-      },
-      "productionPeriod": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "10.1996 / 09.1997 - 03.2001"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 10.1996 / 09.1997 - 03.2001 | 2001-2005: 03.2001 - 08.2005"
-          }
-        ]
-      },
-      "productionPeriodNote": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "production start-up pre-production series / standard production - end of production"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: production start-up pre-production series / standard production - end of production | 2001-2005: production standard production - end of production"
-          }
-        ]
-      },
+      "prices": "05.1997: DM 32,430.00 04.1998: DM 33,060.00 02.1999: DM 33,408.00 01.2000: DM 33,814.00",
+      "productionPeriod": "10.1996 / 09.1997 - 03.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
       "ratedOutput": "75 kW / 102 DIN/hp at 5250 rpm",
       "ratedTorque": "150 Nm at 4000 rpm",
       "rearAxle": "trailing-arm axle",
-      "rearAxleLoad": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "745 kg (from approx. 02.1998: 755 kg)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 745 kg (from approx. 02.1998: 755 kg) | 2001-2005: 755 kg"
-          }
-        ]
-      },
+      "rearAxleLoad": "745 kg (from approx. 02.1998: 755 kg)",
       "rearBrakeDiameter": "180 mm",
       "rearBrakes": "drums",
       "rearRims": "5.5 J x 15",
       "rearSuspension": "independent suspension",
       "rearTrack": "1452 mm",
-      "rearTyres": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "175/65 R 15 (from approx. 02.1998: 195/50 R 15)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 175/65 R 15 (from approx. 02.1998: 195/50 R 15) | 2001-2005: 195/50 R 15"
-          }
-        ]
-      },
+      "rearTyres": "175/65 R 15 (from approx. 02.1998: 195/50 R 15)",
       "sources": [
         {
           "retrieved": "2026-12-23",
@@ -1189,10 +849,6 @@
         {
           "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-        },
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
         }
       ],
       "springs": "coil springs, twin-tube gas pressure shock absorbers, torsion bar stabilizer / coil springs, single-tube gas pressure shock absorbers, torsion bar stabilizer",
@@ -1217,173 +873,36 @@
               {
                 "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
               }
             ],
-            "value": "2005-08"
+            "value": "2001-03"
           }
         ]
       },
       "torqueNm": 150,
       "torqueRpm": "4000",
       "trailerLoad": "400 / 1000 kg",
-      "turningCircle": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "10.60 m (from approx. 02.1998: 10.70 m)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: 10.60 m (from approx. 02.1998: 10.70 m) | 2001-2005: 10.75 m"
-          }
-        ]
-      },
-      "unitsProduced": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "not separately documented"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-1997---2001.xhtml?oid=194914942"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
-              }
-            ],
-            "value": "1997-2001: not separately documented | 2001-2005: 306"
-          }
-        ]
-      },
+      "turningCircle": "10.60 m (from approx. 02.1998: 10.70 m)",
+      "unitsProduced": "not separately documented",
       "valveOperation": "1 overhead camshaft",
       "valvesPerCylinder": "2",
       "wheelbase": "2423 mm",
       "width": "1719 mm"
     },
     "a-160-168-133": {
-      "acceleration": "11.1 s | 11.1 s | 12.2 s",
-      "batteryCapacity": "46 Ah",
-      "bore": "80.0 mm",
-      "camshaftDrive": "single roller chain",
-      "clutch": "dry single-disc clutch (automatic clutch control optional) | dry single-disc clutch (automatic clutch control optional) | hydraulic torque converter with lock-up clutch (governed)",
       "code": "168.133",
-      "combustionPrinciple": "four-stroke petrol engine",
-      "compressionRatio": "11.0",
-      "coolantCapacity": "5.5 l",
-      "cylinderArrangement": "4 / in-line",
-      "designName": "V 168 E 16",
-      "displacement": "1598 cc",
-      "doors": "5",
-      "drivenWheels": "front wheel drive",
-      "engineLayout": "front",
-      "engineOrientation": "transverse; horizontally over axle",
-      "engineType": "M 166 E 16 / 166.960",
-      "exhaustTreatment": "catalytic converter",
-      "finalDriveRatio": "4.06 | 3.72 | 3.76",
-      "forwardGears": "5 | 5 | 5",
       "from": "2001-03",
-      "frontAxle": "McPherson struts and wishbones",
-      "frontAxleLoad": "765 kg",
-      "frontBrakeCaliper": "sliding caliper",
-      "frontBrakeDiameter": "260 mm",
-      "frontBrakes": "discs",
-      "frontRims": "5.5 J x 15",
-      "frontSuspension": "independent suspension",
-      "frontTrack": "1503 mm",
-      "frontTyres": "195/50 R 15",
-      "fuelConsumption": "10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.6 / 6.1 / 7.7 l per 100 km (premium petrol)",
-      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
-      "fuelTank": "in front of rear axle",
-      "fuelTankCapacity": "54 / 6.0 l",
-      "gearRatios": "I. 3.27; II. 1.92; III. 1.26; IV. 0.88; V. 0.70; R. 3.29 | I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67",
-      "gearShift": "manual with cable bull | manual with cable bull | electrohydraulic",
-      "gearboxAvailability": "as standard | as standard | optional",
-      "gearboxDesign": "2-shaft transmission | 2-shaft transmission | planetary gear group",
-      "gearboxType": "SG 150 | SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)",
-      "gearing": "manual | manual | automatic",
-      "generator": "three-phase AC / 1260 W",
-      "grossWeight": "1590 kg",
-      "height": "1589 mm",
-      "ignitionSystem": "electronic mapped ignition",
-      "injectionLocation": "intake duct",
-      "injectionPumpType": "electric delivery pump",
-      "kerbWeight": "1145 kg",
-      "length": "3776 mm",
-      "maximumSpeed": "180 km/h | 180 km/h | 178 km/h",
       "name": "A 160",
-      "oilChangeQuantity": "4.5 l",
-      "parkingBrake": "mechanical (manually operated)",
-      "payload": "445 kg",
       "powerKw": 75,
       "powerPs": 102,
-      "powerRpm": "5250",
-      "prices": "02.2001: DM 36,753.96 01.2002: EUR 19,024.00 02.2003: EUR 19,256.00 02.2004: EUR 19,488.00",
-      "productionPeriod": "08.2000 / 03.2001 - 04.2004",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "75 kW / 102 DIN/hp at 5250 rpm",
-      "ratedTorque": "150 Nm at 4000 rpm",
-      "rearAxle": "trailing-arm axle",
-      "rearAxleLoad": "825 kg",
-      "rearBrakeCaliper": "sliding caliper",
-      "rearBrakeDiameter": "258 mm",
-      "rearBrakes": "discs",
-      "rearRims": "5.5 J x 15",
-      "rearSuspension": "independent suspension",
-      "rearTrack": "1452 mm",
-      "rearTyres": "195/50 R 15",
       "sources": [
         {
           "retrieved": "2026-12-23",
           "url": "https://sportlichleicht.com/models/v168"
-        },
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-long-wheelbase-2001---2004.xhtml?oid=194914950"
         }
       ],
-      "springs": "coil springs, twin-tube gas pressure shock absorbers, torsion bar stabilizer / coil springs, single-tube gas pressure shock absorbers, torsion bar stabilizer",
-      "steering": "rack-and-pinion",
-      "steeringAssistance": "hydraulically assisted",
-      "stroke": "79.5 mm",
-      "structure": "Saloon",
-      "supplyVoltage": "12 v",
       "to": "2004-04",
-      "torqueNm": 150,
-      "torqueRpm": "4000",
-      "trailerLoad": "400 / 1000 kg",
-      "turningCircle": "11.35 m",
-      "unitsProduced": "52,979",
-      "valveOperation": "1 overhead camshaft",
-      "valvesPerCylinder": "2",
-      "wheelbase": "2593 mm",
-      "width": "1719 mm"
+      "torqueNm": 150
     },
     "a-160-cdi-168-006": {
       "acceleration": "15.1 s | 16.8 s",
@@ -1594,6 +1113,193 @@
       "unitsProduced": "14,508",
       "valveOperation": "2 overhead camshafts",
       "valvesPerCylinder": "4",
+      "wheelbase": "2423 mm",
+      "width": "1719 mm"
+    },
+    "a-160-long-wheelbase-168-133": {
+      "acceleration": "11.1 s | 11.1 s | 12.2 s",
+      "batteryCapacity": "46 Ah",
+      "bore": "80.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "dry single-disc clutch (automatic clutch control optional) | dry single-disc clutch (automatic clutch control optional) | hydraulic torque converter with lock-up clutch (governed)",
+      "code": "168.133",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.0",
+      "coolantCapacity": "5.5 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "V 168 E 16",
+      "displacement": "1598 cc",
+      "doors": "5",
+      "drivenWheels": "front wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "transverse; horizontally over axle",
+      "engineType": "M 166 E 16 / 166.960",
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "4.06 | 3.72 | 3.76",
+      "forwardGears": "5 | 5 | 5",
+      "from": "2001-03",
+      "frontAxle": "McPherson struts and wishbones",
+      "frontAxleLoad": "765 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "260 mm",
+      "frontBrakes": "discs",
+      "frontRims": "5.5 J x 15",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1503 mm",
+      "frontTyres": "195/50 R 15",
+      "fuelConsumption": "10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.6 / 6.1 / 7.7 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "54 / 6.0 l",
+      "gearRatios": "I. 3.27; II. 1.92; III. 1.26; IV. 0.88; V. 0.70; R. 3.29 | I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67",
+      "gearShift": "manual with cable bull | manual with cable bull | electrohydraulic",
+      "gearboxAvailability": "as standard | as standard | optional",
+      "gearboxDesign": "2-shaft transmission | 2-shaft transmission | planetary gear group",
+      "gearboxType": "SG 150 | SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)",
+      "gearing": "manual | manual | automatic",
+      "generator": "three-phase AC / 1260 W",
+      "grossWeight": "1590 kg",
+      "height": "1589 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1145 kg",
+      "length": "3776 mm",
+      "maximumSpeed": "180 km/h | 180 km/h | 178 km/h",
+      "name": "A 160 long wheelbase",
+      "oilChangeQuantity": "4.5 l",
+      "parkingBrake": "mechanical (manually operated)",
+      "payload": "445 kg",
+      "powerKw": 75,
+      "powerPs": 102,
+      "powerRpm": "5250",
+      "prices": "02.2001: DM 36,753.96 01.2002: EUR 19,024.00 02.2003: EUR 19,256.00 02.2004: EUR 19,488.00",
+      "productionPeriod": "08.2000 / 03.2001 - 04.2004",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "75 kW / 102 DIN/hp at 5250 rpm",
+      "ratedTorque": "150 Nm at 4000 rpm",
+      "rearAxle": "trailing-arm axle",
+      "rearAxleLoad": "825 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "258 mm",
+      "rearBrakes": "discs",
+      "rearRims": "5.5 J x 15",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1452 mm",
+      "rearTyres": "195/50 R 15",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-long-wheelbase-2001---2004.xhtml?oid=194914950"
+        }
+      ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers, torsion bar stabilizer / coil springs, single-tube gas pressure shock absorbers, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "79.5 mm",
+      "structure": "Saloon",
+      "supplyVoltage": "12 v",
+      "to": "2004-04",
+      "torqueNm": 150,
+      "torqueRpm": "4000",
+      "trailerLoad": "400 / 1000 kg",
+      "turningCircle": "11.35 m",
+      "unitsProduced": "52,979",
+      "valveOperation": "1 overhead camshaft",
+      "valvesPerCylinder": "2",
+      "wheelbase": "2593 mm",
+      "width": "1719 mm"
+    },
+    "a-160-production-in-brazil-for-south-america-until-2005-168-033": {
+      "acceleration": "10.8 s | 10.8 s | 11.9 s",
+      "batteryCapacity": "46 Ah",
+      "bore": "80.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "dry single-disc clutch (automatic clutch control optional) | dry single-disc clutch (automatic clutch control optional) | hydraulic torque converter with lock-up clutch (governed)",
+      "code": "168.033",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "11.0",
+      "coolantCapacity": "5.5 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 168 E 16",
+      "displacement": "1598 cc",
+      "doors": "5",
+      "drivenWheels": "front wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "transverse; horizontally over axle",
+      "engineType": "M 166 E 16 / 166.960",
+      "exhaustTreatment": "catalytic converter",
+      "finalDriveRatio": "4.06 | 3.72 | 3.76",
+      "forwardGears": "5 | 5 | 5",
+      "from": "2001-03",
+      "frontAxle": "McPherson struts and wishbones",
+      "frontAxleLoad": "745 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "260 mm",
+      "frontBrakes": "discs",
+      "frontRims": "5.5 J x 15",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1503 mm",
+      "frontTyres": "195/50 R 15",
+      "fuelConsumption": "10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.2 / 5.4 / 7.2 l per 100 km (premium petrol) | 10.6 / 6.1 / 7.7 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "54 / 6.0 l",
+      "gearRatios": "I. 3.27; II. 1.92; III. 1.26; IV. 0.88; V. 0.70; R. 3.29 | I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67",
+      "gearShift": "manual with cable bull | manual with cable bull | electrohydraulic",
+      "gearboxAvailability": "as standard | as standard | optional",
+      "gearboxDesign": "2-shaft transmission | 2-shaft transmission | planetary gear group",
+      "gearboxType": "SG 150 | SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)",
+      "gearing": "manual | manual | automatic",
+      "generator": "three-phase AC / 1260 W",
+      "grossWeight": "1500 kg",
+      "height": "1575 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1115 kg",
+      "length": "3606 mm",
+      "maximumSpeed": "180 km/h | 180 km/h | 178 km/h",
+      "name": "A 160 (production in Brazil for South America until 2005)",
+      "oilChangeQuantity": "4.5 l",
+      "parkingBrake": "mechanical (manually operated)",
+      "payload": "385 kg",
+      "powerKw": 75,
+      "powerPs": 102,
+      "powerRpm": "5250",
+      "prices": "01.2001: DM 34,598.63 01.2002: EUR 17,922.00 02.2003: EUR 18,154.00 02.2004: EUR 18,386.00",
+      "productionPeriod": "03.2001 - 08.2005",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "75 kW / 102 DIN/hp at 5250 rpm",
+      "ratedTorque": "150 Nm at 4000 rpm",
+      "rearAxle": "trailing-arm axle",
+      "rearAxleLoad": "755 kg",
+      "rearBrakeDiameter": "180 mm",
+      "rearBrakes": "drums",
+      "rearRims": "5.5 J x 15",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1452 mm",
+      "rearTyres": "195/50 R 15",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-160-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914949"
+        }
+      ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers, torsion bar stabilizer / coil springs, single-tube gas pressure shock absorbers, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "79.5 mm",
+      "structure": "Saloon",
+      "supplyVoltage": "12 v",
+      "to": "2005-08",
+      "torqueNm": 150,
+      "torqueRpm": "4000",
+      "trailerLoad": "400 / 1000 kg",
+      "turningCircle": "10.75 m",
+      "unitsProduced": "306",
+      "valveOperation": "1 overhead camshaft",
+      "valvesPerCylinder": "2",
       "wheelbase": "2423 mm",
       "width": "1719 mm"
     },
@@ -1832,6 +1538,21 @@
       "width": "1719 mm"
     },
     "a-170-cdi-168-109": {
+      "code": "168.109",
+      "from": "2001-03",
+      "name": "A 170 CDI",
+      "powerKw": 70,
+      "powerPs": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 180
+    },
+    "a-170-cdi-long-wheelbase-168-109": {
       "acceleration": "12.4 s | 13.5 s",
       "batteryCapacity": "52 Ah",
       "bore": "80.0 mm",
@@ -1880,7 +1601,7 @@
       "kerbWeight": "1190 kg",
       "length": "3776 mm",
       "maximumSpeed": "180 km/h | 173 km/h",
-      "name": "A 170 CDI",
+      "name": "A 170 CDI long wheelbase",
       "oilChangeQuantity": "4.5 l",
       "parkingBrake": "mechanical (manually operated)",
       "payload": "445 kg",
@@ -1903,11 +1624,7 @@
       "rearTyres": "195/50 R 15",
       "sources": [
         {
-          "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v168"
-        },
-        {
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-170-CDI-long-wheelbase-2001---2004.xhtml?oid=194914946"
         }
       ],
@@ -1936,32 +1653,7 @@
       "clutch": "dry single-disc clutch (automatic clutch control optional) | hydraulic torque converter with lock-up clutch (governed)",
       "code": "168.032",
       "combustionPrinciple": "four-stroke petrol engine",
-      "compressionRatio": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "11.0 (from approx. 05.2000: 10,8)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: 11.0 (from approx. 05.2000: 10,8) | 2001-2005: 10.8"
-          }
-        ]
-      },
+      "compressionRatio": "11.0 (from approx. 05.2000: 10,8)",
       "coolantCapacity": "5.5 l",
       "cylinderArrangement": "4 / in-line",
       "designName": "W 168 E 19",
@@ -1990,10 +1682,6 @@
               {
                 "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
               }
             ],
             "value": "1999-03"
@@ -2009,90 +1697,15 @@
       "frontSuspension": "independent suspension",
       "frontTrack": "1503 mm",
       "frontTyres": "195/50 R 16",
-      "fuelConsumption": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "10.4-10.6 / 6.0-6.1 / 7.7 l per 100 km (premium petrol) | 11.0-11.3 / 6.3-6.4 / 8.1-8.2 l per 100 km (premium petrol)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: 10.4-10.6 / 6.0-6.1 / 7.7 l per 100 km (premium petrol) | 11.0-11.3 / 6.3-6.4 / 8.1-8.2 l per 100 km (premium petrol) | 2001-2005: 10.7 / 6.0 / 7.7 l per 100 km (premium petrol) | 11.0 / 6.1 / 7.9 l per 100 km (premium petrol)"
-          }
-        ]
-      },
+      "fuelConsumption": "10.4-10.6 / 6.0-6.1 / 7.7 l per 100 km (premium petrol) | 11.0-11.3 / 6.3-6.4 / 8.1-8.2 l per 100 km (premium petrol)",
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
       "fuelTank": "in front of rear axle",
       "fuelTankCapacity": "54 / 6.0 l",
-      "gearRatios": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67 | 2001-2005: I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83 (from approx. 05.2002: 0.82); R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67"
-          }
-        ]
-      },
+      "gearRatios": "I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83; R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67",
       "gearShift": "manual with cable bull | electrohydraulic",
       "gearboxAvailability": "as standard | optional",
       "gearboxDesign": "2-shaft transmission | planetary gear group",
-      "gearboxType": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled) | 2001-2005: SG 180 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)"
-          }
-        ]
-      },
+      "gearboxType": "SG 150 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)",
       "gearing": "manual | automatic",
       "generator": "three-phase AC / 1260 W",
       "grossWeight": "1540 kg",
@@ -2101,32 +1714,7 @@
       "injectionLocation": "intake duct",
       "injectionPumpType": "electric delivery pump",
       "kerbWeight": "1155 kg",
-      "length": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "3575 mm"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: 3575 mm | 2001-2005: 3606 mm"
-          }
-        ]
-      },
+      "length": "3575 mm",
       "maximumSpeed": "198 km/h | 193 km/h",
       "name": "A 190",
       "oilChangeQuantity": "4.5 l",
@@ -2135,84 +1723,9 @@
       "powerKw": 92,
       "powerPs": 125,
       "powerRpm": "5500",
-      "prices": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "04.1999: DM 38,976.00 01.2000: DM 39,382.00"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: 04.1999: DM 38,976.00 01.2000: DM 39,382.00 | 2001-2005: 01.2001: DM 40,270.54 01.2002: EUR 20,822.00 02.2003: EUR 21,054.00 02.2004: EUR 21,286.00"
-          }
-        ]
-      },
-      "productionPeriod": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "04.1998 / 03.1999 - 03.2001"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: 04.1998 / 03.1999 - 03.2001 | 2001-2005: 03.2001 - 08.2005"
-          }
-        ]
-      },
-      "productionPeriodNote": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "production start-up pre-production series / standard production - end of production"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: production start-up pre-production series / standard production - end of production | 2001-2005: production standard production - end of production"
-          }
-        ]
-      },
+      "prices": "04.1999: DM 38,976.00 01.2000: DM 39,382.00",
+      "productionPeriod": "04.1998 / 03.1999 - 03.2001",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
       "ratedOutput": "92 kW / 125 DIN/hp at 5500 rpm",
       "ratedTorque": "180 Nm at 4000 rpm",
       "rearAxle": "trailing-arm axle",
@@ -2232,10 +1745,6 @@
         {
           "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-        },
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
         }
       ],
       "springs": "coil springs, twin-tube gas pressure shock absorbers, torsion bar stabilizer / coil springs, single-tube gas pressure shock absorbers, torsion bar stabilizer",
@@ -2260,77 +1769,38 @@
               {
                 "retrieved": "2026-12-25",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
               }
             ],
-            "value": "2005-08"
+            "value": "2001-03"
           }
         ]
       },
       "torqueNm": 180,
       "torqueRpm": "4000",
       "trailerLoad": "400 / 1000 kg",
-      "turningCircle": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "10.70 m"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: 10.70 m | 2001-2005: 10.75 m"
-          }
-        ]
-      },
-      "unitsProduced": {
-        "disputed": [
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-23",
-                "url": "https://sportlichleicht.com/models/w168"
-              }
-            ],
-            "value": "not separately documented"
-          },
-          {
-            "sources": [
-              {
-                "retrieved": "2026-12-25",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-1999---2001.xhtml?oid=194914943"
-              },
-              {
-                "retrieved": "2026-12-28",
-                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
-              }
-            ],
-            "value": "1997-2001: not separately documented | 2001-2005: 52,686"
-          }
-        ]
-      },
+      "turningCircle": "10.70 m",
+      "unitsProduced": "not separately documented",
       "valveOperation": "1 overhead camshaft",
       "valvesPerCylinder": "2",
       "wheelbase": "2423 mm",
       "width": "1719 mm"
     },
     "a-190-168-132": {
+      "code": "168.132",
+      "from": "2001-03",
+      "name": "A 190",
+      "powerKw": 92,
+      "powerPs": 125,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 180
+    },
+    "a-190-long-wheelbase-168-132": {
       "acceleration": "9.1 s | 10.5 s",
       "batteryCapacity": "46 Ah",
       "bore": "84.0 mm",
@@ -2379,7 +1849,7 @@
       "kerbWeight": "1185 kg",
       "length": "3776 mm",
       "maximumSpeed": "198 km/h | 193 km/h",
-      "name": "A 190",
+      "name": "A 190 long wheelbase",
       "oilChangeQuantity": "4.5 l",
       "parkingBrake": "mechanical (manually operated)",
       "payload": "445 kg",
@@ -2402,11 +1872,7 @@
       "rearTyres": "195/50 R 16",
       "sources": [
         {
-          "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v168"
-        },
-        {
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-long-wheelbase-2001---2004.xhtml?oid=194914952"
         }
       ],
@@ -2425,6 +1891,99 @@
       "valveOperation": "1 overhead camshaft",
       "valvesPerCylinder": "2",
       "wheelbase": "2593 mm",
+      "width": "1719 mm"
+    },
+    "a-190-production-in-brazil-for-south-america-until-2005-168-032": {
+      "acceleration": "8.8 s | 10.2 s",
+      "batteryCapacity": "46 Ah",
+      "bore": "84.0 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "dry single-disc clutch (automatic clutch control optional) | hydraulic torque converter with lock-up clutch (governed)",
+      "code": "168.032",
+      "combustionPrinciple": "four-stroke petrol engine",
+      "compressionRatio": "10.8",
+      "coolantCapacity": "5.5 l",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 168 E 19",
+      "displacement": "1898 cc",
+      "doors": "5",
+      "drivenWheels": "front wheel drive",
+      "engineLayout": "front",
+      "engineOrientation": "transverse; horizontally over axle",
+      "engineType": "M 166 E 19 / 166.990",
+      "finalDriveRatio": "3.72 | 3.76",
+      "forwardGears": "5 | 5",
+      "from": "2001-03",
+      "frontAxle": "McPherson struts and wishbones",
+      "frontAxleLoad": "770 kg",
+      "frontBrakeCaliper": "sliding caliper",
+      "frontBrakeDiameter": "276 mm",
+      "frontBrakes": "discs",
+      "frontRims": "5.5 J x 16",
+      "frontSuspension": "independent suspension",
+      "frontTrack": "1503 mm",
+      "frontTyres": "195/50 R 16",
+      "fuelConsumption": "10.7 / 6.0 / 7.7 l per 100 km (premium petrol) | 11.0 / 6.1 / 7.9 l per 100 km (premium petrol)",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass measurement",
+      "fuelTank": "in front of rear axle",
+      "fuelTankCapacity": "54 / 6.0 l",
+      "gearRatios": "I. 3.27; II. 1.92; III. 1.34; IV. 1.03; V. 0.83 (from approx. 05.2002: 0.82); R. 3.29 | I. 3.63; II. 2.09; III. 1.31; IV. 0.90; V. 0.72; R. 3.67",
+      "gearShift": "manual with cable bull | electrohydraulic",
+      "gearboxAvailability": "as standard | optional",
+      "gearboxDesign": "2-shaft transmission | planetary gear group",
+      "gearboxType": "SG 180 (manual sports transmission) | 5-speed automatic transmission (electronically controlled)",
+      "gearing": "manual | automatic",
+      "generator": "three-phase AC / 1260 W",
+      "grossWeight": "1540 kg",
+      "height": "1587 mm",
+      "ignitionSystem": "electronic mapped ignition",
+      "injectionLocation": "intake duct",
+      "injectionPumpType": "electric delivery pump",
+      "kerbWeight": "1155 kg",
+      "length": "3606 mm",
+      "maximumSpeed": "198 km/h | 193 km/h",
+      "name": "A 190 (production in Brazil for South America until 2005)",
+      "oilChangeQuantity": "4.5 l",
+      "parkingBrake": "mechanical (manually operated)",
+      "payload": "385 kg",
+      "powerKw": 92,
+      "powerPs": 125,
+      "powerRpm": "5500",
+      "prices": "01.2001: DM 40,270.54 01.2002: EUR 20,822.00 02.2003: EUR 21,054.00 02.2004: EUR 21,286.00",
+      "productionPeriod": "03.2001 - 08.2005",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "92 kW / 125 DIN/hp at 5500 rpm",
+      "ratedTorque": "180 Nm at 4000 rpm",
+      "rearAxle": "trailing-arm axle",
+      "rearAxleLoad": "770 kg",
+      "rearBrakeCaliper": "sliding caliper",
+      "rearBrakeDiameter": "258 mm",
+      "rearBrakes": "discs",
+      "rearRims": "5.5 J x 16",
+      "rearSuspension": "independent suspension",
+      "rearTrack": "1452 mm",
+      "rearTyres": "195/50 R 16",
+      "sources": [
+        {
+          "retrieved": "2026-12-25",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-190-2001---2004-production-in-Brazil-for-South-America-until-2005.xhtml?oid=194914951"
+        }
+      ],
+      "springs": "coil springs, twin-tube gas pressure shock absorbers, torsion bar stabilizer / coil springs, single-tube gas pressure shock absorbers, torsion bar stabilizer",
+      "steering": "rack-and-pinion",
+      "steeringAssistance": "hydraulically assisted",
+      "stroke": "85.6 mm",
+      "structure": "Saloon",
+      "supplyVoltage": "12 v",
+      "to": "2005-08",
+      "torqueNm": 180,
+      "torqueRpm": "4000",
+      "trailerLoad": "400 / 1000 kg",
+      "turningCircle": "10.75 m",
+      "unitsProduced": "52,686",
+      "valveOperation": "1 overhead camshaft",
+      "valvesPerCylinder": "2",
+      "wheelbase": "2423 mm",
       "width": "1719 mm"
     },
     "a-210-evolution-168-035": {
@@ -2524,6 +2083,21 @@
       "width": "1719 mm"
     },
     "a-210-evolution-168-135": {
+      "code": "168.135",
+      "from": "2002-01",
+      "name": "A 210 Evolution",
+      "powerKw": 103,
+      "powerPs": 140,
+      "sources": [
+        {
+          "retrieved": "2026-12-23",
+          "url": "https://sportlichleicht.com/models/v168"
+        }
+      ],
+      "to": "2004-04",
+      "torqueNm": 205
+    },
+    "a-210-evolution-long-wheelbase-168-135": {
       "acceleration": "8.4 s | 9.2 s",
       "batteryCapacity": "46 Ah",
       "bore": "84.0 mm",
@@ -2572,7 +2146,7 @@
       "kerbWeight": "1195 kg",
       "length": "3810 mm",
       "maximumSpeed": "203 km/h | 198 km/h",
-      "name": "A 210 Evolution",
+      "name": "A 210 EVOLUTION long wheelbase",
       "oilChangeQuantity": "4.5 l",
       "parkingBrake": "mechanical (manually operated)",
       "payload": "445 kg",
@@ -2595,11 +2169,7 @@
       "rearTyres": "205/40 ZR 17",
       "sources": [
         {
-          "retrieved": "2026-12-23",
-          "url": "https://sportlichleicht.com/models/v168"
-        },
-        {
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-25",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/A-210-EVOLUTION-long-wheelbase-2002---2004.xhtml?oid=194914954"
         }
       ],
