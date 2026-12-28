@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "01.07.1934",
+  "designation": "XX. Grand Prix de l'Automobile Club de France",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "12.504 km",
+  "name": "French Grand Prix, 01.07.1934",
+  "raceDistance": "500.2 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/French-Grand-Prix-1934.xhtml?oid=7520"
+    }
+  ],
+  "track": "Autodrome de Linas-Montlhéry near Paris/France",
+  "type": "item"
+}

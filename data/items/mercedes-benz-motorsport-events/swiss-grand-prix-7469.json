@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "20.08.1939",
+  "designation": "VI. Grosser Preis der Schweiz für Automobile",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.280 km",
+  "name": "Swiss Grand Prix, 20.08.1939",
+  "raceDistance": "145.6 km (elimination race) + 218,4 km (final)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Swiss-Grand-Prix-1939.xhtml?oid=7469"
+    }
+  ],
+  "track": "Bremgarten circuit near Bern/Switzerland",
+  "type": "item",
+  "winnersAverageSpeed": "154.5 km/h"
+}

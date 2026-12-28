@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "14.07.1935",
+  "designation": "VI. Grand Prix de Belgique",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "14.864 km",
+  "name": "Belgian Grand Prix, 14.07.1935",
+  "raceDistance": "505.38 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Belgian-Grand-Prix-1935.xhtml?oid=7487"
+    }
+  ],
+  "track": "Circuit de Spa-Francorchamps near Stavelot/Belgium",
+  "type": "item",
+  "winnersAverageSpeed": "157.5 km/h"
+}

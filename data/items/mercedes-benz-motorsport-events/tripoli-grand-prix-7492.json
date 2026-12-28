@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "09.05.1937",
+  "designation": "XI. Gran Premio di Tripoli",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "13.1 km",
+  "name": "Tripoli Grand Prix, 09.05.1937",
+  "raceDistance": "524.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Tripoli-Grand-Prix-1937.xhtml?oid=7492"
+    }
+  ],
+  "track": "Autodromo di Mellaha near Tripoli/Libya",
+  "type": "item",
+  "winnersAverageSpeed": "212.5 km/h"
+}

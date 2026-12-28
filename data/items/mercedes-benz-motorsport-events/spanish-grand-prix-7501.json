@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "23.09.1934",
+  "designation": "IX. Gran Premio de España",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "17.315 km",
+  "name": "Spanish Grand Prix, 23.09.1934",
+  "raceDistance": "519.45 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Spanish-Grand-Prix-1934.xhtml?oid=7501"
+    }
+  ],
+  "track": "Circuito Lasarte in San Sebastián/Spain",
+  "type": "item",
+  "winnersAverageSpeed": "156.1 km/h"
+}

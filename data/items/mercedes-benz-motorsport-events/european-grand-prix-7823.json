@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "22.05.1955",
+  "designation": "XIII. Grand Prix Automobile de Monaco/Grand Prix d'Europe",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "3.181 km",
+  "name": "European Grand Prix, 22.05.1955",
+  "raceDistance": "318.1 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/European-Grand-Prix-1955.xhtml?oid=7823"
+    }
+  ],
+  "track": "City circuit in Monte-Carlo/Monaco",
+  "type": "item"
+}

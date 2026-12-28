@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "02.04.1939",
+  "designation": "Grand Prix de Pau",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "2.769 km",
+  "name": "Pau Grand Prix, 02.04.1939",
+  "raceDistance": "276.96 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Pau-Grand-Prix-1939.xhtml?oid=7464"
+    }
+  ],
+  "track": "Street circuit in Pau/France",
+  "type": "item",
+  "winnersAverageSpeed": "88.7 km/h"
+}

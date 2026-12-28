@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "05.06.1955",
+  "designation": "XVII. Grote Prijs van België",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "14.12 km",
+  "name": "Belgian Grand Prix, 05.06.1955",
+  "raceDistance": "508.32 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Belgian-Grand-Prix-1955.xhtml?oid=7812"
+    }
+  ],
+  "track": "Circuit de Spa-Francorchamps near Stavelot/Belgium",
+  "type": "item",
+  "winnersAverageSpeed": "191.237 km/h"
+}

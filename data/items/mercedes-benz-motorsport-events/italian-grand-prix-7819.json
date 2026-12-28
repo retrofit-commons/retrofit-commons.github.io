@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "11.09.1955",
+  "designation": "XXVI. Gran Premio d’Italia",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "10.0 km",
+  "name": "Italian Grand Prix, 11.09.1955",
+  "raceDistance": "500.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Italian-Grand-Prix-1955.xhtml?oid=7819"
+    }
+  ],
+  "track": "Autodromo Nazionale di Monza, Monza/Italy",
+  "type": "item",
+  "winnersAverageSpeed": "206.791 km/h"
+}

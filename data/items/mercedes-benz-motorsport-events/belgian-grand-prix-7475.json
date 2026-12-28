@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "25.06.1939",
+  "designation": "VIII. Grand Prix de Belgique",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "14.5 km",
+  "name": "Belgian Grand Prix, 25.06.1939",
+  "raceDistance": "507.5 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Belgian-Grand-Prix-1939.xhtml?oid=7475"
+    }
+  ],
+  "track": "Circuit de Spa-Francorchamps near Stavelot/Belgium",
+  "type": "item",
+  "winnersAverageSpeed": "152.0 km/h"
+}

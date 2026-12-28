@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "24.07.1938",
+  "designation": "XI. Großer Preis von Deutschland für Rennwagen auf dem Nürburgring",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "22.810 km",
+  "name": "German Grand Prix, 24.07.1938",
+  "raceDistance": "501.82 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/German-Grand-Prix-1938.xhtml?oid=7473"
+    }
+  ],
+  "track": "Nürburgring near Adenau/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "129.9 km/h"
+}

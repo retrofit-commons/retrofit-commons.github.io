@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "25.08.1935",
+  "designation": "II. Grosser Preis der Schweiz für Automobile",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.280 km",
+  "name": "Swiss Grand Prix, 25.08.1935",
+  "raceDistance": "509.5 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Swiss-Grand-Prix-1935.xhtml?oid=7488"
+    }
+  ],
+  "track": "Bremgarten circuit near Bern/Switzerland",
+  "type": "item",
+  "winnersAverageSpeed": "144.8 km/h"
+}
