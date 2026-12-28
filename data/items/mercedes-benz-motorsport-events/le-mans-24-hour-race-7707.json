@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "14.06.1952 - 15.06.1952",
+  "designation": "20e Grand Prix d'Endurance les 24 Heures du Mans",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "13.492 km",
+  "name": "Le Mans 24-hour race, 14.06.1952 - 15.06.1952",
+  "raceDistance": "24 hours",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Le-Mans-24-hour-race-1952.xhtml?oid=7707"
+    }
+  ],
+  "track": "Circuit des 24 Heures near Le Mans/France",
+  "type": "item",
+  "winnersAverageSpeed": "155.574 km/h"
+}

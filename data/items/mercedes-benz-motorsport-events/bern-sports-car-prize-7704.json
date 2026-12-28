@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "18.05.1952",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.28 km",
+  "name": "Bern Sports Car Prize, 18.05.1952",
+  "raceDistance": "131.04 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Bern-prize-1952.xhtml?oid=7704"
+    }
+  ],
+  "track": "Bremgarten circuit near Bern/Switzerland",
+  "type": "item",
+  "winnersAverageSpeed": "145.223 km/h"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "18.05.1924",
+  "designation": "Großer Solitude Bergpreis",
+  "kind": "kinds/motorsport-event",
+  "name": "Solitude hillclimb race, 18.05.1924",
+  "raceDistance": "6 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Solitude-hillclimb-race-1924.xhtml?oid=8090"
+    }
+  ],
+  "track": "Solitude hillclimb road course near Stuttgart/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "103.7 km/h (racing cars); 93.8 km/h (touring cars)"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "20.07.1930",
+  "designation": "ADAC Eifelrennen auf der Südschleife des Nürburgringes",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.747 km",
+  "name": "ADAC Eifel race, 20.07.1930",
+  "raceDistance": "232.41 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ADAC-Eifel-race-1930.xhtml?oid=458220"
+    }
+  ],
+  "track": "Southern loop of the Nürburgring near Adenau/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "94.2 km/h"
+}

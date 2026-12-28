@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "22.05.1932",
+  "designation": "II. Internationales ADAC-Autorennen auf der AVUS",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "19.573 km",
+  "name": "AVUS race, 22.05.1932",
+  "raceDistance": "294.426 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/AVUS-race-1932.xhtml?oid=8080"
+    }
+  ],
+  "track": "AVUS circuit in Berlin/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "194.40 km/h"
+}
