@@ -10,7 +10,7 @@
   "date": "2020-07",
   "evidence": "official",
   "name": "electrical system: software (US 20V449000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for CLS 450, model years 2019. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C 300, CLS 450, E 300, E 400, E 450, E300, S 450, S560, model years 2017, 2018, 2019. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA will notify owners, and dealers will update the instrument cluster software, free of charge.  The recall began September 8, 2020.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2020080015.",
   "sources": [
     {
@@ -20,10 +20,9 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 2019,
-      "of": "items/mercedes-benz/cls-c257/model-year",
-      "to": 2019
-    }
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/s-class-222"
   ]
 }

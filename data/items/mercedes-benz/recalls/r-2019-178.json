@@ -9,7 +9,7 @@
   "code": "R/2019/178",
   "date": "2019-06-21",
   "name": "A centralising sleeve may not have been installed between the automatic transmision and the direct shift module (UK R/2019/178)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV1907.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. The window is 2018-08-17 to 2018-08-30. Manufacturer reference: SRV1907.",
   "remedy": "Replace the Direct Shift Module together with the centralising sleeve on affected vehicles.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-08-17",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-08-30"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

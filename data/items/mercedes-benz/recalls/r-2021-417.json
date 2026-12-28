@@ -9,7 +9,7 @@
   "code": "R/2021/417",
   "date": "2021-12-01",
   "name": "The behaviour of the emergency call system might not meet specifications (UK R/2021/417)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRX2107.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. The window is 2018-04-12 to 2020-12-21. Manufacturer reference: SRX2107.",
   "remedy": "Update the software of the HERMES communication module for the emergency call system on the affected vehicles",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-04-12",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2020-12-21"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

@@ -10,7 +10,7 @@
   "date": "1996-04",
   "evidence": "official",
   "name": "engine and engine cooling: engine (US 96V058000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C CLASS, E CLASS, S CLASS, model years 1996. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C CLASS, E CLASS, S CLASS, SL CLASS, model years 1996. NHTSA names models and model years, not body codes. NHTSA gives only the model number, which several series share.",
   "remedy": "DEALERS WILL REPLACE THE ENGINE CRANKSHAFT DAMPER-PULLEY ON THESE VEHICLES.",
   "sources": [
     {
@@ -22,6 +22,7 @@
   "when": [
     "items/mercedes-benz/c-class-202",
     "items/mercedes-benz/e-class-210",
-    "items/mercedes-benz/s-class-140"
+    "items/mercedes-benz/s-class-140",
+    "items/mercedes-benz/sl-r129"
   ]
 }

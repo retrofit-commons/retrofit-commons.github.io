@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The threaded connection of the propeller shaft intermediate bearings at the underbody has not been verifiably documented in certain Sprinter vehicles."
+  ],
+  "code": "R/2020/167",
+  "date": "2020-08-14",
+  "name": "Incorrectly implemented threaded connection of the propeller shaft intermediate bearings at the underbody (UK R/2020/167)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2009.",
+  "remedy": "Renew the screws of the propeller shaft intermediate bearing and tighten them with the specified torque in the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-28",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-11-25",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2019-12-02"
+    }
+  ]
+}

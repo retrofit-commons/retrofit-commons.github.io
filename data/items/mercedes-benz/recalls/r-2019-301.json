@@ -9,7 +9,7 @@
   "code": "R/2019/301",
   "date": "2019-09-04",
   "name": "The usb charge units may fail (UK R/2019/301)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER MINIBUS CITY 45\" and states a build window, not a body code. Manufacturer reference: TI54.18X18020A.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER MINIBUS CITY 45\" and states a build window, not a body code. The window is 2017-03-15 to 2018-06-13. Manufacturer reference: TI54.18X18020A.",
   "remedy": "Replace the USB charge sockets with a new version.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2017-03-15",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-06-13"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

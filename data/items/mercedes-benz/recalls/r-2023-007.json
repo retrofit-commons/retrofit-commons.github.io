@@ -9,7 +9,7 @@
   "code": "R/2023/007",
   "date": "2023-02-07",
   "name": "On affected vehicles certain climatic conditions could over time lead to chemical alteration of the passenger airbag inflator propellant. in the event of a crash the inflator could rupture when the airbag is deployed. (UK R/2023/007)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 906\" and states a build window, not a body code. Manufacturer reference: SRV2208.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 906\" and states a build window, not a body code. The window is 2006-02-27 to 2018-07-03. Manufacturer reference: SRV2208.",
   "remedy": "Replace the passenger airbag",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2006-02-27",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-07-03"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

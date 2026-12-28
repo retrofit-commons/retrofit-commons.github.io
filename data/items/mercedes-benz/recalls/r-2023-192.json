@@ -9,7 +9,7 @@
   "code": "R/2023/192",
   "date": "2023-07-07",
   "name": "On affected vehicles the fuse layout of the interior blower might not meet the requirements for permanent operation under the highest blower level. (UK R/2023/192)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. Manufacturer reference: SRV2305.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. The window is 2018-03-22 to 2019-12-02. Manufacturer reference: SRV2305.",
   "remedy": "Replace the fuse and its supply line and relocate the fuse.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-03-22",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2019-12-02"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

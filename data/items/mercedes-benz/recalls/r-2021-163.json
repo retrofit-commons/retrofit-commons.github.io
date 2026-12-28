@@ -9,7 +9,7 @@
   "code": "R/2021/163",
   "date": "2021-05-27",
   "name": "The retaining washer on the bolt connecting the brake pedal to its bearing block could come loose (UK R/2021/163)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2109.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. The window is 2018-03-22 to 2020-03-19. Manufacturer reference: SRV2109.",
   "remedy": "Secure the bearing bracket on the brake pedal by means of an additional retaining ring on the affected vehicles.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-03-22",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2020-03-19"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

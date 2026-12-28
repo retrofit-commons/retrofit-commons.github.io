@@ -9,7 +9,7 @@
   "code": "R/2018/384",
   "date": "2019-04-24",
   "name": "Failure of the glow plug relay (UK R/2018/384)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 906\" and states a build window, not a body code. Manufacturer reference: SRV1900 NC3AKTU537 & 5499755.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 906\" and states a build window, not a body code. The window is 2013-07-06 to 2018-07-31. Manufacturer reference: SRV1900 NC3AKTU537 & 5499755.",
   "remedy": "Replace the glow plug relay and provide an additional protective relay shield  on the vehicles affected.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2013-07-06",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-07-31"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

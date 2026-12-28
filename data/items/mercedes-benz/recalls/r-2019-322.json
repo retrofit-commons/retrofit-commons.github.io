@@ -9,7 +9,7 @@
   "code": "R/2019/322",
   "date": "2019-11-01",
   "name": "The screw connection on the upper hood catch may not have been carried out correctly (UK R/2019/322)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV1915.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. The window is 2018-03-22 to 2019-08-22. Manufacturer reference: SRV1915.",
   "remedy": "Check the torque of the screw connection and replace any missing screws if necessary",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-03-22",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2019-08-22"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

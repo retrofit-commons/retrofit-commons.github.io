@@ -9,7 +9,7 @@
   "code": "R/2021/023",
   "date": "2021-02-19",
   "name": "The electrical wiring harness pre-installation for the hermes control unit could become stuck between the brake light switch and the brake pedal (UK R/2021/023)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2021.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. The window is 2018-10-19 to 2019-05-15. Manufacturer reference: SRV2021.",
   "remedy": "Correct the routing of the concerned wiring harness through the installation of an additional cable tie.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-10-19",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2019-05-15"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

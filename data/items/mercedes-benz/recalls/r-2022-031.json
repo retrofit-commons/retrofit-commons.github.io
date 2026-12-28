@@ -9,7 +9,7 @@
   "code": "R/2022/031",
   "date": "2022-02-18",
   "name": "A temporary fault with the automatic transmission internal park pawl mechanism may occur (UK R/2022/031)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV2200.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. The window is 2018-05-24 to 2020-06-23. Manufacturer reference: SRV2200.",
   "remedy": "As a precautionary measure the Mercedes-Benz service organisation will update the ESP control unit software with a revised parameter set on the affected vehicles.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-05-24",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2020-06-23"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

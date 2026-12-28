@@ -10,7 +10,7 @@
   "date": "2025-08",
   "evidence": "official",
   "name": "steering: critical fasteners (US 25V533000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLC43 4MATIC COUPE, model years 2025. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG EQE 53 4MATIC, AMG GLC43 4MATIC COUPE, AMG GLC63 S E, AMG GLC63 S E 4MATIC+ COUPE, EQE 350 4MATIC, EQE 350+, EQE 500 4MATIC, GLC 300, GLC 300 4MATIC, GLC 300 4MATIC COUPE, GLC 350 E 4MATIC, REDUNDANT AMG GLC43 4MATIC, model years 2023, 2024, 2025, 2026. NHTSA names models and model years, not body codes.",
   "remedy": "Dealers will tighten the steering coupling bolts as necessary, free of charge. Owner notification letters were mailed October 6, 2025. Owners may contact MBUSA customer service at 1-800-367-6372.",
   "sources": [
     {
@@ -20,10 +20,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 2025,
-      "of": "items/mercedes-benz/glc-x254/model-year",
-      "to": 2025
-    }
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/glc-x254"
   ]
 }

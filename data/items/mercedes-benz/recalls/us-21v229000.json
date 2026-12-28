@@ -10,7 +10,7 @@
   "date": "2021-04",
   "evidence": "official",
   "name": "steering (US 21V229000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLA45, AMG GLA45, CLA250, GLA 250, model years 2017, 2018. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLA45, AMG GLA45, B 250E, CLA250, GLA 250, model years 2017, 2018. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA will notify owners, and dealers will inspect, and as necessary, replace the steering shaft, free of charge.  Owner notification letters were mailed July 23, 2021.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2021060001.",
   "sources": [
     {
@@ -20,6 +20,7 @@
   ],
   "type": "issue",
   "when": [
+    "items/mercedes-benz/b-class-w246",
     "items/mercedes-benz/cla-c117",
     "items/mercedes-benz/gla-x156"
   ]

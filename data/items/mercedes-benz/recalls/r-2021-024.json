@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The accelerator pedal may not have been mounted on the vehicle in accordance with the specification."
+  ],
+  "code": "R/2021/024",
+  "date": "2021-03-16",
+  "name": "The accelerator pedal may not have been mounted on the vehicle in accordance with the specification (UK R/2021/024)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2100.",
+  "remedy": "Check the correct installation of the accelerator pedal on the affected vehicles and if necessary renew it.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-28",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2020-11-12",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2020-11-12"
+    }
+  ]
+}

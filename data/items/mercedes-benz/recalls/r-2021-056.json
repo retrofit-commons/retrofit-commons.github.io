@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 140,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "Vehicles have been delivered with an operating manual that doesn�t contain a warning notice for the exclusive use of an approved charging cable for charging the high-voltage (HV) battery."
+  ],
+  "code": "R/2021/056",
+  "date": "2021-04-13",
+  "name": "Vehicles have been delivered with an operating manual that doesn't contain a warning notice for the exclusive use of an approved charging cable for charging the high voltage (hv) battery (UK R/2021/056)",
+  "notes": "United Kingdom recall. DVSA names the model as \"eSPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2104.",
+  "remedy": "Attach a supplementary sheet with a corresponding warning notice in the operation manual for the affected vehicles.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-28",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2020-03-19",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2020-08-20"
+    }
+  ]
+}

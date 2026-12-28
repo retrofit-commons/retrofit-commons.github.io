@@ -10,7 +10,7 @@
   "date": "2009-04",
   "evidence": "official",
   "name": "exterior lighting (US 09E012000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for E CLASS, S CLASS, model years 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for 190E, E CLASS, S CLASS, SL, SL CLASS, model years 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999. NHTSA names models and model years, not body codes. NHTSA gives only the model number, which several series share.",
   "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
   "sources": [
     {
@@ -20,7 +20,10 @@
   ],
   "type": "issue",
   "when": [
+    "items/mercedes-benz/190-w201",
+    "items/mercedes-benz/e-class-124",
     "items/mercedes-benz/e-class-210",
-    "items/mercedes-benz/s-class-140"
+    "items/mercedes-benz/s-class-140",
+    "items/mercedes-benz/sl-r129"
   ]
 }

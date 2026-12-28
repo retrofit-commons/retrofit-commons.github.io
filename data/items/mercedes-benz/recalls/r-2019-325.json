@@ -9,7 +9,7 @@
   "code": "R/2019/325",
   "date": "2020-03-12",
   "name": "The rear axle steel leaf springs may not meet all requirements for strength during operation (UK R/2019/325)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. Manufacturer reference: SRV2003.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. The window is 2018-05-17 to 2018-12-10. Manufacturer reference: SRV2003.",
   "remedy": "Check if the rear axle springs on the affected vehicles are a part of an affected production batch and replace them if necessary",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-05-17",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-12-10"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }
