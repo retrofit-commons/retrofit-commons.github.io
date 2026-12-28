@@ -20,11 +20,10 @@ import {
 import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
 import { type ReactNode, useEffect, useMemo, useState } from "react"
 import { facetValues, hasValue } from "../../src/filter.ts"
-import { correctionUrl } from "../../src/github.ts"
 import { type Cell, rowRecord, type Table as TableData } from "../../src/table.ts"
-import { RowActions } from "./contribute.tsx"
 import { LinkList } from "./link-list.tsx"
 import { Phrase } from "./phrase.tsx"
+import { RowActions } from "./row-actions.tsx"
 
 /** As many rows as one screenful of reading takes, and as the browser draws without delay however many records there are. */
 const pageSize = 100
@@ -68,7 +67,7 @@ function Shown({ cell }: Readonly<{ cell: Cell }>): ReactNode {
 }
 
 function Improve({ record, says }: Readonly<{ record: ReturnType<typeof rowRecord>; says: string }>): ReactNode {
-  return record === undefined ? null : <RowActions name={record.name} correction={correctionUrl(record.name, record.path, record.files, says)} file={record.files[0]} />
+  return record === undefined ? null : <RowActions name={record.name} path={record.path} files={record.files} says={says} />
 }
 
 /** A table sorted and filtered from its column headings. The choices are kept in the page address, each name after `prefix`. */

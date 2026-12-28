@@ -3,8 +3,7 @@ import { TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
 import type { Source } from "../../src/definitions.ts"
 import type { Page } from "../../src/derive.ts"
-import { correctionUrl } from "../../src/github.ts"
-import { RowActions } from "./contribute.tsx"
+import { RowActions } from "./row-actions.tsx"
 import { Section } from "./sections.tsx"
 import { HostTables } from "./host-tables.tsx"
 import { LinkList } from "./link-list.tsx"
@@ -56,7 +55,7 @@ function Fact({ page, label, value, files }: Readonly<{ page: Page; label: strin
 
   return (
     <TableTd w={1}>
-      <RowActions name={name} correction={correctionUrl(name, `/${page.id}`, files, `${label}: ${value}`)} file={files[0]} />
+      <RowActions name={name} path={`/${page.id}`} files={files} says={`${label}: ${value}`} />
     </TableTd>
   )
 }
