@@ -3234,18 +3234,160 @@
       }
     },
     "c-200-d-202-180": {
+      "boreAndStroke": "84.0 x 87.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.180",
-      "engineType": "604.915",
-      "from": "1996-10",
-      "gearing": "717.416 / 717.418 / 722.602 / 722.603",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 D 20/2",
+      "displacement": "1997 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "604.915"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1996---1997.xhtml?oid=5548"
+              }
+            ],
+            "value": "OM 604 D 20 / 604.915"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "hydr. two-cycl. braking device with underpress.19brake energizer and anti-blocking system; disc brakes fore and aft",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-10"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1996---1997.xhtml?oid=5548"
+              }
+            ],
+            "value": "1996-06"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 10.2 / 5.8 / 7.4 l | 5-speed automatic transmission: 10.6 / 6.0 / 7.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
+      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.416 / 717.418 / 722.602 / 722.603"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1996---1997.xhtml?oid=5548"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1950 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1440 kg",
+      "length": "4487 mm",
+      "maximumSpeed": "5-speed manual transmission: 170 km/h | 5-speed automatic transmission: 166 km/h",
       "name": "C 200 D",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 65,
+      "powerPs": 88,
+      "powerRpm": "5000",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1996 - 06.1997",
+      "ratedOutput": "65 kW / 88 hp at 5000 rpm",
+      "ratedTorque": "135 Nm at 2000 - 4650 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1996---1997.xhtml?oid=5548"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2001-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1996---1997.xhtml?oid=5548"
+              }
+            ],
+            "value": "1997-06"
+          }
+        ]
+      },
+      "torqueNm": 135,
+      "torqueRpm": "2000 - 4650",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "export model for Portugal",
+      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "a total of 174 (until 06.1998)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1720 mm"
     },
     "c-200-diesel-202-120": {
       "acceleration": "5-speed manual transmission: 19.6 s | 4-speed automatic transmission: 21.1 s",
@@ -3592,74 +3734,6 @@
           }
         ]
       }
-    },
-    "c-200-diesel-station-wagon-202-180": {
-      "boreAndStroke": "84.0 x 87.0 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
-      "code": "202.180",
-      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
-      "compressionRatio": "22.0",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "S 202 D 20/2",
-      "displacement": "1997 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 604 D 20 / 604.915",
-      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
-      "footBrake": "hydr. two-cycl. braking device with underpress.19brake energizer and anti-blocking system; disc brakes fore and aft",
-      "frame": "steel unit body",
-      "from": "1996-06",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "5-speed manual transmission: 10.2 / 5.8 / 7.4 l | 5-speed automatic transmission: 10.6 / 6.0 / 7.7 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC) | 5-speed automatic transmission: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
-      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
-      "fuelTank": "in front of the rear axle / 62 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
-      "grossWeight": "1950 kg",
-      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
-      "kerbWeight": "1440 kg",
-      "length": "4487 mm",
-      "maximumSpeed": "5-speed manual transmission: 170 km/h | 5-speed automatic transmission: 166 km/h",
-      "name": "C 200 Diesel station wagon",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "powerKw": 65,
-      "powerPs": 88,
-      "powerRpm": "5000",
-      "prices": "not available in Germany",
-      "productionPeriod": "06.1996 - 06.1997",
-      "ratedOutput": "65 kW / 88 hp at 5000 rpm",
-      "ratedTorque": "135 Nm at 2000 - 4650 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-200-Diesel-station-wagon--S-202-D-202-1996---1997.xhtml?oid=5548"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1997-06",
-      "torqueNm": 135,
-      "torqueRpm": "2000 - 4650",
-      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
-      "typeRemark": "export model for Portugal",
-      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 174 (until 06.1998)",
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2690 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1720 mm"
     },
     "c-200-diesel-station-wagon-202-182": {
       "boreAndStroke": "84.0 x 87.0 mm",
@@ -4717,18 +4791,182 @@
       "width": "1723 mm"
     },
     "c-220-d-202-182": {
+      "acceleration": "5-speed manual transmission: 16.6 s | 5-speed automatic transmission: 17.0 s",
+      "boreAndStroke": "89.0 x 86.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
       "code": "202.182",
-      "engineType": "604.910",
-      "from": "1996-06",
-      "gearing": "717.416 / 717.418 / 722.602 / 722.603",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 202 D 22",
+      "displacement": "2155 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "604.910"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1996---1997.xhtml?oid=5545"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
+              }
+            ],
+            "value": "OM 604 D 22 / 604.910"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
+      "footBrake": "1996-1997: hydr. two-cycl. braking device with underpress.19brake energizer and anti-blocking system; disc brakes fore and aft | 1997-2001: hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "1996-06"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1996---1997.xhtml?oid=5545"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 5.3 / 6.9 / 8.8 l | 5-speed automatic transmission: 5.5 / 7.1 / 8.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
+      "fuelTank": "in front of the rear axle / 62 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1996-1997: 5-speed manual transmission: as standard | 5-speed automatic transmission: optional (from 08.1996) | 1997-2001: 5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "717.416 / 717.418 / 722.602 / 722.603"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1996---1997.xhtml?oid=5545"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1960 kg",
+      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
+      "kerbWeight": "1450 kg",
+      "length": "1996-1997: 4487 mm | 1997-2001: 4516 mm",
+      "maximumSpeed": "5-speed manual transmission: 173 km/h | 5-speed automatic transmission: 170 km/h",
       "name": "C 220 D",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "powerKw": 70,
+      "powerPs": 95,
+      "powerRpm": "5000",
+      "prices": "1996-1997: 03.1996: DM 49,680.00 03.1997: DM 50,485.00 | 1997-2001: 06.1997: DM 50,485.00",
+      "productionPeriod": "1996-1997: 04.1995 / 02.1996 - 06.1997 | 1997-2001: 06.1997 - 05.1999",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "70 kW / 95 hp at 5000 rpm",
+      "ratedTorque": "150 Nm at 3100 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s202"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1996---1997.xhtml?oid=5545"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
         }
       ],
-      "to": "2001-01"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s202"
+              }
+            ],
+            "value": "2001-01"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1996---1997.xhtml?oid=5545"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
+              }
+            ],
+            "value": "1999-05"
+          }
+        ]
+      },
+      "torqueNm": 150,
+      "torqueRpm": "3100 - 4500",
+      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
+      "typeRemark": "from 06.1998 only available as a reduced-performance taxi variant with a 55 kW (75 hp) vegetable oil methylester engine",
+      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": "1996-1997: a total of 17,988 (until 05.1999) | 1997-2001: a total of 17,988 (from 06.1997)",
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2690 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1996-1997: 1720 mm | 1997-2001: 1723 mm"
     },
     "c-220-diesel-202-121": {
       "acceleration": {
@@ -5407,80 +5645,6 @@
           }
         ]
       }
-    },
-    "c-220-diesel-station-wagon-202-182": {
-      "acceleration": "5-speed manual transmission: 16.6 s | 5-speed automatic transmission: 17.0 s",
-      "boreAndStroke": "89.0 x 86.6 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
-      "code": "202.182",
-      "combustionPrinciple": "four-stroke diesel (with indirect injection and emission control device with oxidising catalyst)",
-      "compressionRatio": "22.0",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "S 202 D 22",
-      "displacement": "2155 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 604 D 22 / 604.910",
-      "finalDriveRatio": "5-speed manual transmission: 3.91 | 5-speed automatic transmission: 3.64",
-      "footBrake": "1996-1997: hydr. two-cycl. braking device with underpress.19brake energizer and anti-blocking system; disc brakes fore and aft | 1997-2001: hydraulic dual-circuit brake system with vacuum booster and antilock system; four-wheel disc brakes",
-      "frame": "steel unit body",
-      "from": "1996-02",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "5-speed manual transmission: 5.3 / 6.9 / 8.8 l | 5-speed automatic transmission: 5.5 / 7.1 / 8.4 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "indirect injection, electronically controlled (Lucas EPIC); Lucas distributor injection pump",
-      "fuelTank": "in front of the rear axle / 62 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 5-speed automatic transmission: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "1996-1997: 5-speed manual transmission: as standard | 5-speed automatic transmission: optional (from 08.1996) | 1997-2001: 5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
-      "grossWeight": "1960 kg",
-      "height": "1460 mm (\"Esprit\", \"Sport\": 1431 mm)",
-      "kerbWeight": "1450 kg",
-      "length": "1996-1997: 4487 mm | 1997-2001: 4516 mm",
-      "maximumSpeed": "5-speed manual transmission: 173 km/h | 5-speed automatic transmission: 170 km/h",
-      "name": "C 220 Diesel station wagon",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "powerKw": 70,
-      "powerPs": 95,
-      "powerRpm": "5000",
-      "prices": "1996-1997: 03.1996: DM 49,680.00 03.1997: DM 50,485.00 | 1997-2001: 06.1997: DM 50,485.00",
-      "productionPeriod": "1996-1997: 04.1995 / 02.1996 - 06.1997 | 1997-2001: 06.1997 - 05.1999",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "70 kW / 95 hp at 5000 rpm",
-      "ratedTorque": "150 Nm at 3100 - 4500 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1996---1997.xhtml?oid=5545"
-        },
-        {
-          "retrieved": "2026-12-25",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/C-220-Diesel-station-wagon--S-202-D-22-1997---1999.xhtml?oid=5560"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1999-05",
-      "torqueNm": 150,
-      "torqueRpm": "3100 - 4500",
-      "track": "1499 / 1464 mm (\"Esprit\", \"Sport\": 1505 / 1469 mm",
-      "typeRemark": "from 06.1998 only available as a reduced-performance taxi variant with a 55 kW (75 hp) vegetable oil methylester engine",
-      "tyres": "195/65 R 15 91 T; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "1996-1997: a total of 17,988 (until 05.1999) | 1997-2001: a total of 17,988 (from 06.1997)",
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2690 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1996-1997: 1720 mm | 1997-2001: 1723 mm"
     },
     "c-230-202-023": {
       "acceleration": "5-speed manual transmission: 10.5 s | 5-speed automatic transmission: 10.6 s",

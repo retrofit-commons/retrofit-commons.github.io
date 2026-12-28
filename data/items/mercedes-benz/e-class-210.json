@@ -1166,7 +1166,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
     },
-    "e-220-cdi-long-wheelbase-chassis-210-606": {
+    "e-220-cdi-lwb-rolling-chassis-210-606": {
       "boreAndStroke": "1996-1999: 88.0 x 88.4 mm | 1999-2002: 88.0 x 88.3 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
@@ -1179,7 +1179,32 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "1996-1999: OM 611 DE 22 LA / 611.960 | 1999-2002: OM 611 DE 22 LA / 611.961",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "611.960 | 611.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-1998---1999.xhtml?oid=5328"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-since-1999.xhtml?oid=5359"
+              }
+            ],
+            "value": "1996-1999: OM 611 DE 22 LA / 611.960 | 1999-2002: OM 611 DE 22 LA / 611.961"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 3.45",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -1192,11 +1217,36 @@
       "gearShift": "1: central floor gear shift lever",
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "722.614"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-1998---1999.xhtml?oid=5328"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-since-1999.xhtml?oid=5359"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
       "grossWeight": "2630 kg",
       "kerbWeight": "1490 kg",
       "length": "1996-1999: 5553 mm | 1999-2002: 5576 mm",
-      "name": "E 220 CDI long-wheelbase chassis",
+      "name": "E 220 CDI LWB Rolling Chassis",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerRpm": "4200",
       "prices": "1996-1999: not available in Germany before 02.1999 02.1999: DM 63,510.00 | 1999-2002: 06.1999: DM 65,134.00 01.2001: EUR 34,684.00 (DM 67,836.01) 01.2002: EUR 35,380.00",
@@ -1208,11 +1258,15 @@
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        },
+        {
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-1998---1999.xhtml?oid=5328"
         },
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-since-1999.xhtml?oid=5359"
         }
       ],
@@ -1221,7 +1275,32 @@
       "torqueRpm": "1800 - 2600",
       "track": "1536 / 1540 mm",
       "tyres": "225/55 R 16 99 H reinforced",
-      "unitsProduced": "1996-1999: a total of 987 (until 01.1991) | 1999-2002: a total of 987 (since 06.1998)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "987 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-1998---1999.xhtml?oid=5328"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-CDI-long-wheelbase-chassis--VF-210-DE-22-LA-since-1999.xhtml?oid=5359"
+              }
+            ],
+            "value": "1996-1999: a total of 987 (until 01.1991) | 1999-2002: a total of 987 (since 06.1998)"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
@@ -1229,21 +1308,6 @@
       "wheelbase": "3570 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
-    },
-    "e-220-cdi-lwb-rolling-chassis-210-606": {
-      "code": "210.606",
-      "engineType": "611.960 | 611.961",
-      "from": "1998-06",
-      "gearing": "722.614",
-      "name": "E 220 CDI LWB Rolling Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s210"
-        }
-      ],
-      "to": "2002-12",
-      "unitsProduced": "987 | combined *"
     },
     "e-220-cdi-wagon-210-206": {
       "acceleration": "1996-1999: 5-speed manual transmission: 11.7 s | 5-speed automatic transmission: 12.0 s | 1999-2002: 6-speed manual transmission: 10.9 s | 5-speed automatic transmission: 11.2 s",
@@ -2297,7 +2361,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
     },
-    "e-250-diesel-long-wheelbase-chassis-210-610": {
+    "e-250-diesel-lwb-rolling-chassis-210-610": {
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
@@ -2310,7 +2374,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 605 D 25 / 605.912",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "605.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-long-wheelbase-chassis--VF-210-D-25-1996---1998.xhtml?oid=5318"
+              }
+            ],
+            "value": "OM 605 D 25 / 605.912"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 3.67",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -2323,11 +2408,32 @@
       "gearShift": "1: central floor gear shift lever",
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "717.417"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-long-wheelbase-chassis--VF-210-D-25-1996---1998.xhtml?oid=5318"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
       "grossWeight": "2585 kg",
       "kerbWeight": "1465 kg",
       "length": "5553 mm",
-      "name": "E 250 Diesel long-wheelbase chassis",
+      "name": "E 250 Diesel LWB Rolling Chassis",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerKw": 83,
       "powerPs": 113,
@@ -2341,7 +2447,11 @@
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        },
+        {
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-long-wheelbase-chassis--VF-210-D-25-1996---1998.xhtml?oid=5318"
         }
       ],
@@ -2360,21 +2470,6 @@
       "wheelbase": "3570 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
-    },
-    "e-250-diesel-lwb-rolling-chassis-210-610": {
-      "code": "210.610",
-      "engineType": "605.912",
-      "from": "1996-07",
-      "gearing": "717.417",
-      "name": "E 250 Diesel LWB Rolling Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s210"
-        }
-      ],
-      "to": "1998-06",
-      "unitsProduced": "264"
     },
     "e-250-diesel-wagon-210-210": {
       "acceleration": "5-speed manual transmission: 16.2 s | 5-speed automatic transmission: 16.6 s",
@@ -2833,7 +2928,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
     },
-    "e-270-cdi-long-wheelbase-chassis-210-616": {
+    "e-270-cdi-lwb-rolling-chassis-210-616": {
       "boreAndStroke": "88.0 x 88.3 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
@@ -2846,7 +2941,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 612 DE 27 LA / 612.961",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "612.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-270-CDI-long-wheelbase-chassis--VF-210-DE-27-LA-since-1999.xhtml?oid=5360"
+              }
+            ],
+            "value": "OM 612 DE 27 LA / 612.961"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 3.27",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -2859,11 +2975,32 @@
       "gearShift": "1: central floor gear shift lever",
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "722.634"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-270-CDI-long-wheelbase-chassis--VF-210-DE-27-LA-since-1999.xhtml?oid=5360"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
       "grossWeight": "2675 kg",
       "kerbWeight": "1535 kg",
       "length": "5576 mm",
-      "name": "E 270 CDI long-wheelbase chassis",
+      "name": "E 270 CDI LWB Rolling Chassis",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "06.1999: DM 69,542.00 01.2001: EUR 37,352,00 (DM 73,054.17) 01.2002: EUR 38,048.00",
       "productionPeriod": "07.1999 - 12.2002",
@@ -2874,7 +3011,11 @@
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        },
+        {
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-270-CDI-long-wheelbase-chassis--VF-210-DE-27-LA-since-1999.xhtml?oid=5360"
         }
       ],
@@ -2890,20 +3031,6 @@
       "wheelbase": "3570 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
-    },
-    "e-270-cdi-lwb-rolling-chassis-210-616": {
-      "code": "210.616",
-      "engineType": "612.961",
-      "from": "1999-07",
-      "gearing": "722.634",
-      "name": "E 270 CDI LWB Rolling Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s210"
-        }
-      ],
-      "to": "2002-12"
     },
     "e-270-cdi-wagon-210-216": {
       "acceleration": "6-speed manual transmission: 9.5 s | 5-speed automatic transmission: 9.8 s",
@@ -3502,7 +3629,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
     },
-    "e-280-long-wheelbase-chassis-210-663": {
+    "e-280-lwb-rolling-chassis-210-663": {
       "boreAndStroke": "89.9 x 73.5 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
@@ -3515,7 +3642,32 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 112 E 28 / 112.921",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "112.921"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-1997---1999.xhtml?oid=5342"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-since-1999.xhtml?oid=5361"
+              }
+            ],
+            "value": "M 112 E 28 / 112.921"
+          }
+        ]
+      },
       "finalDriveRatio": "1996-1999: 1: 3.07 | 1999-2002: 1: 3.89",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -3528,11 +3680,36 @@
       "gearShift": "1: central floor gear shift lever",
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "722.606 | 716.623"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-1997---1999.xhtml?oid=5342"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-since-1999.xhtml?oid=5361"
+              }
+            ],
+            "value": "1: 5-speed automatic transmission"
+          }
+        ]
+      },
       "grossWeight": "1996-1999: 2350 kg | 1999-2002: 2600 kg",
       "kerbWeight": "1996-1999: 1410 kg | 1999-2002: 1455 kg",
       "length": "1996-1999: 5553 mm | 1999-2002: 5576 mm",
-      "name": "E 280 long-wheelbase chassis",
+      "name": "E 280 LWB Rolling Chassis",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerKw": 150,
       "powerPs": 204,
@@ -3546,11 +3723,15 @@
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        },
+        {
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-1997---1999.xhtml?oid=5342"
         },
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-since-1999.xhtml?oid=5361"
         }
       ],
@@ -3560,7 +3741,32 @@
       "torqueRpm": "3000 - 5000",
       "track": "1536 / 1540 mm",
       "tyres": "225/55 R 16 99 H reinforced",
-      "unitsProduced": "1996-1999: a total of 576 (until 11.2002) | 1999-2002: a total of 576 (since 03.1997)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "576 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-1997---1999.xhtml?oid=5342"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-long-wheelbase-chassis--VF-210-E-28-since-1999.xhtml?oid=5361"
+              }
+            ],
+            "value": "1996-1999: a total of 576 (until 11.2002) | 1999-2002: a total of 576 (since 03.1997)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft per cylinder bank",
       "valves": "2 intake, 1 exhaust / V-shaped overhead",
       "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
@@ -3568,21 +3774,6 @@
       "wheelbase": "3570 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
-    },
-    "e-280-lwb-rolling-chassis-210-663": {
-      "code": "210.663",
-      "engineType": "112.921",
-      "from": "1997-03",
-      "gearing": "722.606 | 716.623",
-      "name": "E 280 LWB Rolling Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s210"
-        }
-      ],
-      "to": "2002-11",
-      "unitsProduced": "576 | combined *"
     },
     "e-280-v6-engine-210-063": {
       "acceleration": "5-speed manual transmission: 8.5 s | 5-speed automatic transmission: 8.8 s",
@@ -3929,7 +4120,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
     },
-    "e-290-turbodiesel-long-wheelbase-chassis-210-617": {
+    "e-290-turbodiesel-lwb-rolling-chassis-210-617": {
       "boreAndStroke": "89.0 x 92.4 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "5-speed manual transmission: dry single-disc clutch | 5-speed automatic transmission: hydraulic torque converter with lock-up clutch (governed)",
@@ -3942,7 +4133,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 602 DE 29 LA / 602.982",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "602.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-290-Turbodiesel-long-wheelbase-chassis--VF-210-DE-29-LA-1996---1999.xhtml?oid=5341"
+              }
+            ],
+            "value": "OM 602 DE 29 LA / 602.982"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.07 | 5-speed automatic transmission: 2.87",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -3955,11 +4167,32 @@
       "gearShift": "5-speed manual transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
       "gearboxAvailability": "5-speed manual transmission: as standard | 5-speed automatic transmission: optional",
       "gearboxDesign": "5-speed manual transmission: change-speed gear | 5-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "717.460"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-290-Turbodiesel-long-wheelbase-chassis--VF-210-DE-29-LA-1996---1999.xhtml?oid=5341"
+              }
+            ],
+            "value": "5-speed manual transmission: 5-speed manual transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+          }
+        ]
+      },
       "grossWeight": "2585 kg",
       "kerbWeight": "1445 kg",
       "length": "5553 mm",
-      "name": "E 290 Turbodiesel long-wheelbase chassis",
+      "name": "E 290 Turbodiesel LWB Rolling Chassis",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerKw": 95,
       "powerPs": 129,
@@ -3974,7 +4207,11 @@
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
-          "retrieved": "2026-12-26",
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s210"
+        },
+        {
+          "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-290-Turbodiesel-long-wheelbase-chassis--VF-210-DE-29-LA-1996---1999.xhtml?oid=5341"
         }
       ],
@@ -3984,7 +4221,28 @@
       "torqueRpm": "1800 - 2400",
       "track": "1536 / 1540 mm",
       "tyres": "225/55 R 16 99 H reinforced",
-      "unitsProduced": "1181",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s210"
+              }
+            ],
+            "value": "1,181"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-290-Turbodiesel-long-wheelbase-chassis--VF-210-DE-29-LA-1996---1999.xhtml?oid=5341"
+              }
+            ],
+            "value": "1181"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
@@ -3992,21 +4250,6 @@
       "wheelbase": "3570 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
-    },
-    "e-290-turbodiesel-lwb-rolling-chassis-210-617": {
-      "code": "210.617",
-      "engineType": "602.982",
-      "from": "1996-07",
-      "gearing": "717.460",
-      "name": "E 290 Turbodiesel LWB Rolling Chassis",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s210"
-        }
-      ],
-      "to": "1999-07",
-      "unitsProduced": "1,181"
     },
     "e-290-turbodiesel-wagon-210-217": {
       "acceleration": "5-speed manual transmission: 12.2 s | 5-speed automatic transmission: 12.2 s",
@@ -4430,12 +4673,62 @@
       "acceleration": "4-speed automatic transmission: 7.8 s | 5-speed automatic transmission: 7.8 s",
       "boreAndStroke": "89.9 x 84.0 mm",
       "camshaftDrive": "double roller chain",
-      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "clutch": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission | 1995-1999: 1: hydraulic torque converter in automatic transmission"
+          }
+        ]
+      },
       "code": "210.055",
       "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
       "compressionRatio": "10.0",
       "cylinderArrangement": "6 / in-line; 15° inclination to the right",
-      "designName": "W 210 E 32",
+      "designName": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "W 210 E 32"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: W 210 E 32 | 1995-1999: V 210 E 32"
+          }
+        ]
+      },
       "displacement": "3199 cc",
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
@@ -4456,13 +4749,42 @@
               {
                 "retrieved": "2026-12-26",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
               }
             ],
             "value": "M 104 E 32 / 104.995"
           }
         ]
       },
-      "finalDriveRatio": "4-speed automatic transmission: 3.07 | 5-speed automatic transmission: 3.27",
+      "finalDriveRatio": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: 3.07 | 5-speed automatic transmission: 3.27"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: 3.07 | 5-speed automatic transmission: 3.27 | 1995-1999: 1: 3.07"
+          }
+        ]
+      },
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
       "from": "1995-05",
@@ -4472,10 +4794,110 @@
       "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
       "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
       "fuelTank": "above the rear axle / 80 l",
-      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59",
-      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "4-speed automatic transmission: as standard (until 07.1996) | 5-speed automatic transmission: optional (standard from 07.1996)",
-      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system",
+      "gearRatios": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59 | 1995-1999: 1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59"
+          }
+        ]
+      },
+      "gearShift": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 1995-1999: 1: central floor gear shift lever"
+          }
+        ]
+      },
+      "gearboxAvailability": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: as standard (until 07.1996) | 5-speed automatic transmission: optional (standard from 07.1996)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: as standard (until 07.1996) | 5-speed automatic transmission: optional (standard from 07.1996) | 1995-1999: 1: as standard"
+          }
+        ]
+      },
+      "gearboxDesign": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system | 1995-1999: 1: planetary gear system"
+          }
+        ]
+      },
       "gearing": {
         "disputed": [
           {
@@ -4492,29 +4914,283 @@
               {
                 "retrieved": "2026-12-26",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
               }
             ],
-            "value": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission"
+            "value": "1995-1999: 4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission | 1995-1999: 1: 4-speed automatic transmission"
           }
         ]
       },
-      "grossWeight": "2130 kg",
-      "height": "1439 mm (\"Avantgarde\": 1418 mm)",
-      "kerbWeight": "1600 kg",
-      "length": "4795 mm",
-      "maximumSpeed": "4-speed automatic transmission: 235 km/h | 5-speed automatic transmission: 235 km/h",
+      "grossWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "2130 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 2130 kg | 1995-1999: 2590 kg"
+          }
+        ]
+      },
+      "height": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1439 mm (\"Avantgarde\": 1418 mm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 1439 mm (\"Avantgarde\": 1418 mm) | 1995-1999: 1453 mm"
+          }
+        ]
+      },
+      "kerbWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1600 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 1600 kg | 1995-1999: 1980 kg"
+          }
+        ]
+      },
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4795 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4795 mm | 1995-1999: 5765 mm"
+          }
+        ]
+      },
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "4-speed automatic transmission: 235 km/h | 5-speed automatic transmission: 235 km/h"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 4-speed automatic transmission: 235 km/h | 5-speed automatic transmission: 235 km/h | 1995-1999: 1: ca. 210 km/h"
+          }
+        ]
+      },
       "name": "E 320",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerKw": 162,
       "powerPs": 220,
       "powerRpm": "5500",
-      "prices": "05.1995: DM 77,280.00 02.1996: DM 77,855.00",
-      "productionPeriod": "06.1994 / 05.1995 - 06.1997",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "05.1995: DM 77,280.00 02.1996: DM 77,855.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 05.1995: DM 77,280.00 02.1996: DM 77,855.00 | 1995-1999: single-piece production, no list price Binz long-wheelbase version of Mercedes-Benz E-Class Saloons: conversion price excl. basic vehicle (12.1996): DM 91,885.00 (extended by 970 mm, previously built on basis of five- and six-cylinder diesel- and petrol-engined models)"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "06.1994 / 05.1995 - 06.1997"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 06.1994 / 05.1995 - 06.1997 | 1995-1999: 05.1996"
+          }
+        ]
+      },
+      "productionPeriodNote": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "production start-up pre-production series / standard production - end of production"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: production start-up pre-production series / standard production - end of production | 1995-1999: since 11.1996/03.1997 the Binz company in Lorch has been producing a long-wheelbase version of the 210 series E-Class Saloon"
+          }
+        ]
+      },
       "ratedOutput": "162 kW / 220 hp at 5500 rpm",
       "ratedTorque": "315 Nm at 3850 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "rearSprings": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "coil springs, torsion bar stabiliser"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: coil springs, torsion bar stabiliser | 1995-1999: coil springs, hydropneumatic spring struts, torsion bar stabiliser"
+          }
+        ]
+      },
+      "rearSuspension": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "multilink suspension (hydropneumatic level control optional)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: multilink suspension (hydropneumatic level control optional) | 1995-1999: multilink suspension with hydropneumatic level control"
+          }
+        ]
+      },
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
@@ -4524,25 +5200,159 @@
         {
           "retrieved": "2026-12-26",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
         }
       ],
       "steering": "rack-and-pinion power steering",
       "to": "1997-06",
       "torqueNm": 315,
       "torqueRpm": "3850",
-      "track": "1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm)",
-      "tyres": "215/55 R 16 93 W",
-      "unitsProduced": "99,043",
+      "track": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm) | 1995-1999: 1536 / 1540 mm"
+          }
+        ]
+      },
+      "typeRemark": "single-piece production for the Thai royal family",
+      "tyres": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "215/55 R 16 93 W"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 215/55 R 16 93 W | 1995-1999: 225/55 R 16 99 H reinforced"
+          }
+        ]
+      },
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "99,043"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: 99,043 | 1995-1999: 1"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
       "wheelRims": "7 1/2 J x 16 H 2",
       "wheelbase": "2833 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "wheels": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "sheet-steel wheels (light-alloy wheels optional)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1995---1997.xhtml?oid=5334"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
+              }
+            ],
+            "value": "1995-1999: sheet-steel wheels (light-alloy wheels optional) | 1995-1999: light-alloy wheels"
+          }
+        ]
+      },
       "width": "1799 mm"
     },
     "e-320-210-065": {
-      "acceleration": "1995-1999: 1: 9.9 s | 1999-2002: 1: 7.9 s",
+      "acceleration": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 1: 9.9 s | 1999-2002: 1: 7.9 s"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 1: 7.7 s | 1995-1999: 1: 9.9 s | 1999-2002: 1: 7.9 s"
+          }
+        ]
+      },
       "boreAndStroke": "89.9 x 84.0 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
@@ -4550,7 +5360,36 @@
       "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
       "compressionRatio": "10.0",
       "cylinderArrangement": "6 / 90° V; light-alloy block",
-      "designName": "1995-1999: W/B 210 E 32 B4 | 1999-2002: W 210 E 32",
+      "designName": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: W/B 210 E 32 B4 | 1999-2002: W 210 E 32"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: W 210 E 32 | 1995-1999: W/B 210 E 32 B4 | 1999-2002: W 210 E 32"
+          }
+        ]
+      },
       "displacement": "3199 cc",
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
@@ -4569,6 +5408,10 @@
           {
             "sources": [
               {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
                 "retrieved": "2026-12-26",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
               },
@@ -4584,7 +5427,10 @@
       "finalDriveRatio": "1: 3.07",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": {
+      "from": "1997-02",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": {
         "disputed": [
           {
             "sources": [
@@ -4593,10 +5439,14 @@
                 "url": "https://sportlichleicht.com/models/w210"
               }
             ],
-            "value": "1997-02"
+            "value": "1: 15.2 / 7.6 / 10.3 l"
           },
           {
             "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
               {
                 "retrieved": "2026-12-26",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
@@ -4606,13 +5456,10 @@
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
               }
             ],
-            "value": "1998-05"
+            "value": "1995-1999: 1: 15.4 / 7.5 / 10.3 l | 1999-2002: 1: 15.2 / 7.6 / 10.3 l"
           }
         ]
       },
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "1: 15.2 / 7.6 / 10.3 l",
       "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
       "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
       "fuelTank": "above the rear axle / 80 l",
@@ -4621,27 +5468,293 @@
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
       "gearing": "1: 5-speed automatic transmission",
-      "grossWeight": "1995-1999: 2375 kg | 1999-2002: 2160 kg",
-      "height": "1995-1999: 1438 mm | 1999-2002: 1438 mm (\"Avantgarde\": 1418 mm)",
-      "kerbWeight": "1995-1999: 1990 kg | 1999-2002: 1630 kg",
-      "length": "1995-1999: 4795 mm | 1999-2002: 4818 mm",
-      "maximumSpeed": "1995-1999: 1: max. permissible speed dependent on tyres: 210 km/h | 1999-2002: 1: 238 km/h",
+      "grossWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 2375 kg | 1999-2002: 2160 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 2110 kg | 1995-1999: 2375 kg | 1999-2002: 2160 kg"
+          }
+        ]
+      },
+      "height": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 1438 mm | 1999-2002: 1438 mm (\"Avantgarde\": 1418 mm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 1438 mm (\"Avantgarde\": 1419 mm) | 1995-1999: 1438 mm | 1999-2002: 1438 mm (\"Avantgarde\": 1418 mm)"
+          }
+        ]
+      },
+      "kerbWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 1990 kg | 1999-2002: 1630 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 1580 kg | 1995-1999: 1990 kg | 1999-2002: 1630 kg"
+          }
+        ]
+      },
+      "length": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 4795 mm | 1999-2002: 4818 mm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 4795 mm | 1995-1999: 4795 mm | 1999-2002: 4818 mm"
+          }
+        ]
+      },
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 1: max. permissible speed dependent on tyres: 210 km/h | 1999-2002: 1: 238 km/h"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 1: 238 km/h | 1995-1999: 1: max. permissible speed dependent on tyres: 210 km/h | 1999-2002: 1: 238 km/h"
+          }
+        ]
+      },
       "name": "E 320",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "powerKw": 165,
       "powerPs": 224,
       "powerRpm": "5600",
-      "prices": "1995-1999: no list price | 1999-2002: 06.1999: DM 83,172.00 01.2000: DM 84,274.00 01.2001: EUR 43,500.00 (DM 85,078.61)",
-      "productionPeriod": "1995-1999: 05.1998 - 07.1999 | 1999-2002: 07.1999 - 03.2002",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: no list price | 1999-2002: 06.1999: DM 83,172.00 01.2000: DM 84,274.00 01.2001: EUR 43,500.00 (DM 85,078.61)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 03.1997: DM 79,810.00 04.1998: DM 80,504.00 02.1999: DM 81,200.00 | 1995-1999: no list price | 1999-2002: 06.1999: DM 83,172.00 01.2000: DM 84,274.00 01.2001: EUR 43,500.00 (DM 85,078.61)"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 05.1998 - 07.1999 | 1999-2002: 07.1999 - 03.2002"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 01.1996 / 02.1997 - 07.1999 | 1995-1999: 05.1998 - 07.1999 | 1999-2002: 07.1999 - 03.2002"
+          }
+        ]
+      },
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
       "ratedOutput": "165 kW / 224 hp at 5600 rpm",
       "ratedTorque": "315 Nm at 3000 - 4800 rpm",
-      "rearSprings": "1995-1999: coil springs, hydropneumatic spring struts, torsion bar stabiliser | 1999-2002: coil springs, torsion bar stabiliser",
-      "rearSuspension": "1995-1999: multilink suspension with hydropneumatic level control | 1999-2002: multilink suspension (hydropneumatic level control optional)",
+      "rearSprings": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: coil springs, hydropneumatic spring struts, torsion bar stabiliser | 1999-2002: coil springs, torsion bar stabiliser"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: coil springs, torsion bar stabiliser | 1995-1999: coil springs, hydropneumatic spring struts, torsion bar stabiliser | 1999-2002: coil springs, torsion bar stabiliser"
+          }
+        ]
+      },
+      "rearSuspension": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: multilink suspension with hydropneumatic level control | 1999-2002: multilink suspension (hydropneumatic level control optional)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: multilink suspension (hydropneumatic level control optional) | 1995-1999: multilink suspension with hydropneumatic level control | 1999-2002: multilink suspension (hydropneumatic level control optional)"
+          }
+        ]
+      },
       "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w210"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
         },
         {
           "retrieved": "2026-12-26",
@@ -4656,7 +5769,36 @@
       "to": "2002-03",
       "torqueNm": 315,
       "torqueRpm": "3000 - 4800",
-      "track": "1995-1999: 1536 / 1540 mm | 1999-2002: 1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm)",
+      "track": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: 1536 / 1540 mm | 1999-2002: 1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: 1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm) | 1995-1999: 1536 / 1540 mm | 1999-2002: 1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm)"
+          }
+        ]
+      },
       "tyres": "215/55 R 16 93 W",
       "unitsProduced": {
         "disputed": [
@@ -4672,6 +5814,10 @@
           {
             "sources": [
               {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
                 "retrieved": "2026-12-26",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
               },
@@ -4680,7 +5826,7 @@
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
               }
             ],
-            "value": "1995-1999: not separately documented | 1999-2002: a total of 188,061 (since 01.1996)"
+            "value": "1995-1999: a total of 188,061 (since 01.1996) | 1995-1999: not separately documented | 1999-2002: a total of 188,061 (since 01.1996)"
           }
         ]
       },
@@ -4689,7 +5835,36 @@
       "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
       "wheelRims": "7 1/2 J x 16 H 2",
       "wheelbase": "2833 mm",
-      "wheels": "1995-1999: light-alloy wheels | 1999-2002: sheet-steel wheels (light-alloy wheels optional)",
+      "wheels": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w210"
+              }
+            ],
+            "value": "1995-1999: light-alloy wheels | 1999-2002: sheet-steel wheels (light-alloy wheels optional)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-special-protection-model-B4--WB-210-E-32-B4-1998---1999.xhtml?oid=5337"
+              },
+              {
+                "retrieved": "2026-12-26",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320--W-210-E-32-1999---2002.xhtml?oid=5348"
+              }
+            ],
+            "value": "1995-1999: sheet-steel wheels (light-alloy wheels optional) | 1995-1999: light-alloy wheels | 1999-2002: sheet-steel wheels (light-alloy wheels optional)"
+          }
+        ]
+      },
       "width": "1799 mm"
     },
     "e-320-4matic-210-082": {
@@ -5244,140 +6419,6 @@
       "wheelRims": "7 1/2 J x 16 H 2",
       "wheelbase": "2833 mm",
       "wheels": "light-alloy wheels",
-      "width": "1799 mm"
-    },
-    "e-320-long-wheelbase-210-055": {
-      "boreAndStroke": "89.9 x 84.0 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter in automatic transmission",
-      "code": "210.055",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "10.0",
-      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
-      "designName": "V 210 E 32",
-      "displacement": "3199 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 104 E 32 / 104.995",
-      "finalDriveRatio": "1: 3.07",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
-      "fuelTank": "above the rear axle / 80 l",
-      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "2590 kg",
-      "height": "1453 mm",
-      "kerbWeight": "1980 kg",
-      "length": "5765 mm",
-      "maximumSpeed": "1: ca. 210 km/h",
-      "name": "E 320 long wheelbase",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "powerKw": 162,
-      "powerPs": 220,
-      "powerRpm": "5500",
-      "prices": "single-piece production, no list price Binz long-wheelbase version of Mercedes-Benz E-Class Saloons: conversion price excl. basic vehicle (12.1996): DM 91,885.00 (extended by 970 mm, previously built on basis of five- and six-cylinder diesel- and petrol-engined models)",
-      "productionPeriod": "05.1996",
-      "productionPeriodNote": "since 11.1996/03.1997 the Binz company in Lorch has been producing a long-wheelbase version of the 210 series E-Class Saloon",
-      "ratedOutput": "162 kW / 220 hp at 5500 rpm",
-      "ratedTorque": "315 Nm at 3850 rpm",
-      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension with hydropneumatic level control",
-      "shockAbsorbers": "gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-26",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-long-wheelbase--V-210-E-32-1996.xhtml?oid=5319"
-        }
-      ],
-      "steering": "rack-and-pinion power steering",
-      "torqueNm": 315,
-      "torqueRpm": "3850",
-      "track": "1536 / 1540 mm",
-      "typeRemark": "single-piece production for the Thai royal family",
-      "tyres": "225/55 R 16 99 H reinforced",
-      "unitsProduced": "1",
-      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
-      "wheelRims": "7 1/2 J x 16 H 2",
-      "wheelbase": "2833 mm",
-      "wheels": "light-alloy wheels",
-      "width": "1799 mm"
-    },
-    "e-320-v6-engine-210-065": {
-      "acceleration": "1: 7.7 s",
-      "boreAndStroke": "89.9 x 84.0 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter with lock-up clutch (governed)",
-      "code": "210.065",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "10.0",
-      "cylinderArrangement": "6 / 90° V; light-alloy block",
-      "designName": "W 210 E 32",
-      "displacement": "3199 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 112 E 32 / 112.941",
-      "finalDriveRatio": "1: 3.07",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system, from 03.1997 with Brake Assist; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1997-02",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "1: 15.4 / 7.5 / 10.3 l",
-      "fuelConsumptionBasis": "1: 93/116/EC; figures apply to City (urban) / EUDC (extra-urban) / NEDC (New European Driving Cycle, average from <36.8%> City and <63.2%> EUDC)",
-      "fuelSystem": "microprocessor controlled injection system with hot-film air mass sensor (Bosch ME engine management)",
-      "fuelTank": "above the rear axle / 80 l",
-      "gearRatios": "1: I. 3.93; II. 2.41; III. 1.49; IV. 1.0; V. 0.83; R. 3.10",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 5-speed automatic transmission",
-      "grossWeight": "2110 kg",
-      "height": "1438 mm (\"Avantgarde\": 1419 mm)",
-      "kerbWeight": "1580 kg",
-      "length": "4795 mm",
-      "maximumSpeed": "1: 238 km/h",
-      "name": "E 320 (V6 engine)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "powerKw": 165,
-      "powerPs": 224,
-      "powerRpm": "5600",
-      "prices": "03.1997: DM 79,810.00 04.1998: DM 80,504.00 02.1999: DM 81,200.00",
-      "productionPeriod": "01.1996 / 02.1997 - 07.1999",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "165 kW / 224 hp at 5600 rpm",
-      "ratedTorque": "315 Nm at 3000 - 4800 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-26",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-V6-engine--W-210-E-32-1997---1999.xhtml?oid=5335"
-        }
-      ],
-      "steering": "rack-and-pinion power steering",
-      "to": "1999-07",
-      "torqueNm": 315,
-      "torqueRpm": "3000 - 4800",
-      "track": "1534 / 1528 mm (\"Avantgarde\": 1540 / 1531 mm)",
-      "tyres": "215/55 R 16 93 W",
-      "unitsProduced": "a total of 188,061 (since 01.1996)",
-      "valveOperation": "1 overhead camshaft per cylinder bank",
-      "valves": "2 intake, 1 exhaust / V-shaped overhead",
-      "weightBasis": "EC 92/21 (including driver, 68 kg, and baggage, 7 kg; tank 90 % full)",
-      "wheelRims": "7 1/2 J x 16 H 2",
-      "wheelbase": "2833 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1799 mm"
     },
     "e-320-wagon-210-265": {

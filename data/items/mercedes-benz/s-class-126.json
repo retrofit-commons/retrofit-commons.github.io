@@ -2563,13 +2563,88 @@
       "width": "1820 mm"
     },
     "560-sec-126-045": {
-      "acceleration": "1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s)",
+      "acceleration": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s) | 1985-1991: 1: 6.8 s"
+          }
+        ]
+      },
       "boreAndStroke": "96.5 x 94.8 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.045",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
-      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "combustionPrinciple": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard) | 1985-1991: four-stroke petrol (with manifold injection)"
+          }
+        ]
+      },
+      "compressionRatio": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "9.0; from 09.1987: 10.0"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 9.0; from 09.1987: 10.0 | 1985-1991: 10.0"
+          }
+        ]
+      },
       "cylinderArrangement": "8 / 90° V; light-alloy block",
       "designName": "C 126 E 56",
       "displacement": "5547 cc (tax classification: 5491 cc)",
@@ -2592,6 +2667,10 @@
               {
                 "retrieved": "2026-12-28",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
               }
             ],
             "value": "M 117 E 56 / 117.968"
@@ -2604,7 +2683,32 @@
       "from": "1985-10",
       "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
       "frontSuspension": "double wishbone",
-      "fuelConsumption": "1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l) | 1985-1991: 1: 10.5 / 12.7 / 16.8 l"
+          }
+        ]
+      },
       "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
       "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
       "fuelTank": "above the rear axle / 90 l",
@@ -2613,18 +2717,193 @@
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
       "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "2210 kg; from 09.1987: 2220 kg",
+      "grossWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "2210 kg; from 09.1987: 2220 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 2210 kg; from 09.1987: 2220 kg | 1985-1991: 2210 kg"
+          }
+        ]
+      },
       "height": "1402 mm",
-      "kerbWeight": "1750 kg; from 09.1987: 1540 kg",
+      "kerbWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "1750 kg; from 09.1987: 1540 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 1750 kg; from 09.1987: 1540 kg | 1985-1991: 1750 kg"
+          }
+        ]
+      },
       "length": "4935 mm",
-      "maximumSpeed": "1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h)",
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h) | 1985-1991: 1: 250 km/h"
+          }
+        ]
+      },
       "name": "560 SEC",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00 02.1988: DM 143,298.00 09.1988: DM 143,469.00 02.1989: DM 146,490.00 01.1990: DM 150,765.00 10.1990: DM 155,724.00 03.1991: DM 160,398.00",
-      "productionPeriod": "06.1985 / 10.1985 - 10.1991",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00 02.1988: DM 143,298.00 09.1988: DM 143,469.00 02.1989: DM 146,490.00 01.1990: DM 150,765.00 10.1990: DM 155,724.00 03.1991: DM 160,398.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00 02.1988: DM 143,298.00 09.1988: DM 143,469.00 02.1989: DM 146,490.00 01.1990: DM 150,765.00 10.1990: DM 155,724.00 03.1991: DM 160,398.00 | 1985-1991: 09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "06.1985 / 10.1985 - 10.1991"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 06.1985 / 10.1985 - 10.1991 | 1985-1991: 06.1985 / 10.1985 - 09.1987"
+          }
+        ]
+      },
       "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)",
-      "ratedTorque": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm",
+      "ratedOutput": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm) | 1985-1991: 300 hp / 220 kW at 5000 rpm"
+          }
+        ]
+      },
+      "ratedTorque": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm | 1985-1991: 455 Nm at 3750 rpm"
+          }
+        ]
+      },
       "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
       "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
       "shockAbsorbers": "gas-pressure shock absorbers",
@@ -2636,79 +2915,69 @@
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1991-10",
-      "track": "1555 / 1527 mm",
-      "tyres": "215/65 VR 15, from 1988: 215/65 ZR 15",
-      "unitsProduced": "28,929",
-      "valveOperation": "1 overhead camshaft per cylinder bank",
-      "valves": "1 intake, 1 exhaust / overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "7 J x 15 H 2",
-      "wheelbase": "2845 mm",
-      "wheels": "light-alloy wheels",
-      "width": "1828 mm"
-    },
-    "560-sec-ece-version-126-045": {
-      "acceleration": "1: 6.8 s",
-      "boreAndStroke": "96.5 x 94.8 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter in automatic transmission",
-      "code": "126.045",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
-      "compressionRatio": "10.0",
-      "cylinderArrangement": "8 / 90° V; light-alloy block",
-      "designName": "C 126 E 56",
-      "displacement": "5547 cc (tax classification: 5491 cc)",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 117 E 56 / 117.968",
-      "finalDriveRatio": "1: 2.65",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1985-10",
-      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "1: 10.5 / 12.7 / 16.8 l",
-      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
-      "fuelTank": "above the rear axle / 90 l",
-      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "2210 kg",
-      "height": "1402 mm",
-      "kerbWeight": "1750 kg",
-      "length": "4935 mm",
-      "maximumSpeed": "1: 250 km/h",
-      "name": "560 SEC (ECE version)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00",
-      "productionPeriod": "06.1985 / 10.1985 - 09.1987",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "300 hp / 220 kW at 5000 rpm",
-      "ratedTorque": "455 Nm at 3750 rpm",
-      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
-      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
-      "shockAbsorbers": "gas-pressure shock absorbers",
-      "sources": [
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1987-09",
+      "to": "1991-10",
       "torqueNm": 455,
       "torqueRpm": "3750",
       "track": "1555 / 1527 mm",
-      "tyres": "215/65 VR 15",
-      "unitsProduced": "not separately documented",
+      "tyres": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "215/65 VR 15, from 1988: 215/65 ZR 15"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 215/65 VR 15, from 1988: 215/65 ZR 15 | 1985-1991: 215/65 VR 15"
+          }
+        ]
+      },
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "28,929"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+              }
+            ],
+            "value": "1985-1991: 28,929 | 1985-1991: not separately documented"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft per cylinder bank",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -2718,13 +2987,88 @@
       "width": "1828 mm"
     },
     "560-sel-126-039": {
-      "acceleration": "1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s)",
+      "acceleration": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s) | 1985-1992: 1: 6.8 s"
+          }
+        ]
+      },
       "boreAndStroke": "96.5 x 94.8 mm",
       "camshaftDrive": "double roller chain",
       "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.039",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
-      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "combustionPrinciple": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard) | 1985-1992: four-stroke petrol (with manifold injection)"
+          }
+        ]
+      },
+      "compressionRatio": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "9.0; from 09.1987: 10.0"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 9.0; from 09.1987: 10.0 | 1985-1992: 10.0"
+          }
+        ]
+      },
       "cylinderArrangement": "8 / 90° V; light-alloy block",
       "designName": "V 126 E 56",
       "displacement": "5547 cc (tax classification: 5491 cc)",
@@ -2747,6 +3091,10 @@
               {
                 "retrieved": "2026-12-28",
                 "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
               }
             ],
             "value": "M 117 E 56 / 117.968"
@@ -2759,7 +3107,32 @@
       "from": "1985-10",
       "frontSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
       "frontSuspension": "double-wishbone front axle with hydropneumatic level control system as an option",
-      "fuelConsumption": "1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.5 / 12.7 / 16.8 l (with catalyst 11.1 / 13.6 / 17.6 l)",
+      "fuelConsumption": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.5 / 12.7 / 16.8 l (with catalyst 11.1 / 13.6 / 17.6 l)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.5 / 12.7 / 16.8 l (with catalyst 11.1 / 13.6 / 17.6 l) | 1985-1992: 1: 10.5 / 12.7 / 16.8 l"
+          }
+        ]
+      },
       "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
       "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
       "fuelTank": "above the rear axle / 90 l",
@@ -2768,18 +3141,193 @@
       "gearboxAvailability": "1: as standard",
       "gearboxDesign": "1: planetary gear system",
       "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "2270 kg; from 09.1987: 2290 kg",
+      "grossWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "2270 kg; from 09.1987: 2290 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 2270 kg; from 09.1987: 2290 kg | 1985-1992: 2270 kg"
+          }
+        ]
+      },
       "height": "1446 mm",
-      "kerbWeight": "1810 kg; from 09.1987: 1830 kg",
+      "kerbWeight": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "1810 kg; from 09.1987: 1830 kg"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 1810 kg; from 09.1987: 1830 kg | 1985-1992: 1810 kg"
+          }
+        ]
+      },
       "length": "5160 mm",
-      "maximumSpeed": "1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h)",
+      "maximumSpeed": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h) | 1985-1992: 1: 250 km/h"
+          }
+        ]
+      },
       "name": "560 SEL",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00 02.1988: DM 130,416.00 02.1989: DM 133,152.00 01.1990: DM 137,028.00 10.1990: DM 141,531.00",
-      "productionPeriod": "09.1985 / 10.1985 - 04.1992",
+      "prices": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00 02.1988: DM 130,416.00 02.1989: DM 133,152.00 01.1990: DM 137,028.00 10.1990: DM 141,531.00"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00 02.1988: DM 130,416.00 02.1989: DM 133,152.00 01.1990: DM 137,028.00 10.1990: DM 141,531.00 | 1985-1992: 09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00"
+          }
+        ]
+      },
+      "productionPeriod": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "09.1985 / 10.1985 - 04.1992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 09.1985 / 10.1985 - 04.1992 | 1985-1992: 09.1985 / 10.1985 - 09.1987"
+          }
+        ]
+      },
       "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)",
-      "ratedTorque": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm",
+      "ratedOutput": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm) | 1985-1992: 300 hp / 220 kW at 5000 rpm"
+          }
+        ]
+      },
+      "ratedTorque": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm | 1985-1992: 455 Nm at 3750 rpm"
+          }
+        ]
+      },
       "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
       "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
       "shockAbsorbers": "gas-pressure shock absorbers",
@@ -2791,79 +3339,69 @@
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1992-04",
-      "track": "1555 / 1527 mm",
-      "tyres": "215/65 VR 15, from 1988: 215/65 ZR 15",
-      "unitsProduced": "75,071",
-      "valveOperation": "1 overhead camshaft per cylinder bank",
-      "valves": "1 intake, 1 exhaust / overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "7 J x 15 H 2",
-      "wheelbase": "3070 mm",
-      "wheels": "light-alloy wheels",
-      "width": "1820 mm"
-    },
-    "560-sel-ece-version-126-039": {
-      "acceleration": "1: 6.8 s",
-      "boreAndStroke": "96.5 x 94.8 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter in automatic transmission",
-      "code": "126.039",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
-      "compressionRatio": "10.0",
-      "cylinderArrangement": "8 / 90° V; light-alloy block",
-      "designName": "V 126 E 56",
-      "displacement": "5547 cc (tax classification: 5491 cc)",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 117 E 56 / 117.968",
-      "finalDriveRatio": "1: 2.65",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1985-10",
-      "frontSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
-      "frontSuspension": "double-wishbone front axle with hydropneumatic level control system as an option",
-      "fuelConsumption": "1: 10.5 / 12.7 / 16.8 l",
-      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
-      "fuelTank": "above the rear axle / 90 l",
-      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "2270 kg",
-      "height": "1446 mm",
-      "kerbWeight": "1810 kg",
-      "length": "5160 mm",
-      "maximumSpeed": "1: 250 km/h",
-      "name": "560 SEL (ECE version)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00",
-      "productionPeriod": "09.1985 / 10.1985 - 09.1987",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "300 hp / 220 kW at 5000 rpm",
-      "ratedTorque": "455 Nm at 3750 rpm",
-      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
-      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
-      "shockAbsorbers": "gas-pressure shock absorbers",
-      "sources": [
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1987-09",
+      "to": "1992-04",
       "torqueNm": 455,
       "torqueRpm": "3750",
       "track": "1555 / 1527 mm",
-      "tyres": "215/65 VR 15",
-      "unitsProduced": "not separately documented",
+      "tyres": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "215/65 VR 15, from 1988: 215/65 ZR 15"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 215/65 VR 15, from 1988: 215/65 ZR 15 | 1985-1992: 215/65 VR 15"
+          }
+        ]
+      },
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "75,071"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+              }
+            ],
+            "value": "1985-1992: 75,071 | 1985-1992: not separately documented"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft per cylinder bank",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",

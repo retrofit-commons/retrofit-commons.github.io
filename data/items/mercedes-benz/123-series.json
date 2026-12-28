@@ -199,19 +199,137 @@
       "width": "1786 mm"
     },
     "200-123-220": {
+      "acceleration": "4-speed manual transmission: 14.4 s | 4-speed manual transmission: 14.4 s | 5-speed manual transmission: 14.4 s | 4-speed automatic transmission: 15.4 s | 4-speed automatic transmission: 15.4 s",
+      "boreAndStroke": "89 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "123.220",
-      "engineType": "102.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 123 V 20",
+      "displacement": "1997 cc (tax classification: 1977 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w123"
+              }
+            ],
+            "value": "102.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-M-102-engine--W-123-V-20-1980---1985.xhtml?oid=5104"
+              }
+            ],
+            "value": "M 102 V 20 / 102.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69 | 4-speed manual transmission: 3.69 | 5-speed manual transmission: 3.69 | 4-speed automatic transmission: 3.69 | 4-speed automatic transmission: 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes",
+      "frame": "steel unit body",
       "from": "1980-08",
-      "gearing": "722.121",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 7.9 / 10.2 / 12.4 l | 4-speed manual transmission: 7.9 / 10.2 / 12.4 l | 5-speed manual transmission: 7.6 / 9.6 / 12.4 l | 4-speed automatic transmission: 8.6 / 11.0 / 12.1 l | 4-speed automatic transmission: 8.4 / 10.7 / 11.8 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1 Stromberg 175 CDT horizontal-draught carburettor",
+      "fuelTank": "above the rear axle / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 3.91; II. 2.32; III. 1.42; IV. 1.0; R. 3.78 | 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.82; II. 2.20; III. 1.40; IV. 1.0; V. 0.81; R. 3.71 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 08.1983) | 4-speed manual transmission: as standard (from 09.1983) | 5-speed manual transmission: optional (from 10.1981) | 4-speed automatic transmission: optional (until 05.1983) | 4-speed automatic transmission: optional (from 06.1983)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w123"
+              }
+            ],
+            "value": "722.121"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-M-102-engine--W-123-V-20-1980---1985.xhtml?oid=5104"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1870 kg",
+      "height": "1438 mm",
+      "kerbWeight": "1350 kg",
+      "length": "4725 mm",
+      "maximumSpeed": "4-speed manual transmission: 168 km/h | 4-speed manual transmission: 168 km/h | 5-speed manual transmission: 168 km/h | 4-speed automatic transmission: 160 km/h | 4-speed automatic transmission: 160 km/h",
       "name": "200",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "06.1980: DM 22,554.80 08.1980: DM 22,972.90 07.1981: DM 23,763.90 01.1982: DM 24,408.00 07.1982: DM 24,995.60 09.1982: DM 25,814.85 07.1983: DM 26,043.30 08.1983: DM 26,881.20 01.1984: DM 27,508,20 09.1984: DM 28,329.00",
+      "productionPeriod": "10.1979 / 08.1980 - 11.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "109 hp / 80 kW at 5200 rpm",
+      "ratedTorque": "170 Nm at 3000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w123"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-M-102-engine--W-123-V-20-1980---1985.xhtml?oid=5104"
         }
       ],
+      "steering": "recirculating-ball st. (power st. optional, from 09.1982 as standard)",
       "to": "1985-11",
-      "unitsProduced": "217,315"
+      "torqueNm": 170,
+      "torqueRpm": "3000",
+      "track": "1488 / 1446 mm",
+      "tyres": "175 SR 14 88 S",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w123"
+              }
+            ],
+            "value": "217,315"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-M-102-engine--W-123-V-20-1980---1985.xhtml?oid=5104"
+              }
+            ],
+            "value": "217.315"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "5 1/2 J x 14 H 2",
+      "wheelbase": "2795 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1786 mm"
     },
     "200-d-123-120": {
       "acceleration": "4-speed manual transmission: 31.0 s; from 02.79: 27.4 s | 4-speed manual transmission: 27.4 s | 4-speed manual transmission: 27.4 s | 5-speed manual transmission: 27.4 s | 4-speed automatic transmission: 33.2 s; from 02.79: 29.4 s | 4-speed automatic transmission: 29.4 s",
@@ -323,72 +441,6 @@
       "wheelRims": "5 1/2 J x 14 H 2",
       "wheelbase": "2795 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional from 01.1978)",
-      "width": "1786 mm"
-    },
-    "200-m-102-engine-123-220": {
-      "acceleration": "4-speed manual transmission: 14.4 s | 4-speed manual transmission: 14.4 s | 5-speed manual transmission: 14.4 s | 4-speed automatic transmission: 15.4 s | 4-speed automatic transmission: 15.4 s",
-      "boreAndStroke": "89 x 80.25 mm",
-      "camshaftDrive": "single roller chain",
-      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "123.220",
-      "combustionPrinciple": "four-stroke petrol",
-      "compressionRatio": "9.0",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "W 123 V 20",
-      "displacement": "1997 cc (tax classification: 1977 cc)",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 102 V 20 / 102.920",
-      "finalDriveRatio": "4-speed manual transmission: 3.69 | 4-speed manual transmission: 3.69 | 5-speed manual transmission: 3.69 | 4-speed automatic transmission: 3.69 | 4-speed automatic transmission: 3.69",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; four-wheel disc brakes",
-      "frame": "steel unit body",
-      "from": "1980-08",
-      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
-      "frontSuspension": "double wishbone",
-      "fuelConsumption": "4-speed manual transmission: 7.9 / 10.2 / 12.4 l | 4-speed manual transmission: 7.9 / 10.2 / 12.4 l | 5-speed manual transmission: 7.6 / 9.6 / 12.4 l | 4-speed automatic transmission: 8.6 / 11.0 / 12.1 l | 4-speed automatic transmission: 8.4 / 10.7 / 11.8 l",
-      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "1 Stromberg 175 CDT horizontal-draught carburettor",
-      "fuelTank": "above the rear axle / 65 l",
-      "gearRatios": "4-speed manual transmission: I. 3.91; II. 2.32; III. 1.42; IV. 1.0; R. 3.78 | 4-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; R. 3.78 | 5-speed manual transmission: I. 3.82; II. 2.20; III. 1.40; IV. 1.0; V. 0.81; R. 3.71 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "4-speed manual transmission: as standard (until 08.1983) | 4-speed manual transmission: as standard (from 09.1983) | 5-speed manual transmission: optional (from 10.1981) | 4-speed automatic transmission: optional (until 05.1983) | 4-speed automatic transmission: optional (from 06.1983)",
-      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
-      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1870 kg",
-      "height": "1438 mm",
-      "kerbWeight": "1350 kg",
-      "length": "4725 mm",
-      "maximumSpeed": "4-speed manual transmission: 168 km/h | 4-speed manual transmission: 168 km/h | 5-speed manual transmission: 168 km/h | 4-speed automatic transmission: 160 km/h | 4-speed automatic transmission: 160 km/h",
-      "name": "200 (M 102 engine)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "06.1980: DM 22,554.80 08.1980: DM 22,972.90 07.1981: DM 23,763.90 01.1982: DM 24,408.00 07.1982: DM 24,995.60 09.1982: DM 25,814.85 07.1983: DM 26,043.30 08.1983: DM 26,881.20 01.1984: DM 27,508,20 09.1984: DM 28,329.00",
-      "productionPeriod": "10.1979 / 08.1980 - 11.1985",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "109 hp / 80 kW at 5200 rpm",
-      "ratedTorque": "170 Nm at 3000 rpm",
-      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
-      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
-      "shockAbsorbers": "telescopic shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-M-102-engine--W-123-V-20-1980---1985.xhtml?oid=5104"
-        }
-      ],
-      "steering": "recirculating-ball st. (power st. optional, from 09.1982 as standard)",
-      "to": "1985-11",
-      "torqueNm": 170,
-      "torqueRpm": "3000",
-      "track": "1488 / 1446 mm",
-      "tyres": "175 SR 14 88 S",
-      "unitsProduced": "217.315",
-      "valveOperation": "1 overhead camshaft",
-      "valves": "1 intake, 1 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "5 1/2 J x 14 H 2",
-      "wheelbase": "2795 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1786 mm"
     },
     "200-t-123-280": {

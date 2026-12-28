@@ -110,3 +110,10 @@ void test("the archive's other spellings of a recorded name are matched", () => 
   assert.equal(matchVariant(variants, "R 30; from 06.1993: S 30, 1991 - 1994", "3"), "c")
   assert.equal(titleName("R 50, from 1926: R 55, 1921 - 1927"), "R 50, from 1926: R 55")
 })
+
+void test("words the shared type code accounts for do not make another variant, unless they fit two records", () => {
+  const same: readonly (readonly [string, string])[] = [["E 200", "E 200 Coupe"], ["250 TD Turbo", "250 TD Turbodiesel"], ["E 300 Diesel T", "E 300 Diesel station wagon"], ["200 E", "200 E (M 111 engine)"], ["R 20 CDI LWB Rolling Chassis", "R 20 CDI long-wheelbase chassis"], ["250 C 2.8 Coupé", "250 C (2.8-liter engine)"], ["R 20", "R 20 long wheelbase"], ["C 350 CDI", "C 350 CDI BlueEFFICIENCY"], ["300 S Cabriolet", "300 S Cabriolet A"]]
+  for (const [name, title] of same) assert.equal(matchVariant({ a: { name, code: "1" } }, title, "1"), "a", title)
+  assert.equal(matchVariant({ a: { name: "R 20 T", code: "1" }, b: { name: "R 20 LWB", code: "1" } }, "R 20", "1"), undefined)
+  assert.equal(matchVariant({ a: { name: "R 20 CDI", code: "1" } }, "R 20 CDI long-wheelbase chassis", "1"), undefined)
+})

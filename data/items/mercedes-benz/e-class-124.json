@@ -234,18 +234,159 @@
       "width": "1740 mm"
     },
     "200-ce-124-040": {
+      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.040",
-      "engineType": "102.963 | 111.940",
-      "from": "1990",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "102.963 | 111.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
+              }
+            ],
+            "value": "M 111 E 20 / 111.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1990"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
+              }
+            ],
+            "value": "1992-09"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.6 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1880 kg",
+      "height": "1394 mm (\"Sportline\": 1375 mm)",
+      "kerbWeight": "1380 kg",
+      "length": "4655 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "200 CE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
         }
       ],
-      "to": "1993",
-      "unitsProduced": "5,912 | 7,848"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "typeRemark": "export model for Italy, Greece and Portugal",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "5,912 | 7,848"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
+              }
+            ],
+            "value": "a total of 7,848 (until 03.1996)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
     },
     "200-ce-124-041": {
       "acceleration": "5-speed manual transmission: 12.0 s (with catalyst 12.5 s) | 4-speed automatic transmission: 12.3 s (with catalyst 12.8 s)",
@@ -306,73 +447,6 @@
       "unitsProduced": "5,921",
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2715 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
-    },
-    "200-ce-m-111-engine-124-040": {
-      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "124.040",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "C 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 20 / 111.940",
-      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1992-09",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.6 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1880 kg",
-      "height": "1394 mm (\"Sportline\": 1375 mm)",
-      "kerbWeight": "1380 kg",
-      "length": "4655 mm",
-      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
-      "name": "200 CE (M 111 engine)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "not available in Germany",
-      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-CE-M-111-engine--C-124-E-202-1992---1993.xhtml?oid=4598"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1993-07",
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "typeRemark": "export model for Italy, Greece and Portugal",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 7,848 (until 03.1996)",
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
       "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
       "wheelbase": "2715 mm",
@@ -504,18 +578,116 @@
       "width": "1740 mm"
     },
     "200-e-124-019": {
+      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.019",
-      "engineType": "111.940",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "W 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w124"
+              }
+            ],
+            "value": "111.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
+              }
+            ],
+            "value": "M 111 E 20 / 111.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1992-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.3 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1930 kg",
+      "height": "1428 mm (\"Sportline\": 1411 mm)",
+      "kerbWeight": "1360 kg",
+      "length": "4740 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "200 E",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "10.1992: DM 49,989.00 01.1993: DM 50,427.50",
+      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1993-07",
-      "unitsProduced": "82,588"
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w124"
+              }
+            ],
+            "value": "82,588"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
+              }
+            ],
+            "value": "a total of 82,588 (until 08.1995)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2800 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
     },
     "200-e-124-021": {
       "acceleration": "1984-1989: 4-speed manual transmission: 11.4 s (with catalyst 12.0 s) | 5-speed manual transmission: 11.4 s (with catalyst 12.0 s) | 4-speed automatic transmission: 11.8 s (with catalyst 12.3 s) | 1989-1993: 4-speed manual transmission: 12.0 s | 5-speed manual transmission: 12.0 s | 4-speed automatic transmission: 12.3 s",
@@ -638,72 +810,6 @@
       "valves": "1 intake, 1 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
       "wheelRims": "1984-1989: 6 1/2 J x 15 H 2 | 1989-1993: 6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2800 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
-    },
-    "200-e-m-111-engine-124-019": {
-      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "124.019",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "W 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 20 / 111.940",
-      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1992-09",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.3 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1930 kg",
-      "height": "1428 mm (\"Sportline\": 1411 mm)",
-      "kerbWeight": "1360 kg",
-      "length": "4740 mm",
-      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
-      "name": "200 E (M 111 engine)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "10.1992: DM 49,989.00 01.1993: DM 50,427.50",
-      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-E-M-111-engine--W-124-E-202-1992---1993.xhtml?oid=5301"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1993-07",
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 82,588 (until 08.1995)",
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
@@ -1057,18 +1163,158 @@
       "width": "1740 mm"
     },
     "200-te-124-079": {
+      "acceleration": "5-speed manual transmission: 11.6 s | 4-speed automatic transmission: 12.1 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.079",
-      "engineType": "111.940",
-      "from": "1992",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "S 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "111.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
+              }
+            ],
+            "value": "M 111 E 20 / 111.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
+              }
+            ],
+            "value": "1992-09"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 7.0 / 8.8 / 11.9 l | 4-speed automatic transmission: 7.6 / 9.6 / 11.7 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "behind the rear axle / 72 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2120 kg",
+      "height": "1489 mm (\"Sportline\": 1458 mm)",
+      "kerbWeight": "1470 kg",
+      "length": "4765 mm",
+      "maximumSpeed": "5-speed manual transmission: 188 km/h | 4-speed automatic transmission: 183 km/h",
       "name": "200 TE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "10.1992: DM 57,171.00 01.1993: DM 57,787.50",
+      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
         }
       ],
-      "to": "1993",
-      "unitsProduced": "15,279"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "15,279"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
+              }
+            ],
+            "value": "a total of 15,279 (until 02.1996)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2800 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
     },
     "200-te-124-081": {
       "acceleration": "1985-1989: 4-speed manual transmission: 12.9 s (RÜF version: 12.4 s) | 5-speed manual transmission: 12.9 s (RÜF version: 12.4 s) | 4-speed automatic transmission: 13.1 s (RÜF version: 12.5 s) | 1989-1993: 4-speed manual transmission: 12.9 s | 5-speed manual transmission: 12.9 s | 4-speed automatic transmission: 13.1 s",
@@ -1240,72 +1486,6 @@
       "valves": "1 intake, 1 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
       "wheelRims": "1985-1989: 6 1/2 J x 15 H 2 | 1989-1993: 6 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2800 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
-    },
-    "200-te-m-111-engine-124-079": {
-      "acceleration": "5-speed manual transmission: 11.6 s | 4-speed automatic transmission: 12.1 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "124.079",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "S 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 20 / 111.940",
-      "finalDriveRatio": "5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.46",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1992-09",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 7.0 / 8.8 / 11.9 l | 4-speed automatic transmission: 7.6 / 9.6 / 11.7 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "behind the rear axle / 72 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "2120 kg",
-      "height": "1489 mm (\"Sportline\": 1458 mm)",
-      "kerbWeight": "1470 kg",
-      "length": "4765 mm",
-      "maximumSpeed": "5-speed manual transmission: 188 km/h | 4-speed automatic transmission: 183 km/h",
-      "name": "200 TE (M 111 engine)",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "10.1992: DM 57,171.00 01.1993: DM 57,787.50",
-      "productionPeriod": "07.1992 / 09.1992 - 07.1993",
-      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension with hydropneumatic level control",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-TE-M-111-engine--S-124-E-202-1992---1993.xhtml?oid=5445"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1993-07",
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 15,279 (until 02.1996)",
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
@@ -2946,7 +3126,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "250-td-turbo-124-188": {
+    "250-td-turbodiesel-124-188": {
       "acceleration": "4-speed automatic transmission: 12.9 s | 5-speed manual transmission: 12.9 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -2960,11 +3140,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 602 D 25 A / 602.962",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "602.962"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-TD-Turbo--S-124-D-25-A-1990---1993.xhtml?oid=5443"
+              }
+            ],
+            "value": "OM 602 D 25 A / 602.962"
+          }
+        ]
+      },
       "finalDriveRatio": "4-speed automatic transmission: 2.87 | 5-speed manual transmission: 3.67",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1990-06",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1990"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-TD-Turbo--S-124-D-25-A-1990---1993.xhtml?oid=5443"
+              }
+            ],
+            "value": "1990-06"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "4-speed automatic transmission: 6.2 / 8.4 / 10.1 l | 5-speed manual transmission: 6.2 / 8.4 / 10.1 l",
@@ -2981,7 +3203,7 @@
       "kerbWeight": "1560 kg",
       "length": "4765 mm",
       "maximumSpeed": "4-speed automatic transmission: 185 km/h | 5-speed manual transmission: 190 km/h",
-      "name": "250 TD Turbo",
+      "name": "250 TD Turbodiesel",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "not available in Germany",
       "productionPeriod": "03.1990 / 06.1990 - 07.1993",
@@ -2993,18 +3215,64 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-TD-Turbo--S-124-D-25-A-1990---1993.xhtml?oid=5443"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1993-07",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-TD-Turbo--S-124-D-25-A-1990---1993.xhtml?oid=5443"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "torqueNm": 231,
       "torqueRpm": "2800",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "typeRemark": "export model for Italy",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 4745 (until 01.1996)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "4,745"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/250-TD-Turbo--S-124-D-25-A-1990---1993.xhtml?oid=5443"
+              }
+            ],
+            "value": "a total of 4745 (until 01.1996)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -3012,20 +3280,6 @@
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
-    },
-    "250-td-turbodiesel-124-188": {
-      "code": "124.188",
-      "engineType": "602.962",
-      "from": "1990",
-      "name": "250 TD Turbodiesel",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1993",
-      "unitsProduced": "4,745"
     },
     "260-e-124-026": {
       "acceleration": "1984-1989: 5-speed manual transmission: 8.7 s (with catalyst 9.0 s) | 4-speed automatic transmission: 9.5 s (with catalyst 9.8 s) | 1989-1993: 4-speed automatic transmission: 9.8 s | 5-speed manual transmission: 9.8 s",
@@ -5223,7 +5477,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "300-td-turbo-124-193": {
+    "300-td-turbodiesel-124-193": {
       "acceleration": "1985-1989: 4-speed automatic transmission: 10.9 s | 4-speed automatic transmission: 10.9 s | 1989-1993: 1: 10.9 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -5237,11 +5491,61 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 603 D 30 A / 603.960",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "603.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1986---1989.xhtml?oid=5393"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1989---1993.xhtml?oid=5432"
+              }
+            ],
+            "value": "OM 603 D 30 A / 603.960"
+          }
+        ]
+      },
       "finalDriveRatio": "1985-1989: 4-speed automatic transmission: 2.65 | 4-speed automatic transmission: 2.65 | 1989-1993: 1: 2.65",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1986-06",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1986---1989.xhtml?oid=5393"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1989---1993.xhtml?oid=5432"
+              }
+            ],
+            "value": "1986-06"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "1985-1989: 4-speed automatic transmission: 6.9 / 8.9 / 9.4 l | 4-speed automatic transmission: 6.9 / 8.9 / 9.4 l | 1989-1993: 1: 6.9 / 8.9 / 9.4 l",
@@ -5258,7 +5562,7 @@
       "kerbWeight": "1985-1989: 1560 kg; from 12.1988: 1580 kg | 1989-1993: 1600 kg",
       "length": "4765 mm",
       "maximumSpeed": "1985-1989: 4-speed automatic transmission: 195 km/h | 4-speed automatic transmission: 195 km/h | 1989-1993: 1: 195 km/h",
-      "name": "300 TD Turbo",
+      "name": "300 TD Turbodiesel",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "1985-1989: not available in Germany before 09.1987 09.1985: DM 54,549.00 09.1986: DM 59,451.00 06.1987: DM 61,446.00 02.1988: DM 62,814.00 02.1989: DM 63,840.00 | 1989-1993: 09.1989: DM 65,208.00 01.1990: DM 66,861.00 10.1990: DM 69,027.00 06.1991: DM 71,193.00 10.1992: DM 72,219,00 01.1993: DM 74,175.00",
       "productionPeriod": "1985-1989: 05.1985 / 06.1986 - 08.1989 | 1989-1993: 09.1989 - 07.1993",
@@ -5270,6 +5574,10 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1986---1989.xhtml?oid=5393"
         },
@@ -5279,13 +5587,63 @@
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1993-07",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1995"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1986---1989.xhtml?oid=5393"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1989---1993.xhtml?oid=5432"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "torqueNm": 273,
       "torqueRpm": "2400",
       "track": "1985-1989: 1497 / 1488 mm | 1989-1993: 1497 mm (\"Sportline\": 1518 / 1509 mm",
       "typeRemark": "until 08.1987 only available for export to North America",
       "tyres": "1985-1989: 195/65 R 15 91 H | 1989-1993: 195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "1985-1989: a total of 14,844 (until 02.1996) | 1989-1993: a total of 14,844 (05.1985 - 02.1996)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "14,844"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1986---1989.xhtml?oid=5393"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo--S-124-D-30-A-1989---1993.xhtml?oid=5432"
+              }
+            ],
+            "value": "1985-1989: a total of 14,844 (until 02.1996) | 1989-1993: a total of 14,844 (05.1985 - 02.1996)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -5294,7 +5652,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "300-td-turbo-4matic-124-393": {
+    "300-td-turbodiesel-4matic-124-393": {
       "acceleration": "1985-1989: 4-speed automatic transmission: 12.8 s | 4-speed automatic transmission: 12.8 s | 1989-1993: 1: 12.8 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -5308,11 +5666,61 @@
       "drivenWheels": "4MATIC all-wheel drive systempermanent rear-wheel drive; front-wheel drive is automatically engaged when needed",
       "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 35% front, 65% rear)",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 603 D 30 A / 603.963",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "603.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1987---1989.xhtml?oid=5396"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1989---1993.xhtml?oid=5441"
+              }
+            ],
+            "value": "OM 603 D 30 A / 603.963"
+          }
+        ]
+      },
       "finalDriveRatio": "1985-1989: 4-speed automatic transmission: front/rear: 2.65 | 4-speed automatic transmission: front/rear: 2.65 | 1989-1993: 1: front/rear: 2.65",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1987-08",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1986"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1987---1989.xhtml?oid=5396"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1989---1993.xhtml?oid=5441"
+              }
+            ],
+            "value": "1987-08"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "1985-1989: 4-speed automatic transmission: 7.5 / 9.7 / 10.2 l | 4-speed automatic transmission: 7.5 / 9.7 / 10.2 l | 1989-1993: 1: 7.5 / 9.7 / 10.2 l",
@@ -5329,7 +5737,7 @@
       "kerbWeight": "1985-1989: 1680 kg; from 12.1988: 1690 kg | 1989-1993: 1710 kg",
       "length": "4765 mm",
       "maximumSpeed": "1985-1989: 4-speed automatic transmission: 188 km/h | 4-speed automatic transmission: 188 km/h | 1989-1993: 1: 188 km/h",
-      "name": "300 TD Turbo 4MATIC",
+      "name": "300 TD Turbodiesel 4MATIC",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "1985-1989: 09.1985: DM 67,773.00 09.1986: DM 70,053.00 06.1987: DM 73,188.00 02.1988: DM 74,841.00 02.1989: DM 76,437.00 | 1989-1993: 09.1989: DM 77,805.00 01.1990: DM 79,743.00 10.1990: DM 82,308.00 06.1991: DM 84,873.00 10.1992: DM 85,899.00 01.1993: DM 88,205.00",
       "productionPeriod": "1985-1989: 09.1986 / 08.1987 - 08.1989 | 1989-1993: 09.1989 - 07.1993",
@@ -5341,6 +5749,10 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1987---1989.xhtml?oid=5396"
         },
@@ -5350,12 +5762,62 @@
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1993-07",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1987---1989.xhtml?oid=5396"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1989---1993.xhtml?oid=5441"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "torqueNm": 273,
       "torqueRpm": "2400",
       "track": "1497 / 1485 mm",
       "tyres": "195/65 R 15 91 H",
-      "unitsProduced": "1985-1989: a total of 2317 (until 03.1995) | 1989-1993: a total of 2317 (09.1986 - 03.1995)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "2,317"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1987---1989.xhtml?oid=5396"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-TD-Turbo-4MATIC--S-124-D-30-A-4-M-1989---1993.xhtml?oid=5441"
+              }
+            ],
+            "value": "1985-1989: a total of 2317 (until 03.1995) | 1989-1993: a total of 2317 (09.1986 - 03.1995)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -5363,34 +5825,6 @@
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
-    },
-    "300-td-turbodiesel-124-193": {
-      "code": "124.193",
-      "engineType": "603.960",
-      "from": "1985",
-      "name": "300 TD Turbodiesel",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1995",
-      "unitsProduced": "14,844"
-    },
-    "300-td-turbodiesel-4matic-124-393": {
-      "code": "124.393",
-      "engineType": "603.963",
-      "from": "1986",
-      "name": "300 TD Turbodiesel 4MATIC",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1993",
-      "unitsProduced": "2,317"
     },
     "300-te-124-090": {
       "acceleration": "1985-1989: 5-speed manual transmission: 8.2 s (with catalyst 8.4 s) | 4-speed automatic transmission: 8.8 s (with catalyst 9.0 s) | 4-speed automatic transmission: 8.8 s (with catalyst 9.0 s) | 1989-1993: 5-speed manual transmission: 9.1 s | 4-speed automatic transmission: 9.1 s",
@@ -6883,18 +7317,159 @@
       "width": "1740 mm"
     },
     "e-200-124-040": {
+      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
+      "boreAndStroke": "89.9 x 78.7 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.040",
-      "engineType": "111.940",
-      "from": "1994",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.6",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 124 E 20/2",
+      "displacement": "1998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "111.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Coupe--C-124-E-202-1993---1996.xhtml?oid=4579"
+              }
+            ],
+            "value": "M 111 E 20 / 111.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Coupe--C-124-E-202-1993---1996.xhtml?oid=4579"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.6 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1880 kg; from 03.1994: 1900 kg",
+      "height": "1395 mm (\"Sportline\": 1376 mm)",
+      "kerbWeight": "1380 kg; from 03.1994: 1400 kg",
+      "length": "4655 mm",
+      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "E 200",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany before 12.1994 12.1994: DM 59,915.00 05.1995: DM 61,410.00",
+      "productionPeriod": "07.1993 - 03.1996",
+      "productionPeriodNote": "until 12.1994 only available for export to Italy, Greece and Portugal",
+      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
+      "ratedTorque": "190 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Coupe--C-124-E-202-1993---1996.xhtml?oid=4579"
         }
       ],
-      "to": "1996",
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Coupe--C-124-E-202-1993---1996.xhtml?oid=4579"
+              }
+            ],
+            "value": "1996-03"
+          }
+        ]
+      },
+      "torqueNm": 190,
+      "torqueRpm": "4000",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "typeRemark": "until 11.1994 only available for export to Italy, Greece and Portugal",
+      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Coupe--C-124-E-202-1993---1996.xhtml?oid=4579"
+              }
+            ],
+            "value": "a total of 7848 (from 07.1992)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
     },
     "e-200-124-060": {
       "acceleration": "5-speed manual transmission: 13.3 s | 4-speed automatic transmission: 13.9 s",
@@ -6980,73 +7555,6 @@
       "typeRemark": "until 02.1994 only available for export to Italy, Greece and Portugal",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
       "unitsProduced": "6,922",
-      "valveOperation": "2 overhead camshafts",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2715 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
-    },
-    "e-200-coupe-124-040": {
-      "acceleration": "5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.0 s",
-      "boreAndStroke": "89.9 x 78.7 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "124.040",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.6",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "C 124 E 20/2",
-      "displacement": "1998 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 20 / 111.940",
-      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.27",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1993-07",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.0 / 11.6 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.4 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with pressure sensor (P-Motronic)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1880 kg; from 03.1994: 1900 kg",
-      "height": "1395 mm (\"Sportline\": 1376 mm)",
-      "kerbWeight": "1380 kg; from 03.1994: 1400 kg",
-      "length": "4655 mm",
-      "maximumSpeed": "5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
-      "name": "E 200 Coupe",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "not available in Germany before 12.1994 12.1994: DM 59,915.00 05.1995: DM 61,410.00",
-      "productionPeriod": "07.1993 - 03.1996",
-      "productionPeriodNote": "until 12.1994 only available for export to Italy, Greece and Portugal",
-      "ratedOutput": "136 hp / 100 kW at 5500 rpm",
-      "ratedTorque": "190 Nm at 4000 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-Coupe--C-124-E-202-1993---1996.xhtml?oid=4579"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1996-03",
-      "torqueNm": 190,
-      "torqueRpm": "4000",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "typeRemark": "until 11.1994 only available for export to Italy, Greece and Portugal",
-      "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 7848 (from 07.1992)",
       "valveOperation": "2 overhead camshafts",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -7166,7 +7674,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-200-station-wagon-124-079": {
+    "e-200-t-124-079": {
       "acceleration": "5-speed manual transmission: 12.1 s | 4-speed automatic transmission: 12.7 s",
       "boreAndStroke": "89.9 x 78.7 mm",
       "camshaftDrive": "double roller chain",
@@ -7180,11 +7688,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 20 / 111.940",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "111.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-station-wagon--S-124-E-202-1993---1996.xhtml?oid=5452"
+              }
+            ],
+            "value": "M 111 E 20 / 111.940"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.46",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-station-wagon--S-124-E-202-1993---1996.xhtml?oid=5452"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 7.0 / 8.8 / 11.9 l | 4-speed automatic transmission: 7.6 / 9.6 / 11.7 l",
@@ -7201,7 +7751,7 @@
       "kerbWeight": "1470 kg; from 03.1994: 1490 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 188 km/h | 4-speed automatic transmission: 183 km/h",
-      "name": "E 200 station wagon",
+      "name": "E 200 T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 57,787.50 03.1994: DM 58,477.50 08.1994: DM 59,282.50 05.1995: DM 59,857.50",
       "productionPeriod": "07.1993 - 02.1996",
@@ -7212,17 +7762,63 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-station-wagon--S-124-E-202-1993---1996.xhtml?oid=5452"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-02",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-station-wagon--S-124-E-202-1993---1996.xhtml?oid=5452"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
       "torqueNm": 190,
       "torqueRpm": "4000",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 15,279 (from 07.1992)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-200-station-wagon--S-124-E-202-1993---1996.xhtml?oid=5452"
+              }
+            ],
+            "value": "a total of 15,279 (from 07.1992)"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -7230,20 +7826,6 @@
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
-    },
-    "e-200-t-124-079": {
-      "code": "124.079",
-      "engineType": "111.940",
-      "from": "1994",
-      "name": "E 200 T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "combined *"
     },
     "e-220-124-022": {
       "acceleration": "5-speed manual transmission: 10.6 s | 4-speed automatic transmission: 10.6 s",
@@ -7359,18 +7941,157 @@
       "width": "1740 mm"
     },
     "e-220-124-042": {
+      "acceleration": "5-speed manual transmission: 10.6 s | 4-speed automatic transmission: 10.6 s",
+      "boreAndStroke": "89.9 x 86.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "124.042",
-      "engineType": "111.960",
-      "from": "1994",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
+      "designName": "C 124 E 22",
+      "displacement": "2199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "111.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-Coupe--C-124-E-22-1993---1996.xhtml?oid=4577"
+              }
+            ],
+            "value": "M 111 E 22 / 111.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-Coupe--C-124-E-22-1993---1996.xhtml?oid=4577"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.2 / 12.0 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.2 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1890 kg; from 03.1994: 1910 kg",
+      "height": "1395 mm (\"Sportline\": 1376 mm)",
+      "kerbWeight": "1390 kg; from 03.1994: 1410 kg",
+      "length": "4655 mm",
+      "maximumSpeed": "5-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
       "name": "E 220",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "05.1993: DM 65,492.50 03.1994: DM 67,332.50 08.1994: DM 68,310.00 05.1995: DM 70,035.00",
+      "productionPeriod": "07.1993 - 03.1996",
+      "ratedOutput": "150 hp / 110 kW at 5500 rpm",
+      "ratedTorque": "210 Nm at 4000 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-Coupe--C-124-E-22-1993---1996.xhtml?oid=4577"
         }
       ],
-      "to": "1996",
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-Coupe--C-124-E-22-1993---1996.xhtml?oid=4577"
+              }
+            ],
+            "value": "1996-03"
+          }
+        ]
+      },
+      "torqueNm": 210,
+      "torqueRpm": "4000",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 ZR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-Coupe--C-124-E-22-1993---1996.xhtml?oid=4577"
+              }
+            ],
+            "value": "a total of 12,337 (from 06.1992)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "sheet-steel wheels (light-alloy wh. optional, from 12.1994 as standard",
+      "width": "1740 mm"
     },
     "e-220-124-062": {
       "acceleration": "5-speed manual transmission: 11.9 s | 4-speed automatic transmission: 11.5 s",
@@ -7505,72 +8226,7 @@
       "wheels": "light-alloy wheels",
       "width": "1740 mm"
     },
-    "e-220-coupe-124-042": {
-      "acceleration": "5-speed manual transmission: 10.6 s | 4-speed automatic transmission: 10.6 s",
-      "boreAndStroke": "89.9 x 86.6 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
-      "code": "124.042",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "10.0",
-      "cylinderArrangement": "4 / in-line; 15° inclination to the right",
-      "designName": "C 124 E 22",
-      "displacement": "2199 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 22 / 111.960",
-      "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.07",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1993-07",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "5-speed manual transmission: 6.6 / 8.2 / 12.0 l | 4-speed automatic transmission: 7.0 / 8.6 / 11.2 l",
-      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "5-speed manual transmission: I. 3.91; II. 2.17; III. 1.37; IV. 1.0; V. 0.81; R. 4.27 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
-      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
-      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
-      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
-      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
-      "grossWeight": "1890 kg; from 03.1994: 1910 kg",
-      "height": "1395 mm (\"Sportline\": 1376 mm)",
-      "kerbWeight": "1390 kg; from 03.1994: 1410 kg",
-      "length": "4655 mm",
-      "maximumSpeed": "5-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
-      "name": "E 220 Coupe",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "05.1993: DM 65,492.50 03.1994: DM 67,332.50 08.1994: DM 68,310.00 05.1995: DM 70,035.00",
-      "productionPeriod": "07.1993 - 03.1996",
-      "ratedOutput": "150 hp / 110 kW at 5500 rpm",
-      "ratedTorque": "210 Nm at 4000 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-Coupe--C-124-E-22-1993---1996.xhtml?oid=4577"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1996-03",
-      "torqueNm": 210,
-      "torqueRpm": "4000",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 ZR 15",
-      "unitsProduced": "a total of 12,337 (from 06.1992)",
-      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2715 mm",
-      "wheels": "sheet-steel wheels (light-alloy wh. optional, from 12.1994 as standard",
-      "width": "1740 mm"
-    },
-    "e-220-station-wagon-124-082": {
+    "e-220-t-124-082": {
       "acceleration": "5-speed manual transmission: 11.1 s | 4-speed automatic transmission: 11.6 s",
       "boreAndStroke": "89.9 x 86.6 mm",
       "camshaftDrive": "double roller chain",
@@ -7584,11 +8240,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 111 E 22 / 111.960",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "111.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-station-wagon--S-124-E-22-1993---1996.xhtml?oid=5455"
+              }
+            ],
+            "value": "M 111 E 22 / 111.960"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.27",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-station-wagon--S-124-E-22-1993---1996.xhtml?oid=5455"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 7.3 / 9.2 / 12.2 l | 4-speed automatic transmission: 7.6 / 9.9 / 11.6 l",
@@ -7605,7 +8303,7 @@
       "kerbWeight": "1480 kg; from 03.1994: 1510 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 198 km/h | 4-speed automatic transmission: 193 km/h",
-      "name": "E 220 station wagon",
+      "name": "E 220 T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 61,410.00 03.1994: DM 63,250.00 08.1994: DM 64,112.50 05.1995: DM 64,687.50",
       "productionPeriod": "07.1993 - 02.1996",
@@ -7616,17 +8314,63 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-station-wagon--S-124-E-22-1993---1996.xhtml?oid=5455"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-02",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-station-wagon--S-124-E-22-1993---1996.xhtml?oid=5455"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
       "torqueNm": 210,
       "torqueRpm": "4000",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 22,057 (from 06.1992)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-220-station-wagon--S-124-E-22-1993---1996.xhtml?oid=5455"
+              }
+            ],
+            "value": "a total of 22,057 (from 06.1992)"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -7634,20 +8378,6 @@
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
-    },
-    "e-220-t-124-082": {
-      "code": "124.082",
-      "engineType": "111.960",
-      "from": "1994",
-      "name": "E 220 T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "combined *"
     },
     "e-250-diesel-124-126": {
       "acceleration": "5-speed manual transmission: 15.6 s | 4-speed automatic transmission: 16.0 s",
@@ -7973,7 +8703,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-250-diesel-station-wagon-124-186": {
+    "e-250-diesel-t-124-186": {
       "acceleration": "5-speed manual transmission: 16.3 s | 4-speed automatic transmission: 17.0 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -7987,11 +8717,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 605 D 25 / 605.911",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "605.911"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-station-wagon--S-124-D-252-1993---1996.xhtml?oid=5459"
+              }
+            ],
+            "value": "OM 605 D 25 / 605.911"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.91 | 4-speed automatic transmission: 3.23",
       "footBrake": "hydr. two-cycl. braking device with underpress.19brake energizer and anti-blocking system; disc brakes fore and aft",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-station-wagon--S-124-D-252-1993---1996.xhtml?oid=5459"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 5.8 / 7.6 / 9.5 l | 4-speed automatic transmission: 6.2 / 8.1 / 9.3 l",
@@ -8008,7 +8780,7 @@
       "kerbWeight": "1530 kg; from 03.1994: 1540 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 180 km/h | 4-speed automatic transmission: 177 km/h",
-      "name": "E 250 Diesel station wagon",
+      "name": "E 250 Diesel T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 60,720.00 03.1994: DM 62,560.00 08.1994: DM 63,652.50 05.1995: DM 64,227.50",
       "productionPeriod": "12.1992 / 07.1993 - 02.1996",
@@ -8020,12 +8792,37 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-station-wagon--S-124-D-252-1993---1996.xhtml?oid=5459"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-02",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Diesel-station-wagon--S-124-D-252-1993---1996.xhtml?oid=5459"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
       "torqueNm": 173,
       "torqueRpm": "2000 - 4600",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
@@ -8039,35 +8836,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-250-diesel-t-124-186": {
-      "code": "124.186",
-      "engineType": "605.911",
-      "from": "1992",
-      "name": "E 250 Diesel T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "15,625"
-    },
     "e-250-turbo-124-128": {
-      "code": "124.128",
-      "engineType": "602.962",
-      "from": "1993-07",
-      "name": "E 250 Turbo",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w124"
-        }
-      ],
-      "to": "1995-06",
-      "unitsProduced": "combined *"
-    },
-    "e-250-turbodiesel-124-128": {
       "acceleration": "5-speed manual transmission: 12.3 s | 4-speed automatic transmission: 12.3 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -8081,7 +8850,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 602 D 25 A / 602.962",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w124"
+              }
+            ],
+            "value": "602.962"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel--W-124-D-25-A-1993---1995.xhtml?oid=5173"
+              }
+            ],
+            "value": "OM 602 D 25 A / 602.962"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.46 | 4-speed automatic transmission: 2.65",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -8102,7 +8892,7 @@
       "kerbWeight": "1440 kg; from 03.1994: 1460 kg",
       "length": "4740 mm",
       "maximumSpeed": "5-speed manual transmission: 198 km/h | 4-speed automatic transmission: 195 km/h",
-      "name": "E 250 Turbodiesel",
+      "name": "E 250 Turbo",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 57,730.00 03.1994: DM 59,570.00 08.1994: DM 60,777.50 05.1995: DM 61,985.00",
       "productionPeriod": "07.1993 - 06.1995",
@@ -8112,6 +8902,10 @@
       "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel--W-124-D-25-A-1993---1995.xhtml?oid=5173"
@@ -8123,7 +8917,28 @@
       "torqueRpm": "2800",
       "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 48,876 (from 03.1988)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel--W-124-D-25-A-1993---1995.xhtml?oid=5173"
+              }
+            ],
+            "value": "a total of 48,876 (from 03.1988)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -8132,7 +8947,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-250-turbodiesel-station-wagon-124-188": {
+    "e-250-turbodiesel-t-124-188": {
       "acceleration": "5-speed manual transmission: 12.9 s | 4-speed automatic transmission: 12.9 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -8146,11 +8961,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 602 D 25 A / 602.962",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "602.962"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel-station-wagon--S-124-D-25-A-1993---1996.xhtml?oid=5453"
+              }
+            ],
+            "value": "OM 602 D 25 A / 602.962"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 2.87",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel-station-wagon--S-124-D-25-A-1993---1996.xhtml?oid=5453"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 6.2 / 8.4 / 10.1 l | 4-speed automatic transmission: 6.2 / 8.4 / 10.1 l",
@@ -8167,7 +9024,7 @@
       "kerbWeight": "1560 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h",
-      "name": "E 250 Turbodiesel station wagon",
+      "name": "E 250 Turbodiesel T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "not available in Germany",
       "productionPeriod": "07.1993 - 01.1996",
@@ -8178,18 +9035,64 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel-station-wagon--S-124-D-25-A-1993---1996.xhtml?oid=5453"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-01",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel-station-wagon--S-124-D-25-A-1993---1996.xhtml?oid=5453"
+              }
+            ],
+            "value": "1996-01"
+          }
+        ]
+      },
       "torqueNm": 231,
       "torqueRpm": "2800",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "typeRemark": "export model for Italy",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 4745 (from 03.1990)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-250-Turbodiesel-station-wagon--S-124-D-25-A-1993---1996.xhtml?oid=5453"
+              }
+            ],
+            "value": "a total of 4745 (from 03.1990)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -8197,20 +9100,6 @@
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
-    },
-    "e-250-turbodiesel-t-124-188": {
-      "code": "124.188",
-      "engineType": "602.962",
-      "from": "1994",
-      "name": "E 250 Turbodiesel T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "combined *"
     },
     "e-280-124-028": {
       "acceleration": "5-speed manual transmission: 9.1 s | 4-speed automatic transmission: 8.8 s | 5-speed automatic transmission: 8.9 s",
@@ -8494,7 +9383,7 @@
       "wheels": "light-alloy wheels",
       "width": "1740 mm"
     },
-    "e-280-station-wagon-124-088": {
+    "e-280-t-124-088": {
       "acceleration": "5-speed manual transmission: 9.4 s | 4-speed automatic transmission: 9.2 s | 5-speed automatic transmission: 9.3 s",
       "boreAndStroke": "89.9 x 73.5 mm",
       "camshaftDrive": "double roller chain",
@@ -8508,11 +9397,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 104 E 28 / 104.942",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "104.942"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-124-E-28-1993---1996.xhtml?oid=5450"
+              }
+            ],
+            "value": "M 104 E 28 / 104.942"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.69 | 4-speed automatic transmission: 3.06 | 5-speed automatic transmission: 3.69",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-124-E-28-1993---1996.xhtml?oid=5450"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 8.3 / 10.3 / 14.8 l | 4-speed automatic transmission: 8.9 / 10.9 / 13.6 l | 5-speed automatic transmission: 8.7 / 10.7 / 14.4 l",
@@ -8529,7 +9460,7 @@
       "kerbWeight": "1590 kg; from 03.1994: 1600 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 218 km/h | 4-speed automatic transmission: 213 km/h | 5-speed automatic transmission: 213 km/h",
-      "name": "E 280 station wagon",
+      "name": "E 280 T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 69,000.00 03.1994: DM 70,840.00 08.1994: DM 71,472.50 05.1995: DM 72,047.50",
       "productionPeriod": "07.1993 - 02.1996",
@@ -8540,17 +9471,63 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-124-E-28-1993---1996.xhtml?oid=5450"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-02",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-124-E-28-1993---1996.xhtml?oid=5450"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
       "torqueNm": 270,
       "torqueRpm": "3750",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 R 15 91 V; with sports suspension: 205/60 ZR 15",
-      "unitsProduced": "a total of 12,177 (from 07.1992)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-280-station-wagon--S-124-E-28-1993---1996.xhtml?oid=5450"
+              }
+            ],
+            "value": "a total of 12,177 (from 07.1992)"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -8558,20 +9535,6 @@
       "wheelbase": "2800 mm",
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
-    },
-    "e-280-t-124-088": {
-      "code": "124.088",
-      "engineType": "104.942",
-      "from": "1994",
-      "name": "E 280 T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "combined *"
     },
     "e-300-4matic-124-230": {
       "acceleration": "1: 9.1 s",
@@ -8726,71 +9689,6 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-300-4matic-station-wagon-124-290": {
-      "acceleration": "1: 9.8 s",
-      "boreAndStroke": "88.5 x 80.2 mm",
-      "camshaftDrive": "single roller chain",
-      "clutch": "1: hydraulic torque converter in automatic transmission",
-      "code": "124.290",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "9.2",
-      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
-      "designName": "S 124 E 30 4-M",
-      "displacement": "2960 cc",
-      "drivenWheels": "4MATIC all-wheel drive systempermanent rear-wheel drive; front-wheel drive is automatically engaged when needed",
-      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 35% front, 65% rear)",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 103 E 30 / 103.985",
-      "finalDriveRatio": "1: front/rear: 3.29",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1993-07",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "1: 10.0 / 12.3 / 14.6 l",
-      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
-      "fuelTank": "behind the rear axle / 72 l",
-      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "2260 kg; from 03.1994: 2300 kg",
-      "height": "1498 mm (with roof rails)",
-      "kerbWeight": "1670 kg; from 03.1994: 1690 kg",
-      "length": "4765 mm",
-      "maximumSpeed": "1: 204 km/h",
-      "name": "E 300 4MATIC station wagon",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "05.1993: DM 91,022.50 03.1994: DM 92,862.50",
-      "productionPeriod": "07.1993 - 04.1995",
-      "ratedOutput": "180 hp / 132 kW at 5700 rpm",
-      "ratedTorque": "255 Nm at 4400 rpm",
-      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension with hydropneumatic level control",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-4MATIC-station-wagon--S-124-E-30-4-M-1993---1995.xhtml?oid=5456"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1995-04",
-      "torqueNm": 255,
-      "torqueRpm": "4400",
-      "track": "1497 / 1485 mm",
-      "tyres": "195/65 R 15 91 V",
-      "unitsProduced": "a total of 12,094 (from 08.1986)",
-      "valveOperation": "1 overhead camshaft",
-      "valves": "1 intake, 1 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2",
-      "wheelbase": "2800 mm",
-      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
-      "width": "1740 mm"
-    },
     "e-300-diesel-124-131": {
       "acceleration": "5-speed manual transmission: 13.0 s | 4-speed automatic transmission: 13.0 s",
       "boreAndStroke": "87.0 x 84.0 mm",
@@ -8882,7 +9780,7 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-300-diesel-station-wagon-124-191": {
+    "e-300-diesel-t-124-191": {
       "acceleration": "5-speed manual transmission: 13.7 s | 4-speed automatic transmission: 13.7 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -8896,11 +9794,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 606 D 30 / 606.910",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "606.910"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Diesel-station-wagon--S-124-D-302-1993---1996.xhtml?oid=5449"
+              }
+            ],
+            "value": "OM 606 D 30 / 606.910"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.67 | 4-speed automatic transmission: 3.07",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Diesel-station-wagon--S-124-D-302-1993---1996.xhtml?oid=5449"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 5.9 / 7.7 / 9.9 l | 4-speed automatic transmission: 6.5 / 8.5 / 9.4 l",
@@ -8917,7 +9857,7 @@
       "kerbWeight": "1580 kg; from 03.1994: 1590 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 187 km/h",
-      "name": "E 300 Diesel station wagon",
+      "name": "E 300 Diesel T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 65,377.50 03.1994: DM 67,217.50 08.1994: DM 68,425.00 05.1995: DM 69,000.00",
       "productionPeriod": "12.1992 / 07.1993 - 02.1996",
@@ -8929,17 +9869,63 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Diesel-station-wagon--S-124-D-302-1993---1996.xhtml?oid=5449"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-02",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Diesel-station-wagon--S-124-D-302-1993---1996.xhtml?oid=5449"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
       "torqueNm": 210,
       "torqueRpm": "2200 - 4600",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "9071",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "9,071"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Diesel-station-wagon--S-124-D-302-1993---1996.xhtml?oid=5449"
+              }
+            ],
+            "value": "9071"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -8948,49 +9934,160 @@
       "wheels": "sheet-steel wheels (light-alloy wheels optional)",
       "width": "1740 mm"
     },
-    "e-300-diesel-t-124-191": {
-      "code": "124.191",
-      "engineType": "606.910",
-      "from": "1992",
-      "name": "E 300 Diesel T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "9,071"
-    },
     "e-300-t-4matic-124-290": {
+      "acceleration": "1: 9.8 s",
+      "boreAndStroke": "88.5 x 80.2 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "124.290",
-      "engineType": "103.985",
-      "from": "1994",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.2",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "S 124 E 30 4-M",
+      "displacement": "2960 cc",
+      "drivenWheels": "4MATIC all-wheel drive systempermanent rear-wheel drive; front-wheel drive is automatically engaged when needed",
+      "driveshaft": "from power divider (integral part of automatic transmission) via single-piece cardan shaft on front-axle differential and via divided cardan shaft on rear-axle differential (power distribution 35% front, 65% rear)",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "103.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-4MATIC-station-wagon--S-124-E-30-4-M-1993---1995.xhtml?oid=5456"
+              }
+            ],
+            "value": "M 103 E 30 / 103.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: front/rear: 3.29",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-4MATIC-station-wagon--S-124-E-30-4-M-1993---1995.xhtml?oid=5456"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1: 10.0 / 12.3 / 14.6 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "behind the rear axle / 72 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2260 kg; from 03.1994: 2300 kg",
+      "height": "1498 mm (with roof rails)",
+      "kerbWeight": "1670 kg; from 03.1994: 1690 kg",
+      "length": "4765 mm",
+      "maximumSpeed": "1: 204 km/h",
       "name": "E 300 T 4MATIC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "05.1993: DM 91,022.50 03.1994: DM 92,862.50",
+      "productionPeriod": "07.1993 - 04.1995",
+      "ratedOutput": "180 hp / 132 kW at 5700 rpm",
+      "ratedTorque": "255 Nm at 4400 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-4MATIC-station-wagon--S-124-E-30-4-M-1993---1995.xhtml?oid=5456"
         }
       ],
-      "to": "1995",
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1995"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-4MATIC-station-wagon--S-124-E-30-4-M-1993---1995.xhtml?oid=5456"
+              }
+            ],
+            "value": "1995-04"
+          }
+        ]
+      },
+      "torqueNm": 255,
+      "torqueRpm": "4400",
+      "track": "1497 / 1485 mm",
+      "tyres": "195/65 R 15 91 V",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-4MATIC-station-wagon--S-124-E-30-4-M-1993---1995.xhtml?oid=5456"
+              }
+            ],
+            "value": "a total of 12,094 (from 08.1986)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2",
+      "wheelbase": "2800 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1740 mm"
     },
     "e-300-turbo-124-133": {
-      "code": "124.133",
-      "engineType": "603.960",
-      "from": "1993-07",
-      "name": "E 300 Turbo",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/w124"
-        }
-      ],
-      "to": "1995-06",
-      "unitsProduced": "combined *"
-    },
-    "e-300-turbodiesel-124-133": {
       "acceleration": "1: 10.9 s",
       "boreAndStroke": "87.0 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -9004,7 +10101,28 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "OM 603 D 30 A / 603.960",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w124"
+              }
+            ],
+            "value": "603.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Turbodiesel--W-124-D-30-A-1993---1995.xhtml?oid=5168"
+              }
+            ],
+            "value": "OM 603 D 30 A / 603.960"
+          }
+        ]
+      },
       "finalDriveRatio": "1: 2.65",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
       "frame": "steel unit body",
@@ -9025,7 +10143,7 @@
       "kerbWeight": "1490 kg; from 03.1994: 1510 kg",
       "length": "4740 mm",
       "maximumSpeed": "1: 202 km/h",
-      "name": "E 300 Turbodiesel",
+      "name": "E 300 Turbo",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 66,815.00 03.1994: DM 68,655.00 08.1994: DM 70,035.00",
       "productionPeriod": "07.1993 - 06.1995",
@@ -9035,6 +10153,10 @@
       "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
+        {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/w124"
+        },
         {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Turbodiesel--W-124-D-30-A-1993---1995.xhtml?oid=5168"
@@ -9046,7 +10168,28 @@
       "torqueRpm": "2400",
       "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 R 15 91 H; with sports suspension: 205/60 R 15 91 H",
-      "unitsProduced": "a total of 38,908 (from 05.1985)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-300-Turbodiesel--W-124-D-30-A-1993---1995.xhtml?oid=5168"
+              }
+            ],
+            "value": "a total of 38,908 (from 05.1985)"
+          }
+        ]
+      },
       "valveOperation": "1 overhead camshaft",
       "valves": "1 intake, 1 exhaust / overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -9450,18 +10593,157 @@
       "width": "1740 mm"
     },
     "e-320-124-052": {
+      "acceleration": "4-speed automatic transmission: 7.9 s | 5-speed automatic transmission: 7.9 s | 5-speed manual transmission: 8.3 s",
+      "boreAndStroke": "89.9 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed manual transmission: dry single-disc clutch",
       "code": "124.052",
-      "engineType": "104.992",
-      "from": "1994",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "C 124 E 32",
+      "displacement": "3199 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "104.992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-Coupe--C-124-E-32-1993---1996.xhtml?oid=4578"
+              }
+            ],
+            "value": "M 104 E 32 / 104.992"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 3.06 | 5-speed automatic transmission: 3.69 | 5-speed manual transmission: 3.06",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-Coupe--C-124-E-32-1993---1996.xhtml?oid=4578"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "4-speed automatic transmission: 8.2 / 10.0 / 14.7 l | 5-speed automatic transmission: 8.6 / 10.1 / 14.6 l | 5-speed manual transmission: 8.2 / 10.0 / 14.7 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59 | 5-speed manual transmission: I. 4.15; II. 2.52; III. 1.69; IV. 1.24; V. 1.0; R. 4.15",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: optional | 5-speed automatic transmission: optional | 5-speed manual transmission: as standard",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system | 5-speed manual transmission: change-speed gear",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission | 5-speed manual transmission: 5-speed manual transmission",
+      "grossWeight": "1980 kg; from 03.1994: 1985 kg",
+      "height": "1395 mm (\"Sportline\": 1376 mm)",
+      "kerbWeight": "1490 kg; from 03.1994: 1500 kg",
+      "length": "4655 mm",
+      "maximumSpeed": "4-speed automatic transmission: 230 km/h | 5-speed automatic transmission: 230 km/h | 5-speed manual transmission: 235 km/h",
       "name": "E 320",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "05.1993: DM 84,410.00 03.1994: DM 85,617.50 08.1994: DM 86,882.50 05.1995: DM 89,067.50",
+      "productionPeriod": "07.1993 - 03.1996",
+      "ratedOutput": "220 hp / 162 kW at 5500 rpm",
+      "ratedTorque": "310 Nm at 3750 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-Coupe--C-124-E-32-1993---1996.xhtml?oid=4578"
         }
       ],
-      "to": "1996",
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-Coupe--C-124-E-32-1993---1996.xhtml?oid=4578"
+              }
+            ],
+            "value": "1996-03"
+          }
+        ]
+      },
+      "torqueNm": 310,
+      "torqueRpm": "3750",
+      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
+      "tyres": "195/65 ZR 15; with sports suspension: 205/60 ZR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-Coupe--C-124-E-32-1993---1996.xhtml?oid=4578"
+              }
+            ],
+            "value": "a total of 13,768 (from 07.1992, incl. E 36 AMG)"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "e-320-124-066": {
       "acceleration": "5-speed manual transmission: 9.2 s | 4-speed automatic transmission: 8.5 s | 5-speed automatic transmission: 8.5 s",
@@ -9575,72 +10857,7 @@
       "wheels": "light-alloy wheels",
       "width": "1740 mm"
     },
-    "e-320-coupe-124-052": {
-      "acceleration": "4-speed automatic transmission: 7.9 s | 5-speed automatic transmission: 7.9 s | 5-speed manual transmission: 8.3 s",
-      "boreAndStroke": "89.9 x 84.0 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed automatic transmission: hydraulic torque converter in automatic transmission | 5-speed manual transmission: dry single-disc clutch",
-      "code": "124.052",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "10.0",
-      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
-      "designName": "C 124 E 32",
-      "displacement": "3199 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 104 E 32 / 104.992",
-      "finalDriveRatio": "4-speed automatic transmission: 3.06 | 5-speed automatic transmission: 3.69 | 5-speed manual transmission: 3.06",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
-      "frame": "steel unit body",
-      "from": "1993-07",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "4-speed automatic transmission: 8.2 / 10.0 / 14.7 l | 5-speed automatic transmission: 8.6 / 10.1 / 14.6 l | 5-speed manual transmission: 8.2 / 10.0 / 14.7 l",
-      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59 | 5-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; V. 0.75; R. 5.59 | 5-speed manual transmission: I. 4.15; II. 2.52; III. 1.69; IV. 1.24; V. 1.0; R. 4.15",
-      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 5-speed automatic transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever",
-      "gearboxAvailability": "4-speed automatic transmission: optional | 5-speed automatic transmission: optional | 5-speed manual transmission: as standard",
-      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 5-speed automatic transmission: planetary gear system | 5-speed manual transmission: change-speed gear",
-      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 5-speed automatic transmission: 5-speed automatic transmission | 5-speed manual transmission: 5-speed manual transmission",
-      "grossWeight": "1980 kg; from 03.1994: 1985 kg",
-      "height": "1395 mm (\"Sportline\": 1376 mm)",
-      "kerbWeight": "1490 kg; from 03.1994: 1500 kg",
-      "length": "4655 mm",
-      "maximumSpeed": "4-speed automatic transmission: 230 km/h | 5-speed automatic transmission: 230 km/h | 5-speed manual transmission: 235 km/h",
-      "name": "E 320 Coupe",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "05.1993: DM 84,410.00 03.1994: DM 85,617.50 08.1994: DM 86,882.50 05.1995: DM 89,067.50",
-      "productionPeriod": "07.1993 - 03.1996",
-      "ratedOutput": "220 hp / 162 kW at 5500 rpm",
-      "ratedTorque": "310 Nm at 3750 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-Coupe--C-124-E-32-1993---1996.xhtml?oid=4578"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1996-03",
-      "torqueNm": 310,
-      "torqueRpm": "3750",
-      "track": "1501 / 1491 mm (\"Sportline\": 1518 / 1509 mm",
-      "tyres": "195/65 ZR 15; with sports suspension: 205/60 ZR 15",
-      "unitsProduced": "a total of 13,768 (from 07.1992, incl. E 36 AMG)",
-      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "6 1/2 J x 15 H 2; with sports suspension: 7 J x 15 H 2",
-      "wheelbase": "2715 mm",
-      "wheels": "light-alloy wheels",
-      "width": "1740 mm"
-    },
-    "e-320-station-wagon-124-092": {
+    "e-320-t-124-092": {
       "acceleration": "5-speed manual transmission: 8.6 s | 4-speed automatic transmission: 8.2 s | 5-speed automatic transmission: 8.2 s",
       "boreAndStroke": "89.9 x 84.0 mm",
       "camshaftDrive": "double roller chain",
@@ -9654,11 +10871,53 @@
       "drivenWheels": "rear wheels",
       "driveshaft": "divided cardan shaft",
       "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 104 E 32 / 104.992",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "104.992"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-station-wagon--S-124-E-32-1993---1996.xhtml?oid=5457"
+              }
+            ],
+            "value": "M 104 E 32 / 104.992"
+          }
+        ]
+      },
       "finalDriveRatio": "5-speed manual transmission: 3.06 | 4-speed automatic transmission: 3.06 | 5-speed automatic transmission: 3.69",
       "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; internally ventilated four-wheel disc brakes",
       "frame": "steel unit body",
-      "from": "1993-07",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1994"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-station-wagon--S-124-E-32-1993---1996.xhtml?oid=5457"
+              }
+            ],
+            "value": "1993-07"
+          }
+        ]
+      },
       "frontSprings": "coil springs, torsion bar stabiliser",
       "frontSuspension": "A-arm / shock-absorber strut",
       "fuelConsumption": "5-speed manual transmission: 8.8 / 10.9 / 15.1 l | 4-speed automatic transmission: 9.4 / 11.4 / 14.6 l | 5-speed automatic transmission: 9.0 / 10.9 / 15.1 l",
@@ -9675,7 +10934,7 @@
       "kerbWeight": "1590 kg; from 03.1994: 1600 kg",
       "length": "4765 mm",
       "maximumSpeed": "5-speed manual transmission: 225 km/h | 4-speed automatic transmission: 220 km/h | 5-speed automatic transmission: 220 km/h",
-      "name": "E 320 station wagon",
+      "name": "E 320 T",
       "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
       "prices": "05.1993: DM 78,142.50 03.1994: DM 79,982.50 08.1994: DM 81,477.50 05.1995: DM 82,052.50",
       "productionPeriod": "07.1993 - 02.1996",
@@ -9686,17 +10945,63 @@
       "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
+          "retrieved": "2026-12-24",
+          "url": "https://sportlichleicht.com/models/s124"
+        },
+        {
           "retrieved": "2026-12-28",
           "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-station-wagon--S-124-E-32-1993---1996.xhtml?oid=5457"
         }
       ],
       "steering": "recirculating-ball power steering",
-      "to": "1996-02",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-station-wagon--S-124-E-32-1993---1996.xhtml?oid=5457"
+              }
+            ],
+            "value": "1996-02"
+          }
+        ]
+      },
       "torqueNm": 310,
       "torqueRpm": "3750",
       "track": "1497 mm (\"Sportline\": 1518 / 1509 mm",
       "tyres": "195/65 ZR 15; with sports suspension: 205/60 ZR 15",
-      "unitsProduced": "a total of 18,368 (from 07.1992, incl. E 36 AMG)",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/s124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-320-station-wagon--S-124-E-32-1993---1996.xhtml?oid=5457"
+              }
+            ],
+            "value": "a total of 18,368 (from 07.1992, incl. E 36 AMG)"
+          }
+        ]
+      },
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -9704,20 +11009,6 @@
       "wheelbase": "2800 mm",
       "wheels": "light-alloy wheels",
       "width": "1740 mm"
-    },
-    "e-320-t-124-092": {
-      "code": "124.092",
-      "engineType": "104.992",
-      "from": "1994",
-      "name": "E 320 T",
-      "sources": [
-        {
-          "retrieved": "2026-12-24",
-          "url": "https://sportlichleicht.com/models/s124"
-        }
-      ],
-      "to": "1996",
-      "unitsProduced": "combined *"
     },
     "e-36-amg-124-066": {
       "acceleration": "1: 7.2 s",
@@ -9822,71 +11113,6 @@
           }
         ]
       },
-      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
-      "valves": "2 intake, 2 exhaust / V-shaped overhead",
-      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
-      "wheelRims": "7 1/2 J x 17 H 2",
-      "wheelbase": "2715 mm",
-      "wheels": "light-alloy wheels",
-      "width": "1740 mm"
-    },
-    "e-36-amg-coupe-124-052": {
-      "acceleration": "1: 7.0 s",
-      "boreAndStroke": "91.0 x 92.4 mm",
-      "camshaftDrive": "double roller chain",
-      "clutch": "1: hydraulic torque converter in automatic transmission",
-      "code": "124.052",
-      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
-      "compressionRatio": "10.5",
-      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
-      "designName": "C 124 E 36",
-      "displacement": "3604 cc",
-      "drivenWheels": "rear wheels",
-      "driveshaft": "divided cardan shaft",
-      "engineLayout": "front, longitudinal; vertical",
-      "engineType": "M 104 E 36 AMG / 104.9936",
-      "finalDriveRatio": "1: 2.82",
-      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; internally ventilated four-wheel disc brakes",
-      "frame": "steel unit body",
-      "from": "1993-09",
-      "frontSprings": "coil springs, torsion bar stabiliser",
-      "frontSuspension": "A-arm / shock-absorber strut",
-      "fuelConsumption": "1: 8.5 / 10.4 / 13.4 l",
-      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
-      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
-      "fuelTank": "above the rear axle / 70 l",
-      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
-      "gearShift": "1: central floor gear shift lever",
-      "gearboxAvailability": "1: as standard",
-      "gearboxDesign": "1: planetary gear system",
-      "gearing": "1: 4-speed automatic transmission",
-      "grossWeight": "1980 kg; from 03.1994: 1985 kg",
-      "height": "1385 mm",
-      "kerbWeight": "1540 kg",
-      "length": "4655 mm",
-      "maximumSpeed": "1: 250 km/h",
-      "name": "E 36 AMG Coupe",
-      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
-      "prices": "09.1993: DM 122,072.50 08.1994: DM 123,855.00 05.1995: DM 126,960.00",
-      "productionPeriod": "09.1993 - 05.1996",
-      "ratedOutput": "272 hp / 200 kW at 5750 rpm",
-      "ratedTorque": "385 Nm at 3750 - 4500 rpm",
-      "rearSprings": "coil springs, torsion bar stabiliser",
-      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
-      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
-      "sources": [
-        {
-          "retrieved": "2026-12-28",
-          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-36-AMG-Coupe--C-124-E-36-1993---1996.xhtml?oid=4580"
-        }
-      ],
-      "steering": "recirculating-ball power steering",
-      "to": "1996-05",
-      "torqueNm": 385,
-      "torqueRpm": "3750 - 4500",
-      "track": "1516 / 1507 mm",
-      "tyres": "225/45 ZR 17",
-      "unitsProduced": "not separately documented",
       "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
       "valves": "2 intake, 2 exhaust / V-shaped overhead",
       "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
@@ -10357,18 +11583,157 @@
       "width": "1796 mm"
     },
     "e36-amg-124-052": {
+      "acceleration": "1: 7.0 s",
+      "boreAndStroke": "91.0 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "124.052",
-      "engineType": "104.993",
-      "from": "1993",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "10.5",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "C 124 E 36",
+      "displacement": "3604 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "104.993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-36-AMG-Coupe--C-124-E-36-1993---1996.xhtml?oid=4580"
+              }
+            ],
+            "value": "M 104 E 36 AMG / 104.9936"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; internally ventilated four-wheel disc brakes",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1993"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-36-AMG-Coupe--C-124-E-36-1993---1996.xhtml?oid=4580"
+              }
+            ],
+            "value": "1993-09"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "A-arm / shock-absorber strut",
+      "fuelConsumption": "1: 8.5 / 10.4 / 13.4 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "microprocessor-controlled injection system with hot-film air-mass sensor (HFM)",
+      "fuelTank": "above the rear axle / 70 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "1980 kg; from 03.1994: 1985 kg",
+      "height": "1385 mm",
+      "kerbWeight": "1540 kg",
+      "length": "4655 mm",
+      "maximumSpeed": "1: 250 km/h",
       "name": "E36 AMG",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1993: DM 122,072.50 08.1994: DM 123,855.00 05.1995: DM 126,960.00",
+      "productionPeriod": "09.1993 - 05.1996",
+      "ratedOutput": "272 hp / 200 kW at 5750 rpm",
+      "ratedTorque": "385 Nm at 3750 - 4500 rpm",
+      "rearSprings": "coil springs, torsion bar stabiliser",
+      "rearSuspension": "multilink suspension (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorber struts / gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c124"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-36-AMG-Coupe--C-124-E-36-1993---1996.xhtml?oid=4580"
         }
       ],
-      "to": "1996",
-      "unitsProduced": "combined *"
+      "steering": "recirculating-ball power steering",
+      "to": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "1996"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-36-AMG-Coupe--C-124-E-36-1993---1996.xhtml?oid=4580"
+              }
+            ],
+            "value": "1996-05"
+          }
+        ]
+      },
+      "torqueNm": 385,
+      "torqueRpm": "3750 - 4500",
+      "track": "1516 / 1507 mm",
+      "tyres": "225/45 ZR 17",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c124"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/E-36-AMG-Coupe--C-124-E-36-1993---1996.xhtml?oid=4580"
+              }
+            ],
+            "value": "not separately documented"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts (intake camshaft adjustable)",
+      "valves": "2 intake, 2 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 1/2 J x 17 H 2",
+      "wheelbase": "2715 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1740 mm"
     },
     "e36-amg-124-092": {
       "acceleration": "1: 7.2 s",
