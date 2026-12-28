@@ -1,9 +1,9 @@
-import { Alert, Anchor, Box, List, ListItem, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableTr, Text } from "@mantine/core"
+import { Alert, Anchor, Box, List, ListItem, Text } from "@mantine/core"
 import { TriangleAlert } from "lucide-react"
 import type { ReactNode } from "react"
-import type { Source } from "../../src/definitions.ts"
 import type { Page } from "../../src/derive.ts"
-import { RowActions } from "./row-actions.tsx"
+import { Cited, sourceAnchor } from "./cited.tsx"
+import { FactTable } from "./fact-table.tsx"
 import { Section } from "./sections.tsx"
 import { HostTables } from "./host-tables.tsx"
 import { LinkList } from "./link-list.tsx"
@@ -12,97 +12,9 @@ import { Tables } from "./tables.tsx"
 
 /* The parts a record's page is made of. All text in them is from contributors and is shown as text. */
 
-/** A source as its title or address, with when it was read and its archived copy. */
-function Cited({ source: { url, title, retrieved, archive } }: Readonly<{ source: Source }>): ReactNode {
-  return (
-    <span>
-      <Anchor href={url} inherit>
-        {title ?? url}
-      </Anchor>
-      {retrieved === undefined ? "" : `, read ${retrieved}`}
-      {archive === undefined ? null : (
-        <>
-          {" ("}
-          <Anchor href={archive} inherit>
-            archived
-          </Anchor>
-          )
-        </>
-      )}
-    </span>
-  )
-}
-
-/** The address within a page of one of its sources, by its place in the list. */
-const sourceAnchor = (place: number): string => `source-${String(place + 1)}`
-
-/** A source cited from within a page: its number in the page's list of sources, so that a long address is written once. One that is not in the list is given in full. */
-function Referred({ source, listed }: Readonly<{ source: Source; listed: readonly Source[] }>): ReactNode {
-  const place = listed.findIndex(({ url }) => url === source.url)
-
-  return place === -1 ? (
-    <Cited source={source} />
-  ) : (
-    <Anchor href={`#${sourceAnchor(place)}`} inherit>
-      {` [${String(place + 1)}]`}
-    </Anchor>
-  )
-}
-
-/** The cell that asks for one fact to be changed. */
-function Fact({ page, label, value, files }: Readonly<{ page: Page; label: string; value: string; files: readonly string[] }>): ReactNode {
-  const name = `${label} of ${page.title}`
-
-  return (
-    <TableTd w={1}>
-      <RowActions name={name} path={`/${page.id}`} files={files} says={`${label}: ${value}`} />
-    </TableTd>
-  )
-}
-
-/** What it is: its type, its facts and what limits it. */
-export function Context({ page }: Readonly<{ page: Page }>): ReactNode {
-  return (
-    <TableScrollContainer minWidth={0} type="native" mb="md">
-      <Table variant="vertical">
-        <TableTbody>
-          <TableTr>
-            <TableTh>Type</TableTh>
-            <TableTd>{page.type}</TableTd>
-            <Fact page={page} label="Type" value={page.type} files={page.files} />
-          </TableTr>
-          {page.facts.map(({ label, value, files, disputed }) => (
-            <TableTr key={label}>
-              <TableTh>{label}</TableTh>
-              <TableTd>
-                {value}
-                {disputed === undefined ? null : (
-                  <List size="sm" withPadding>
-                    {disputed.map((each) => (
-                      <ListItem key={each.value}>
-                        {each.value}
-                        {each.sources.map((source) => <Referred key={source.url} source={source} listed={page.sources} />)}
-                      </ListItem>
-                    ))}
-                  </List>
-                )}
-              </TableTd>
-              <Fact page={page} label={label} value={disputed === undefined ? value : disputed.map((each) => each.value).join(" or ")} files={files} />
-            </TableTr>
-          ))}
-          {page.only.length === 0 ? null : (
-            <TableTr>
-              <TableTh>Only</TableTh>
-              <TableTd>
-                <Phrase parts={page.only} />
-              </TableTd>
-              <Fact page={page} label="Only" value={page.only.map((part) => (typeof part === "string" ? part : part.text)).join("")} files={page.onlyFiles} />
-            </TableTr>
-          )}
-        </TableTbody>
-      </Table>
-    </TableScrollContainer>
-  )
+/** What it is: its type, its facts and what limits it. Only what the table shows is handed to the browser. */
+export function Context({ page: { id, title, type, files, facts, only, onlyFiles, sources } }: Readonly<{ page: Page }>): ReactNode {
+  return <FactTable page={{ id, title, type, files, facts, only, onlyFiles, sources }} />
 }
 
 export function Warning({ page }: Readonly<{ page: Page }>): ReactNode {

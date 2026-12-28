@@ -1,15 +1,19 @@
 "use client"
 
-import type { ReactNode } from "react"
+import { type ReactNode, useEffect, useState } from "react"
 import { correctionUrl, sourceUrl } from "../../src/github.ts"
 import * as styles from "./row-actions.css.ts"
 
 /**
  * The actions for one row or fact, as icons that name what they are about to a screen reader.
- * Drawn in the browser's half so that a page carries each row's few words once, not the addresses built from them a second time.
+ * Added once the page is in the browser: the addresses are long, and the built site would pass GitHub Pages' size limit carrying two for every row. The page's own links for improving it are in the built page.
  */
 export function RowActions({ name, path, files, says }: Readonly<{ name: string; path: string; files: readonly string[]; says: string }>): ReactNode {
   const [file] = files
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => { setMounted(true) }, [])
+  // The room is kept, so that nothing moves when the buttons arrive.
+  if (!mounted) return <span className={file === undefined ? styles.room : styles.rooms} />
 
   return (
     <span className={styles.actions} data-pagefind-ignore>
