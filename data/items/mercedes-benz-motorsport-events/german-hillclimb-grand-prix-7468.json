@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "06.08.1939",
+  "designation": "Großer Bergpreis von Deutschland am Großglockner",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "12.6 km",
+  "name": "German Hillclimb Grand Prix, 06.08.1939",
+  "raceDistance": "25.2 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/German-Hillclimb-Grand-Prix-1939.xhtml?oid=7468"
+    }
+  ],
+  "track": "Dorf Fusch – Fuscher Törl on the Grossglockner High Alpine Road in Austria",
+  "type": "item",
+  "winnersAverageSpeed": "75.1 km/h"
+}

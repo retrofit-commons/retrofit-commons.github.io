@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "04.07.1914",
+  "designation": "VI. Grand Prix de l'A.C.F.",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "37.631 km",
+  "name": "French Grand Prix, 04.07.1914",
+  "raceDistance": "752.620 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/French-Grand-Prix-1914.xhtml?oid=7440"
+    }
+  ],
+  "track": "Trinangular circuit near Lyon/France",
+  "type": "item",
+  "winnersAverageSpeed": "105.4 km/h"
+}

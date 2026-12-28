@@ -1,0 +1,16 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "28.03.1904",
+  "designation": "Course du Mille et du Kilometre sur la Promenade des Anglais",
+  "kind": "kinds/motorsport-event",
+  "name": "Nice Week, mile and kilometre races, 28.03.1904",
+  "raceDistance": "1 mile / 1 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Nice-week-1904-mile-and-kilometre-races.xhtml?oid=192333648"
+    }
+  ],
+  "track": "Promenade des Anglais, Nice",
+  "type": "item"
+}

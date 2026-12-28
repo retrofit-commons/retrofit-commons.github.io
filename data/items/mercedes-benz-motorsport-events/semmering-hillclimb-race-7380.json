@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "19.09.1909",
+  "designation": "XI. Bergfahrt Schottwien – Semmering",
+  "kind": "kinds/motorsport-event",
+  "name": "Semmering hillclimb race, 19.09.1909",
+  "raceDistance": "10.00 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Semmering-hillclimb-race-1909.xhtml?oid=7380"
+    }
+  ],
+  "track": "Schottwien – Semmering near Vienna/Austria",
+  "type": "item",
+  "winnersAverageSpeed": "84,3 km/h"
+}

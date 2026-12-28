@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "29.07.1900",
+  "kind": "kinds/motorsport-event",
+  "location": "Frankfort-Niederrad",
+  "name": "Frankfort/Main international track race, 29.07.1900",
+  "raceDistance": "48 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/FrankfurtMain-international-track-race-1900.xhtml?oid=7421"
+    }
+  ],
+  "track": "Horse race-track of the Frankfort Renn-Klub at Oberforsthaus",
+  "type": "item",
+  "winnersAverageSpeed": "47.5 km/h"
+}

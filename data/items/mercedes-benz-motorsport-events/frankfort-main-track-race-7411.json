@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "30.08.1903",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "1.609 km",
+  "location": "Frankfort-Niederrad",
+  "name": "Frankfort/Main track race, 30.08.1903",
+  "raceDistance": "16.09 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/FrankfortMain-track-race-1903.xhtml?oid=7411"
+    }
+  ],
+  "track": "Horse race-track of the Frankfort Renn-Klub at Oberforsthaus",
+  "type": "item"
+}

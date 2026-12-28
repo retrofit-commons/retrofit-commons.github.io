@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "24.08.1913 - 25.08.1913",
+  "designation": "Grand Prix du Royal Automobile-Club de Belgique",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "21.2 km",
+  "location": "Spa",
+  "name": "Grand Prix of the Belgian Automobile Club, 24.08.1913 - 25.08.1913",
+  "raceDistance": "381.6 km / 424.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Meeting-at-Spa-Grand-Prix-of-the-Belgian-Automobile-Club-1913.xhtml?oid=7372"
+    }
+  ],
+  "track": "Circuit near Spa/Belgium",
+  "type": "item",
+  "winnersAverageSpeed": "99.6 km/h / 90.5 km/h"
+}

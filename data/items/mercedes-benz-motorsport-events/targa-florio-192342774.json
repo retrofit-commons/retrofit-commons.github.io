@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "21.04.1907",
+  "designation": "II. Targa Florio",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "108 km",
+  "name": "Targa Florio, 21.04.1907",
+  "raceDistance": "432 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Targa-Florio-1907.xhtml?oid=192342774"
+    }
+  ],
+  "track": "Medio Circuito delle Madonie, Sicily/Italy",
+  "type": "item",
+  "winnersAverageSpeed": "57.952 (production cars)"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "31.05.1915",
+  "designation": "Indianapolis 500 Mile Sweepstakes",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "2.5 miles (4.023 km)",
+  "name": "500-mile race in Indianapolis, Indiana/USA, 31.05.1915",
+  "raceDistance": "500 miles (804.672 km)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-mile-race-in-Indianapolis-IndianaUSA-1915.xhtml?oid=7374"
+    }
+  ],
+  "track": "Indianapolis Motor Speedway in Indianapolis, Indiana/USA",
+  "type": "item",
+  "winnersAverageSpeed": "144.6 km/h"
+}
