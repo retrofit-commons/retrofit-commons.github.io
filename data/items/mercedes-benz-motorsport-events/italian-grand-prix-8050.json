@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "11.09.1921",
+  "designation": "Gran Premio Gentlemen",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "17.3 km",
+  "name": "Italian Grand Prix, 11.09.1921",
+  "raceDistance": "432.5 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Italian-Grand-Prix-1921.xhtml?oid=8050"
+    }
+  ],
+  "track": "Circuito Internazionale di Brescia Montichiari",
+  "type": "item",
+  "winnersAverageSpeed": "115.7 km/h"
+}

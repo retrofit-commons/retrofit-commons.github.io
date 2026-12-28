@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "30.05.1923",
+  "designation": "Indianapolis 500 Mile Sweepstakes",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "2,5 miles (4.0225 km)",
+  "name": "500-mile race in Indianapolis, Indiana/USA, 30.05.1923",
+  "raceDistance": "500 miles (804.5 km)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-mile-race-in-Indianapolis-1923.xhtml?oid=192060395"
+    }
+  ],
+  "track": "Indianapolis Motor Speedway in Indianapolis, Indiana/USA",
+  "type": "item"
+}

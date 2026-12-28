@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "12.09.1926",
+  "designation": "Rund um die Solitude",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "22.3 km",
+  "name": "Solitude race, 12.09.1926",
+  "raceDistance": "334.5 km (sports cars) / 446 km (racing cars)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Solitude-race-1926.xhtml?oid=8092"
+    }
+  ],
+  "track": "Solitude road circuit near Stuttgart/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "92.2 km/h (racing cars); 96.6 km/h (sports cars)"
+}

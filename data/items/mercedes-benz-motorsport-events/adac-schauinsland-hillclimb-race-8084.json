@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "17.08.1930",
+  "designation": "Internationales Rennen um den ADAC-Bergrekord am Schauinsland",
+  "kind": "kinds/motorsport-event",
+  "location": "Schauinsland",
+  "name": "ADAC Schauinsland hillclimb race, 17.08.1930",
+  "raceDistance": "12.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/ADAC-Schauinsland-hillclimb-race-1930.xhtml?oid=8084"
+    }
+  ],
+  "track": "Horben – Schauinslandpasshöhe near Freiburg im Breisgau/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "74.7 km/h"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "16.10.1955",
+  "designation": "39a Targa Florio",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "72.000 km",
+  "name": "Targa Florio, 16.10.1955",
+  "raceDistance": "936.000 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Targa-Florio-1955.xhtml?oid=7744"
+    }
+  ],
+  "track": "Piccolo Circuito delle Madonie, Sicily/Italy",
+  "type": "item",
+  "winnersAverageSpeed": "96.29 km/h"
+}

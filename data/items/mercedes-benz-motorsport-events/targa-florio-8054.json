@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "29.05.1921",
+  "designation": "XII. Targa Florio",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "108 km",
+  "name": "Targa Florio, 29.05.1921",
+  "raceDistance": "432 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Targa-Florio-1921.xhtml?oid=8054"
+    }
+  ],
+  "track": "Medio Circuito delle Madonie, Sicily/Italy",
+  "type": "item",
+  "winnersAverageSpeed": "57.9 (production cars)"
+}

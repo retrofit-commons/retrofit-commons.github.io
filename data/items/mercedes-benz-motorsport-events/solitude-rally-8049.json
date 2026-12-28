@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "18.09.1927",
+  "designation": "Rund um die Solitude",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "21,150 km",
+  "location": "Stuttgart",
+  "name": "Solitude rally, 18.09.1927",
+  "raceDistance": "21.150 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Solitude-race-1927.xhtml?oid=8049"
+    }
+  ],
+  "track": "Solitude road circuit near Stuttgart/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "99.7 km/h (racing cars)"
+}

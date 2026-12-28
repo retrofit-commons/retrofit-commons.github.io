@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "16.05.1925 - 17.05.1925",
+  "designation": "Rund um die Solitude",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "22.3 km",
+  "name": "Solitude race, 16.05.1925 - 17.05.1925",
+  "raceDistance": "111.5 km (sports and touring cars) / 223 km (racing cars)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Solitude-race-1925.xhtml?oid=8091"
+    }
+  ],
+  "track": "Solitude road circuit near Stuttgart/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "94.1 km/h (racing cars); 90.3 km/h (sports cars and touring cars)"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "19.07.1924",
+  "designation": "II. ADAC Eifelrundfahrt",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "33.2 km",
+  "name": "Eifel race, 19.07.1924",
+  "raceDistance": "332 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Eifel-race-1924.xhtml?oid=23001281"
+    }
+  ],
+  "track": "Road circuit in the Eifel region near Nideggen/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "60.8 km/h"
+}

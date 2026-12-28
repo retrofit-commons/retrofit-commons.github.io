@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "11.06.1955 - 12.06.1955",
+  "designation": "23e Grand Prix d'Endurance les 24 Heures du Mans",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "13.492 km",
+  "name": "Le Mans 24-hour race, 11.06.1955 - 12.06.1955",
+  "raceDistance": "24 hours",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Le-Mans-24-hour-race-1955.xhtml?oid=7749"
+    }
+  ],
+  "track": "Circuit des 24 Heures near Le Mans/France",
+  "type": "item"
+}

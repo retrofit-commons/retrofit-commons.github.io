@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "15.07.1928",
+  "designation": "III. Großer Preis von Deutschland für Sportwagen auf dem Nürburgring",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "28.265 km",
+  "name": "German Grand Prix, 15.07.1928",
+  "raceDistance": "508.77 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/German-Grand-Prix-1928.xhtml?oid=8077"
+    }
+  ],
+  "track": "Nürburgring near Adenau/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "103.9 km/h"
+}
