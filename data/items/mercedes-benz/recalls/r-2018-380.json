@@ -9,7 +9,7 @@
   "code": "R/2018/380",
   "date": "2019-02-24",
   "name": "Incorrect door lock operating lever on right side of vehicle may have been installed (UK R/2018/380)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. Manufacturer reference: SRV1819.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 910\" and states a build window, not a body code. The window is 2018-07-06 to 2018-10-29. Manufacturer reference: SRV1819.",
   "remedy": "Door locks are to be checked and replaced if necessary.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-07-06",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-10-29"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

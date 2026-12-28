@@ -9,7 +9,7 @@
   "code": "R/2002/069",
   "date": "2002-06-13",
   "name": "Brake pedal stop bracket concern (UK R/2002/069)",
-  "notes": "United Kingdom recall. DVSA names the model as \"VARIO RANGE\" and states a build window, not a body code. Manufacturer reference: 1660.",
+  "notes": "United Kingdom recall. DVSA names the model as \"VARIO RANGE\" and states a build window, not a body code. The window is 1996-01-01 to 2000-12-31. Manufacturer reference: 1660.",
   "remedy": "Install a supplementary brake pedal stop bracket.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "1996-01-01",
-      "of": "items/mercedes-benz/vario/built",
-      "to": "2000-12-31"
-    }
+    "items/mercedes-benz/vario",
+    "items/mercedes-benz/vario-bm670"
   ]
 }

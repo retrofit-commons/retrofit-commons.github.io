@@ -9,7 +9,7 @@
   "code": "R/2010/113",
   "date": "2010-08-25",
   "name": "Directional control may be lost (UK R/2010/113)",
-  "notes": "United Kingdom recall. DVSA names the model as \"VARIO RANGE\" and states a build window, not a body code. Manufacturer reference: C223.",
+  "notes": "United Kingdom recall. DVSA names the model as \"VARIO RANGE\" and states a build window, not a body code. The window is 2010-01-01 to 2010-08-04. Manufacturer reference: C223.",
   "remedy": "Recall the affected vehicles and replace polystop nut",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2010-01-01",
-      "of": "items/mercedes-benz/vario/built",
-      "to": "2010-08-04"
-    }
+    "items/mercedes-benz/vario",
+    "items/mercedes-benz/vario-bm670"
   ]
 }

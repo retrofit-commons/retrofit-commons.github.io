@@ -9,7 +9,7 @@
   "code": "R/2021/242",
   "date": "2021-08-31",
   "name": "The hydraulic power steering return line hoses may detach at their connection points (UK R/2021/242)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. Manufacturer reference: SRV2114.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER\" and states a build window, not a body code. The window is 2017-01-19 to 2020-07-07. Manufacturer reference: SRV2114.",
   "remedy": "Check the return line connections of the power steering and install a screw type clamp at the connection point if needed.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2017-01-19",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2020-07-07"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

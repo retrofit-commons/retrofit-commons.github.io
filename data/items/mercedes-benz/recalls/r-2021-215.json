@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10,
+  "authority": "organisations/driver-and-vehicle-standards-agency",
+  "category": "recall",
+  "causes": [
+    "The lock washer of the pin joining the brake pedal to the bearing pedestal could come loose."
+  ],
+  "code": "R/2021/215",
+  "date": "2021-06-11",
+  "name": "The lock washer of the pin joining the brake pedal to the bearing pedestal could come loose (UK R/2021/215)",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER MINIBUS\" and states a build window, not a body code. Manufacturer reference: TI 29.10X21159A.",
+  "remedy": "Provide additional securement of the bearing pedestal to the brake pedal by means of fitting an additional retaining ring.",
+  "sources": [
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-28",
+      "title": "DVSA vehicle recalls data (CSV)",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-07-08",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2019-08-21"
+    }
+  ]
+}

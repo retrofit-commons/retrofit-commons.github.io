@@ -10,7 +10,7 @@
   "date": "2019-11",
   "evidence": "official",
   "name": "communication (US 19V787000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C63, AMG C63S, AMG CLA45, AMG GLA45, AMG GT, AMG GT S, AMG S65, C 300, C300, C350, C350E, C400, C450, CLA250, GLA 250, GLC300, S550, S550 4MATIC, S550E, S600, S63, model years 2014, 2015, 2016, 2017. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C63, AMG C63S, AMG CLA45, AMG E63S, AMG GL63, AMG GLA45, AMG GLS63, AMG GT, AMG GT S, AMG S65, AMG SL63, AMG SLK55, B 250E, B-CLASS ELECTRIC, C 300, C250, C300, C350, C350E, C400, C450, CLA250, CLS 400, CLS 550, CLS 63S, CLS400, CLS550, CLS63, CLS63S, E250, E350, E400, E400 HYBRID, E550, E63, GL350, GL450, GL550, GLA 250, GLC300, GLK250, GLK350, GLS450, GLS550, S550, S550 4MATIC, S550E, S600, S63, SL400, SL550, SL63, SL65, SLK250, SLK300, SLK350, SLK55, SLK55 AMG, model years 2013, 2014, 2015, 2016, 2017. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA has initiated an Over the Air (OTA) remote update.  MBUSA will also notify owners, and dealers will check software for a successful OTA or update the communication module software as needed, free of charge.  The recall began December 23, 2019.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2019120008.",
   "sources": [
     {
@@ -21,10 +21,18 @@
   "type": "issue",
   "when": [
     "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-204",
     "items/mercedes-benz/c-class-205",
     "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/gl-class-x166",
     "items/mercedes-benz/gla-x156",
     "items/mercedes-benz/glc-x253",
-    "items/mercedes-benz/s-class-222"
+    "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/slk-r172"
   ]
 }

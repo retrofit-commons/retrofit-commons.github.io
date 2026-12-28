@@ -9,7 +9,7 @@
   "code": "R/2018/322",
   "date": "2018-12-21",
   "name": "The blind spot monitoring exit warning sub feature does not function as designed after the ignition is switched off (UK R/2018/322)",
-  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. Manufacturer reference: SRV1815.",
+  "notes": "United Kingdom recall. DVSA names the model as \"SPRINTER 907\" and states a build window, not a body code. The window is 2018-06-12 to 2018-07-10. Manufacturer reference: SRV1815.",
   "remedy": "Update both front door control units software on the affected vehicles.",
   "sources": [
     {
@@ -21,10 +21,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": "2018-06-12",
-      "of": "items/mercedes-benz/sprinter-906/built",
-      "to": "2018-07-10"
-    }
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
   ]
 }

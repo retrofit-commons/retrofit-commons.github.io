@@ -66,7 +66,7 @@ for (const row of rows) {
     code,
     date: day(column(row, "Launch Date")),
     name: `${concern.charAt(0).toUpperCase()}${concern.slice(1)} (UK ${code})`,
-    notes: `United Kingdom recall. DVSA names the model as "${model}" and states a build window, not a body code.${reference === "" ? "" : ` Manufacturer reference: ${reference}.`}`,
+    notes: `United Kingdom recall. DVSA names the model as "${model}" and states a build window, not a body code.${others.length === 0 ? "" : ` The window is ${from} to ${to}.`}${reference === "" ? "" : ` Manufacturer reference: ${reference}.`}`,
     remedy: column(row, "Remedy"),
     sources: [{ archive, retrieved, title: "DVSA vehicle recalls data (CSV)", url: file }],
     type: "issue",

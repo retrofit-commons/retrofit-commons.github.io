@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-28",
+  "name": "No recall identified for these series",
+  "noteType": "empty-search",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip"
+    },
+    {
+      "archive": "https://web.archive.org/web/20261206210025/https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv",
+      "retrieved": "2026-12-28",
+      "url": "https://www.check-vehicle-recalls.service.gov.uk/documents/RecallsFile.csv"
+    }
+  ],
+  "text": "No recall in the National Highway Traffic Safety Administration's recall files or in the Driver and Vehicle Standards Agency's recall data has been matched to these series by model name and years. Those data name models, not body codes, so a recall under a shared name may concern one of them. Other countries' recalls have not been searched.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/fintail-110",
+    "items/mercedes-benz/sl-w113",
+    "items/mercedes-benz/g-class-460-series",
+    "items/mercedes-benz/g-class-461",
+    "items/mercedes-benz/mb100",
+    "items/mercedes-benz/sk",
+    "items/mercedes-benz/vaneo-w414",
+    "items/mercedes-benz/zetros",
+    "items/mercedes-benz/b-class-w245"
+  ]
+}

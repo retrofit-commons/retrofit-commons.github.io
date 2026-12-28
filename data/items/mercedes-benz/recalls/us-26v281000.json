@@ -10,7 +10,7 @@
   "date": "2026-05",
   "evidence": "official",
   "name": "electrical system: instrument cluster/panel (US 26V281000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLE53 4MATIC+, AMG GT43, model years 2025, 2026. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG C43 4MATIC, AMG C63 S E 4MATIC+, AMG C63 S E PERFORMANCE 4MATIC+, AMG CLE53 4MATIC CABRIOLET, AMG CLE53 4MATIC COUPE, AMG CLE53 4MATIC+, AMG CLE53 4MATIC+ CABRIOLET, AMG E 53 4MATIC+, AMG E 53 4MATIC+ WAGON, AMG E 53 E 4MATIC+, AMG GLC43, AMG GLC43 4MATIC COUPE, AMG GLC43 COUPE, AMG GLC63 S E 4MATIC+, AMG GLC63 S E 4MATIC+ COUPE, AMG GT43, AMG SL43, AMG SL55 4MATIC+, AMG SL63 4MATIC+, AMG SL63 S E PERFORMANCE 4MATIC+, C 300, C 300 4MATIC, CLE 300 4MATIC, CLE 300 4MATIC CABRIOLET, CLE 300 4MATIC COUPE, CLE 450 4MATIC, CLE 450 4MATIC CABRIOLET, CLE 450 4MATIC COUPE, E 350, E 350 4MATIC, E 450 4MATIC, E 450 4MATIC ALL-TERRAIN, GLC 300, GLC 300 4MATIC, GLC 300 4MATIC COUPE, GLC 350 E 4MATIC, SL 680 4MATIC+, model years 2024, 2025, 2026. NHTSA names models and model years, not body codes. The model name also covers the four-door AMG GT.",
   "remedy": "Dealers will update the infotainment control unit software, free of charge. Owner notification letters were mailed June 29, 2026. MBUSA's number for this recall is 2026050004. Owners may contact MBUSA customer service at 1-800-367-6372. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning May 8, 2026.",
   "sources": [
     {
@@ -25,6 +25,10 @@
   "type": "issue",
   "when": [
     "items/mercedes-benz/amg-gt-c192",
-    "items/mercedes-benz/cle-c236"
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cle-c236",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/sl-r232"
   ]
 }

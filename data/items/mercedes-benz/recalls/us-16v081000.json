@@ -10,7 +10,7 @@
   "date": "2016-02",
   "evidence": "official",
   "name": "air bags: frontal (US 16V081000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C300, C350, C63, E350, E550, E63, GLK350, SLS, model years 2008, 2009, 2010, 2011, 2012, 2013, 2014. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for C230, C300, C320, C350, C63, E350, E550, E63, GL320, GL350, GL450, GL550, GLK350, ML320, ML350, ML450, ML550, ML63, R320, R350, SLK280, SLK350, SLK55, SLS, model years 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA will their notify owners, and Fiat Chrysler will notify the affected Chrysler owners.  Dealers for the respective brands will replace the driver's frontal air bag module, free of charge.  This recall began November 2016.  Mercedes-Benz owners may contact MBUSA customer service at 1-800-367-6372 and Chrysler owners may contact Fiat Chrysler customer service at 1-800-853-1403.",
   "sources": [
     {
@@ -20,9 +20,14 @@
   ],
   "type": "issue",
   "when": [
+    "items/mercedes-benz/c-class-203",
     "items/mercedes-benz/c-class-204",
     "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/gl-class-x164",
     "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/r-class-251",
+    "items/mercedes-benz/slk-r171",
     "items/mercedes-benz/sls-c197"
   ]
 }

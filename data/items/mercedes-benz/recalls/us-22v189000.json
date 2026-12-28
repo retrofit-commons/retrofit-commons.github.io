@@ -10,7 +10,7 @@
   "date": "2022-03",
   "evidence": "official",
   "name": "steering: steering wheel/handle bar (US 22V189000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG EQS, AMG SL55, AMG SL63, C 300, EQS 450, EQS 580, S 500 4MATIC, S 580, S 580 4MATIC, model years 2021, 2022. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG CLS53, AMG E53, AMG E63S, AMG EQS, AMG SL55, AMG SL63, C 300, CLS 450, E 350, E 450, EQS 450, EQS 580, S 500 4MATIC, S 580, S 580 4MATIC, model years 2021, 2022. NHTSA names models and model years, not body codes.",
   "remedy": "Dealers will update the hand detection control unit software for the DISTRONIC system, free of charge.  Owner notification letters were mailed May 6, 2022.  Owners may contact MBUSA customer service at 1-800-367-6372.  MBUSA's number for this recall is 2022040010.",
   "sources": [
     {
@@ -21,6 +21,8 @@
   "type": "issue",
   "when": [
     "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213",
     "items/mercedes-benz/eqs-v297",
     "items/mercedes-benz/s-class-223",
     "items/mercedes-benz/sl-r232"
