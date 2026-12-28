@@ -115,6 +115,6 @@ void test("words the shared type code accounts for do not make another variant, 
   const same: readonly (readonly [string, string])[] = [["E 200", "E 200 Coupe"], ["250 TD Turbo", "250 TD Turbodiesel"], ["E 300 Diesel T", "E 300 Diesel station wagon"], ["R 20 CDI LWB Rolling Chassis", "R 20 CDI long-wheelbase chassis"], ["250 C 2.8 Coupé", "250 C (2.8-liter engine)"], ["300 S Cabriolet", "300 S Cabriolet A"]]
   for (const [name, title] of same) assert.equal(matchVariant({ a: { name, code: "1" } }, title, "1"), "a", title)
   for (const title of ["R 20 long wheelbase", "R 20 BlueEFFICIENCY", "R 20 (ECE version)", "R 20 (M 111 engine)"]) assert.equal(matchVariant({ a: { name: "R 20", code: "1" } }, title, "1"), undefined, title)
-  assert.equal(matchVariant({ a: { name: "R 20 T", code: "1" }, b: { name: "R 20 LWB", code: "1" } }, "R 20", "1"), undefined)
+  assert.equal(matchVariant({ a: { name: "R 20 T", code: "1" }, b: { name: "R 20 Coupé", code: "1" } }, "R 20 5-door", "1"), undefined)
   assert.equal(matchVariant({ a: { name: "R 20 CDI", code: "1" } }, "R 20 CDI long-wheelbase chassis", "1"), undefined)
 })
