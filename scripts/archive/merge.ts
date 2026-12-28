@@ -22,8 +22,16 @@ const protection = (name: string): string | undefined => /\(special protection m
 /** Whether two names can be the same car's as far as protection goes: they differ only where both state a level. */
 const protectedAlike = (first: string, second: string): boolean => [protection(first), protection(second)].includes(undefined) || protection(first) === protection(second)
 
+/** Lower case without accents, since the archive writes both "Coupé" and "Coupe". */
+const unaccented = (name: string): string => name.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "")
+
 /** Names that differ only in spelling or in how the special protection models are described are one name. */
-const normalisedName = (name: string): string => english(name).toLowerCase()
+const normalisedName = (name: string): string => unaccented(english(name))
+  // The "Stroke Eight" cars are named with or without their suffix.
+  .replace(/\/8(?![0-9])/u, "")
+  .replace(/\bconvertible\b/u, "cabriolet")
+  // The body the archive leaves unsaid for the four-door car.
+  .replace(/\b(?:sedan|saloon|limousine)\b/u, "")
   // The saloons and roadsters renamed in 1993, from "600 SL" to "SL 600".
   .replace(/^(\d{3}) (sl|sel|sec|se)\b/u, "$2 $1")
   // AMG models sold both with and without the word for their supercharger.
@@ -34,15 +42,12 @@ const normalisedName = (name: string): string => english(name).toLowerCase()
   .replace(/[^a-z0-9]/gu, "")
 
 /** The key for a variant that is not recorded yet: its name and type code as lower-case words joined by hyphens. */
-export const newKey = (name: string, code: string | number | undefined): string => `${name} ${String(code ?? "")}`
-  .toLowerCase()
-  .normalize("NFKD")
-  .replace(/\p{M}/gu, "")
+export const newKey = (name: string, code: string | number | undefined): string => unaccented(`${name} ${String(code ?? "")}`)
   .replace(/[^a-z0-9]+/gu, "-")
   .replace(/^-|-$/gu, "")
 
-/** A later name a title gives the same car, such as "(from approx. 04.2013: R 20)". */
-const renamed = /\s*\((?:from|ab) [^():]*: ([^()]*)\)/u
+/** A later name a title gives the same car, such as "(from approx. 04.2013: R 20)" or "; from 06.1993: R 20". */
+const renamed = /\s*(?:\((?:from|ab) [^():]*:|[;,]\s*(?:from|ab) \d\d\.\d{4}:) ([^()]*[^()\s])\)?/u
 /** A note on where a car was sold. */
 const sold = /\s*\((?:only (?:for|as) export|export model only|for export only)[^()]*\)/u
 /** The years a title ends with, which say when and not what. */

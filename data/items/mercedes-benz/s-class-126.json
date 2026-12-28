@@ -49,317 +49,2886 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W126 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/126-series-S-Class-Saloons-1985---1992.xhtml?oid=4979"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/126-series-S-Class-Coups-1985---1991.xhtml?oid=4547"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/126-series-S-Class-Coups-1981---1985.xhtml?oid=4544"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/126-series-S-Class-Saloons-1979---1985.xhtml?oid=4845"
     }
   ],
   "type": "item",
   "variant": {
     "260-se-126-020": {
+      "acceleration": "5-speed manual transmission: 10.2 s (with catalyst 10.5 s) | 4-speed automatic transmission: 10.5 s (with catalyst 10.9 s)",
+      "boreAndStroke": "82.9 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.020",
-      "engineType": "103.941",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.2",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 126 E 26",
+      "displacement": "2599 cc (tax classification: 2548 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "103.941"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/260-SE--W-126-E-26-1985---1991.xhtml?oid=4993"
+              }
+            ],
+            "value": "M 103 E 26 / 103.941"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 09.1986 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 7.4 / 9.6 / 13.8 l (with catalyst 7.7 / 10.1 / 14.3 l) | 4-speed automatic transmission: 8.8 / 11.0 / 13.3 l (with catalyst 9.1 / 11.5 / 13.8 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 4-speed automatic transmission: I. 4.25; II. 2.41; III. 1.49; IV. 1.0; R. 5.67",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2040 kg; from 09.1987: 2090 kg",
+      "height": "1437 mm",
+      "kerbWeight": "1520 kg; from 09.1987: 1570 kg",
+      "length": "5020 mm",
+      "maximumSpeed": "5-speed manual transmission: 205 km/h (with catalyst 200 km/h) | 4-speed automatic transmission: 200 km/h (with catalyst 195 km/h)",
       "name": "260 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 50,673.00 12.1985: DM 51,585.00 09.1986: DM 56,373.00 06.1987: DM 57,969.00 02.1988: DM 59,337.00 09.1988: DM 61,047.00 02.1989: DM 62,301.00 01.1990: DM 64,068.00 10.1990: DM 66,177.00",
+      "productionPeriod": "06.1985 / 10.1985 - 02.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "166 hp / 122 kW (with catalyst 160 hp / 118 kW) at 5800 rpm",
+      "ratedTorque": "228 Nm (with catalyst 220 Nm) at 4600 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/260-SE--W-126-E-26-1985---1991.xhtml?oid=4993"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-02",
-      "unitsProduced": "20,836"
+      "track": "1555 / 1527 mm",
+      "tyres": "205/65 R 15 93 H",
+      "unitsProduced": "20,836",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "280-s-126-021": {
+      "acceleration": "4-speed manual transmission: 10.1 s | 5-speed manual transmission: 10.1 s | 4-speed automatic transmission: 11.8 s",
+      "boreAndStroke": "86.0 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.021",
-      "engineType": "110.924 | 110.926",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 126 V 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "110.924 | 110.926"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-126-V-28-1979---1985.xhtml?oid=4852"
+              }
+            ],
+            "value": "M 110 V 28 / 110.924; from 10.1981: 110.926"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1979-12",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 8.9 / 11.1 / 16.9 l; from 10.1981: 8.9 / 10.9 / 14.5 l | 5-speed manual transmission: 8.0 / 9.9 / 14.5 l | 4-speed automatic transmission: 9.2 / 11.6 / 16.4 l; from 10.1981: 9.2 / 11.5 / 14.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1 Solex 4 A dual compound downdraught carburettor",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.82; II. 2.20; III. 1.40; IV. 1.0; V. 0.81; R. 3.71 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional (from 10.1981) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2080 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1560 kg",
+      "length": "4995 mm",
+      "maximumSpeed": "4-speed manual transmission: 200 km/h | 5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "280 S",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1979: DM 35,877.50 03.1980: DM 37,290.00 08.1980: DM 37,990.60 07.1981: DM 39.290,10 09.1981: DM 39,437.00 01.1982: DM 40,510.50 07.1982: DM 41,776.10 09.1982: DM 42.262,00 07.1983: DM 42,636.00 08.1983: DM 43,890.00 01.1984: DM 45,030.00 09.1984: DM 46,341.00 04.1985: DM 47,743.20",
+      "productionPeriod": "04.1979 / 12.1979 - 11.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "156 hp / 115 kW at 5500 rpm",
+      "ratedTorque": "223 Nm at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-126-V-28-1979---1985.xhtml?oid=4852"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-11",
-      "unitsProduced": "42,996 | combined *"
+      "torqueNm": 223,
+      "torqueRpm": "4000",
+      "track": "1545 / 1517 mm",
+      "tyres": "195/70 HR 14 90 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "42,996 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-126-V-28-1979---1985.xhtml?oid=4852"
+              }
+            ],
+            "value": "42,996"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J 14 x H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "280-se-126-022": {
+      "acceleration": "4-speed manual transmission: 10.0 s | 5-speed manual transmission: 10.0 s | 4-speed automatic transmission: 10.8 s",
+      "boreAndStroke": "86.0 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.022",
-      "engineType": "110.987 | 110.989",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 126 E 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "110.987 | 110.989"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-126-E-28-1979---1985.xhtml?oid=4853"
+              }
+            ],
+            "value": "M 110 E 28 / 110.987; from 10.1981: 110.989"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1979-12",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 9.1 / 11.3 / 17.3 l; from 10.1981: 9.0 / 11.2 / 14.6 l | 5-speed manual transmission: 8.0 / 10.3 / 14.6 l | 4-speed automatic transmission: 9.4 / 11.7 / 16.8 l; from 10.1981: 9.5 / 11.6 / 14.3 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.82; II. 2.20; III. 1.40; IV. 1.0; V. 0.81; R. 3.71 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional (from 10.1981) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2080 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1560 kg",
+      "length": "4995 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h | 5-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
       "name": "280 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1979: DM 38,815.50 03.1980: DM 40,341.00 08.1980: DM 41,098.10 07.1981: DM 42,510.60 09.1981: DM 42,804.40 01.1982: DM 43,979.60 07.1982: DM 45,369.50 09.1982: DM 45,855.40 07.1983: DM 46,261.20 08.1983: DM 47,617.80 01.1984: DM 48,849.00 09.1984: DM 50,274.00 04.1985: DM 52,041.00",
+      "productionPeriod": "02.1979 / 12.1979 - 09.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 5800 rpm",
+      "ratedTorque": "240 Nm at 4500 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-126-E-28-1979---1985.xhtml?oid=4853"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-09",
-      "unitsProduced": "133,955 | combined *"
+      "torqueNm": 240,
+      "torqueRpm": "4500",
+      "track": "1545 / 1517 mm",
+      "tyres": "195/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "133,955 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-126-E-28-1979---1985.xhtml?oid=4853"
+              }
+            ],
+            "value": "133,955"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J 14 x H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "280-sel-126-023": {
+      "acceleration": "4-speed manual transmission: 10.0 s | 5-speed manual transmission: 10.0 s | 4-speed automatic transmission: 10.8 s",
+      "boreAndStroke": "86.0 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.023",
-      "engineType": "110.987 | 110.989",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "V 126 E 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "110.987 | 110.989"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-126-E-28-1980---1985.xhtml?oid=4848"
+              }
+            ],
+            "value": "M 110 E 28 / 110.987; from 10.1981: 110.989"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-06",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 9.1 / 11.3 / 17.3 l; from 10.1981: 9.0 / 11.2 / 14.6 l | 5-speed manual transmission: 8.0 / 10.3 / 14.6 l | 4-speed automatic transmission: 9.4 / 11.7 / 17.1 l; from 10.1981: 9.5 / 11.6 / 14.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.82; II. 2.20; III. 1.40; IV. 1.0; V. 0.81; R. 3.71 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 5-speed manual transmission: optional (from 10.1981) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2110 kg",
+      "height": "1434 mm",
+      "kerbWeight": "1590 kg",
+      "length": "5135 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h | 5-speed manual transmission: 210 km/h | 4-speed automatic transmission: 205 km/h",
       "name": "280 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1979: DM 41,188.50 03.1980: DM 42,804.40 08.1980: DM 43,606.70 07.1981: DM 45,098.30 01.1982: DM 46,635.10 07.1982: DM 48,081.50 09.1982: DM 48,567.40 07.1983: DM 48,997.20 08.1983: DM 50,445.00 01.1984: DM 51,756.00 09.1984: DM 53,295.00 04.1985: DM 55,176.00",
+      "productionPeriod": "12.1979 / 06.1980 - 09.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 5800 rpm",
+      "ratedTorque": "240 Nm at 4500 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-126-E-28-1980---1985.xhtml?oid=4848"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-09",
-      "unitsProduced": "20,655 | combined *"
+      "torqueNm": 240,
+      "torqueRpm": "4500",
+      "track": "1545 / 1517 mm",
+      "tyres": "195/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "20,655 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-126-E-28-1980---1985.xhtml?oid=4848"
+              }
+            ],
+            "value": "20.655"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J 14 x H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "300-sd-turbodiesel-126-120": {
+      "acceleration": "1: 15.2 s",
+      "boreAndStroke": "90.9 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.120",
-      "engineType": "617.951",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection and exhaust turbocharger)",
+      "compressionRatio": "21,5",
+      "cylinderArrangement": "5 / in line",
+      "designName": "W 126 D 30 A",
+      "displacement": "2998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "617.951"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SD-Turbodiesel--W-126-D-30-A-1980---1985.xhtml?oid=4858"
+              }
+            ],
+            "value": "OM 617 D 30 A / 617.951"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07; from 10.1984: 2.88",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 5-plunger injection pump / exhaust-gas turbocharger",
+      "fuelTank": "above the rear axle / 77 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2155 - 2170 kg, depending on model",
+      "height": "1430 mm; from 10.1984: 1436 mm",
+      "kerbWeight": "1695 - 1705 kg, depending on model",
+      "length": "5145 mm",
+      "maximumSpeed": "1: 175 km/h",
       "name": "300 SD Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "09.1979 / 10.1980 - 08.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "121 hp / 89 kW at 4350 rpm; from 10.1982: 125 hp / 92 kW at 4350 rpm",
+      "ratedTorque": "230 Nm at 2400 rpm; from 10.1982: 250 Nm at 2400 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SD-Turbodiesel--W-126-D-30-A-1980---1985.xhtml?oid=4858"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-08",
-      "unitsProduced": "78,725"
+      "track": "1545 / 1517 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "195/70 HR 14 90 H",
+      "unitsProduced": "78,725",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J 14 x H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "300-sdl-turbodiesel-126-125": {
+      "boreAndStroke": "87.0 x 84.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.125",
-      "engineType": "603.961",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection and exhaust turbocharger)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "V 126 D 30 A",
+      "displacement": "2996 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "603.961"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SDL-Turbodiesel--V-126-D-30-A-1985---1987.xhtml?oid=4991"
+              }
+            ],
+            "value": "OM 603 D 30 A / 603.961"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.88",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-02",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 6-plunger injection pump / exhaust-gas turbocharger",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2210 kg",
+      "height": "1441 mm",
+      "kerbWeight": "1740 kg",
+      "length": "5285 mm",
+      "maximumSpeed": "1: 195 km/h",
       "name": "300 SDL Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "02.1985 - 09.1987",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "150 hp / 110 kW at 4600 rpm",
+      "ratedTorque": "273 Nm at 2400 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SDL-Turbodiesel--V-126-D-30-A-1985---1987.xhtml?oid=4991"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1987-09",
-      "unitsProduced": "13,830"
+      "torqueNm": 273,
+      "torqueRpm": "2400",
+      "track": "1555 / 1527 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "205/65 R 15 93 H",
+      "unitsProduced": "13,830",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "300-se-126-024": {
+      "acceleration": "5-speed manual transmission: 9.1 s (with catalyst 9.3 s) | 4-speed automatic transmission: 9.1 s (with catalyst 9.4 s) | 4-speed automatic transmission: 9.1 s (with catalyst 9.4 s)",
+      "boreAndStroke": "88.5 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.024",
-      "engineType": "103.981",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.2",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 126 E 30",
+      "displacement": "2962 cc (tax classification: 2932 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "103.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE--W-126-E-30-1985---1991.xhtml?oid=4981"
+              }
+            ],
+            "value": "M 103 E 30 / 103.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 09.1986 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-09",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 7.6 / 9.7 / 14.1 l (with catalyst 8.0 / 10.3 / 14.5 l) | 4-speed automatic transmission: 9.1 / 11.2 / 13.5 l (with catalyst 9.4 / 11.8 / 13.9 l) | 4-speed automatic transmission: 9.1 / 11.2 / 13.5 l (with catalyst 9.4 / 11.8 / 13.9 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional (until 09.1988) | 4-speed automatic transmission: optional (from 09.1988)",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2040 kg; from 09.1987: 2090 kg",
+      "height": "1437 mm",
+      "kerbWeight": "1520 kg; from 09.1987: 1570 kg",
+      "length": "5020 mm",
+      "maximumSpeed": "5-speed manual transmission: 210 km/h (with catalyst 205 km/h) | 4-speed automatic transmission: 205 km/h (with catalyst 200 km/h) | 4-speed automatic transmission: 205 km/h (with catalyst 200 km/h)",
       "name": "300 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 54,891.00 12.1985: DM 55,860.00 09.1986: DM 60,648.00 06.1987: DM 62,358.00 02.1988: DM 63,840.00 09.1988: DM 65,550.00 02.1989: DM 66,918.00 01.1990: DM 68,856.00 10.1990: DM 71,136.00",
+      "productionPeriod": "08.1985 / 09.1985 - 10.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "188 hp / 138 kW (with catalyst 179 hp / 132 kW) at 5700 rpm",
+      "ratedTorque": "260 Nm (with catalyst 255 Nm) at 4400 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SE--W-126-E-30-1985---1991.xhtml?oid=4981"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-10",
-      "unitsProduced": "105,422"
+      "track": "1555 / 1527 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": "105,422",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "300-sel-126-025": {
+      "acceleration": "5-speed manual transmission: 9.1 s (with catalyst 9.3 s) | 4-speed automatic transmission: 9.1 s (with catalyst 9.4 s) | 4-speed automatic transmission: 9.1 s (with catalyst 9.4 s)",
+      "boreAndStroke": "88.5 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.025",
-      "engineType": "103.981",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.2",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "V 126 E 30",
+      "displacement": "2962 cc (tax classification: 2932 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "103.981"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL--V-126-E-30-1985---1991.xhtml?oid=4982"
+              }
+            ],
+            "value": "M 103 E 30 / 103.981"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 09.1986 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-09",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 7.6 / 9.7 / 14.1 l (with catalyst 8.0 / 10.3 / 14.5 l) | 4-speed automatic transmission: 9.1 / 11.2 / 13.5 l (with catalyst 9.4 / 11.8 / 13.9 l) | 4-speed automatic transmission: 9.1 / 11.2 / 13.5 l (with catalyst 9.4 / 11.8 / 13.9 l)",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional (until 09.1988) | 4-speed automatic transmission: optional (from 09.1988)",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2070 kg; from 09.1987: 2110 kg",
+      "height": "1441 mm",
+      "kerbWeight": "1550 kg; from 09.1987: 1590 kg",
+      "length": "5160 mm",
+      "maximumSpeed": "5-speed manual transmission: 210 km/h (with catalyst 205 km/h) | 4-speed automatic transmission: 205 km/h (with catalyst 200 km/h) | 4-speed automatic transmission: 205 km/h (with catalyst 200 km/h)",
       "name": "300 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 58,596.00 12.1985: DM 59,679.00 09.1986: DM 64,467.00 06.1987: DM 66,291.00 02.1988: DM 67,887.00 09.1988: DM 69,426.00 02.1989: DM 70,908.00 01.1990: DM 72,960.00 10.1990: DM 75,354.00",
+      "productionPeriod": "08.1985 / 09.1985 - 08.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "188 hp / 138 kW (with catalyst 179 hp / 132 kW) at 5700 rpm",
+      "ratedTorque": "260 Nm (with catalyst 255 Nm) at 4400 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SEL--V-126-E-30-1985---1991.xhtml?oid=4982"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-08",
-      "unitsProduced": "40,956"
+      "track": "1555 / 1527 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": "40,956",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "350-sd-turbodiesel-126-134": {
+      "boreAndStroke": "89.0 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.134",
-      "engineType": "603.970",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and exhaust turbocharger; emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "W 126 D 35 A",
+      "displacement": "3449 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "603.970"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SD-Turbodiesel--W-126-D-35-A-1990---1991.xhtml?oid=4987"
+              }
+            ],
+            "value": "OM 603 D 35 A / 603.970"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1990-06",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 6-plunger injection pump / exhaust-gas turbocharger",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2240 kg",
+      "height": "1438 mm",
+      "kerbWeight": "1770 kg",
+      "length": "5145 mm",
+      "maximumSpeed": "1: 175 km/h",
       "name": "350 SD Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1990 - 08.1991",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 4000 rpm",
+      "ratedTorque": "310 Nm at 2000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SD-Turbodiesel--W-126-D-35-A-1990---1991.xhtml?oid=4987"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-08",
-      "unitsProduced": "2,066"
+      "torqueNm": 310,
+      "torqueRpm": "2000",
+      "track": "1562 / 1534 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "205/65 R 15 94 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "2,066"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SD-Turbodiesel--W-126-D-35-A-1990---1991.xhtml?oid=4987"
+              }
+            ],
+            "value": "2066"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "350-sdl-turbodiesel-126-135": {
+      "boreAndStroke": "89.0 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.135",
-      "engineType": "603.970",
+      "combustionPrinciple": "four-stroke diesel (with indirect injection and exhaust turbocharger; emission control device with oxidising catalyst)",
+      "compressionRatio": "22.0",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "V 126 D 35 A",
+      "displacement": "3449 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "603.970"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SDL-Turbodiesel--V-126-D-35-A-1990---1991.xhtml?oid=4990"
+              }
+            ],
+            "value": "OM 603 D 35 A / 603.970"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.82",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1990-04",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 6-plunger injection pump / exhaust-gas turbocharger",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2270 kg",
+      "height": "1441 mm",
+      "kerbWeight": "1790 kg",
+      "length": "5285 mm",
+      "maximumSpeed": "1: 175 km/h",
       "name": "350 SDL Turbodiesel",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1989 / 04.1990 - 08.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "136 hp / 100 kW at 4000 rpm",
+      "ratedTorque": "310 Nm at 2000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SDL-Turbodiesel--V-126-D-35-A-1990---1991.xhtml?oid=4990"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-08",
-      "unitsProduced": "2,925"
+      "torqueNm": 310,
+      "torqueRpm": "2000",
+      "track": "1562 / 1534 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "205/65 R 15 94 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "2,925"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SDL-Turbodiesel--V-126-D-35-A-1990---1991.xhtml?oid=4990"
+              }
+            ],
+            "value": "2925"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
     },
     "380-se-126-032": {
+      "acceleration": "1: 9.3 s; from 10.81: 9.8 s",
+      "boreAndStroke": "92.0 x 71.8 mm; from 10.1981: 88.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.032",
-      "engineType": "116.961 | 116.963",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 10.1981: 9.4",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 38",
+      "displacement": "3818 cc (tax 3776 cc); from 10.1981: 3839 cc (tax 3793 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "116.961 | 116.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SE--W-126-E-38-1980---1985.xhtml?oid=4855"
+              }
+            ],
+            "value": "M 116 E 38 / 116.961; from 10.1981: 116.963"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27; from 10.1981: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 11.1 / 13.3 / 18.8 l; from 10.1981: 8.7 / 10.8 / 13.9 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2115 kg",
+      "height": "1436 mm",
+      "kerbWeight": "1595 kg",
+      "length": "4995 mm",
+      "maximumSpeed": "1: 215 km/h; from 10.1981: 210 km/h",
       "name": "380 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1979: DM 46,669.00 03.1980: DM 48,510.90 08.1980: DM 49,426.20 07.1981: DM 51,121.20 09.1981: DM 51,776.60 01.1982: DM 53,200.40 07.1982: DM 54,884.10 09.1982: DM 55,370.00 07.1983: DM 55,860.00 08.1983: DM 57,513.00 01.1984: DM 59,052.00 09.1984: DM 60,762.00 12.1984: DM 63,708.90 04.1985: DM 65,949.00",
+      "productionPeriod": "05.1979 / 01.1980 - 11.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW at 5500 rpm; from 10.1981: 204 hp / 150 kW at 5250 rpm",
+      "ratedTorque": "305 Nm at 4000 rpm; from 10.1981: 315 Nm at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SE--W-126-E-38-1980---1985.xhtml?oid=4855"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-11",
-      "unitsProduced": "58,239 | combined *"
+      "track": "1545 / 1517 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "58,239 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SE--W-126-E-38-1980---1985.xhtml?oid=4855"
+              }
+            ],
+            "value": "58,239"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
+    },
+    "380-se-special-protection-version-126-032": {
+      "boreAndStroke": "92.0 x 71.8 mm; from 10.1981: 88.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "126.032",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 10.1981: 9.4",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 38",
+      "displacement": "3818 cc (tax 3776 cc); from 10.1981: 3839 cc (tax 3793 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 38 / 116.961; from 10.1981: 116.963",
+      "finalDriveRatio": "1: 3.27; from 10.1981: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1981-03",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1436 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "4995 mm",
+      "name": "380 SE (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "03.1981 - 11.1985",
+      "ratedOutput": "218 hp / 160 kW at 5500 rpm; from 10.1981: 204 hp / 150 kW at 5250 rpm",
+      "ratedTorque": "305 Nm at 4000 rpm; from 10.1981: 315 Nm at 3250 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SE-special-protection-version--W-126-E-38-1981---1985.xhtml?oid=4859"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1985-11",
+      "track": "1545 / 1517 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "86",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "380-sec-126-043": {
+      "acceleration": "1: 9.8 s",
+      "boreAndStroke": "88.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.043",
-      "engineType": "116.963",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.4",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 126 E 38",
+      "displacement": "3839 cc (tax classification: 3793 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "116.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SEC--C-126-E-38-1981---1985.xhtml?oid=4546"
+              }
+            ],
+            "value": "M 116 E 38 / 116.963"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1981-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 8.7 / 10.8 / 13.9 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2105 kg",
+      "height": "1406 mm",
+      "kerbWeight": "1585 kg",
+      "length": "4910 mm",
+      "maximumSpeed": "1: 210 km/h",
       "name": "380 SEC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1981: DM 69,495.00 01.1982: DM 71,416.00 07.1982: DM 74,071.50 07.1983: DM 74,727.00 08.1983: DM 77,292.00 01.1984: DM 80,142.00 09.1984: DM 83,049.00 12.1984: DM 85,995.90 04.1985: DM 89,034.00",
+      "productionPeriod": "09.1980 / 10.1981 - 09.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "204 hp / 150 kW at 5250 rpm",
+      "ratedTorque": "315 Nm at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SEC--C-126-E-38-1981---1985.xhtml?oid=4546"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-09",
-      "unitsProduced": "11,267"
+      "torqueNm": 315,
+      "torqueRpm": "3250",
+      "track": "1545 / 1517 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": "11,267",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1828 mm"
     },
     "380-sel-126-033": {
+      "acceleration": "1: 9.3 s; from 10.81: 9.8 s",
+      "boreAndStroke": "92.0 x 71.8 mm; from 10.1981: 88.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.033",
-      "engineType": "116.961 | 116.963",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 10.1981: 9.4",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 38",
+      "displacement": "3818 cc (tax 3776 cc); from 10.1981: 3839 cc (tax 3793 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "116.961 | 116.963"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SEL--V-126-E-38-1980---1985.xhtml?oid=4856"
+              }
+            ],
+            "value": "M 116 E 38 / 116.961; from 10.1981: 116.963"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27; from 10.1981: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-06",
+      "frontSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with hydropneumatic level control system as an option",
+      "fuelConsumption": "1: 11.1 / 13.3 / 18.9 l; from 10.1981: 8.7 / 10.8 / 14.2 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2135 kg",
+      "height": "1440 mm",
+      "kerbWeight": "1615 kg",
+      "length": "5135 mm",
+      "maximumSpeed": "1: 215 km/h; from 10.1981: 210 km/h",
       "name": "380 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1979: DM 49,042.00 03.1980: DM 50,974.30 08.1980: DM 51,934.80 07.1981: DM 53,708.90 09.1981: DM 54.364,30 01.1982: DM 55,855.90 07.1982: DM 57,596.10 09.1982: DM 58,082.00 07.1983: DM 58,596.00 08.1983: DM 60,340.20 01.1984: DM 61,959.00 09.1984: DM 63,783.00 12.1984: DM 66,729.90 04.1985: DM 69,084.00",
+      "productionPeriod": "10.1979 / 06.1980 - 09.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW at 5500 rpm; from 10.1981: 204 hp / 150 kW at 5250 rpm",
+      "ratedTorque": "305 Nm at 4000 rpm; from 10.1981: 315 Nm at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SEL--V-126-E-38-1980---1985.xhtml?oid=4856"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-09",
-      "unitsProduced": "27,014 | combined *"
+      "track": "1545 / 1517 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "27,014 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SEL--V-126-E-38-1980---1985.xhtml?oid=4856"
+              }
+            ],
+            "value": "27,014"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
+    },
+    "380-sel-special-protection-version-126-033": {
+      "boreAndStroke": "92.0 x 71.8 mm; from 10.1981: 88.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "126.033",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 10.1981: 9.4",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 38",
+      "displacement": "3818 cc (tax 3776 cc); from 10.1981: 3839 cc (tax 3793 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 38 / 116.961; from 10.1981: 116.963",
+      "finalDriveRatio": "1: 3.27; from 10.1981: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1981-04",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1440 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5135 mm",
+      "name": "380 SEL (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "04.1981 - 03.1985",
+      "ratedOutput": "218 hp / 160 kW at 5500 rpm; from 10.1981: 204 hp / 150 kW at 5250 rpm",
+      "ratedTorque": "305 Nm at 4000 rpm; from 10.1981: 315 Nm at 3250 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SEL-special-protection-version--V-126-E-38-1981---1985.xhtml?oid=4851"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1985-03",
+      "track": "1545 / 1517 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "88",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "420-se-126-034": {
+      "acceleration": "4-speed automatic transmission: 8.3 s (with catalyst 8.7 s); from 09.87: 8.2 s (with catalyst 8.3 s) | 4-speed automatic transmission: 8.2 s (with catalyst 8.3 s)",
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.034",
-      "engineType": "116.965",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 42",
+      "displacement": "4196 cc (tax classification: 4146 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "116.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SE--W-126-E-42-1985---1991.xhtml?oid=4983"
+              }
+            ],
+            "value": "M 116 E 42 / 116.965"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 2.47 | 4-speed automatic transmission: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-09",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 8.9 / 11.0 / 14.6 l (with catalyst 9.3 / 11.6 / 14.9 l); from 09.1987: 8.7 / 10.7 / 15.1 l (with catalyst 9.1 / 11.3 / 15.4 l) | 4-speed automatic transmission: 8.7 / 10.7 / 15.1 l (with catalyst 9.1 / 11.3 / 15.4 l)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2120 kg; from 09.1987: 2160 kg",
+      "height": "1437 mm",
+      "kerbWeight": "1600 kg; from 09.1987: 1640 kg",
+      "length": "5020 mm",
+      "maximumSpeed": "4-speed automatic transmission: 218 km/h (with catalyst 210 km/h); from 09.1987: 222 km/h (with catalyst 220 km/h) | 4-speed automatic transmission: 222 km/h (with catalyst 220 km/h)",
       "name": "420 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 70,623.00 12.1985: DM 71,877.00 09.1986: DM 74,385.00 06.1987: DM 76,494.00 02.1988: DM 78,318.00 09.1988: DM 80,028.00 02.1989: DM 81,681.00 01.1990: DM 84,075.00 10.1990: DM 86,868.00",
+      "productionPeriod": "06.1985 / 09.1985 - 12.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW (with catalyst 204 hp / 150 kW) at 5200 rpm; from 09.1987: 231 hp / 170 kW (with catalyst 224 hp / 165 kW) at 5400 rpm",
+      "ratedTorque": "330 Nm at 3750 rpm (with catalyst 310 Nm at 3600 rpm); from 09.1987: 335 Nm (with catalyst 325 Nm) at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SE--W-126-E-42-1985---1991.xhtml?oid=4983"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-12",
-      "unitsProduced": "13,996"
+      "track": "1555 / 1527 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": "13,996",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
+    },
+    "420-se-special-protection-version-126-034": {
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "126.034",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 42",
+      "displacement": "4196 cc (tax classification: 4146 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 42 / 116.965",
+      "finalDriveRatio": "4-speed automatic transmission: 2.47 | 4-speed automatic transmission: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1985-11",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1437 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5020 mm",
+      "name": "420 SE (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "11.1985 - 11.1991",
+      "ratedOutput": "218 hp / 160 kW (with catalyst 204 hp / 150 kW) at 5200 rpm; from 09.1987: 231 hp / 170 kW (with catalyst 224 hp / 165 kW) at 5400 rpm",
+      "ratedTorque": "330 Nm at 3750 rpm (with catalyst 310 Nm at 3600 rpm); from 09.1987: 335 Nm (with catalyst 325 Nm) at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SE-special-protection-version--W-126-E-42-1985---1991.xhtml?oid=4997"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1991-11",
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 R 15 102 H",
+      "unitsProduced": "229",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "420-sec-126-046": {
+      "acceleration": "4-speed automatic transmission: 8.3 s (with catalyst 8.7 s); from 09.87: 8.2 s (with catalyst 8.3 s) | 4-speed automatic transmission: 8.2 s (with catalyst 8.3 s)",
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.046",
-      "engineType": "116.965",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 126 E 42",
+      "displacement": "4196 cc (tax classification: 4146 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "116.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SEC--C-126-E-42-1985---1991.xhtml?oid=4550"
+              }
+            ],
+            "value": "M 116 E 42 / 116.965"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 2.47 | 4-speed automatic transmission: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 8.9 / 11.0 / 14.6 l (with catalyst 9.3 / 11.6 / 14.9 l); from 09.1987: 8.7 / 10.7 / 15.1 l (with catalyst 9.1 / 11.3 / 15.4 l) | 4-speed automatic transmission: 8.7 / 10.7 / 15.1 l (with catalyst 9.1 / 11.3 / 15.4 l)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2120 kg; from 09.1987: 2140 kg",
+      "height": "1407 mm",
+      "kerbWeight": "1600 kg; from 09.1987: 1620 kg",
+      "length": "4935 mm",
+      "maximumSpeed": "4-speed automatic transmission: 218 km/h (with catalyst 210 km/h); from 09.1987: 222 km/h (with catalyst 220 km/h) | 4-speed automatic transmission: 222 km/h (with catalyst 220 km/h)",
       "name": "420 SEC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 94,563.00 12.1985: DM 96,273.00 09.1986: DM 98,667.00 06.1987: DM 101,517.00 02.1988: DM 103,968.00 09.1988: DM 104,652.00 02.1989: DM 106,818.00 01.1990: DM 109,896.00 10.1990: DM 113,544.00 03.1991: DM 116,964.00",
+      "productionPeriod": "08.1985 / 10.1985 - 10.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW (with catalyst 204 hp / 150 kW) at 5200 rpm; from 09.1987: 231 hp / 170 kW (with catalyst 224 hp / 165 kW) at 5400 rpm",
+      "ratedTorque": "330 Nm at 3750 rpm (with catalyst 310 Nm at 3600 rpm); from 09.1987: 335 Nm (with catalyst 325 Nm) at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SEC--C-126-E-42-1985---1991.xhtml?oid=4550"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-10",
-      "unitsProduced": "3,680"
+      "track": "1555 / 1527 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "3,680"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SEC--C-126-E-42-1985---1991.xhtml?oid=4550"
+              }
+            ],
+            "value": "3680"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2850 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1828 mm"
     },
     "420-sel-126-035": {
+      "acceleration": "4-speed automatic transmission: 8.3 s (with catalyst 8.7 s); from 09.87: 8.2 s (with catalyst 8.3 s) | 4-speed automatic transmission: 8.2 s (with catalyst 8.3 s)",
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.035",
-      "engineType": "116.965",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 42",
+      "displacement": "4196 cc (tax classification: 4146 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "116.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SEL--V-126-E-42-1985---1991.xhtml?oid=4994"
+              }
+            ],
+            "value": "M 116 E 42 / 116.965"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 2.47 | 4-speed automatic transmission: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with hydropneumatic level control system as an option",
+      "fuelConsumption": "4-speed automatic transmission: 8.9 / 11.0 / 14.9 l (with catalyst 9.3 / 11.6 / 15.2 l); from 09.1987: 8.7 / 10.7 / 15.1 l (with catalyst 9.1 / 11.3 / 15.4 l) | 4-speed automatic transmission: 8.7 / 10.7 / 15.1 l (with catalyst 9.1 / 11.3 / 15.4 l)",
+      "fuelConsumptionBasis": "4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2150 kg; from 09.1987: 2180 kg",
+      "height": "1441 mm",
+      "kerbWeight": "1630 kg; from 09.1987: 1660 kg",
+      "length": "5160 mm",
+      "maximumSpeed": "4-speed automatic transmission: 218 km/h (with catalyst 210 km/h); from 09.1987: 222 km/h (with catalyst 220 km/h) | 4-speed automatic transmission: 222 km/h (with catalyst 220 km/h)",
       "name": "420 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 74,328.00 12.1985: DM 75,696.00 09.1986: DM 78,204.00 06.1987: DM 80,427.00 02.1988: DM 82,365.30 09.1988: DM 83,904.00 02.1989: DM 85,671.00 01.1990: DM 88,179.00 10.1990: DM 91,086.00",
+      "productionPeriod": "06.1985 / 10.1985 - 10.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW (with catalyst 204 hp / 150 kW) at 5200 rpm; from 09.1987: 231 hp / 170 kW (with catalyst 224 hp / 165 kW) at 5400 rpm",
+      "ratedTorque": "330 Nm at 3750 rpm (with catalyst 310 Nm at 3600 rpm); from 09.1987: 335 Nm (with catalyst 325 Nm) at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SEL--V-126-E-42-1985---1991.xhtml?oid=4994"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-10",
-      "unitsProduced": "74,017"
+      "track": "1555 / 1527 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": "74,017",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
+    },
+    "420-sel-special-protection-version-126-035": {
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "126.035",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 42",
+      "displacement": "4196 cc (tax classification: 4146 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 42 / 116.965",
+      "finalDriveRatio": "4-speed automatic transmission: 2.47 | 4-speed automatic transmission: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1985-12",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1441 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5160 mm",
+      "name": "420 SEL (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "12.1985 - 05.1991",
+      "ratedOutput": "218 hp / 160 kW (with catalyst 204 hp / 150 kW) at 5200 rpm; from 09.1987: 231 hp / 170 kW (with catalyst 224 hp / 165 kW) at 5400 rpm",
+      "ratedTorque": "330 Nm at 3750 rpm (with catalyst 310 Nm at 3600 rpm); from 09.1987: 335 Nm (with catalyst 325 Nm) at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SEL-special-protection-version--V-126-E-42-1985---1991.xhtml?oid=4988"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1991-05",
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 R 15 102 H",
+      "unitsProduced": "63",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "500-se-126-036": {
+      "acceleration": "1979-1985: 1: 8.1 s | 1985-1992: 4-speed automatic transmission: 7.3 s (with catalyst 8.0 s); from 09.87: 7.2 s (with catalyst 7.5 s) | 4-speed automatic transmission: 7.2 s (with catalyst 7.5 s)",
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1979-1985: 1: hydraulic torque converter in automatic transmission | 1985-1992: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.036",
-      "engineType": "117.961 | 117.963 | 117.965",
+      "combustionPrinciple": "1979-1985: four-stroke petrol (with manifold injection) | 1985-1992: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "1979-1985: 8.8; from 10.1981: 9.2 | 1985-1992: 9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "117.961 | 117.963 | 117.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE--W-126-E-50-1980---1985.xhtml?oid=4847"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE--W-126-E-50-1985---1991.xhtml?oid=4995"
+              }
+            ],
+            "value": "1979-1985: M 117 E 50 / 117.961; from 10.1981: 117.963 | 1985-1992: M 117 E 50 / 117.965"
+          }
+        ]
+      },
+      "finalDriveRatio": "1979-1985: 1: 2.82; from 10.1981: 2.24 | 1985-1992: 4-speed automatic transmission: 2.24 | 4-speed automatic transmission: 2.24",
+      "footBrake": "1979-1985: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear | 1985-1992: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1979-1985: 1: 11.3 / 13.5 / 21.2 l; from 10.1981: 9.1 / 11.4 / 15.2 l | 1985-1992: 4-speed automatic transmission: 9.1 / 11.4 / 15.4 l (with catalyst 9.6 / 12.0 / 15.9 l); from 09.1987: 8.8 / 11.1 / 15.8 l (with catalyst 9.4 / 11.7 / 16.2 l) | 4-speed automatic transmission: 8.8 / 11.1 / 15.8 l (with catalyst 9.4 / 11.7 / 16.2 l)",
+      "fuelConsumptionBasis": "1979-1985: 1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1985-1992: 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1979-1985: manifold injection, mechanically controlled (Bosch K-Jetronic) | 1985-1992: manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1979-1985: 1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 1985-1992: 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1979-1985: 1: central floor gear shift lever | 1985-1992: 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1979-1985: 1: as standard | 1985-1992: 4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "1979-1985: 1: planetary gear system | 1985-1992: 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "1979-1985: 1: 4-speed automatic transmission | 1985-1992: 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1979-1985: 2140 kg | 1985-1992: 2140 kg; from 09.1987: 2190 kg",
+      "height": "1979-1985: 1436 mm | 1985-1992: 1437 mm",
+      "kerbWeight": "1979-1985: 1620 kg | 1985-1992: 1620 kg; from 09.1987: 1670 kg",
+      "length": "1979-1985: 4995 mm | 1985-1992: 5020 mm",
+      "maximumSpeed": "1979-1985: 1: 225 km/h | 1985-1992: 4-speed automatic transmission: 230 km/h (with catalyst 220 km/h); from 09.1987: 235 km/h (with catalyst 230 km/h) | 4-speed automatic transmission: 235 km/h (with catalyst 230 km/h)",
       "name": "500 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "1979-1985: 09.1979: DM 50,680.50 03.1980: DM 52,680.60 08.1980: DM 54,127.00 07.1981: DM 55,980.20 09.1981: DM 56,635.60 01.1982: DM 58,195.00 07.1982: DM 60,342.00 07.1983: DM 60,876.00 08.1983: DM 62,643.00 01.1984: DM 64,296.00 09.1984: DM 66,747.00 04.1985: DM 72,162.00 | 1985-1992: 09.1985: DM 76,437.00 12.1985: DM 77,805.00 09.1986: DM 80,199.00 06.1987: DM 82,536.00 02.1988: DM 84,531.00 09.1988: DM 86,241.00 02.1989: DM 88,065.00 01.1990: DM 90,687.00 10.1990: DM 93,708.00",
+      "productionPeriod": "1979-1985: 09.1979 / 01.1980 - 09.1985 | 1985-1992: 09.1985 - 08.1991",
+      "productionPeriodNote": "1979-1985: production start-up pre-production series / standard production - end of production | 1985-1992: production standard production - end of production",
+      "ratedOutput": "1979-1985: 240 hp / 177 kW at 4750 rpm; from 10.1981: 231 hp / 170 kW at 4750 rpm | 1985-1992: 245 hp / 180 kW at 4750 rpm (with catalyst 223 hp / 164 kW at 4700 rpm); from 09.1987: 265 hp / 195 kW (with catalyst 252 hp / 185 kW) at 5200 rpm",
+      "ratedTorque": "1979-1985: 404 Nm at 3200 rpm; from 10.1981: 405 Nm at 3000 rpm | 1985-1992: 400 Nm at 3750 rpm (with catalyst 365 Nm at 2500 rpm); from 09.1987: 405 Nm at 4000 rpm (with catalyst 390 Nm at 3750 rpm)",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE--W-126-E-50-1980---1985.xhtml?oid=4847"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE--W-126-E-50-1985---1991.xhtml?oid=4995"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-08",
-      "unitsProduced": "33,418 | combined *"
+      "track": "1979-1985: 1545 / 1517 mm | 1985-1992: 1555 / 1527 mm",
+      "tyres": "1979-1985: 205/70 VR 14 | 1985-1992: 205/65 VR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "33,418 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE--W-126-E-50-1980---1985.xhtml?oid=4847"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE--W-126-E-50-1985---1991.xhtml?oid=4995"
+              }
+            ],
+            "value": "1979-1985: a total of 33,418 (until 08.1991) | 1985-1992: a total of 33,418 (from 09.1979)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1979-1985: 6 1/2 J x 14 H 2 | 1985-1992: 7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
+    },
+    "500-se-special-protection-version-126-036": {
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1979-1985: 1: hydraulic torque converter in automatic transmission | 1985-1992: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "126.036",
+      "combustionPrinciple": "1979-1985: four-stroke petrol (with manifold injection) | 1985-1992: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "1979-1985: 8.8; from 10.1981: 9.2 | 1985-1992: 9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "1979-1985: M 117 E 50 / 117.961; from 10.1981: 117.963 | 1985-1992: M 117 E 50 / 117.965",
+      "finalDriveRatio": "1979-1985: 1: 2.82; from 10.1981: 2.24 | 1985-1992: 4-speed automatic transmission: 2.24 | 4-speed automatic transmission: 2.24",
+      "footBrake": "1979-1985: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear | 1985-1992: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1983-07",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "1979-1985: manifold injection, mechanically controlled (Bosch K-Jetronic) | 1985-1992: manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1979-1985: 1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 1985-1992: 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1979-1985: 1: central floor gear shift lever | 1985-1992: 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1979-1985: 1: as standard | 1985-1992: 4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "1979-1985: 1: planetary gear system | 1985-1992: 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "1979-1985: 1: 4-speed automatic transmission | 1985-1992: 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1979-1985: 1436 mm | 1985-1992: 1437 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "1979-1985: 4995 mm | 1985-1992: 5020 mm",
+      "name": "500 SE (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "1979-1985: 07.1983 - 08.1983 | 1985-1992: 03.1987 - 09.1990",
+      "ratedOutput": "1979-1985: 240 hp / 177 kW at 4750 rpm; from 10.1981: 231 hp / 170 kW at 4750 rpm | 1985-1992: 245 hp / 180 kW at 4750 rpm (with catalyst 223 hp / 164 kW at 4700 rpm); from 09.1987: 265 hp / 195 kW (with catalyst 252 hp / 185 kW) at 5200 rpm",
+      "ratedTorque": "1979-1985: 404 Nm at 3200 rpm; from 10.1981: 405 Nm at 3000 rpm | 1985-1992: 400 Nm at 3750 rpm (with catalyst 365 Nm at 2500 rpm); from 09.1987: 405 Nm at 4000 rpm (with catalyst 390 Nm at 3750 rpm)",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE-special-protection-version--W-126-E-50-1983.xhtml?oid=4860"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SE-special-protection-version--W-126-E-50-1987---1990.xhtml?oid=4998"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1990-09",
+      "track": "1979-1985: 1545 / 1517 mm | 1985-1992: 1555 / 1527 mm",
+      "tyres": "1979-1985: 215/70 VR 14 | 1985-1992: 215/65 R 15 102 H",
+      "unitsProduced": "1979-1985: 3 | 1985-1992: 7",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "1979-1985: 6 1/2 J x 14 H 2 | 1985-1992: 7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "500-sec-126-044": {
+      "acceleration": "1981-1985: 1: 8.1 s | 1985-1991: 4-speed automatic transmission: 7.3 s (with catalyst 8.0 s); from 09.87: 7.2 s (with catalyst 7.5 s) | 4-speed automatic transmission: 7.2 s (with catalyst 7.5 s)",
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1981-1985: 1: hydraulic torque converter in automatic transmission | 1985-1991: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.044",
-      "engineType": "117.963 | 117.965",
+      "combustionPrinciple": "1981-1985: four-stroke petrol (with manifold injection) | 1985-1991: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "1981-1985: 9.2 | 1985-1991: 9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 126 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "117.963 | 117.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEC--C-126-E-50-1981---1985.xhtml?oid=4545"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEC--C-126-E-50-1985---1991.xhtml?oid=4552"
+              }
+            ],
+            "value": "1981-1985: M 117 E 50 / 117.963 | 1985-1991: M 117 E 50 / 117.965"
+          }
+        ]
+      },
+      "finalDriveRatio": "1981-1985: 1: 2.24 | 1985-1991: 4-speed automatic transmission: 2.24 | 4-speed automatic transmission: 2.24",
+      "footBrake": "1981-1985: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear | 1985-1991: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1981-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1981-1985: 1: 9.1 / 11.4 / 15.2 l | 1985-1991: 4-speed automatic transmission: 9.1 / 11.4 / 15.4 l (with catalyst 9.6 / 12.0 / 15.9 l); from 09.1987: 8.8 / 11.1 / 15.8 l (with catalyst 9.4 / 11.7 / 16.2 l) | 4-speed automatic transmission: 8.8 / 11.1 / 15.8 l (with catalyst 9.4 / 11.7 / 16.2 l)",
+      "fuelConsumptionBasis": "1981-1985: 1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1985-1991: 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1981-1985: manifold injection, mechanically controlled (Bosch K-Jetronic) | 1985-1991: manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1981-1985: 1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 1985-1991: 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1981-1985: 1: central floor gear shift lever | 1985-1991: 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1981-1985: 1: as standard | 1985-1991: 4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "1981-1985: 1: planetary gear system | 1985-1991: 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "1981-1985: 1: 4-speed automatic transmission | 1985-1991: 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1981-1985: 2130 kg | 1985-1991: 2140 kg; from 09.1987: 2170 kg",
+      "height": "1981-1985: 1406 mm | 1985-1991: 1407 mm",
+      "kerbWeight": "1981-1985: 1610 kg | 1985-1991: 1620 kg; from 09.1987: 1650 kg",
+      "length": "1981-1985: 4910 mm | 1985-1991: 4935 mm",
+      "maximumSpeed": "1981-1985: 1: 225 km/h | 1985-1991: 4-speed automatic transmission: 230 km/h (with catalyst 220 km/h); from 09.1987: 235 km/h (with catalyst 230 km/h) | 4-speed automatic transmission: 235 km/h (with catalyst 230 km/h)",
       "name": "500 SEC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "1981-1985: 09.1981: DM 73,902.00 01.1982: DM 75,936.00 07.1982: DM 79,043.50 07.1983: DM 79,743.00 08.1983: DM 82,422.00 01.1984: DM 85,386.00 09.1984: DM 88,464.00 12.1984: DM 91,410.90 04.1985: DM 94,620.00 | 1985-1991: 09.1985: DM 100,377.00 12.1985: DM 102,201.00 09.1986: DM 104,595.00 06.1987: DM 107,559.00 02.1988: DM 110,181.00 09.1988: DM 110,865.00 02.1989: DM 113,202.00 01.1990: DM 116,508.00 10.1990: DM 120,384.00 03.1991: DM 123,975.00",
+      "productionPeriod": "1981-1985: 07.1980 / 10.1981 - 09.1985 | 1985-1991: 09.1985 - 09.1991",
+      "productionPeriodNote": "1981-1985: production start-up pre-production series / standard production - end of production | 1985-1991: production standard production - end of production",
+      "ratedOutput": "1981-1985: 231 hp / 170 kW at 4750 rpm | 1985-1991: 245 hp / 180 kW at 4750 rpm (with catalyst 223 hp / 164 kW at 4700 rpm); from 09.1987: 265 hp / 195 kW (with catalyst 252 hp / 185 kW) at 5200 rpm",
+      "ratedTorque": "1981-1985: 405 Nm at 3000 rpm | 1985-1991: 400 Nm at 3750 rpm (with catalyst 365 Nm at 2500 rpm); from 09.1987: 405 Nm at 4000 rpm (with catalyst 390 Nm at 3750 rpm)",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEC--C-126-E-50-1981---1985.xhtml?oid=4545"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEC--C-126-E-50-1985---1991.xhtml?oid=4552"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-09",
-      "unitsProduced": "30,184 | combined *"
+      "torqueNm": 405,
+      "torqueRpm": "3000",
+      "track": "1981-1985: 1545 / 1517 mm | 1985-1991: 1555 / 1527 mm",
+      "tyres": "1981-1985: 205/70 VR 14 | 1985-1991: 205/65 VR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "30,184 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEC--C-126-E-50-1981---1985.xhtml?oid=4545"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEC--C-126-E-50-1985---1991.xhtml?oid=4552"
+              }
+            ],
+            "value": "1981-1985: a total of 30,184 (until 09.1991) | 1985-1991: a total of 30,184 (from 07.1980)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1981-1985: 6 1/2 J x 14 H 2 | 1985-1991: 7 J x 15 H 2",
+      "wheelbase": "2845 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1828 mm"
     },
     "500-sel-126-037": {
+      "acceleration": "1979-1985: 1: 8.1 s | 1985-1992: 4-speed automatic transmission: 7.3 s (with catalyst 8.0 s); from 09.87: 7.2 s (with catalyst 7.5 s) | 4-speed automatic transmission: 7.2 s (with catalyst 7.5 s)",
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1979-1985: 1: hydraulic torque converter in automatic transmission | 1985-1992: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "126.037",
-      "engineType": "117.961 | 117.963 | 117.965",
+      "combustionPrinciple": "1979-1985: four-stroke petrol (with manifold injection) | 1985-1992: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "1979-1985: 8.8; from 10.1981: 9.2 | 1985-1992: 9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "117.961 | 117.963 | 117.965"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL--V-126-E-50-1980---1985.xhtml?oid=4846"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL--V-126-E-50-1985---1992.xhtml?oid=4992"
+              }
+            ],
+            "value": "1979-1985: M 117 E 50 / 117.961; from 10.1981: 117.963 | 1985-1992: M 117 E 50 / 117.965"
+          }
+        ]
+      },
+      "finalDriveRatio": "1979-1985: 1: 2.82; from 10.1981: 2.24 | 1985-1992: 4-speed automatic transmission: 2.24 | 4-speed automatic transmission: 2.24",
+      "footBrake": "1979-1985: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear | 1985-1992: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-06",
+      "frontSprings": "1979-1985: coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser | 1985-1992: coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "1979-1985: double-wishbone front axle with hydropneumatic level control system as an option | 1985-1992: double-wishbone front axle with torsion bar stabiliser",
+      "fuelConsumption": "1979-1985: 1: 11.3 / 13.5 / 21.2 l; from 10.1981: 9.1 / 11.4 / 15.2 l | 1985-1992: 4-speed automatic transmission: 9.1 / 11.4 / 15.4 l (with catalyst 9.6 / 12.0 / 15.9 l); from 09.1987: 8.8 / 11.1 / 15.8 l (with catalyst 9.4 / 11.7 / 16.2 l) | 4-speed automatic transmission: 8.8 / 11.1 / 15.8 l (with catalyst 9.4 / 11.7 / 16.2 l)",
+      "fuelConsumptionBasis": "1979-1985: 1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 1985-1992: 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1979-1985: manifold injection, mechanically controlled (Bosch K-Jetronic) | 1985-1992: manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1979-1985: 1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 1985-1992: 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1979-1985: 1: central floor gear shift lever | 1985-1992: 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1979-1985: 1: as standard | 1985-1992: 4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "1979-1985: 1: planetary gear system | 1985-1992: 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "1979-1985: 1: 4-speed automatic transmission | 1985-1992: 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1979-1985: 2175 kg | 1985-1992: 2190 kg; from 09.1987: 1980 kg",
+      "height": "1979-1985: 1440 mm | 1985-1992: 1441 mm",
+      "kerbWeight": "1979-1985: 1655 kg | 1985-1992: 1670 kg; from 09.1987: 1690 kg",
+      "length": "1979-1985: 5135 mm | 1985-1992: 5160 mm",
+      "maximumSpeed": "1979-1985: 1: 225 km/h | 1985-1992: 4-speed automatic transmission: 230 km/h (with catalyst 220 km/h); from 09.1987: 235 km/h (with catalyst 230 km/h) | 4-speed automatic transmission: 235 km/h (with catalyst 230 km/h)",
       "name": "500 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "1979-1985: 09.1979: DM 56,161.00 03.1980: DM 58,364.50 08.1980: DM 59,460.60 07.1981: DM 61,505.90 09.1981: DM 62,161.30 01.1982: DM 63,845.00 07.1982: DM 66,218.00 07.1983: DM 66,804.00 08.1983: DM 68,742.00 01.1984: DM 70,566.00 04.1985: DM 78,831.00 | 1985-1992: 09.1985: DM 83,904.00 12.1985: DM 85,443.00 09.1986: DM 87,837.00 06.1987: DM 90,345.00 02.1988: DM 92,511.00 09.1988: DM 93,195.00 02.1989: DM 95,133.00 01.1990: DM 97,869.00 10.1990: DM 101,118.00",
+      "productionPeriod": "1979-1985: 09.1979 / 06.1980 - 09.1985 | 1985-1992: 09.1985 - 02.1992",
+      "productionPeriodNote": "1979-1985: production start-up pre-production series / standard production - end of production | 1985-1992: production standard production - end of production",
+      "ratedOutput": "1979-1985: 240 hp / 177 kW at 4750 rpm; from 10.1981: 231 hp / 170 kW at 4750 rpm | 1985-1992: 245 hp / 180 kW at 4750 rpm (with catalyst 223 hp / 164 kW at 4700 rpm); from 09.1987: 265 hp / 195 kW (with catalyst 252 hp / 185 kW) at 5200 rpm",
+      "ratedTorque": "1979-1985: 404 Nm at 3200 rpm; from 10.1981: 405 Nm at 3000 rpm | 1985-1992: 400 Nm at 3750 rpm (with catalyst 365 Nm at 2500 rpm); from 09.1987: 405 Nm at 4000 rpm (with catalyst 390 Nm at 3750 rpm)",
+      "rearSprings": "1979-1985: coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser | 1985-1992: coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL--V-126-E-50-1980---1985.xhtml?oid=4846"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL--V-126-E-50-1985---1992.xhtml?oid=4992"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1992-02",
-      "unitsProduced": "72,693 | combined *"
+      "track": "1979-1985: 1545 / 1517 mm | 1985-1992: 1555 / 1527 mm",
+      "tyres": "1979-1985: 205/70 VR 14 | 1985-1992: 205/65 VR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "72,693 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL--V-126-E-50-1980---1985.xhtml?oid=4846"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL--V-126-E-50-1985---1992.xhtml?oid=4992"
+              }
+            ],
+            "value": "1979-1985: a total of 72,693 (until 02.1992) | 1985-1992: a total of 72,693 (from 09.1979)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1979-1985: 6 1/2 J x 14 H 2 | 1985-1992: 7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1820 mm"
+    },
+    "500-sel-special-protection-version-126-037": {
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1979-1985: 1: hydraulic torque converter in automatic transmission | 1985-1992: 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "126.037",
+      "combustionPrinciple": "1979-1985: four-stroke petrol (with manifold injection) | 1985-1992: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "1979-1985: 8.8; from 10.1981: 9.2 | 1985-1992: 9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "1979-1985: M 117 E 50 / 117.961; from 10.1981: 117.963 | 1985-1992: M 117 E 50 / 117.965",
+      "finalDriveRatio": "1979-1985: 1: 2.82; from 10.1981: 2.24 | 1985-1992: 4-speed automatic transmission: 2.24 | 4-speed automatic transmission: 2.24",
+      "footBrake": "1979-1985: hydraulic dual-circuit brake system with vacuum booster, antilock system optional (from 12.1984 as standard); disc brakes front (internally ventilated) and rear | 1985-1992: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1981-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "1979-1985: manifold injection, mechanically controlled (Bosch K-Jetronic) | 1985-1992: manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1979-1985: 1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 1985-1992: 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed automatic transmission: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1979-1985: 1: central floor gear shift lever | 1985-1992: 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "1979-1985: 1: as standard | 1985-1992: 4-speed automatic transmission: as standard (until 09.1988) | 4-speed automatic transmission: as standard (from 09.1988)",
+      "gearboxDesign": "1979-1985: 1: planetary gear system | 1985-1992: 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": "1979-1985: 1: 4-speed automatic transmission | 1985-1992: 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1979-1985: 1440 mm | 1985-1992: 1441 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "1979-1985: 5135 mm | 1985-1992: 5160 mm",
+      "name": "500 SEL (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "1979-1985: 01.1981 - 09.1985 | 1985-1992: 11.1985 - 01.1992",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "1979-1985: 240 hp / 177 kW at 4750 rpm; from 10.1981: 231 hp / 170 kW at 4750 rpm | 1985-1992: 245 hp / 180 kW at 4750 rpm (with catalyst 223 hp / 164 kW at 4700 rpm); from 09.1987: 265 hp / 195 kW (with catalyst 252 hp / 185 kW) at 5200 rpm",
+      "ratedTorque": "1979-1985: 404 Nm at 3200 rpm; from 10.1981: 405 Nm at 3000 rpm | 1985-1992: 400 Nm at 3750 rpm (with catalyst 365 Nm at 2500 rpm); from 09.1987: 405 Nm at 4000 rpm (with catalyst 390 Nm at 3750 rpm)",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL-special-protection-version--V-126-E-50-1981---1985.xhtml?oid=4849"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL-special-protection-version--V-126-E-50-1985---1992.xhtml?oid=4989"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1992-01",
+      "track": "1979-1985: 1545 / 1517 mm | 1985-1992: 1555 / 1527 mm",
+      "tyres": "1979-1985: 215/70 VR 14 | 1985-1992: 215/65 R 15 102 H",
+      "unitsProduced": "1979-1985: 376 | 1985-1992: 262",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "1979-1985: 6 1/2 J x 14 H 2 | 1985-1992: 7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
+    },
+    "500-sel-with-long-wheelbase-special-protection-version-126-037": {
+      "boreAndStroke": "96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "126.037",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8; from 10.1981: 9.2",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 117 E 50 / 117.961; from 10.1981: 117.963",
+      "finalDriveRatio": "1: 2.82; from 10.1981: 2.24",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1983-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2930 kg",
+      "height": "1470 mm",
+      "kerbWeight": "2600 kg",
+      "length": "5335 mm",
+      "name": "500 SEL with long wheelbase (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "01.1983 - 08.1985",
+      "ratedOutput": "240 hp / 177 kW at 4750 rpm; from 10.1981: 231 hp / 170 kW at 4750 rpm",
+      "ratedTorque": "404 Nm at 3200 rpm; from 10.1981: 405 Nm at 3000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SEL-with-long-wheelbase-special-protection-version--V-126-E-50-1983---1985.xhtml?oid=4861"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1985-08",
+      "track": "1545 / 1517 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "2",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "560-se-126-038": {
+      "acceleration": "1: 6.8 s (with catalyst 7.2 s)",
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.038",
-      "engineType": "117.968",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "W 126 E 56",
+      "displacement": "5547 cc (tax classification: 5491 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "117.968"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SE--W-126-E-56-1988---1991.xhtml?oid=4980"
+              }
+            ],
+            "value": "M 117 E 56 / 117.968"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1988-04",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.5 / 12.7 / 16.8 l (with catalyst 11.1 / 13.6 / 17.6 l)",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2260 kg",
+      "height": "1437 mm; from 11.1988: 1443 mm",
+      "kerbWeight": "1800 kg",
+      "length": "5020 mm",
+      "maximumSpeed": "1: 250 km/h (with catalyst 240 km/h)",
       "name": "560 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1988: DM 125,400.00 02.1989: DM 128,022.00 01.1990: DM 131,727.00 10.1990: DM 136,059.00",
+      "productionPeriod": "04.1988 - 01.1991",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)",
+      "ratedTorque": "455 Nm (with catalyst 430 Nm) at 3750 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SE--W-126-E-56-1988---1991.xhtml?oid=4980"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-01",
-      "unitsProduced": "1,252"
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 VR 15, from 1988: 215/65 ZR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "1,252"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SE--W-126-E-56-1988---1991.xhtml?oid=4980"
+              }
+            ],
+            "value": "1252"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2930 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     },
     "560-sec-126-045": {
+      "acceleration": "1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s)",
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.045",
-      "engineType": "117.968",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 126 E 56",
+      "displacement": "5547 cc (tax classification: 5491 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c126"
+              }
+            ],
+            "value": "117.968"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
+              }
+            ],
+            "value": "M 117 E 56 / 117.968"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l)",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2210 kg; from 09.1987: 2220 kg",
+      "height": "1402 mm",
+      "kerbWeight": "1750 kg; from 09.1987: 1540 kg",
+      "length": "4935 mm",
+      "maximumSpeed": "1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h)",
       "name": "560 SEC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00 02.1988: DM 143,298.00 09.1988: DM 143,469.00 02.1989: DM 146,490.00 01.1990: DM 150,765.00 10.1990: DM 155,724.00 03.1991: DM 160,398.00",
+      "productionPeriod": "06.1985 / 10.1985 - 10.1991",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)",
+      "ratedTorque": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC--C-126-E-56-1985---1991.xhtml?oid=4548"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1991-10",
-      "unitsProduced": "28,929"
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 VR 15, from 1988: 215/65 ZR 15",
+      "unitsProduced": "28,929",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2845 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1828 mm"
+    },
+    "560-sec-ece-version-126-045": {
+      "acceleration": "1: 6.8 s",
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "126.045",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 126 E 56",
+      "displacement": "5547 cc (tax classification: 5491 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 117 E 56 / 117.968",
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.5 / 12.7 / 16.8 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2210 kg",
+      "height": "1402 mm",
+      "kerbWeight": "1750 kg",
+      "length": "4935 mm",
+      "maximumSpeed": "1: 250 km/h",
+      "name": "560 SEC (ECE version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 133,608.00 09.1986: DM 136,002.00 06.1987: DM 139,935.00",
+      "productionPeriod": "06.1985 / 10.1985 - 09.1987",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "300 hp / 220 kW at 5000 rpm",
+      "ratedTorque": "455 Nm at 3750 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEC-ECE-version--C-126-E-56-1985---1987.xhtml?oid=4551"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1987-09",
+      "torqueNm": 455,
+      "torqueRpm": "3750",
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 VR 15",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2845 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1828 mm"
     },
     "560-sel-126-039": {
+      "acceleration": "1: 6.9 s (with catalyst 7.6 s); from 09.87: 6.8 s (with catalyst 7.2 s)",
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "126.039",
-      "engineType": "117.968",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 56",
+      "displacement": "5547 cc (tax classification: 5491 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w126"
+              }
+            ],
+            "value": "117.968"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
+              }
+            ],
+            "value": "M 117 E 56 / 117.968"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with hydropneumatic level control system as an option",
+      "fuelConsumption": "1: 10.6 / 12.9 / 17.1 l (with catalyst 11.4 / 13.9 / 18.0 l); from 09.1987: 10.5 / 12.7 / 16.8 l (with catalyst 11.1 / 13.6 / 17.6 l)",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2270 kg; from 09.1987: 2290 kg",
+      "height": "1446 mm",
+      "kerbWeight": "1810 kg; from 09.1987: 1830 kg",
+      "length": "5160 mm",
+      "maximumSpeed": "1: 238 km/h (with catalyst 228 km/h); from 09.1987: 250 km/h (with catalyst 240 km/h)",
       "name": "560 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00 02.1988: DM 130,416.00 02.1989: DM 133,152.00 01.1990: DM 137,028.00 10.1990: DM 141,531.00",
+      "productionPeriod": "09.1985 / 10.1985 - 04.1992",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)",
+      "ratedTorque": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w126"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL--V-126-E-56-1985---1992.xhtml?oid=4985"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1992-04",
-      "unitsProduced": "75,071"
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 VR 15, from 1988: 215/65 ZR 15",
+      "unitsProduced": "75,071",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
+    },
+    "560-sel-ece-version-126-039": {
+      "acceleration": "1: 6.8 s",
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "126.039",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 56",
+      "displacement": "5547 cc (tax classification: 5491 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 117 E 56 / 117.968",
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1985-10",
+      "frontSprings": "coil springs, supplementary rubber suspension, fully supporting hydropneumatic suspension optional; torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with hydropneumatic level control system as an option",
+      "fuelConsumption": "1: 10.5 / 12.7 / 16.8 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2270 kg",
+      "height": "1446 mm",
+      "kerbWeight": "1810 kg",
+      "length": "5160 mm",
+      "maximumSpeed": "1: 250 km/h",
+      "name": "560 SEL (ECE version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 121,410.00 09.1986: DM 123,804.00 06.1987: DM 127,338.00",
+      "productionPeriod": "09.1985 / 10.1985 - 09.1987",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "300 hp / 220 kW at 5000 rpm",
+      "ratedTorque": "455 Nm at 3750 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-ECE-version--V-126-E-56-1985---1987.xhtml?oid=4996"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1987-09",
+      "torqueNm": 455,
+      "torqueRpm": "3750",
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 VR 15",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
+    },
+    "560-sel-special-protection-version-126-039": {
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "126.039",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.0; from 09.1987: 10.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "V 126 E 56",
+      "displacement": "5547 cc (tax classification: 5491 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 117 E 56 / 117.968",
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1986-07",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.87; II. 2.25; III. 1.44; IV. 1.0; R. 5.59",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1446 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5160 mm",
+      "name": "560 SEL (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "07.1986 - 03.1992",
+      "ratedOutput": "272 hp / 200 kW at 5000 rpm (with catalyst 242 hp / 178 kW at 4800 rpm); from 09.1987: 300 hp / 220 kW at 5000 rpm (with catalyst 279 hp / 205 kW at 5200 rpm)",
+      "ratedTorque": "430 Nm at 3750 rpm (with catalyst 390 Nm at 3500 rpm); from 09.1987: 455 Nm (with catalyst 430 Nm) at 3750 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "gas-pressure shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SEL-special-protection-version--V-126-E-56-1986---1992.xhtml?oid=4984"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1992-03",
+      "track": "1555 / 1527 mm",
+      "tyres": "215/65 R 15 102 H",
+      "unitsProduced": "349",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "3070 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1820 mm"
     }
   }
 }

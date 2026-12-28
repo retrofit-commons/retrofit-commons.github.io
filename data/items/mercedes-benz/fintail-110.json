@@ -25,131 +25,1351 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W110 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W110"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Fintail-Mercedes-four-cylinder-models-W-110-1961---1968.xhtml?oid=5111"
     }
   ],
   "type": "item",
   "variant": {
+    "190-c-chassis-for-special-purpose-bodies-110-000-ambulance-110-001-estate": {
+      "boreAndStroke": "85 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.000 (ambulance); 110.001 (estate)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 B I",
+      "displacement": "1897 cc (tax classification: 1882 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 121 B V / 121.924",
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10; later 4.08 | 4-speed automatic transmission: 4.10; later 4.08",
+      "footBrake": "hydraulic (vacuum booster optional); drum brakes front and rear; from 08.1963: dual-circuit system with front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "1 Solex 34 PJCB downdraught carburettor",
+      "fuelTank": "in the rear / 52 l",
+      "gearRatios": "4-speed manual transmission: I. 4,05, II. 2,38; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4,05, II. 2,28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3,98, II. 2,52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed automatic transmission: optional (from 08.1962)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "for ambulance: 1950 kg; for estate: 2080 kg",
+      "kerbWeight": "1075 kg",
+      "length": "4730 mm",
+      "name": "190 c chassis for special-purpose bodies",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1961: DM 9200.00 04.1962: DM 9650.00 09.1963: DM 9810.00",
+      "productionPeriod": "1961 - 1965",
+      "ratedOutput": "80 hp at 5000 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-c-chassis-for-special-purpose-bodies--W-110-B-I-1961---1965.xhtml?oid=5125"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional from 05.1964)",
+      "track": "1448 / 1465 mm; from 08.1963: 1472 / 1475 mm",
+      "tyres": "ambulance: 7.00-15 / 4 PR; estate: 7.00-15 / 6 PR",
+      "unitsProduced": "724 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
     "190-c-sedan-110-010": {
+      "acceleration": "4-speed manual transmission: 17.7 s | 4-speed manual transmission: 17.7 s | 4-speed automatic transmission: 17.8 s",
+      "boreAndStroke": "85 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.010",
-      "engineType": "121.924",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 B I",
+      "displacement": "1897 cc (tax classification: 1882 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "121.924"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-c--W-110-B-I-1961---1965.xhtml?oid=5129"
+              }
+            ],
+            "value": "M 121 B V / 121.924"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10; later 4.08 | 4-speed automatic transmission: 4.10; later 4.08",
+      "footBrake": "hydraulic (vacuum booster optional); drum brakes front and rear; from 08.1963: dual-circuit system with front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1961-04",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.8 l | 4-speed manual transmission: 10.8 l | 4-speed automatic transmission: 10.8 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 34 PJCB downdraught carburettor",
+      "fuelTank": "in the rear / 52 l",
+      "gearRatios": "4-speed manual transmission: I. 4,05, II. 2,38; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4,05, II. 2,28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3,98, II. 2,52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed automatic transmission: optional (from 08.1962)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1700 kg; from 1963: 1750 kg",
+      "height": "1495 mm",
+      "kerbWeight": "1250 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "4-speed manual transmission: 145 km/h | 4-speed manual transmission: 145 km/h | 4-speed automatic transmission: 142 km/h",
       "name": "190 c Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1961: DM 9950.00 04.1962: DM 10,440.00 09.1963: DM 10,600.00",
+      "productionPeriod": "04.1961 - 08.1965",
+      "ratedOutput": "80 hp at 5000 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-c--W-110-B-I-1961---1965.xhtml?oid=5129"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional from 05.1964)",
       "to": "1965-08",
-      "unitsProduced": "129,830"
+      "track": "1468 / 1485 mm; from 08.1963: 1482 / 1485 mm",
+      "tyres": "7.00-13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "129,830"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-c--W-110-B-I-1961---1965.xhtml?oid=5129"
+              }
+            ],
+            "value": "129,830 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "190-dc-chassis-for-special-purpose-bodies-110-100-ambulance-110-101-estate": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.100 (ambulance); 110.101 (estate)",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D I",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 621 III / 621.912",
+      "finalDriveRatio": "4-speed manual transmission: 3.90 | 4-speed manual transmission: 3.90 | 4-speed automatic transmission: 3.90",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes; from 08.1963: dual-circuit system with front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "in the rear / 52 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.38; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed automatic transmission: optional (from 07.1963)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "for ambulance: 2000 kg; for estate: 2130 kg",
+      "kerbWeight": "1125 kg",
+      "length": "4730 mm",
+      "name": "190 Dc chassis for special-purpose bodies",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1961: DM 9700.00 04.1962: DM 10,150.00 09.1963: DM 10,310.00",
+      "productionPeriod": "1961 - 1965",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "12 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-Dc-chassis-for-special-purpose-bodies--W-110-D-I-1961---1965.xhtml?oid=5119"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional from 05.1964)",
+      "track": "1448 / 1465 mm; from 08.1963: 1472 / 1475 mm",
+      "tyres": "ambulance: 7.00-15 / 4 PR; estate: 7.00-15 / 6 PR",
+      "unitsProduced": "1825 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "190-dc-sedan-110-110": {
+      "acceleration": "4-speed manual transmission: 30 s | 4-speed manual transmission: 30 s | 4-speed automatic transmission: 30.7 s",
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.110",
-      "engineType": "621.912",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D I",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "621.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-Dc--W-110-D-I-1961---1965.xhtml?oid=5118"
+              }
+            ],
+            "value": "OM 621 III / 621.912"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.90 | 4-speed manual transmission: 3.90 | 4-speed automatic transmission: 3.90",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes; from 08.1963: dual-circuit system with front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1961-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 7.6 l | 4-speed manual transmission: 7.6 l | 4-speed automatic transmission: 7.6 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "in the rear / 52 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.38; III. 1.53; IV. 1.0; R. 3.92 | 4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version) | 4-speed automatic transmission: optional (from 07.1963)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1750 kg; from 1963: 1800 kg",
+      "height": "1495 mm",
+      "kerbWeight": "1300 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "4-speed manual transmission: 125 km/h | 4-speed manual transmission: 125 km/h | 4-speed automatic transmission: 123 km/h",
       "name": "190 Dc Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1961: DM 10,450.00 04.1962: DM 10,940.00 09.1963: DM 11,100.00",
+      "productionPeriod": "04.1961 / 06.1961 - 08.1965",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "12 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-Dc--W-110-D-I-1961---1965.xhtml?oid=5118"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional from 05.1964)",
       "to": "1965-08",
-      "unitsProduced": "223,820"
+      "track": "1468 / 1485 mm; from 08.1963: 1482 / 1485 mm",
+      "tyres": "7.00-13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "223,820"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-Dc--W-110-D-I-1961---1965.xhtml?oid=5118"
+              }
+            ],
+            "value": "223,820 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 B",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "190-dc-universal-wagon-110-101": {
+      "acceleration": "4-speed manual transmission: 30 s | 4-speed automatic transmission: 30.7 s",
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.101",
-      "engineType": "621.912",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D I",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "621.912"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-Dc-Universal--W-110-D-I-1965.xhtml?oid=5120"
+              }
+            ],
+            "value": "OM 621 III / 621.912"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 3.90",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 7.6 l | 4-speed automatic transmission: 7.6 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "in the rear / 52 l",
+      "gearRatios": "4-speed manual transmission: I. 4.05; II. 2.28; III. 1.53; IV. 1.0; R. 3.92 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed automatic transmission: steering-column selector",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional (from 07.1963)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2130 kg",
+      "height": "1530 mm",
+      "length": "4740 mm",
+      "maximumSpeed": "4-speed manual transmission: 125 km/h | 4-speed automatic transmission: 123 km/h",
       "name": "190 Dc Universal Wagon",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "productionPeriod": "1965",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "12 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with pneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/190-Dc-Universal--W-110-D-I-1965.xhtml?oid=5120"
         }
       ],
-      "to": "1965"
+      "steering": "recirculating-ball steering (power steering optional)",
+      "to": "1965",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00-15 / 6 PR",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "drop-centre rim 5 J x 15",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "200-chassis-for-special-purpose-bodies-110-000-ambulance-110-001-estate": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.000 (ambulance); 110.001 (estate)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 B II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 121 B XI / 121.940",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "2 Solex 38 PDSJ downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "for ambulance: 2030 kg; for estate: 2105 kg",
+      "kerbWeight": "1115 kg",
+      "length": "4730 mm",
+      "name": "200 chassis for special-purpose bodies",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 10,210.00 04.1966: DM 10,360.00",
+      "productionPeriod": "1965 - 1968",
+      "ratedOutput": "95 hp at 5200 rpm",
+      "ratedTorque": "15.7 mkg at 3600 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-chassis-for-special-purpose-bodies--W-110-B-II-1965---1968.xhtml?oid=5126"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1472 / 1475 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "418 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "200-d-7-seats-110-110": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.110",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 621 VIII / 621.918",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: ca. 8 - 11 l | 4-speed automatic transmission: ca. 8 - 11 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2110 kg",
+      "height": "1495 mm",
+      "kerbWeight": "1465 kg",
+      "length": "5380 mm",
+      "maximumSpeed": "4-speed manual transmission: 125 km/h | 4-speed automatic transmission: 125 km/h",
+      "name": "200 D 7 seats",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "04.1967: DM 15,650.00",
+      "productionPeriod": "1967",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "11.5 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D-7-seats--W-110-D-II-1967.xhtml?oid=5114"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 H 15 L / 6 PR",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "3350 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "200-d-chassis-for-special-purpose-bodies-110-100-ambulance-110-101-estate": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.100 (ambulance); 110.101 (estate)",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 621 VIII / 621.918",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.62",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "for ambulance: 2080 kg; for estate: 2155 kg",
+      "kerbWeight": "1065 kg",
+      "length": "4730 mm",
+      "name": "200 D chassis for special-purpose bodies",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 10,710.00 04.1966: DM 10,860.00",
+      "productionPeriod": "1965 - 1968",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "12 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D-chassis-for-special-purpose-bodies--W-110-D-II-1965---1968.xhtml?oid=5127"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1472 / 1475 mm",
+      "tyres": "7.00-15 / 6 PR",
+      "unitsProduced": "1970 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "200-d-long-wheelbase-chassis-110-104": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.104",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "OM 621 VIII / 621.918",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.62",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2245 kg",
+      "kerbWeight": "1180 kg",
+      "length": "5130 mm",
+      "name": "200 D long-wheelbase chassis",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 11,500.00 04.1966: DM 11,650.00",
+      "productionPeriod": "1965 - 1968",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "12 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D-long-wheelbase-chassis--W-110-D-II-1965---1968.xhtml?oid=5113"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1472 / 1475 mm",
+      "tyres": "7.00-15 / 6 PR",
+      "unitsProduced": "283 chassis with long wheelbase",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "3100 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "200-d-sedan-110-110": {
+      "acceleration": "4-speed manual transmission: 28.1 s | 4-speed automatic transmission: 30.2 s",
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.110",
-      "engineType": "621.918",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "621.918"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D--W-110-D-II-1965---1968.xhtml?oid=5122"
+              }
+            ],
+            "value": "OM 621 VIII / 621.918"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.92",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 8.1 l | 4-speed automatic transmission: 8.1 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 3.62",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1825 kg",
+      "height": "1495 mm",
+      "kerbWeight": "1325 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "4-speed manual transmission: 130 km/h | 4-speed automatic transmission: 127 km/h",
       "name": "200 D Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 11,300.00 04.1966: DM 11,500.00",
+      "productionPeriod": "07.1965 - 02.1968",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "12 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D--W-110-D-II-1965---1968.xhtml?oid=5122"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1968-02",
-      "unitsProduced": "159,365"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00-13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "159,365"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D--W-110-D-II-1965---1968.xhtml?oid=5122"
+              }
+            ],
+            "value": "159,365 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "200-d-universal-wagon-110-101": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.101",
-      "engineType": "621.918",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection)",
+      "compressionRatio": "21.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 D II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "621.918"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D-Universal--W-110-D-II-1966---1968.xhtml?oid=5123"
+              }
+            ],
+            "value": "OM 621 VIII / 621.918"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1966",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 4-plunger injection pump",
+      "fuelTank": "65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2155 kg",
+      "height": "1530 mm",
+      "kerbWeight": "1505 kg (including driver)",
+      "length": "4740 mm",
+      "maximumSpeed": "4-speed manual transmission: 130 km/h | 4-speed automatic transmission: 127 km/h",
       "name": "200 D Universal Wagon",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1966: DM 15,400.00",
+      "productionPeriod": "1966 - 1968",
+      "ratedOutput": "55 hp at 4200 rpm",
+      "ratedTorque": "11.5 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-D-Universal--W-110-D-II-1966---1968.xhtml?oid=5123"
         }
       ],
-      "to": "1968"
+      "steering": "recirculating-ball steering (power steering optional)",
+      "to": "1968",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00-15 / 6 PR",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "200-sedan-110-010": {
+      "acceleration": "4-speed manual transmission: 15.2 s | 4-speed automatic transmission: 15.1 s",
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.010",
-      "engineType": "121.940",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 B II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "121.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200--W-110-B-II-1965---1968.xhtml?oid=5116"
+              }
+            ],
+            "value": "M 121 B XI / 121.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.9 l | 4-speed automatic transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 38 PDSJ downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1775 kg",
+      "height": "1495 mm",
+      "kerbWeight": "1275 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 4-speed automatic transmission: 155 km/h",
       "name": "200 Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 10,800.00 04.1966: DM 11,000.00",
+      "productionPeriod": "07.1965 - 02.1968",
+      "ratedOutput": "95 hp at 5200 rpm",
+      "ratedTorque": "15.7 mkg at 3600 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200--W-110-B-II-1965---1968.xhtml?oid=5116"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1968-02",
-      "unitsProduced": "69,789"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 S 13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "69,789"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200--W-110-B-II-1965---1968.xhtml?oid=5116"
+              }
+            ],
+            "value": "69,789 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "200-universal-wagon-110-001": {
+      "boreAndStroke": "87 x 83.6 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.001",
-      "engineType": "121.940",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "4 / in-line",
+      "designName": "W 110 B II",
+      "displacement": "1988 cc (tax classification: 1971 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "121.940"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-Universal--W-110-B-II-1966---1968.xhtml?oid=5121"
+              }
+            ],
+            "value": "M 121 B XI / 121.940"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1966",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "2 Solex 38 PDSJ downdraught carburettors",
+      "fuelTank": "65 l",
+      "gearRatios": "4-speed manual transmission: I. 4.09; II. 2.25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2105 kg",
+      "height": "1530 mm",
+      "kerbWeight": "1455 kg (including driver)",
+      "length": "4740 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 4-speed automatic transmission: 155 km/h",
       "name": "200 Universal Wagon",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1966: DM 14,750.00",
+      "productionPeriod": "1966 - 1968",
+      "ratedOutput": "95 hp at 5200 rpm",
+      "ratedTorque": "15.7 mkg at 3600 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/200-Universal--W-110-B-II-1966---1968.xhtml?oid=5121"
         }
       ],
-      "to": "1968"
+      "steering": "recirculating-ball steering (power steering optional)",
+      "to": "1968",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "230-chassis-for-special-purpose-bodies-110-002-ambulance-110-003-estate": {
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.002 (ambulance); 110.003 (estate)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 110 B III",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 I / 180.945; from 07.1966: M 180 X / 180.949",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "2 Solex 38 PDSI-2 downdraught carburettors ; from 07.1966: 2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4,09, II. 2,25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "for ambulance: 2065 kg; for estate: 2140 kg",
+      "kerbWeight": "1150 kg",
+      "length": "4730 mm",
+      "name": "230 chassis for special-purpose bodies",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 11,100.00 04.1966: DM 11,300.00",
+      "productionPeriod": "1965 - 1968",
+      "ratedOutput": "105 hp at 5200 rpm; from 07.1966: 120 hp at 5400 rpm",
+      "ratedTorque": "17.7 mkg at 3600 rpm; from 07.1966: 18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-chassis-for-special-purpose-bodies--W-110-B-III-1965---1968.xhtml?oid=5128"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1472 / 1475 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "233 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
+    },
+    "230-long-wheelbase-chassis-110-005": {
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
+      "code": "110.005",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 110 B III",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 I / 180.945; from 07.1966: M 180 X / 180.949",
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "2 Solex 38 PDSI-2 downdraught carburettors ; from 07.1966: 2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4,09, II. 2,25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2230 kg",
+      "kerbWeight": "1065 kg",
+      "length": "5130 mm",
+      "name": "230 long-wheelbase chassis",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 11,890.00 04.1966: DM 12,090.00",
+      "productionPeriod": "1965 - 1968",
+      "ratedOutput": "105 hp at 5200 rpm; from 07.1966: 120 hp at 5400 rpm",
+      "ratedTorque": "17.7 mkg at 3600 rpm; from 07.1966: 18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-long-wheelbase-chassis--W-110-B-III-1965---1968.xhtml?oid=5112"
+        }
+      ],
+      "steering": "recirculating-ball steering (power steering optional)",
+      "track": "1472 / 1475 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "406 chassis with long wheelbase",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "chassis with partial body, tank full, not including spare wheel and tool kit",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "3100 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "230-sedan-110-011": {
+      "acceleration": "4-speed manual transmission: 14.1 s; from 07.66: 12.8 s | 4-speed automatic transmission: 13.7 s; from 07.66: 12.7 s",
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.011",
-      "engineType": "180.945 | 180.949",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 110 B III",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "180.945 | 180.949"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230--W-110-B-III-1965---1968.xhtml?oid=5115"
+              }
+            ],
+            "value": "M 180 I / 180.945; from 07.1966: M 180 X / 180.949"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1965-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.2 l | 4-speed automatic transmission: 11.2 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 38 PDSI-2 downdraught carburettors ; from 07.1966: 2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "4-speed manual transmission: I. 4,09, II. 2,25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1805 kg",
+      "height": "1495 mm",
+      "kerbWeight": "1305 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "4-speed manual transmission: 170 km/h; from 07.1966: 175 km/h | 4-speed automatic transmission: 165 km/h; from 07.1966: 170 km/h",
       "name": "230 Sedan",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1965: DM 11,700.00 04.1966: DM 11,950.00",
+      "productionPeriod": "07.1965 - 02.1968",
+      "ratedOutput": "105 hp at 5200 rpm; from 07.1966: 120 hp at 5400 rpm",
+      "ratedTorque": "17.7 mkg at 3600 rpm; from 07.1966: 18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230--W-110-B-III-1965---1968.xhtml?oid=5115"
         }
       ],
+      "steering": "recirculating-ball steering (power steering optional)",
       "to": "1968-02",
-      "unitsProduced": "39,619 | combined *"
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 S 13",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "39,619 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230--W-110-B-III-1965---1968.xhtml?oid=5115"
+              }
+            ],
+            "value": "39,619 saloons"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 JK x 13 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     },
     "230-universal-wagon-110-003": {
+      "boreAndStroke": "82 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic clutch",
       "code": "110.003",
-      "engineType": "180.949",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 110 B III",
+      "displacement": "2306 cc (tax classification: 2281 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w110"
+              }
+            ],
+            "value": "180.949"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-Universal--W-110-B-III-1966---1968.xhtml?oid=5124"
+              }
+            ],
+            "value": "M 180 X / 180.949"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.08 | 4-speed automatic transmission: 4.08",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, acting on front- and rear wheels; front disc brakes and rear drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1966",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "2 Zenith 35/40 INAT compound downdraught carburettors",
+      "fuelTank": "65 l",
+      "gearRatios": "4-speed manual transmission: I. 4,09, II. 2,25; III. 1.42; IV. 1.0; R. 3.62 | 4-speed automatic transmission: I. 3.98; II. 2.52; III. 1.58; IV. 1.0; R. 4.15",
+      "gearShift": "4-speed manual transmission: steering-column shift lever (central floor gear shift lever optional) | 4-speed automatic transmission: steering-column selector, central floor position as option",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "2140 kg",
+      "height": "1530 mm",
+      "kerbWeight": "1485 kg (including driver)",
+      "length": "4740 mm",
+      "maximumSpeed": "4-speed manual transmission: 175 km/h | 4-speed automatic transmission: 170 km/h",
       "name": "230 Universal Wagon",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "08.1966: DM 15,900.00",
+      "productionPeriod": "1966 - 1968",
+      "ratedOutput": "120 hp at 5400 rpm",
+      "ratedTorque": "18.2 mkg at 4000 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with hydropneumatic compensating spring and level control",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w110"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/230-Universal--W-110-B-III-1966---1968.xhtml?oid=5124"
         }
       ],
-      "to": "1968"
+      "steering": "recirculating-ball steering (power steering optional)",
+      "to": "1968",
+      "track": "1482 / 1485 mm",
+      "tyres": "7.00 S 15 / 6 PR",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 J x 15 HB",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1795 mm"
     }
   }
 }

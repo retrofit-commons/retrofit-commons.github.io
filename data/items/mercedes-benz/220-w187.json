@@ -25,37 +25,287 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W187 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W187"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Coup-W-187-1953---1955.xhtml?oid=9972310"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Convertibles-W-187-1951---1955.xhtml?oid=9971535"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Type-220-W-187-1951---1954.xhtml?oid=4834"
     }
   ],
   "type": "item",
   "variant": {
+    "220-187-011-with-sliding-roof-187-014": {
+      "acceleration": "1: 21 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "900 kg",
+      "clutch": "1: dry single-disc clutch",
+      "code": "187.011 (with sliding roof: 187.014)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "6.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 187",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 I / 180.920",
+      "finalDriveRatio": "1: 4.44",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame / steel unit body",
+      "from": "1951-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.9 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 30 PAAJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 48 l; from 02.1952: 65 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1690 kg",
+      "height": "1610 mm",
+      "kerbWeight": "1325 kg",
+      "length": "4510 mm",
+      "maximumSpeed": "1: 140 km/h",
+      "name": "220",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "03.1951: DM 11,200.00 (not including tyres) 02.1952: DM 11,750.00 (including tyres)",
+      "productionPeriod": "04.1951 / 07.1951 - 05.1954",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "80 hp at 4600 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220--W-187-1951---1954.xhtml?oid=4837"
+        }
+      ],
+      "steering": "ZF-Ross worm-and-lever steering, later recirculating-ball steering",
+      "to": "1954-05",
+      "track": "1315 / 1435 mm",
+      "tyres": "6.40-15",
+      "unitsProduced": "16,066 saloons, 47 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 4.50 K x 15",
+      "wheelbase": "2845 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1685 mm"
+    },
     "220-cabriolet-a-187-012": {
+      "acceleration": "1: 21 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "930 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "187.012",
-      "engineType": "180.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "6.5; from 04.1954: 7.6",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 187",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w187"
+              }
+            ],
+            "value": "180.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Cabriolet-A--W-187-1951---1955.xhtml?oid=4841"
+              }
+            ],
+            "value": "M 180 I / 180.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4.44",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame / steel unit body",
       "from": "1951-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.9 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 30 PAAJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 48 l; from 02.1952: 65 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1680 kg; from 04.1954: 1720 kg",
+      "height": "1560 mm",
+      "kerbWeight": "1420 kg; from 04.1954: 1460 kg",
+      "length": "4540 mm",
+      "maximumSpeed": "1: 145 km/h; from 04.1954: 150 km/h",
       "name": "220 Cabriolet A",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "03.1951: DM 18,300.00 (not including tyres) 02.1952: DM 18,850.00 (including tyres)",
+      "productionPeriod": "04.1951 / 08.1951 - 08.1955",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "80 hp at 4600 rpm; from 04.1954: 85 hp at 4800 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm; from 04.1954: 16 mkg at 2400 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w187"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Cabriolet-A--W-187-1951---1955.xhtml?oid=4841"
         }
       ],
+      "steering": "ZF-Ross worm-and-lever steering, later recirculating-ball steering",
       "to": "1955-08",
-      "unitsProduced": "1,278"
+      "track": "1315 / 1435 mm",
+      "tyres": "6.40-15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w187"
+              }
+            ],
+            "value": "1,278"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Cabriolet-A--W-187-1951---1955.xhtml?oid=4841"
+              }
+            ],
+            "value": "1278"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 4.50 K x 15",
+      "wheelbase": "2845 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1685 mm"
     },
     "220-cabriolet-b-187-013": {
+      "acceleration": "1: 21 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "930 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "187.013",
-      "engineType": "180.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "6.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 187",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w187"
+              }
+            ],
+            "value": "180.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Cabriolet-B--W-187-1951---1953.xhtml?oid=4838"
+              }
+            ],
+            "value": "M 180 I / 180.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4.44",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame / steel unit body",
       "from": "1951-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.9 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 30 PAAJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 48 l; from 02.1952: 65 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1785 kg",
+      "height": "1610 mm",
+      "kerbWeight": "1420 kg",
+      "length": "4510 mm",
+      "maximumSpeed": "1: 140 km/h",
       "name": "220 Cabriolet B",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "03.1951: DM 14,600.00 (not including tyres) 02.1952: DM 15,150.00 (including tyres)",
+      "productionPeriod": "04.1951 / 07.1951 - 05.1953",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "80 hp at 4600 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w187"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Cabriolet-B--W-187-1951---1953.xhtml?oid=4838"
         }
       ],
+      "steering": "ZF-Ross worm-and-lever steering, later recirculating-ball steering",
       "to": "1953-05",
-      "unitsProduced": "997"
+      "track": "1315 / 1435 mm",
+      "tyres": "6.40-15",
+      "unitsProduced": "997",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 4.50 K x 15",
+      "wheelbase": "2845 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1685 mm"
     },
     "220-chassis-187-011": {
       "code": "187.011",
@@ -72,32 +322,184 @@
       "unitsProduced": "47"
     },
     "220-coupe-187-023": {
+      "acceleration": "1: 21 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "930 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "187.023",
-      "engineType": "180.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "6.5; from 04.1954: 7.6",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 187",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w187"
+              }
+            ],
+            "value": "180.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Coup--W-187-1953---1955.xhtml?oid=4835"
+              }
+            ],
+            "value": "M 180 I / 180.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4.44",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame / steel unit body",
       "from": "1953-12",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.9 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 30 PAAJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1720 kg",
+      "height": "1550 mm",
+      "kerbWeight": "1460 kg",
+      "length": "4540 mm",
+      "maximumSpeed": "1: 150 km/h",
       "name": "220 Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "12.1953: DM 20,850.00 or DM 22,000.00 (with steel sliding roof)",
+      "productionPeriod": "12.1953 - 07.1955",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "80 hp at 4600 rpm; from 04.1954: 85 hp at 4800 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm; from 04.1954: 16 mkg at 2400 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w187"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-Coup--W-187-1953---1955.xhtml?oid=4835"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1955-07",
-      "unitsProduced": "85"
+      "track": "1315 / 1435 mm",
+      "tyres": "6.40-15",
+      "unitsProduced": "85",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 4.50 K x 15",
+      "wheelbase": "2845 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1685 mm"
     },
     "220-open-tourer-187-018": {
+      "acceleration": "1: 21 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "900 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "187.018",
-      "engineType": "180.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "6.5",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 187",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w187"
+              }
+            ],
+            "value": "180.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-open-tourer--W-187-1952---1953.xhtml?oid=4843"
+              }
+            ],
+            "value": "M 180 I / 180.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4.44",
+      "footBrake": "hydraulic, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame / steel unit body",
       "from": "1952-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.9 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 30 PAAJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 65 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1900 kg",
+      "height": "1610 mm (with cabriolet top closed)",
+      "kerbWeight": "1420 kg",
+      "length": "4580 mm",
+      "maximumSpeed": "1: 140 km/h",
       "name": "220 Open Tourer",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "05.1952 - 04.1953",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "80 hp at 4600 rpm",
+      "ratedTorque": "14.5 mkg at 2500 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w187"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-open-tourer--W-187-1952---1953.xhtml?oid=4843"
         }
       ],
+      "steering": "ZF-Ross worm-and-lever steering, later recirculating-ball steering",
       "to": "1953-04",
-      "unitsProduced": "41"
+      "track": "1315 / 1435 mm",
+      "tyres": "6.40-15",
+      "unitsProduced": "41",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 4.50 K x 15",
+      "wheelbase": "2845 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1685 mm"
     },
     "220-sedan-187-011": {
       "code": "187.011",

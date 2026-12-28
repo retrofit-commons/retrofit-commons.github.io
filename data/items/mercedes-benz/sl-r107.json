@@ -37,68 +37,503 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz R107 and C107 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R107_and_C107"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/107-series-SL-Roadsters-1985---1989.xhtml?oid=4671"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/107-series-SL-Roadsters-1971---1985.xhtml?oid=4663"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/107-series-SLC-Coups-1971---1981.xhtml?oid=4493"
     }
   ],
   "type": "item",
   "variant": {
     "280-sl-107-042": {
+      "acceleration": "4-speed automatic transmission: 10.1 s | 4-speed automatic transmission: 10.1 s | 4-speed manual transmission: 10.1 s | 4-speed manual transmission: 10.1 s | 5-speed manual transmission: 10.1 s | 5-speed manual transmission: 10.1 s",
+      "boreAndStroke": "86 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch",
       "code": "107.042",
-      "engineType": "110.982 | 110.986 | 110.990",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 02.1976: 8.7; from 04.1978: 9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "R 107 E 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "110.982 | 110.986 | 110.990"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SL--R-107-E-28-1974---1985.xhtml?oid=4668"
+              }
+            ],
+            "value": "M 110 E 28 / 110.982; from 02.1976: 110.986; from 10.1981: 110.990"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed automatic transmission: 3.69 | 4-speed automatic transmission: 3.58 | 4-speed manual transmission: 3.69 | 4-speed manual transmission: 3.69; from 03.1980: 3.58 | 5-speed manual transmission: 3.58 | 5-speed manual transmission: 3.92",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 03.1980; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1974-08",
-      "gearing": "722.103 / 722.112",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed automatic transmission: 12.5 l | 4-speed automatic transmission: 12.5 l | 4-speed manual transmission: 12.5 l | 4-speed manual transmission: 12.5 l | 5-speed manual transmission: 8.5 / 10.5 / 15.2 l | 5-speed manual transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l; since 10.1981: 85 l",
+      "gearRatios": "4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14 | 4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66 | 4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.82; II. 2.20; III. 1.40; IV. 1.0; V. 0.81; R. 3.71 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; V. 0.875; R. 3.72",
+      "gearShift": "4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed automatic transmission: optional (until 02.1980) | 4-speed automatic transmission: optional (from 03.1980) | 4-speed manual transmission: as standard (until 04.1977) | 4-speed manual transmission: as standard (05.1977 - 09.1981) | 5-speed manual transmission: as standard (from 10.1981) | 5-speed manual transmission: optional (until 06.1976)",
+      "gearboxDesign": "4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "722.103 / 722.112"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SL--R-107-E-28-1974---1985.xhtml?oid=4668"
+              }
+            ],
+            "value": "4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission"
+          }
+        ]
+      },
+      "grossWeight": "1920 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1500 kg (with hardtop 1540 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "4-speed automatic transmission: 200 km/h; from 02.1976: 195 km/h | 4-speed automatic transmission: 195 km/h | 4-speed manual transmission: 205 km/h; from 02.1976: 200 km/h | 4-speed manual transmission: 200 km/h | 5-speed manual transmission: 192 km/h | 5-speed manual transmission: 205 km/h; from 02.1976: 200 km/h",
       "name": "280 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "06.1974: DM 32,445.30 02.1975: DM 34,332.20 02.1977: DM 35,619.90 01.1978: DM 35,940.80 04.1978: DM 37,150.40 12.1978: DM 37.912,00 01.07.1979: DM 38,250.50 16.07.1979: DM 38,996.30 06.1980: DM 44,522.00 08.1980: DM 45,358.20 07.1981: DM 46,917.60 09.1981: DM 48,567.40 01.1982: DM 49,900.80 07.1982: DM 51,471.50 09.1982: DM 51,867.00 07.1983: DM 52,326.00 08.1983: DM 54,001.80 01.1984: DM 55,404.00 09.1984: DM 57,000.00 04.1985: DM 58,995.00 (prices before 03.1980 not including hardtop, including roadster soft top)",
+      "productionPeriod": "05.1974 / 08.1974 - 08.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 6000 rpm; from 02.1976: 177 hp / 130 kW at 6000 rpm; from 04.1978: 185 hp / 136 kW at 5800 rpm",
+      "ratedTorque": "24.3 mkg at 4500 rpm; from 02.1976: 23.8 mkg at 4500 rpm; from 04.1978: 24.5 mkg at 4500 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SL--R-107-E-28-1974---1985.xhtml?oid=4668"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-08",
-      "unitsProduced": "25,436 | combined *"
+      "track": "1452 / 1440 mm",
+      "tyres": "185 HR 14; from 03.1980: 195/70 HR 14 89 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "25,436 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SL--R-107-E-28-1974---1985.xhtml?oid=4668"
+              }
+            ],
+            "value": "25,436"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2460 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "280-slc-107-022": {
+      "acceleration": "4-speed manual transmission: 10.1 s | 4-speed manual transmission: 10.1 s | 5-speed manual transmission: 10.1 s | 4-speed automatic transmission: 10.1 s | 4-speed automatic transmission: 10.1 s",
+      "boreAndStroke": "86 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "107.022",
-      "engineType": "110.982 | 110.986",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 02.1976: 8.7; from 04.1978: 9.0",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "C 107 E 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "110.982 | 110.986"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SLC--C-107-E-28-1974---1981.xhtml?oid=4494"
+              }
+            ],
+            "value": "M 110 E 28 / 110.982; from 02.1976: 110.986"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69 | 4-speed manual transmission: 3.69; from 03.1980: 3.58 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.69 | 4-speed automatic transmission: 3.58",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 03.1980; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1974-08",
-      "gearing": "722.103 / 722.112",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l | 4-speed manual transmission: 12.5 l | 5-speed manual transmission: 12.5 l | 4-speed automatic transmission: 12.5 l | 4-speed automatic transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66 | 4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; V. 0.875; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 04.1977) | 4-speed manual transmission: as standard (until 04.1977) | 5-speed manual transmission: optional (until 06.1976) | 4-speed automatic transmission: optional (until 02.1980) | 4-speed automatic transmission: optional (from 03.1980)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "722.103 / 722.112"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SLC--C-107-E-28-1974---1981.xhtml?oid=4494"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2040 kg",
+      "height": "1330 mm",
+      "kerbWeight": "1550 kg",
+      "length": "4750 mm",
+      "maximumSpeed": "4-speed manual transmission: 205 km/h; from 02.1976: 200 km/h | 4-speed manual transmission: 200 km/h | 5-speed manual transmission: 205 km/h; from 02.1976: 200 km/h | 4-speed automatic transmission: 200 km/h; from 02.1976: 195 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "280 SLC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "06.1974: DM 37,218.30 02.1975: DM 39,382.80 02.1977: DM 41,169.90 01.1978: DM 41,540.80 04.1978: DM 43,601.60 12.1978: DM 44,464.00 05.1979: DM 44,660.00 01.07.1979: DM 45,058.75 16.01.1979: DM 45,934.50 03.1980: DM 49,155.00 08.1980: DM 50,081.60 07.1981: DM 51,799.20",
+      "productionPeriod": "05.1974 / 08.1974 - 09.1981",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 6000 rpm; from 02.1976: 177 hp / 130 kW at 6000 rpm; from 04.1978: 185 hp / 136 kW at 5800 rpm",
+      "ratedTorque": "24.3 mkg at 4500 rpm; from 02.1976: 23.8 mkg at 4500 rpm; from 04.1978: 24.5 mkg at 4500 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SLC--C-107-E-28-1974---1981.xhtml?oid=4494"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1981-09",
-      "unitsProduced": "10,666 | combined *"
+      "track": "1452 / 1440 mm",
+      "tyres": "185 HR 14; from 03.1980: 195/70 HR 14 89 H",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "10,666 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SLC--C-107-E-28-1974---1981.xhtml?oid=4494"
+              }
+            ],
+            "value": "10,666"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "300-sl-107-041": {
+      "acceleration": "5-speed manual transmission: 9.6 s; with catalyst: 9.9 s | 4-speed automatic transmission: 9.4 s; with catalyst: 9.8 s",
+      "boreAndStroke": "88.5 x 80.25 mm",
+      "camshaftDrive": "single roller chain",
+      "clutch": "5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "107.041",
-      "engineType": "103.982",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as an option, from 09.1986 as standard)",
+      "compressionRatio": "9.2",
+      "cylinderArrangement": "6 / in-line; 15° inclination to the right",
+      "designName": "R 107 E 30",
+      "displacement": "2962 cc (tax classification: 2932 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "103.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL--R-107-E-30-1985---1989.xhtml?oid=4674"
+              }
+            ],
+            "value": "M 103 E 30 / 103.982"
+          }
+        ]
+      },
+      "finalDriveRatio": "5-speed manual transmission: 3.46 | 4-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional (standard from 12.1986); disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-09",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "5-speed manual transmission: 8.1 / 10.2 / 14.5 l; with catalyst: 8.3 / 10.4 / 14.9 l | 4-speed automatic transmission: 9.4 / 11.6 / 14.0 l; with catalyst: 9.8 / 12.1 / 14.4 l",
+      "fuelConsumptionBasis": "5-speed manual transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle | 4-speed automatic transmission: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 85 l",
+      "gearRatios": "5-speed manual transmission: I. 3.86; II. 2.18; III. 1.38; IV. 1.0; V. 0.80; R. 4.22 | 4-speed automatic transmission: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "5-speed manual transmission: as standard | 4-speed automatic transmission: optional",
+      "gearboxDesign": "5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": "5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission",
+      "grossWeight": "1930 kg",
+      "height": "1305 mm (with cabriolet top closed)",
+      "kerbWeight": "1510 kg (with hardtop 1550 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "5-speed manual transmission: 203 km/h; with catalyst: 200 km/h | 4-speed automatic transmission: 198 km/h; (with catalyst: 195 km/h",
       "name": "300 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 63,441.00 12.1985: DM 64,581.00 09.1986: DM 69,255.00 06.1987: DM 71,250.00 02.1988: DM 72,960.00 09.1988: DM 73,302.00 02.1989: DM 75,126.00 (prices including hardtop and roadster soft top)",
+      "productionPeriod": "05.1985 / 09.1985 - 08.1989",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "188 hp / 138 kW (with catalyst 180 hp / 132 kW) at 5700 rpm",
+      "ratedTorque": "26.0 mkg (with catalyst 25.5 mkg) at 4400 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL--R-107-E-30-1985---1989.xhtml?oid=4674"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1989-08",
-      "unitsProduced": "13,742"
+      "track": "1465 / 1466 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": "13,742",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2460 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1790 mm"
     },
     "350-sl-107-043": {
+      "acceleration": "4-speed manual transmission: 8.8 s; from 02.76: 9.5 s | 3-speed automatic transmission: 9.5 s; from 02.76: 10.1 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "107.043",
-      "engineType": "116.982 | 116.984",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5; from 02.1976: 9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "R 107 E 35",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "116.982 | 116.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SL--R-107-E-35-1971---1980.xhtml?oid=4670"
+              }
+            ],
+            "value": "M 116 E 35 / 116.982, from 02.1976: 116.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 3-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1971-04",
-      "gearing": "722.002 / 722.201",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 3-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 3-speed automatic transmission: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 3-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "722.002 / 722.201"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SL--R-107-E-35-1971---1980.xhtml?oid=4670"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "1960 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1540 kg (with hardtop 1580 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h; from 02.1976: 205 km/h | 3-speed automatic transmission: 205 km/h; from 02.1976: 200 km/h",
       "name": "350 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "04.1971: DM 29,970.00 01.1972: DM 31,413.00 03.1973: DM 32,911.50 02.1974: DM 34,398.90 06.1974: DM 35,841.90 02.1975: DM 37,917.60 02.1977: DM 39,360.60 01.1978: DM 39,715.20 04.1978: DM 41,104.00 12.1978: DM 41,944.00 01.07.1979: DM 42,318.50 16.07.1979: DM 43,143.40 (prices not including hardtop, including roadster soft top)",
+      "productionPeriod": "11.1970 / 04.1971 - 03.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp / 147 kW at 5800 rpm; from 02.1976: 195 hp / 143 kW at 5500 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm; from 02.1976: 28 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SL--R-107-E-35-1971---1980.xhtml?oid=4670"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-03",
-      "unitsProduced": "15,304 | combined *"
+      "track": "1452 / 1440 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "15,304 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SL--R-107-E-35-1971---1980.xhtml?oid=4670"
+              }
+            ],
+            "value": "15,304"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2460 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "350-sl-4-5-107-044": {
       "code": "107.044",
@@ -116,19 +551,135 @@
       "unitsProduced": "combined *"
     },
     "350-slc-107-023": {
+      "acceleration": "4-speed manual transmission: 9.0 s; from 02.76: 9.5 s | 3-speed automatic transmission: 9.5 s; from 02.76: 10.1 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "107.023",
-      "engineType": "116.982 | 116.984",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5; from 02.1976: 9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 107 E 35",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "116.982 | 116.984"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SLC--C-107-E-35-1972---1980.xhtml?oid=4495"
+              }
+            ],
+            "value": "M 116 E 35 / 116.982, from 02.1976: 116.984"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 3-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1972-02",
-      "gearing": "722.002 / 722.201",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 3-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 3-speed automatic transmission: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 3-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "722.002 / 722.201"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SLC--C-107-E-35-1972---1980.xhtml?oid=4495"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2080 kg",
+      "height": "1330 mm",
+      "kerbWeight": "1590 kg",
+      "length": "4750 mm",
+      "maximumSpeed": "4-speed manual transmission: 210 km/h, from 02.1976: 205 km/h | 3-speed automatic transmission: 205 km/h, from 02.1976: 200 km/h",
       "name": "350 SLC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "05.1972: DM 35,631.00 03.1973: DM 37,296.00 02.1974: DM 38,972.10 06.1974: DM 40,614.90 02.1975: DM 42,968.10 02.1977: DM 44,910.60 01.1978: DM 45,315.20 04.1978: DM 47,555.20 12.1978: DM 48,496.00 05.1979: DM 48,692.00 01.07.1979: DM 49,126.75 16.07.1979: DM 50,081.60",
+      "productionPeriod": "06.1971 / 02.1972 - 03.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp / 147 kW at 5800 rpm; from 02.1976: 195 hp / 143 kW at 5500 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm; from 02.1976: 28 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle, hydropneumatic level control optional from 09.1972",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SLC--C-107-E-35-1972---1980.xhtml?oid=4495"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-03",
-      "unitsProduced": "13,925 | combined *"
+      "track": "1452 / 1440 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "13,925 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SLC--C-107-E-35-1972---1980.xhtml?oid=4495"
+              }
+            ],
+            "value": "13,925"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "350-slc-4-5-107-024": {
       "code": "107.024",
@@ -146,132 +697,1028 @@
       "unitsProduced": "combined *"
     },
     "380-sl-107-045": {
+      "acceleration": "1: 9.0 s; from 10.81: 9.8 s",
+      "boreAndStroke": "92 x 71.8 mm, from 10.1981: 88 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.045",
-      "engineType": "116.960 | 116.962",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 10.1981: 9.4",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 107 E 38",
+      "displacement": "3818 cc (tax 3776 cc), from 10.1981: 3839 cc (tax 3793 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "116.960 | 116.962"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SL--R-107-E-38-1980---1985.xhtml?oid=4664"
+              }
+            ],
+            "value": "M 116 E 38 / 116.960, from 10.1981: 116.962"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27; from 10.1981: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-05",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 11.1 / 13.6 / 19.0 l; from 10.1981: 9.2 / 11.3 / 14.2 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l; since 10.1981: 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "1960 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1540 kg (with hardtop 1580 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "1: 215 km/h; from 10.1981: 205 km/h",
       "name": "380 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.1980: DM 54,014.00 08.1980: DM 55,031.00 07.1981: DM 56,918.10 09.1981: DM 57,946.40 01.1982: DM 59,539.70 07.1982: DM 61,415.50 09.1982: DM 61,811.00 07.1983: DM 62,358.00 08.1983: DM 64,353.00 01.1984: DM 66,063.00 09.1984: DM 68,571.00 12.1984: DM 71,517.90 04.1985: DM 74,043.00 (prices including hardtop and roadster soft top)",
+      "productionPeriod": "02.1980 / 05.1980 - 10.1985",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW at 5500 rpm; from 10.1981: 204 hp / 150 kW at 5250 rpm",
+      "ratedTorque": "30.5 mkg at 4000/min; from 10.1981: 32.1 mkg at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SL--R-107-E-38-1980---1985.xhtml?oid=4664"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1985-10",
-      "unitsProduced": "53,200 | combined *"
+      "track": "1452 / 1440 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "53,200 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SL--R-107-E-38-1980---1985.xhtml?oid=4664"
+              }
+            ],
+            "value": "53,200"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2455 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "380-slc-107-025": {
+      "acceleration": "1: 9.0 s",
+      "boreAndStroke": "92 x 71.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.025",
-      "engineType": "116.960",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 107 E 38",
+      "displacement": "3818 cc (tax classification: 3776 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "116.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SLC--C-107-E-38-1980---1981.xhtml?oid=4498"
+              }
+            ],
+            "value": "M 116 E 38 / 116.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.27",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-05",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 11.1 / 13.6 / 19.0 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2050 kg",
+      "height": "1330 mm",
+      "kerbWeight": "1560 kg",
+      "length": "4750 mm",
+      "maximumSpeed": "1: 215 km/h",
       "name": "380 SLC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.1980: DM 57,743.00 08.1980: DM 58,827.80 07.1981: DM 60,850.50",
+      "productionPeriod": "02.1980 / 05.1980 - 09.1981",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW at 5500 rpm",
+      "ratedTorque": "30.5 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SLC--C-107-E-38-1980---1981.xhtml?oid=4498"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1981-09",
-      "unitsProduced": "3,789"
+      "track": "1452 / 1440 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "3,789"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/380-SLC--C-107-E-38-1980---1981.xhtml?oid=4498"
+              }
+            ],
+            "value": "3789"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2820 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "420-sl-107-047": {
+      "acceleration": "1: 8.5 s; with catalyst: 9.0 s",
+      "boreAndStroke": "92.0 x 78.9 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.047",
-      "engineType": "116.964",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as standard from 09.1986)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 107 E 42",
+      "displacement": "4196 cc (tax classification: 4146 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "116.964"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SL--R-107-E-42-1985---1989.xhtml?oid=4672"
+              }
+            ],
+            "value": "M 116 E 42 / 116.964"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-11",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 9.4 / 11.4 / 14.9 l; with catalyst: 9.9 / 12.1 / 15.4 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2020 kg",
+      "height": "1307 mm (with cabriolet top closed)",
+      "kerbWeight": "1600 kg (with hardtop 1640 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "1: 213 km/h; with catalyst: 205 km/h",
       "name": "420 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1985: DM 80,826.00 12.1985: DM 82,308.00 09.1986: DM 84,702.00 06.1987: DM 87,153.00 02.1988: DM 89,262.00 09.1988: DM 89,604.00 02.1989: DM 91,827.00 (prices including hardtop and roadster soft top)",
+      "productionPeriod": "07.1985 / 11.1985 - 08.1989",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "218 hp / 160 kW (with catalyst 204 hp / 150 kW) at 5200 rpm",
+      "ratedTorque": "33.0 mkg at 3750 rpm (with catalyst 31.0 mkg at 3600 rpm)",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SL--R-107-E-42-1985---1989.xhtml?oid=4672"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1989-08",
-      "unitsProduced": "2,148"
+      "track": "1465 / 1466 mm",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "2,148"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/420-SL--R-107-E-42-1985---1989.xhtml?oid=4672"
+              }
+            ],
+            "value": "2148"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2455 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1790 mm"
     },
     "450-sl-107-044": {
+      "acceleration": "1: 8.8 s; from 11.75: 9.3 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.044",
-      "engineType": "117.982 | 117.985",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "R 107 E 45",
+      "displacement": "4520 cc (tax classification: 4189 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "117.982 | 117.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SL--R-107-E-45-1971---1980.xhtml?oid=4669"
+              }
+            ],
+            "value": "M 117 E 45 / 117.982, from 11.1975: 117.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1971-07",
-      "gearing": "722.001 / 722.004",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 14.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "722.001 / 722.004"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SL--R-107-E-45-1971---1980.xhtml?oid=4669"
+              }
+            ],
+            "value": "1: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2000 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1580 kg (with hardtop 1620 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "1: 215 km/h; from 11.1975: 210 km/h",
       "name": "450 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany before 03.1973 03.1973: DM 36,630.00 02.1974: DM 38,283.90 06.1974: DM 39,893.40 02.1975: DM 42,213.30 02.1977: DM 43,856.10 01.1978: DM 44,251.20 04.1978: DM 45,841.60 12.1978: DM 46,760.00 01.07.1979: DM 47,177.50 16.07.1979: DM 48,092.80 (prices without hardtop, with roadster soft top)",
+      "productionPeriod": "03.1971 / 07.1971 - 11.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 hp / 165 kW at 5000 rpm; from 11.1975: 217 hp / 160 kW at 5000 rpm",
+      "ratedTorque": "38.5 mkg at 3000 rpm; from 11.1975: 36.7 mkg at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SL--R-107-E-45-1971---1980.xhtml?oid=4669"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-11",
-      "unitsProduced": "66,298 | combined *"
+      "track": "1452 / 1440 mm",
+      "typeRemark": "until 02.1973 only available for export to North America",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "66,298 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SL--R-107-E-45-1971---1980.xhtml?oid=4669"
+              }
+            ],
+            "value": "66,298"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2455 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "450-slc-107-024": {
+      "acceleration": "1: 8.8 s; from 11.75: 9.3 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.024",
-      "engineType": "117.982 | 117.985",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "C 107 E 45",
+      "displacement": "4520 cc (tax classification: 4189 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "117.982 | 117.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC--C-107-E-45-1972---1980.xhtml?oid=4499"
+              }
+            ],
+            "value": "M 117 E 45 / 117.982, from 11.1975: 117.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1972-07",
-      "gearing": "722.201 / 722.004",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 14.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "722.201 / 722.004"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC--C-107-E-45-1972---1980.xhtml?oid=4499"
+              }
+            ],
+            "value": "1: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2120 kg",
+      "height": "1330 mm",
+      "kerbWeight": "1630 kg",
+      "length": "4750 mm",
+      "maximumSpeed": "1: 215 km/h; from 11.1975: 210 km/h",
       "name": "450 SLC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany before 03.1973 03.1973: DM 41,014.50 02.1974: DM 42,857.10 06.1974: DM 44,666.40 02.1975: DM 47,263.80 01.1976: DM 47,263.80 02.1977: DM 49,169.90 03.1977: DM 49,406.10 01.1978: DM 49,851.20 04.1978: DM 52,292.80 12.1978: DM 53,312.00 05.1979: DM 53,508.00 01.07.1979: DM 53,985.75 16.07.1979: DM 55,031.00",
+      "productionPeriod": "02.1972 / 07.1972 - 10.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 hp / 165 kW at 5000 rpm; from 11.1975: 217 hp / 160 kW at 5000 rpm",
+      "ratedTorque": "38.5 mkg at 3000 rpm; from 11.1975: 36.7 mkg at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC--C-107-E-45-1972---1980.xhtml?oid=4499"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-10",
-      "unitsProduced": "31,739 | combined *"
+      "track": "1452 / 1440 mm",
+      "typeRemark": "until 02.1973 only available for export to North America",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "31,739 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC--C-107-E-45-1972---1980.xhtml?oid=4499"
+              }
+            ],
+            "value": "31,739"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2815 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1790 mm"
     },
     "450-slc-5-0-107-026": {
+      "acceleration": "1: 8.5 s",
+      "boreAndStroke": "97 x 85 mm; from 05.1979: 96.5 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.026",
-      "engineType": "117.960",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 107 E 50",
+      "displacement": "5025 cc (tax 4990 cc), from 05.1979: 4973 cc (tax 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "117.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC-50--C-107-E-50-1978---1980.xhtml?oid=4501"
+              }
+            ],
+            "value": "M 117 E 50 / 117.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.72",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1978-05",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 14.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 3-speed automatic transmission",
+      "grossWeight": "2005 kg",
+      "height": "1330 mm",
+      "kerbWeight": "1515 kg",
+      "length": "4750 mm",
+      "maximumSpeed": "1: 225 km/h",
       "name": "450 SLC 5.0",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "04.1978: DM 62,272.00 12.1978: DM 63,504.00 05.1979: DM 63,700.00 01.07.1979: DM 64,268.75 16.07.1979: DM 65,517.40",
+      "productionPeriod": "09.1977 / 05.1978 - 03.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "240 hp / 177 kW at 5000 rpm",
+      "ratedTorque": "41 mkg at 3200 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC-50--C-107-E-50-1978---1980.xhtml?oid=4501"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-03",
-      "unitsProduced": "2,769"
+      "track": "1452 / 1440 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "2,769"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SLC-50--C-107-E-50-1978---1980.xhtml?oid=4501"
+              }
+            ],
+            "value": "a total of 2769 (models 450 SLC 5,0 and 500 SLC)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2815 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1790 mm"
     },
     "500-sl-107-046": {
+      "acceleration": "1971-1985: 1: 7.8 s; from 10.81: 8.1 s | 1985-1989: 1: 7.3 s; with catalyst: 7.8 s",
+      "boreAndStroke": "1971-1985: 96.5 x 85 mm | 1985-1989: 96.5 x 85.0 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.046",
-      "engineType": "117.960 | 117.964",
+      "combustionPrinciple": "1971-1985: four-stroke petrol (with manifold injection) | 1985-1989: four-stroke petrol (with manifold injection; emission control system with closed-loop 3-way catalyst as standard from 09.1986)",
+      "compressionRatio": "1971-1985: 8.8; from 10.1981: 9.2 | 1985-1989: 9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 107 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "117.960 | 117.964"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SL--R-107-E-50-1980---1985.xhtml?oid=4665"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SL--R-107-E-50-1985---1989.xhtml?oid=4676"
+              }
+            ],
+            "value": "1971-1985: M 117 E 50 / 117.960 | 1985-1989: M 117 E 50 / 117.964"
+          }
+        ]
+      },
+      "finalDriveRatio": "1971-1985: 1: 2.72; from 10.1981: 2.24 | 1985-1989: 1: 2.24",
+      "footBrake": "1971-1985: hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear | 1985-1989: hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-04",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1971-1985: 1: 10.9 / 13.2 / 20.7 l; from 10.1981: 9.4 / 11.5 / 15.6 l | 1985-1989: 1: 9.5 / 11.5 / 15.9 l; with catalyst: 10.2 / 12.2 / 16.5 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "1971-1985: manifold injection, mechanically controlled (Bosch K-Jetronic) | 1985-1989: manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "1971-1985: above the rear axle / 90 l; since 10.1981: 85 l | 1985-1989: above the rear axle / 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "1971-1985: 1960 kg | 1985-1989: 2030 kg",
+      "height": "1971-1985: 1300 mm (with cabriolet top closed) | 1985-1989: 1307 mm (with cabriolet top closed)",
+      "kerbWeight": "1971-1985: 1540 kg (with hardtop 1580 kg) | 1985-1989: 1610 kg (with hardtop 1650 kg)",
+      "length": "4390 mm",
+      "maximumSpeed": "1971-1985: 1: 225 km/h; from 10.1981: 220 km/h | 1985-1989: 1: 225 km/h; with catalyst: 215 km/h",
       "name": "500 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "1971-1985: 03.1980: DM 61,924.00 08.1980: DM 63,087.90 07.1981: DM 65,257.50 09.1981: DM 66,285.80 01.1982: DM 68,105.10 07.1982: DM 70,625.00 07.1983: DM 71,250.00 08.1983: DM 73,530.00 01.1984: DM 75,468.00 09.1984: DM 78,261.00 12.1984: DM 81,207.90 04.1985: DM 84,075.00 (prices including hardtop and roadster soft top) | 1985-1989: 09.1985: DM 89,091.00 12.1985: DM 90,744.00 09.1986: DM 93,138.00 06.1987: DM 95,817.00 02.1988: DM 98,097.00 09.1988: DM 98,439.00 02.1989: DM 100,890.00 (prices including hardtop and roadster soft top)",
+      "productionPeriod": "1971-1985: 04.1980 - 09.1985 | 1985-1989: 09.1985 - 08.1989",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "1971-1985: 240 hp / 177 kW at 5000 rpm; from 10.1981: 231 hp / 170 kW at 4750 rpm | 1985-1989: 245 hp / 180 kW at 4750 rpm (with catalyst 223 hp / 164 kW at 4700 rpm)",
+      "ratedTorque": "1971-1985: 41 mkg at 3200 rpm; from 10.1981: 41.2 mkg at 3000 rpm | 1985-1989: 40.0 mkg at 3750 rpm (with catalyst 36.5 mkg at 3500 rpm)",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SL--R-107-E-50-1980---1985.xhtml?oid=4665"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SL--R-107-E-50-1985---1989.xhtml?oid=4676"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1989-08",
-      "unitsProduced": "11,812 | combined *"
+      "track": "1971-1985: 1452 / 1440 mm | 1985-1989: 1465 / 1466 mm",
+      "tyres": "1971-1985: 205/70 VR 14 | 1985-1989: 205/65 VR 15",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "11,812 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SL--R-107-E-50-1980---1985.xhtml?oid=4665"
+              },
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SL--R-107-E-50-1985---1989.xhtml?oid=4676"
+              }
+            ],
+            "value": "1971-1985: a total of 11,812 (until 08.1989) | 1985-1989: a total of 11,812 (from 04.1980)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "1971-1985: 6 1/2 J x 14 H 2 | 1985-1989: 7 J x 15 H 2",
+      "wheelbase": "2455 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1790 mm"
     },
     "500-slc-107-026": {
+      "acceleration": "1: 7.8 s",
+      "boreAndStroke": "96.5 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.026",
-      "engineType": "117.960",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "C 107 E 50",
+      "displacement": "4973 cc (tax classification: 4939 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "117.960"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SLC--C-107-E-50-1980---1981.xhtml?oid=4496"
+              }
+            ],
+            "value": "M 117 E 50 / 117.960"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.72",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1980-03",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.9 / 13.2 / 20.7 l",
+      "fuelConsumptionBasis": "1: 80/1268/EEC: figures apply to 90 km/h / 120 km/h / urban cycle",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 90 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "2005 kg",
+      "height": "1330 mm",
+      "kerbWeight": "1515 kg",
+      "length": "4750 mm",
+      "maximumSpeed": "1: 225 km/h",
       "name": "500 SLC",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.1980: DM 67,122.00 08.1980: DM 68,365.00 07.1981: DM 70,715.40",
+      "productionPeriod": "03.1980 - 09.1981",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "240 hp / 177 kW at 5000 rpm",
+      "ratedTorque": "41 mkg at 3200 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SLC--C-107-E-50-1980---1981.xhtml?oid=4496"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1981-09",
-      "unitsProduced": "combined *"
+      "track": "1452 / 1440 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/c107"
+              }
+            ],
+            "value": "combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/500-SLC--C-107-E-50-1980---1981.xhtml?oid=4496"
+              }
+            ],
+            "value": "a total of 2769 (models 450 SLC 5,0 and 500 SLC)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2815 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1790 mm"
     },
     "560-sl-107-048": {
+      "acceleration": "1: 7.7 s (with catalyst, US version)",
+      "boreAndStroke": "96.5 x 94.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "107.048",
-      "engineType": "117.967",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection and emission control system with closed-loop 3-way catalyst)",
+      "compressionRatio": "9.0",
+      "cylinderArrangement": "8 / 90° V; light-alloy block",
+      "designName": "R 107 E 56",
+      "displacement": "5547 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/r107"
+              }
+            ],
+            "value": "117.967"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SL--R-107-E-56-1985---1989.xhtml?oid=4673"
+              }
+            ],
+            "value": "M 117 E 56 / 117.967"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.47",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster and antilock system; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1985-09",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, mechanically-electronically controlled (Bosch KE-Jetronic)",
+      "fuelTank": "above the rear axle / 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.41; III. 1.44; IV. 1.0; R. 5.14",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 4-speed automatic transmission",
+      "grossWeight": "1945 kg; from 10.1986: 1910 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1715 kg; from 10.1986: 1680 kg",
+      "length": "4580 mm",
+      "maximumSpeed": "1: 223 km/h (with catalyst, US version)",
       "name": "560 SL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "06.1985 / 09.1985 - 08.1989",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "230 hp / 170 kW at 4750 rpm",
+      "ratedTorque": "38.0 mkg at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r107"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/560-SL--R-107-E-56-1985---1989.xhtml?oid=4673"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1989-08",
-      "unitsProduced": "49,347"
+      "track": "1465 / 1466 mm",
+      "typeRemark": "export model for North America, Japan and Australia",
+      "tyres": "205/65 VR 15",
+      "unitsProduced": "49,347",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "7 J x 15 H 2",
+      "wheelbase": "2455 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1790 mm"
     }
   }
 }

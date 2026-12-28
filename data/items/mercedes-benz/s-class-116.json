@@ -25,144 +25,1419 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W116 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W116"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/116-series-S-Class-Saloons-1972---1980.xhtml?oid=4862"
     }
   ],
   "type": "item",
   "variant": {
     "280-s-116-020": {
+      "acceleration": "4-speed manual transmission: 11.5 s | 4-speed manual transmission: 11.5 s | 5-speed manual transmission: 11.5 s | 4-speed automatic transmission: 12.3 s",
+      "boreAndStroke": "86.0 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "116.020",
-      "engineType": "110.922",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "9.0; from 01.1976: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 116 V 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "110.922"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-116-V-28-1972---1980.xhtml?oid=4869"
+              }
+            ],
+            "value": "M 110 V 28 / 110.922"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69 | 4-speed manual transmission: 3.69 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1972-09",
-      "gearing": "722.100 / 722.102 / 722.111",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l | 4-speed manual transmission: 12.5 l | 5-speed manual transmission: 12.5 l | 4-speed automatic transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 4 A dual compound downdraught carburettor",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66 | 4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; V. 0.875; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 04.1977) | 4-speed manual transmission: as standard (until 04.1977) | 5-speed manual transmission: optional (until 06.1976) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.100 / 722.102 / 722.111"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-116-V-28-1972---1980.xhtml?oid=4869"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2130 kg",
+      "height": "1425 mm",
+      "kerbWeight": "1610 kg",
+      "length": "4960 mm",
+      "maximumSpeed": "4-speed manual transmission: 190 km/h | 4-speed manual transmission: 190 km/h | 5-speed manual transmission: 190 km/h | 4-speed automatic transmission: 185 km/h",
       "name": "280 S",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1972: DM 23,809.50 03.1973: DM 25,030.50 02.1974: DM 26,162.70 06.1974: DM 27,261.60 02.1975: DM 28,848.90 02.1977: DM 30,158.70 01.1978: DM 30,430.40 04.1978: DM 31,864.00 08.1978: DM 32,368.00 12.1978: DM 33,017.60 05.1979: DM 33,213.60 01.07.1979: DM 33,510.15 16.07.1979: DM 34,159.90",
+      "productionPeriod": "08.1972 / 09.1972 - 07.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "160 hp / 118 kW at 5500 rpm; from 01.1976: 156 hp / 115 kW at 5500 rpm",
+      "ratedTorque": "23 mkg at 4000 rpm; from 01.1976: 22.7 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-116-V-28-1972---1980.xhtml?oid=4869"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-07",
-      "unitsProduced": "122,848"
+      "track": "1521 / 1505 mm",
+      "tyres": "185 HR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "122,848"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-S--W-116-V-28-1972---1980.xhtml?oid=4869"
+              }
+            ],
+            "value": "122.848"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
     },
     "280-se-116-024": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 4-speed automatic transmission: 11.3 s",
+      "boreAndStroke": "86.0 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "116.024",
-      "engineType": "110.983 | 110.985",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 02.1976: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 116 E 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "110.983 | 110.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-116-E-28-1972---1980.xhtml?oid=4863"
+              }
+            ],
+            "value": "M 110 E 28 / 110.983; from 02.1976: 110.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69 | 4-speed manual transmission: 3.69 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1972-09",
-      "gearing": "722.101",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l | 4-speed manual transmission: 12.5 l | 5-speed manual transmission: 12.5 l | 4-speed automatic transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66 | 4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; V. 0.875; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 04.1977) | 4-speed manual transmission: as standard (until 04.1977) | 5-speed manual transmission: optional (until 06.1976) | 4-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.101"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-116-E-28-1972---1980.xhtml?oid=4863"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2130 kg",
+      "height": "1425 mm",
+      "kerbWeight": "1610 kg",
+      "length": "4960 mm",
+      "maximumSpeed": "4-speed manual transmission: 200 km/h | 4-speed manual transmission: 200 km/h | 5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h",
       "name": "280 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1972: DM 25,530.00 03.1973: DM 26,806.50 02.1974: DM 28,016.40 06.1974: DM 29,193.00 02.1975: DM 30,891.30 02.1977: DM 32,289.90 01.1978: DM 32,580.80 04.1978: DM 34,115.20 08.1978: DM 34,619.20 12.1978: DM 35,324.80 05.1979: DM 35,520.80 01.07.1979: DM 35,837.95 16.07.1979: DM 36,532.90",
+      "productionPeriod": "08.1972 / 09.1972 - 07.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 6000 rpm; from 02.1976: 177 hp / 130 kW at 6000 rpm; from 04.1978: 185 hp / 136 kW at 5800 rpm",
+      "ratedTorque": "24.3 mkg at 4500 rpm; from 02.1976: 23.8 mkg at 4500 rpm; from 04.1978: 24.5 mkg at 4500 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-116-E-28-1972---1980.xhtml?oid=4863"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-07",
-      "unitsProduced": "150,593 | combined *"
+      "track": "1521 / 1505 mm",
+      "tyres": "185 HR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "150,593 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SE--W-116-E-28-1972---1980.xhtml?oid=4863"
+              }
+            ],
+            "value": "150,593"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
     },
     "280-sel-116-025": {
+      "acceleration": "4-speed manual transmission: 10.5 s | 5-speed manual transmission: 10.5 s | 4-speed automatic transmission: 11.3 s | 4-speed manual transmission: 10.5 s",
+      "boreAndStroke": "86.0 x 78.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 5-speed manual transmission: dry single-disc clutch | 4-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed manual transmission: dry single-disc clutch",
       "code": "116.025",
-      "engineType": "110.983 | 110.985",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.0; from 02.1976: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "V 116 E 28",
+      "displacement": "2746 cc (tax classification: 2717 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "110.983 | 110.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-116-E-28-1974---1980.xhtml?oid=4868"
+              }
+            ],
+            "value": "M 110 E 28 / 110.983; from 02.1976: 110.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.69 | 5-speed manual transmission: 3.92 | 4-speed automatic transmission: 3.69 | 4-speed manual transmission: 3.69",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1974-04",
-      "gearing": "722.101 / 722.103 / 722.112",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 12.5 l | 5-speed manual transmission: 12.5 l | 4-speed automatic transmission: 12.5 l | 4-speed manual transmission: 12.5 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 5-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 02.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "4-speed manual transmission: I. 3.98; II. 2.29; III. 1.45; IV. 1.0; R. 3.74 | 5-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; V. 0.875; R. 3.72 | 4-speed automatic transmission: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47 | 4-speed manual transmission: I. 3.90; II. 2.30; III. 1.41; IV. 1.0; R. 3.66",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 5-speed manual transmission: central floor gear shift lever | 4-speed automatic transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (until 04.1977) | 5-speed manual transmission: optional (until 06.1976) | 4-speed automatic transmission: optional | 4-speed manual transmission: as standard (until 04.1977)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 5-speed manual transmission: change-speed gear | 4-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.101 / 722.103 / 722.112"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-116-E-28-1974---1980.xhtml?oid=4868"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 5-speed manual transmission: 5-speed manual transmission | 4-speed automatic transmission: 4-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission"
+          }
+        ]
+      },
+      "grossWeight": "2165 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1645 kg",
+      "length": "5060 mm",
+      "maximumSpeed": "4-speed manual transmission: 200 km/h | 5-speed manual transmission: 200 km/h | 4-speed automatic transmission: 195 km/h | 4-speed manual transmission: 200 km/h",
       "name": "280 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "06.1974: DM 31,698.00 02.1975: DM 33,832.80 02.1977: DM 34,854.00 03.1977: DM 34,854.00 01.1978: DM 35,168.00 04.1978: DM 36,870.40 12.1978: DM 37,620.80 05.1979: DM 37,816.80 01.07.1979: DM 38,154.45 16.07.1979: DM 38,894.60",
+      "productionPeriod": "10.1973 / 04.1974 - 05.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "185 hp / 136 kW at 6000 rpm; from 02.1976: 177 hp / 130 kW at 6000 rpm; from 04.1978: 185 hp / 136 kW at 5800 rpm",
+      "ratedTorque": "24.3 mkg at 4500 rpm; from 02.1976: 23.8 mkg at 4500 rpm; from 04.1978: 24.5 mkg at 4500 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-116-E-28-1974---1980.xhtml?oid=4868"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-05",
-      "unitsProduced": "7,032 | combined *"
+      "track": "1521 / 1505 mm",
+      "tyres": "185 HR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "7,032 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/280-SEL--V-116-E-28-1974---1980.xhtml?oid=4868"
+              }
+            ],
+            "value": "7032"
+          }
+        ]
+      },
+      "valveOperation": "2 overhead camshafts",
+      "valves": "1 intake, 1 exhaust / V-shaped overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 14 H 2-B",
+      "wheelbase": "2960 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
     },
     "300-sd-116-120": {
+      "acceleration": "1: 17.0 s; from 10.79: 16.2 s",
+      "boreAndStroke": "91.0 x 92.4 mm; from 10.1978: 90.9 x 92.4 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "116.120",
-      "engineType": "617.950",
+      "combustionPrinciple": "four-stroke Diesel (with indirect injection and exhaust turbocharger)",
+      "compressionRatio": "21,5",
+      "cylinderArrangement": "5 / in line",
+      "designName": "W 116 D 30 A",
+      "displacement": "3005 cc; from 10.1978: 2998 cc",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "617.950"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SD--W-116-D-30-A-1978---1980.xhtml?oid=4865"
+              }
+            ],
+            "value": "OM 617 D 30 A / 617.950"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1978-05",
-      "gearing": "722.120",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 10.6 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "indirect injection, mechanically controlled; Bosch 5-plunger injection pump",
+      "fuelTank": "above the rear axle / 82 l",
+      "gearRatios": "1: I. 3.98; II. 2.39; III. 1.46; IV. 1.0; R. 5.47",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.120"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SD--W-116-D-30-A-1978---1980.xhtml?oid=4865"
+              }
+            ],
+            "value": "1: 4-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2205 kg; from 10.1979: 2180 kg",
+      "height": "1425 mm",
+      "kerbWeight": "1745 kg; from 10.1979: 1715 kg",
+      "length": "5220 mm",
+      "maximumSpeed": "1: 165 km/h; from 10.1979: 170 km/h",
       "name": "300 SD",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany",
+      "productionPeriod": "02.1977 / 05.1978 - 09.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "111 hp / 82 kW at 4200 rpm; from 10.1979: 121 hp / 89 kW at 4350 rpm",
+      "ratedTorque": "23.2 mkg at 2400 rpm; from 10.1979: 23.5 mkg at 2400 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SD--W-116-D-30-A-1978---1980.xhtml?oid=4865"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-09",
-      "unitsProduced": "28,634"
+      "track": "1521 / 1505 mm",
+      "typeRemark": "export model for North America",
+      "tyres": "185 HR 14",
+      "unitsProduced": "28,634",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
     },
     "350-se-116-028": {
+      "acceleration": "4-speed manual transmission: 9.5 s | 3-speed automatic transmission: 10.3 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "116.028",
-      "engineType": "116.983 | 116.985",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5; from 01.1976: 9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 116 E 35",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "116.983 | 116.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SE--W-116-E-35-1972---1980.xhtml?oid=4871"
+              }
+            ],
+            "value": "M 116 E 35 / 116.983, from 01.1976: 116.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 3-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1972-08",
-      "gearing": "722.002",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 3-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 01.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 3-speed automatic transmission: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 3-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.002"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SE--W-116-E-35-1972---1980.xhtml?oid=4871"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2195 kg",
+      "height": "1425 mm",
+      "kerbWeight": "1675 kg",
+      "length": "4960 mm",
+      "maximumSpeed": "4-speed manual transmission: 205 km/h | 3-speed automatic transmission: 200 km/h",
       "name": "350 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "09.1972: DM 28,860.00 03.1973: DM 30,247.50 02.1974: DM 31,612.80 06.1974: DM 32,944.80 02.1975: DM 34.854,00 02.1977: DM 36,430.20 01.1978: DM 36,758.40 04.1978: DM 38,572.80 12.1978: DM 39,356.80 05.1979: DM 39,552.80 01.07.1979: DM 39,905.95 16.07.1979: DM 40,680.00",
+      "productionPeriod": "03.1972 / 08.1972 - 09.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp / 147 kW at 5800 rpm; from 01.1976: 195 hp / 143 kW at 5500 rpm; from 04.1978: 205 hp / 151 kW at 5750 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm; from 01.1976: 28 mkg at 4000 rpm; from 04.1978: 29 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SE--W-116-E-35-1972---1980.xhtml?oid=4871"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-09",
-      "unitsProduced": "51,100 | combined *"
+      "track": "1521 / 1505 mm",
+      "tyres": "205/70 HR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "51,100 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SE--W-116-E-35-1972---1980.xhtml?oid=4871"
+              }
+            ],
+            "value": "51,100"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
+    },
+    "350-se-special-protection-version-116-028": {
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "3-speed automatic transmission: hydraulic torque converter in automatic transmission | 4-speed manual transmission: dry single-disc clutch",
+      "code": "116.028",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5; from 01.1976: 9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 116 E 35",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 35 / 116.983, from 01.1976: 116.985",
+      "finalDriveRatio": "3-speed automatic transmission: 3.46 | 4-speed manual transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 01.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 82 l",
+      "gearRatios": "3-speed automatic transmission: I: 2.31; II: 1.46; III: 1.0; R: 1.84 | 4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72",
+      "gearShift": "3-speed automatic transmission: central floor gear shift lever | 4-speed manual transmission: central floor gear shift lever",
+      "gearboxAvailability": "3-speed automatic transmission: optional | 4-speed manual transmission: as standard",
+      "gearboxDesign": "3-speed automatic transmission: planetary gear system | 4-speed manual transmission: change-speed gear",
+      "gearing": "3-speed automatic transmission: 3-speed automatic transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1425 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "4960 mm",
+      "name": "350 SE (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "- 08.1980",
+      "ratedOutput": "200 hp / 147 kW at 5800 rpm; from 01.1976: 195 hp / 143 kW at 5500 rpm; from 04.78: 205 hp / 151 kW at 5750 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm; from 01.1976: 28 mkg at 4000 rpm; from 04.1978: 29 mkg at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SE-special-protection-version--W-116-E-35-1978---1980.xhtml?oid=4879"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "track": "1521 / 1505 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1870 mm"
     },
     "350-sel-116-029": {
+      "acceleration": "4-speed manual transmission: 10.0 s | 3-speed automatic transmission: 10.4 s",
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
       "code": "116.029",
-      "engineType": "116.983 | 116.985",
-      "from": "1972-08",
-      "gearing": "722.002",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5; from 01.1976: 9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "V 116 E 35",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "116.983 | 116.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SEL--V-116-E-35-1973---1980.xhtml?oid=4867"
+              }
+            ],
+            "value": "M 116 E 35 / 116.983, from 01.1976: 116.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 3-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "1972-08"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SEL--V-116-E-35-1973---1980.xhtml?oid=4867"
+              }
+            ],
+            "value": "1973-11"
+          }
+        ]
+      },
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 13.0 l | 3-speed automatic transmission: 13.0 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 3-speed automatic transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 01.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 3-speed automatic transmission: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 3-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.002"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SEL--V-116-E-35-1973---1980.xhtml?oid=4867"
+              }
+            ],
+            "value": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2220 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1700 kg",
+      "length": "5060 mm",
+      "maximumSpeed": "4-speed manual transmission: 205 km/h | 3-speed automatic transmission: 200 km/h",
       "name": "350 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "02.1974: DM 33,932.70 06.1974: DM 35,364.60 02.1975: DM 37,418.10 02.1977: DM 38,550.30 01.1978: DM 38,897.60 04.1978: DM 40,824.00 12.1978: DM 41,652.80 05.1979: DM 41,848.80 01.07.1979: DM 42,222.45 16.07.1979: DM 43,041.70",
+      "productionPeriod": "09.1973 / 11.1973 - 06.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "200 hp / 147 kW at 5800 rpm; from 01.1976: 195 hp / 143 kW at 5500 rpm; from 04.1978: 205 hp / 151 kW at 5750 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm; from 01.1976: 28 mkg at 4000 rpm; from 04.1978: 29 mkg at 4000 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SEL--V-116-E-35-1973---1980.xhtml?oid=4867"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-06",
-      "unitsProduced": "4,266 | combined *"
+      "track": "1521 / 1505 mm",
+      "tyres": "205/70 HR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "4,266 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SEL--V-116-E-35-1973---1980.xhtml?oid=4867"
+              }
+            ],
+            "value": "4266"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2960 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
+    },
+    "350-sel-special-protection-version-116-029": {
+      "boreAndStroke": "92 x 65.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 3-speed automatic transmission: hydraulic torque converter in automatic transmission",
+      "code": "116.029",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "9.5; from 01.1976: 9.0",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "V 116 E 35",
+      "displacement": "3499 cc (tax classification: 3459 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 116 E 35 / 116.983, from 01.1976: 116.985",
+      "finalDriveRatio": "4-speed manual transmission: 3.46 | 3-speed automatic transmission: 3.46",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "from": "1978-01",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 01.1976 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 82 l",
+      "gearRatios": "4-speed manual transmission: I. 3.96; II. 2.34; III. 1.44; IV. 1.0; R. 3.72 | 3-speed automatic transmission: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "4-speed manual transmission: central floor gear shift lever | 3-speed automatic transmission: central floor gear shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 3-speed automatic transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 3-speed automatic transmission: planetary gear system",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 3-speed automatic transmission: 3-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1430 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5060 mm",
+      "name": "350 SEL (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "01.1978 - 06.1980",
+      "ratedOutput": "200 hp / 147 kW at 5800 rpm; from 01.1976: 195 hp / 143 kW at 5500 rpm; from 04.78: 205 hp / 151 kW at 5750 rpm",
+      "ratedTorque": "29.2 mkg at 4000 rpm; from 01.1976: 28 mkg at 4000 rpm; from 04.1978: 29 mkg at 4000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/350-SEL-special-protection-version--V-116-E-35-1978---1980.xhtml?oid=4864"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "to": "1980-06",
+      "track": "1521 / 1505 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2960 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1870 mm"
     },
     "450-se-116-032": {
+      "acceleration": "1: 9.3 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "116.032",
-      "engineType": "117.983 | 117.986",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 116 E 45",
+      "displacement": "4520 cc (tax classification: 4489 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "117.983 | 117.986"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SE--W-116-E-45-1972---1980.xhtml?oid=4873"
+              }
+            ],
+            "value": "M 117 E 45 / 117.983, from 11.1975: 117.986"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1972-12",
-      "gearing": "722.001",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 14.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 11.1975 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.001"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SE--W-116-E-45-1972---1980.xhtml?oid=4873"
+              }
+            ],
+            "value": "1: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2250 kg",
+      "height": "1425 mm",
+      "kerbWeight": "1730 kg",
+      "length": "4960 mm",
+      "maximumSpeed": "1: 210 km/h",
       "name": "450 SE",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "not available in Germany before 03.1973 03.1973: DM 33,966.00 02.1974: DM 35,497.80 06.1974: DM 36,996.30 02.1975: DM 39,149.70 02.1977: DM 40,925.70 01.1978: DM 41,294.40 04.1978: DM 43,310.40 12.1978: DM 44,172.80 05.1979: DM 44,368.80 01.07.1979: DM 44,764.95 16.07.1979: DM 45,629.40",
+      "productionPeriod": "08.1972 / 12.1972 - 04.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 hp / 165 kW at 5000 rpm; from 11.1975: 217 hp / 165 kW at 5000 rpm; from 04.1978: 225 hp / 165 kW at 5000 rpm",
+      "ratedTorque": "38.5 mkg at 3000 rpm; from 11.1975: 36.7 mkg at 3250 rpm; from 04.1978: 37.5 mkg at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SE--W-116-E-45-1972---1980.xhtml?oid=4873"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-04",
-      "unitsProduced": "41,604 | combined *"
+      "track": "1521 / 1505 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "41,604 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SE--W-116-E-45-1972---1980.xhtml?oid=4873"
+              }
+            ],
+            "value": "41,604"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
+    },
+    "450-se-special-protection-version-116-032": {
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "116.032",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "W 116 E 45",
+      "displacement": "4520 cc (tax classification: 4489 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 117 E 45 / 117.983, from 11.1975: 117.986",
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 11.1975 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 82 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 3-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1425 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "4960 mm",
+      "name": "450 SE (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "- 04.1978",
+      "ratedOutput": "225 hp / 165 kW at 5000 rpm; from 11.1975: 217 hp / 165 kW at 5000 rpm; from 04.78: 225 hp / 165 kW at 5000 rpm",
+      "ratedTorque": "38.5 mkg at 3000 rpm; from 11.1975: 36.7 mkg at 3250 rpm; from 04.1978: 37.5 mkg at 3250 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SE-special-protection-version--W-116-E-45---1978.xhtml?oid=4880"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "track": "1521 / 1505 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2860 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1870 mm"
     },
     "450-sel-116-033": {
+      "acceleration": "1: 9.9 s",
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "116.033",
-      "engineType": "117.983 | 117.986",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "V 116 E 45",
+      "displacement": "4520 cc (tax classification: 4489 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "117.983 | 117.986"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL--V-116-E-45-1973---1980.xhtml?oid=4874"
+              }
+            ],
+            "value": "M 117 E 45 / 117.983, from 11.1975: 117.986"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1973-02",
-      "gearing": "722.001 / 722.004",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 14.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 11.1975 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.001 / 722.004"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL--V-116-E-45-1973---1980.xhtml?oid=4874"
+              }
+            ],
+            "value": "1: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2285 kg",
+      "height": "1430 mm",
+      "kerbWeight": "1765 kg",
+      "length": "5060 mm",
+      "maximumSpeed": "1: 210 km/h",
       "name": "450 SEL",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "03.1973: DM 38,572.50 02.1974: DM 40,304.10 06.1974: DM 42,002.40 02.1975: DM 44,444.40 02.1977: DM 45,789.60 01.1978: DM 46,211.20 04.1978: DM 48,496.00 12.1978: DM 49,481.60 05.1979: DM 49,677.60 01.07.1979: DM 50,121.15 16.07.1979: DM 51,087.30",
+      "productionPeriod": "12.1972 / 02.1973 - 06.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "225 hp / 165 kW at 5000 rpm; from 11.1975: 217 hp / 165 kW at 5000 rpm; from 04.1978: 225 hp / 165 kW at 5000 rpm",
+      "ratedTorque": "38.5 mkg at 3000 rpm; from 11.1975: 36.7 mkg at 3250 rpm; from 04.1978: 37.5 mkg at 3250 rpm",
+      "rearSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation), hydropneumatic level control optional",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL--V-116-E-45-1973---1980.xhtml?oid=4874"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-06",
-      "unitsProduced": "59,578 | combined *"
+      "track": "1521 / 1505 mm",
+      "tyres": "205/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "59,578 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL--V-116-E-45-1973---1980.xhtml?oid=4874"
+              }
+            ],
+            "value": "59,578"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2960 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
     },
     "450-sel-6-9-116-036": {
+      "acceleration": "1: 7.4 s",
+      "boreAndStroke": "107 x 95 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
       "code": "116.036",
-      "engineType": "100.985",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "V 116 E 69",
+      "displacement": "6834 cc (tax classification: 6786 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "100.985"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL-69--V-116-E-69-1975---1980.xhtml?oid=4875"
+              }
+            ],
+            "value": "M 100 E 69 / 100.985"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 2.65",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
       "from": "1975-09",
-      "gearing": "722.003",
+      "frontSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "frontSuspension": "double-wishbone front axle with torsion bar stabiliser",
+      "fuelConsumption": "1: 16.0 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 96 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "722.003"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL-69--V-116-E-69-1975---1980.xhtml?oid=4875"
+              }
+            ],
+            "value": "1: 3-speed automatic transmission"
+          }
+        ]
+      },
+      "grossWeight": "2420 kg",
+      "height": "1410 mm",
+      "kerbWeight": "1935 kg",
+      "length": "5060 mm",
+      "maximumSpeed": "1: 225 km/h",
       "name": "450 SEL 6.9",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "04.1975: DM 69,930.00 02.1977: DM 73,093.50 01.1978: DM 73,752.00 04.1978: DM 77,392.00 12.1978: DM 78,960.00 05.1979: DM 78,999.20 01.07.1979: DM 79,704.55 16.07.1979: DM 81,247.00",
+      "productionPeriod": "02.1975 / 09.1975 - 05.1980",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "286 hp / 210 kW at 4250 rpm",
+      "ratedTorque": "56 mkg at 3000 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "twist-beam axle (semi-trailing arm axle with starting- and braking-torque compensation) with hydropneumatic level control",
+      "shockAbsorbers": "hydropneumatic spring struts",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w116"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL-69--V-116-E-69-1975---1980.xhtml?oid=4875"
         }
       ],
+      "steering": "recirculating-ball power steering",
       "to": "1980-05",
-      "unitsProduced": "7,380"
+      "track": "1521 / 1505 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w116"
+              }
+            ],
+            "value": "7,380"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL-69--V-116-E-69-1975---1980.xhtml?oid=4875"
+              }
+            ],
+            "value": "7380"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "6 1/2 J x 14 H 2",
+      "wheelbase": "2960 mm",
+      "wheels": "sheet-steel wheels (light-alloy wheels optional)",
+      "width": "1870 mm"
+    },
+    "450-sel-special-protection-version-116-033": {
+      "boreAndStroke": "92 x 85 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "1: hydraulic torque converter in automatic transmission",
+      "code": "116.033",
+      "combustionPrinciple": "four-stroke petrol (with manifold injection)",
+      "compressionRatio": "8.8",
+      "cylinderArrangement": "8 / 90° V",
+      "designName": "V 116 E 45",
+      "displacement": "4520 cc (tax classification: 4489 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 117 E 45 / 117.983, from 11.1975: 117.986",
+      "finalDriveRatio": "1: 3.07",
+      "footBrake": "hydraulic dual-circuit brake system with vacuum booster, antilock system optional from 12.1978; disc brakes front (internally ventilated) and rear",
+      "frame": "steel unit body",
+      "frontSprings": "coil springs, supplementary rubber suspension, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelSystem": "manifold injection, electronically controlled (Bosch D-Jetronic); from 11.1975 mechanically controlled (Bosch K-Jetronic)",
+      "fuelTank": "above the rear axle / 82 l",
+      "gearRatios": "1: I: 2.31; II: 1.46; III: 1.0; R: 1.84",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: planetary gear system",
+      "gearing": "1: 3-speed automatic transmission",
+      "grossWeight": "depending on the extent of the special protection equipment",
+      "height": "1430 mm",
+      "kerbWeight": "depending on the extent of the special protection equipment",
+      "length": "5060 mm",
+      "name": "450 SEL (special protection version)",
+      "parkingBrake": "mechanical (foot-operated), acting on rear wheels",
+      "prices": "no list price",
+      "productionPeriod": "- 02.1980",
+      "ratedOutput": "225 hp / 165 kW at 5000 rpm; from 11.1975: 217 hp / 165 kW at 5000 rpm; from 04.78: 225 hp / 165 kW at 5000 rpm",
+      "ratedTorque": "38.5 mkg at 3000 rpm; from 11.1975: 36.7 mkg at 3250 rpm; from 04.1978: 37.5 mkg at 3250 rpm",
+      "rearSprings": "coil springs, hydropneumatic spring struts, torsion bar stabiliser",
+      "rearSuspension": "semi-trailing arm axle (hydropneumatic level control optional)",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/450-SEL-special-protection-version--V-116-E-45---1980.xhtml?oid=4870"
+        }
+      ],
+      "steering": "recirculating-ball power steering",
+      "track": "1521 / 1505 mm",
+      "tyres": "215/70 VR 14",
+      "unitsProduced": "not separately documented",
+      "valveOperation": "1 overhead camshaft per cylinder bank",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "wheelRims": "6 1/2 J x 14 H 2-B",
+      "wheelbase": "2960 mm",
+      "wheels": "light-alloy wheels",
+      "width": "1870 mm"
     }
   }
 }

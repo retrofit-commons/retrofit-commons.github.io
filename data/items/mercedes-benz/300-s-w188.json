@@ -25,6 +25,14 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W188 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W188"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-and-300-Sc-Coups-W-188-1951---1958.xhtml?oid=4517"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-and-300-Sc-Convertibles-and-Roadsters-W-188-1952---1958.xhtml?oid=6012814"
     }
   ],
   "type": "item",
@@ -43,33 +51,250 @@
       "to": "1955-07",
       "unitsProduced": "203"
     },
+    "300-s-cabriolet-a-188-010": {
+      "acceleration": "1: 15 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1120 kg",
+      "clutch": "1: dry single-disc clutch",
+      "code": "188.010",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.8",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 188 I",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 188 / 188.920",
+      "finalDriveRatio": "1: 4125",
+      "footBrake": "hydraulic, from 1954 with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
+      "from": "1952-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 13.8 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "3 downdraught carburettors Solex 40 PBJC",
+      "fuelTank": "in the rear / 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2000 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1740 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "1: 175 km/h",
+      "name": "300 S Cabriolet A",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "06.1952: DM 34,500.00",
+      "productionPeriod": "09.1951 / 06.1952 - 07.1955",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 hp at 5000 rpm",
+      "ratedTorque": "23.5 mkg at 3800 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-Cabriolet-A--W-188-I-1952---1955.xhtml?oid=4520"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1955-07",
+      "track": "1480 / 1525 mm",
+      "tyres": "6.70-15 extra (6 PR)",
+      "unitsProduced": "203",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2900 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1910 mm"
+    },
     "300-s-coupe-188-011": {
+      "acceleration": "1: 15 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1120 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "188.011",
-      "engineType": "188.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.8",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 188 I",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w188"
+              }
+            ],
+            "value": "188.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-Coup--W-188-I-1952---1955.xhtml?oid=4519"
+              }
+            ],
+            "value": "M 188 / 188.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4125",
+      "footBrake": "hydraulic, from 1954 with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
       "from": "1952-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 13.8 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "3 downdraught carburettors Solex 40 PBJC",
+      "fuelTank": "in the rear / 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2000 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1740 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "1: 175 km/h",
       "name": "300 S Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "06.1952: DM 34,500.00",
+      "productionPeriod": "09.1951 / 08.1952 - 08.1955",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "150 hp at 5000 rpm",
+      "ratedTorque": "23.5 mkg at 3800 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w188"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-Coup--W-188-I-1952---1955.xhtml?oid=4519"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1955-08",
-      "unitsProduced": "216"
+      "track": "1480 / 1525 mm",
+      "tyres": "6.70-15 extra (6 PR)",
+      "unitsProduced": "216",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2900 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1910 mm"
     },
     "300-s-roadster-188-012": {
+      "acceleration": "1: 15 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1120 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "188.012",
-      "engineType": "188.920",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.8",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 188 I",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w188"
+              }
+            ],
+            "value": "188.920"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-Roadster--W-188-I-1952---1955.xhtml?oid=4522"
+              }
+            ],
+            "value": "M 188 / 188.920"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4125",
+      "footBrake": "hydraulic, from 1954 with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
       "from": "1952-09",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 13.8 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "3 downdraught carburettors Solex 40 PBJC",
+      "fuelTank": "in the rear / 85 l",
+      "gearRatios": "1: I. 3.68; II. 2.25; III. 1.42; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2000 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1540 kg",
+      "length": "4730 mm",
+      "maximumSpeed": "1: 175 km/h",
       "name": "300 S Roadster",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "06.1952: DM 34,500.00",
+      "productionPeriod": "09.1952 - 06.1955",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "150 hp at 5000 rpm",
+      "ratedTorque": "23.5 mkg at 3800 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w188"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-S-Roadster--W-188-I-1952---1955.xhtml?oid=4522"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1955-06",
-      "unitsProduced": "141"
+      "track": "1480 / 1525 mm",
+      "tyres": "6.70-15 extra (6 PR)",
+      "unitsProduced": "141",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2900 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1910 mm"
     },
     "300-sc-cabriolet-188-013": {
       "code": "188.013",
@@ -85,33 +310,250 @@
       "to": "1957-07",
       "unitsProduced": "49"
     },
+    "300-sc-cabriolet-a-188-013": {
+      "acceleration": "1: 14 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1170 kg",
+      "clutch": "1: dry single-disc clutch",
+      "code": "188.013",
+      "combustionPrinciple": "four-stroke petrol (with direct injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 188 II",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 199 / 199.980",
+      "finalDriveRatio": "1: 4.11",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
+      "from": "1956-01",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 12.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "direct injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 85 l",
+      "gearRatios": "1: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2040 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1780 kg",
+      "length": "4700 mm",
+      "maximumSpeed": "1: 180 km/h",
+      "name": "300 Sc Cabriolet A",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1955: DM 36,500.00",
+      "productionPeriod": "01.1956 - 07.1957",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "175 hp at 5400 rpm",
+      "ratedTorque": "26 mkg at 4300 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Sc-Cabriolet-A--W-188-II-1956---1957.xhtml?oid=4518"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1957-07",
+      "track": "1480 / 1525 mm",
+      "tyres": "6.70-15 extra (6 PR)",
+      "unitsProduced": "49",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2900 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1916 mm"
+    },
     "300-sc-coupe-188-014": {
+      "acceleration": "1: 14 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1170 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "188.014",
-      "engineType": "199.980",
+      "combustionPrinciple": "four-stroke petrol (with direct injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 188 II",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w188"
+              }
+            ],
+            "value": "199.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Sc-Coup--W-188-II-1955---1958.xhtml?oid=4524"
+              }
+            ],
+            "value": "M 199 / 199.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4.11",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
       "from": "1955-12",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 12.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "direct injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 85 l",
+      "gearRatios": "1: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2040 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1780 kg",
+      "length": "4700 mm",
+      "maximumSpeed": "1: 180 km/h",
       "name": "300 Sc Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1955: DM 36,500.00",
+      "productionPeriod": "09.1955 / 12.1955 - 04.1958",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "175 hp at 5400 rpm",
+      "ratedTorque": "26 mkg at 4300 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w188"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Sc-Coup--W-188-II-1955---1958.xhtml?oid=4524"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1958-04",
-      "unitsProduced": "98"
+      "track": "1480 / 1525 mm",
+      "tyres": "6.70-15 extra (6 PR)",
+      "unitsProduced": "98",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2900 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1916 mm"
     },
     "300-sc-roadster-188-015": {
+      "acceleration": "1: 14 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "1170 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "188.015",
-      "engineType": "199.980",
+      "combustionPrinciple": "four-stroke petrol (with direct injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 188 II",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w188"
+              }
+            ],
+            "value": "199.980"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Sc-Roadster--W-188-II-1956---1958.xhtml?oid=4526"
+              }
+            ],
+            "value": "M 199 / 199.980"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 4.11",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "cruciform oval-tube frame with centre reinforcement / steel unit body",
       "from": "1956-01",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 12.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "direct injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 85 l",
+      "gearRatios": "1: I. 3.44; II. 2.30; III. 1.53; IV. 1.0; R. 3.08",
+      "gearShift": "1: steering-column shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "2040 kg",
+      "height": "1510 mm",
+      "kerbWeight": "1780 kg",
+      "length": "4700 mm",
+      "maximumSpeed": "1: 180 km/h",
       "name": "300 Sc Roadster",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1955: DM 36,500.00",
+      "productionPeriod": "01.1956 - 02.1958",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "175 hp at 5400 rpm",
+      "ratedTorque": "26 mkg at 4300 rpm",
+      "rearSprings": "double coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w188"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-Sc-Roadster--W-188-II-1956---1958.xhtml?oid=4526"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1958-02",
-      "unitsProduced": "53"
+      "track": "1480 / 1525 mm",
+      "tyres": "6.70-15 extra (6 PR)",
+      "unitsProduced": "53",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2900 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1916 mm"
     }
   }
 }

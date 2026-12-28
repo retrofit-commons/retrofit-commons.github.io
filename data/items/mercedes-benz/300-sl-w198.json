@@ -25,10 +25,79 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz 300 SL (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Types-300-SL-Coup-and-300-SL-Roadster-W-198-1954---1963.xhtml?oid=4689"
     }
   ],
   "type": "item",
   "variant": {
+    "300-sl-198-040-with-light-alloy-body-198-043": {
+      "acceleration": "1: 10 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "925 kg",
+      "clutch": "1: dry single-disc clutch",
+      "code": "198.040 (with light-alloy body: 198.043)",
+      "combustionPrinciple": "four-stroke petrol (with direct injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line; 45° inclination to the left",
+      "designName": "W 198 I",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "single-piece cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 198 I / 198.980",
+      "finalDriveRatio": "1: 3.64; 3.25; 3.42; 3.89 or 4.11",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "tubular space frame / sheet-steel-or light-alloy bodywork",
+      "from": "1954-08",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 9.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "direct injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 100 l",
+      "gearRatios": "1: I. 3.34; II. 1.97; III. 1.39; IV. 1.0; R. 2.73",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1515 kg",
+      "height": "1300 mm",
+      "kerbWeight": "1295 kg",
+      "length": "4520 mm",
+      "maximumSpeed": "1: up to 260 km/h, depending on rear axle ratio",
+      "name": "300 SL",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1954: DM 29,000.00",
+      "productionPeriod": "08.1954 - 05.1957",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "215 hp at 5800 rpm",
+      "ratedTorque": "28 mkg at 4600 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL--W-198-I-1954---1957.xhtml?oid=4699"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1957-05",
+      "track": "1385 / 1435 mm",
+      "tyres": "6.50-15 super sport",
+      "unitsProduced": "1400 (of which 29 with light-alloy body)",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 15",
+      "wheelbase": "2400 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
+    },
     "300-sl-coupe-198-040": {
       "code": "198.040",
       "engineType": "198.980",
@@ -58,18 +127,180 @@
       "unitsProduced": "29"
     },
     "300-sl-roadster-198-042": {
+      "acceleration": "1: 10 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "970 kg",
+      "clutch": "1: dry single-disc clutch",
       "code": "198.042",
-      "engineType": "198.980 | 198.982",
+      "combustionPrinciple": "four-stroke petrol (with direct injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line; 45° inclination to left; since 03-62 light-alloy block",
+      "designName": "W 198 II",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "single-piece cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w198"
+              }
+            ],
+            "value": "198.980 | 198.982"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL-Roadster--W-198-II-1957---1963.xhtml?oid=4690"
+              }
+            ],
+            "value": "M 198 I / 198.980; from 03.1962: M 198 III / 198.982"
+          }
+        ]
+      },
+      "finalDriveRatio": "1: 3.64 (3.25, 3.42 or 3.89 optional)",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes, from 03.1961 four-wheel disc brakes",
+      "frame": "tubular space frame / sheet-steel bodywork",
       "from": "1957-05",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 12.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "direct injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 100 l",
+      "gearRatios": "1: I. 3.34; II. 1.97; III. 1.39; IV. 1.0; R. 2.73",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1560 kg; from 03.1961: 1660 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1330 kg",
+      "length": "4570 mm",
+      "maximumSpeed": "1: up to 250 km/h, depending on rear axle ratio",
       "name": "300 SL Roadster",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "03.1957: DM 32,500.00",
+      "productionPeriod": "02.1957 / 05.1957 - 02.1963",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "215 hp at 5800 rpm",
+      "ratedTorque": "28 mkg at 4600 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w198"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL-Roadster--W-198-II-1957---1963.xhtml?oid=4690"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1963-02",
-      "unitsProduced": "1,858 | combined *"
+      "track": "1398 / 1448 mm",
+      "tyres": "6.50-15 super sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w198"
+              }
+            ],
+            "value": "1,858 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL-Roadster--W-198-II-1957---1963.xhtml?oid=4690"
+              }
+            ],
+            "value": "1858 (roadsters and roadsters with hardtop)"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 5 1/2 K x 15",
+      "wheelbase": "2400 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
+    },
+    "300-sl-roadster-with-hardtop-198-042": {
+      "acceleration": "1: 10 s",
+      "boreAndStroke": "85 x 88 mm",
+      "camshaftDrive": "double roller chain",
+      "chassisWeight": "970 kg",
+      "clutch": "1: dry single-disc clutch",
+      "code": "198.042",
+      "combustionPrinciple": "four-stroke petrol (with direct injection)",
+      "compressionRatio": "8,55",
+      "cylinderArrangement": "6 / in-line; 45° inclination to left; since 03-62 light-alloy block",
+      "designName": "W 198 II",
+      "displacement": "2996 cc (tax classification: 2975 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "single-piece cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 198 I / 198.980; from 03.1962: M 198 III / 198.982",
+      "finalDriveRatio": "1: 3.64 (3.25, 3.42 or 3.89 optional)",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes, from 03.1961 four-wheel disc brakes",
+      "frame": "tubular space frame / sheet-steel bodywork",
+      "from": "1958-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "1: 12.5 l",
+      "fuelConsumptionBasis": "1: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "direct injection, mechanically controlled; Bosch 6-plunger injection pump",
+      "fuelTank": "in the rear / 100 l",
+      "gearRatios": "1: I. 3.34; II. 1.97; III. 1.39; IV. 1.0; R. 2.73",
+      "gearShift": "1: central floor gear shift lever",
+      "gearboxAvailability": "1: as standard",
+      "gearboxDesign": "1: change-speed gear",
+      "gearing": "1: 4-speed manual transmission",
+      "grossWeight": "1560 kg; from 03.1961: 1660 kg",
+      "height": "1300 mm (with cabriolet top closed)",
+      "kerbWeight": "1370 kg",
+      "length": "4570 mm",
+      "maximumSpeed": "1: up to 250 km/h, depending on rear axle ratio",
+      "name": "300 SL Roadster with hardtop",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "10.1958: DM 34,000.00 (including roadster soft top) or DM 33,250.00 (not including roadster soft top)",
+      "productionPeriod": "10.1958 - 02.1963",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "215 hp at 5800 rpm",
+      "ratedTorque": "28 mkg at 4600 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle with compensating spring",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/300-SL-Roadster-with-hardtop--W-198-II-1958---1963.xhtml?oid=4706"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1963-02",
+      "track": "1398 / 1448 mm",
+      "tyres": "6.50-15 super sport",
+      "unitsProduced": "1858 (roadsters and roadsters with hardtop)",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop center rim 5 1/2 K x 15",
+      "wheelbase": "2400 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
     }
   }
 }

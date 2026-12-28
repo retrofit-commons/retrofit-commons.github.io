@@ -49,6 +49,18 @@
       "retrieved": "2026-12-23",
       "title": "Mercedes-Benz W180 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W180"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-and-220-SE-Ponton-Coups-W-180-W-128-1956---1960.xhtml?oid=4527"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-and-220-SE-Ponton-convertibles-W-180-W-128-1956---1960.xhtml?oid=4623"
+    },
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Ponton-Mercedes-six-cylinder-models-W-180-W-105-W-128-1954---1959.xhtml?oid=4882"
     }
   ],
   "type": "item",
@@ -66,6 +78,70 @@
       ],
       "to": "1959-07",
       "unitsProduced": "27,842"
+    },
+    "219-105-010-with-sliding-roof-105-011": {
+      "acceleration": "4-speed manual transmission: 17 s | 4-speed manual transmission: 17 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
+      "code": "105.010 (with sliding roof: 105.011)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.6; from 08.1957: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 105",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 II / 180.921",
+      "finalDriveRatio": "4-speed manual transmission: 4.10; from 08.1957: 3.90 | 4-speed manual transmission: 3.90",
+      "footBrake": "hydraulic (vacuum booster optional), acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1956-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 11.2 l | 4-speed manual transmission: 11.4 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 32 PAATJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 56 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional (from 08.1957)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1725 kg",
+      "height": "1560 mm",
+      "kerbWeight": "1260 kg (with Hydrak: 1275 kg)",
+      "length": "4650 mm; from 08.1957: 4680 mm",
+      "maximumSpeed": "4-speed manual transmission: 148 km/h | 4-speed manual transmission: 148 km/h",
+      "name": "219",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "05.1956: DM 10,500.00",
+      "productionPeriod": "03.1956 - 07.1959",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "85 hp at 4800 rpm; from 08.1957: 90 hp at 4800 rpm",
+      "ratedTorque": "16 mkg at 2400 rpm; from 08.1957: 17 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/219--W-105-1956---1959.xhtml?oid=4883"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1959-07",
+      "track": "1430 / 1470 mm",
+      "tyres": "6.40-13",
+      "unitsProduced": "27,842 saloons, 3 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13",
+      "wheelbase": "2750 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1740 mm"
     },
     "219-chassis-105-010": {
       "code": "105.010",
@@ -94,6 +170,70 @@
       ],
       "to": "1959-07"
     },
+    "220-a-180-010-with-sliding-roof-180-011": {
+      "acceleration": "4-speed manual transmission: 19 s | 4-speed manual transmission: 19 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: dry single-disc clutch",
+      "code": "180.010 (with sliding roof: 180.011)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.6",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 180 I",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 II / 180.921",
+      "finalDriveRatio": "4-speed manual transmission: 4.11 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, from 09.1955 with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1954-06",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 9.8 l | 4-speed manual transmission: 9.8 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "1 Solex 32 PAATJ dual downdraught carburettor",
+      "fuelTank": "in the rear / 64 l",
+      "gearRatios": "4-speed manual transmission: I. 3.40; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard (1st version) | 4-speed manual transmission: as standard (2nd version)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1730 kg",
+      "height": "1560 mm",
+      "kerbWeight": "1280 kg",
+      "length": "4715 mm",
+      "maximumSpeed": "4-speed manual transmission: 150 km/h | 4-speed manual transmission: 150 km/h",
+      "name": "220 a",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "02.1954: DM 12,500.00",
+      "productionPeriod": "03.1954 / 06.1954 - 04.1956",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "85 hp at 4800 rpm",
+      "ratedTorque": "16 mkg at 2400 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-a--W-180-I-1954---1956.xhtml?oid=4886"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1956-04",
+      "track": "1430 / 1470 mm",
+      "tyres": "6,70-13",
+      "unitsProduced": "25,937 saloons",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13",
+      "wheelbase": "2820 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1740 mm"
+    },
     "220-a-sedan-180-010": {
       "code": "180.010",
       "engineType": "180.921",
@@ -121,19 +261,179 @@
       ],
       "to": "1956-04"
     },
+    "220-s-180-010-with-sliding-roof-180-011": {
+      "acceleration": "4-speed manual transmission: 17 s | 4-speed manual transmission: 17 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
+      "code": "180.010 (with sliding roof: 180.011)",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.6; from 08.1957: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 180 II",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 180 III / 180.924",
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1956-03",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 32 PAJTA compound downdraught carburettors",
+      "fuelTank": "in the rear / 64 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional (from 08.1957)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1790 kg",
+      "height": "1560 mm",
+      "kerbWeight": "1325 kg (with Hydrak: 1340 kg)",
+      "length": "4715 mm; from 08.1957: 4750 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 4-speed manual transmission: 160 km/h",
+      "name": "220 S",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "05.1956: DM 12,500.00",
+      "productionPeriod": "03.1956 - 08.1959",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "100 hp at 4800 rpm; from 08.1957: 106 hp at 5200 rpm",
+      "ratedTorque": "16.5 mkg at 3500 rpm; from 08.1957: 17.5 mkg at 3500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S--W-180-II-1956---1959.xhtml?oid=4884"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1959-08",
+      "track": "1430 / 1470 mm",
+      "tyres": "6.70-13 sport",
+      "unitsProduced": "55,268 saloons, 11 chassis",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13",
+      "wheelbase": "2820 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1740 mm"
+    },
     "220-s-cabriolet-180-030": {
+      "acceleration": "4-speed manual transmission: 17 s | 4-speed manual transmission: 17 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
       "code": "180.030",
-      "engineType": "180.924",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.6; from 08.1957: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 180 II",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w180"
+              }
+            ],
+            "value": "180.924"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-Cabriolet--W-180-II-1956---1959.xhtml?oid=4625"
+              }
+            ],
+            "value": "M 180 III / 180.924"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1956-07",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 32 PAJTA compound downdraught carburettors",
+      "fuelTank": "in the rear / 64 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional (from 08.1957)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1790 kg",
+      "height": "1530 mm",
+      "kerbWeight": "1385 kg (with Hydrak: 1400 kg)",
+      "length": "4700 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 4-speed manual transmission: 160 km/h",
       "name": "220 S Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "05.1956: DM 21,500.00",
+      "productionPeriod": "07.1956 - 10.1959",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "100 hp at 4800 rpm; from 08.1957: 106 hp at 5200 rpm",
+      "ratedTorque": "16.5 mkg at 3500 rpm; from 08.1957: 17.5 mkg at 3500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w180"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-Cabriolet--W-180-II-1956---1959.xhtml?oid=4625"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1959-10",
-      "unitsProduced": "2,178"
+      "track": "1430 / 1470 mm",
+      "tyres": "6.70-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w180"
+              }
+            ],
+            "value": "2,178"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-Cabriolet--W-180-II-1956---1959.xhtml?oid=4625"
+              }
+            ],
+            "value": "2178"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
     },
     "220-s-chassis-180-010": {
       "code": "180.010",
@@ -150,18 +450,114 @@
       "unitsProduced": "11"
     },
     "220-s-coupe-180-037": {
+      "acceleration": "4-speed manual transmission: 17 s | 4-speed manual transmission: 17 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
       "code": "180.037",
-      "engineType": "180.924",
+      "combustionPrinciple": "four-stroke petrol",
+      "compressionRatio": "7.6; from 08.1957: 8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 180 II",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w180"
+              }
+            ],
+            "value": "180.924"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-Coup--W-180-II-1956---1959.xhtml?oid=4528"
+              }
+            ],
+            "value": "M 180 III / 180.924"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1956-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "2 Solex 32 PAJTA compound downdraught carburettors",
+      "fuelTank": "in the rear / 64 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional (from 08.1957)",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1790 kg",
+      "height": "1530 mm",
+      "kerbWeight": "1350 kg (with Hydrak: 1365 kg)",
+      "length": "4700 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 4-speed manual transmission: 160 km/h",
       "name": "220 S Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "10.1956: DM 21,500.00",
+      "productionPeriod": "10.1956 - 10.1959",
+      "productionPeriodNote": "production standard production - end of production",
+      "ratedOutput": "100 hp at 4800 rpm; from 08.1957: 106 hp at 5200 rpm",
+      "ratedTorque": "16.5 mkg at 3500 rpm; from 08.1957: 17.5 mkg at 3500 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w180"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-Coup--W-180-II-1956---1959.xhtml?oid=4528"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1959-10",
-      "unitsProduced": "1,251"
+      "track": "1430 / 1470 mm",
+      "tyres": "6.70-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w180"
+              }
+            ],
+            "value": "1,251"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-S-Coup--W-180-II-1956---1959.xhtml?oid=4528"
+              }
+            ],
+            "value": "1251"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
     },
     "220-s-sedan-180-010": {
       "code": "180.010",
@@ -190,33 +586,289 @@
       ],
       "to": "1959-08"
     },
-    "220-se-cabriolet-128-030": {
-      "code": "128.030",
-      "engineType": "127.980 | 127.983",
+    "220-se-128-010-with-sliding-roof-128-011": {
+      "acceleration": "4-speed manual transmission: 15 s | 4-speed manual transmission: 15 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
+      "code": "128.010 (with sliding roof: 128.011)",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 128",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": "M 127 I / 127.980",
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1958-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump",
+      "fuelTank": "in the rear / 62 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1810 kg",
+      "height": "1560 mm",
+      "kerbWeight": "1345 kg (with Hydrak: 1360 kg)",
+      "length": "4750 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h | 4-speed manual transmission: 160 km/h",
+      "name": "220 SE",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1958: DM 14,400.00",
+      "productionPeriod": "04.1958 / 10.1958 - 08.1959",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "115 hp at 4800 rpm",
+      "ratedTorque": "19 mkg at 3800 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
+      "sources": [
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE--W-128-1958---1959.xhtml?oid=4887"
+        }
+      ],
+      "steering": "recirculating-ball steering",
+      "to": "1959-08",
+      "track": "1430 / 1470 mm",
+      "tyres": "6.70-13 sport",
+      "unitsProduced": "1974",
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13 B",
+      "wheelbase": "2820 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1740 mm"
+    },
+    "220-se-cabriolet-128-030": {
+      "acceleration": "4-speed manual transmission: 15 s | 4-speed manual transmission: 15 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
+      "code": "128.030",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 128",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w128"
+              }
+            ],
+            "value": "127.980 | 127.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE-Cabriolet--W-128-1958---1960.xhtml?oid=4624"
+              }
+            ],
+            "value": "M 127 I / 127.980; from 08.1959: M 127 III / 127.983"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
+      "from": "1958-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump",
+      "fuelTank": "in the rear / 62 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1810 kg (with Hydrak: 1830 kg)",
+      "height": "1530 mm",
+      "kerbWeight": "1410 kg (with Hydrak: 1430 kg)",
+      "length": "4700 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h; from 08.1959: 165 km/h | 4-speed manual transmission: 160 km/h; from 08.1959: 165 km/h",
       "name": "220 SE Cabriolet",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1958: DM 23,400.00 08.1959: DM 23,200.00",
+      "productionPeriod": "07.1958 / 10.1958 - 11.1960",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "115 hp at 4800 rpm; from 08.1959: 120 hp at 4800 rpm",
+      "ratedTorque": "19 mkg at 3800 rpm; from 08.1959: 19.3 mkg at 3900 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w128"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE-Cabriolet--W-128-1958---1960.xhtml?oid=4624"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1960-11",
-      "unitsProduced": "1,112 | combined *"
+      "track": "1430 / 1470 mm",
+      "tyres": "6.70-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w128"
+              }
+            ],
+            "value": "1,112 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE-Cabriolet--W-128-1958---1960.xhtml?oid=4624"
+              }
+            ],
+            "value": "1.112"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13 B",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
     },
     "220-se-coupe-128-037": {
+      "acceleration": "4-speed manual transmission: 15 s | 4-speed manual transmission: 15 s",
+      "boreAndStroke": "80 x 72.8 mm",
+      "camshaftDrive": "double roller chain",
+      "clutch": "4-speed manual transmission: dry single-disc clutch | 4-speed manual transmission: \"Hydrak\" hydraulic-automatic clutch",
       "code": "128.037",
-      "engineType": "127.980 | 127.983",
+      "combustionPrinciple": "four-stroke petrol (with timed manifold injection)",
+      "compressionRatio": "8.7",
+      "cylinderArrangement": "6 / in-line",
+      "designName": "W 128",
+      "displacement": "2195 cc (tax classification: 2171 cc)",
+      "drivenWheels": "rear wheels",
+      "driveshaft": "divided cardan shaft",
+      "engineLayout": "front, longitudinal; vertical",
+      "engineType": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w128"
+              }
+            ],
+            "value": "127.980 | 127.983"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE-Coupe--W-128-1958---1960.xhtml?oid=4532"
+              }
+            ],
+            "value": "M 127 I / 127.980; from 08.1959: M 127 III / 127.983"
+          }
+        ]
+      },
+      "finalDriveRatio": "4-speed manual transmission: 4.10 | 4-speed manual transmission: 4.10",
+      "footBrake": "hydraulic, with vacuum booster, acting on front- and rear wheels; four-wheel drum brakes",
+      "frame": "floor assembly / steel unit body",
       "from": "1958-10",
+      "frontSprings": "coil springs, torsion bar stabiliser",
+      "frontSuspension": "double wishbone",
+      "fuelConsumption": "4-speed manual transmission: 10.7 l | 4-speed manual transmission: 10.9 l",
+      "fuelConsumptionBasis": "4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 % | 4-speed manual transmission: DIN 70030: consumption, determined at 3/4 of top-speed (not more than 110 km/h), plus 10 %",
+      "fuelSystem": "manifold injection, mechanically controlled; Bosch 2-plunger injection pump",
+      "fuelTank": "in the rear / 62 l",
+      "gearRatios": "4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29 | 4-speed manual transmission: I. 3.52; II. 2.32; III. 1.52; IV. 1.0; R. 3.29",
+      "gearShift": "4-speed manual transmission: steering-column shift lever | 4-speed manual transmission: steering-column shift lever",
+      "gearboxAvailability": "4-speed manual transmission: as standard | 4-speed manual transmission: optional",
+      "gearboxDesign": "4-speed manual transmission: change-speed gear | 4-speed manual transmission: change-speed gear",
+      "gearing": "4-speed manual transmission: 4-speed manual transmission | 4-speed manual transmission: 4-speed manual transmission",
+      "grossWeight": "1810 kg (with Hydrak: 1830 kg)",
+      "height": "1530 mm",
+      "kerbWeight": "1380 kg (with Hydrak: 1400 kg)",
+      "length": "4700 mm",
+      "maximumSpeed": "4-speed manual transmission: 160 km/h; from 08.1959: 165 km/h | 4-speed manual transmission: 160 km/h; from 08.1959: 165 km/h",
       "name": "220 SE Coupé",
+      "parkingBrake": "mechanical, acting on rear wheels",
+      "prices": "09.1958: DM 23,400.00 08.1959: DM 23,200.00",
+      "productionPeriod": "07.1958 / 10.1958 - 11.1960",
+      "productionPeriodNote": "production start-up pre-production series / standard production - end of production",
+      "ratedOutput": "115 hp at 4800 rpm; from 08.1959: 120 hp at 4800 rpm",
+      "ratedTorque": "19 mkg at 3800 rpm; from 08.1959: 19.3 mkg at 3900 rpm",
+      "rearSprings": "coil springs",
+      "rearSuspension": "single-joint swing axle",
+      "shockAbsorbers": "telescopic shock absorbers",
       "sources": [
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w128"
+        },
+        {
+          "retrieved": "2026-12-28",
+          "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE-Coupe--W-128-1958---1960.xhtml?oid=4532"
         }
       ],
+      "steering": "recirculating-ball steering",
       "to": "1960-11",
-      "unitsProduced": "830 | combined *"
+      "track": "1430 / 1470 mm",
+      "tyres": "6.70-13 sport",
+      "unitsProduced": {
+        "disputed": [
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-24",
+                "url": "https://sportlichleicht.com/models/w128"
+              }
+            ],
+            "value": "830 | combined *"
+          },
+          {
+            "sources": [
+              {
+                "retrieved": "2026-12-28",
+                "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/220-SE-Coupe--W-128-1958---1960.xhtml?oid=4532"
+              }
+            ],
+            "value": "830"
+          }
+        ]
+      },
+      "valveOperation": "1 overhead camshaft",
+      "valves": "1 intake, 1 exhaust / overhead",
+      "weightBasis": "DIN 70020 (ready to drive, including fuel, spare wheel and tool kit)",
+      "wheelRims": "drop-centre rim 5 K x 13 B",
+      "wheelbase": "2700 mm",
+      "wheels": "sheet-steel disc wheels",
+      "width": "1790 mm"
     },
     "220-se-sedan-128-010": {
       "code": "128.010",
