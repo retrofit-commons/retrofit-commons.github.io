@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "30.01.1955",
+  "designation": "XI. Gran Premio Ciudad de Buenos Aires",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "4.705 km",
+  "name": "Buenos Aires Grand Prix, 30.01.1955",
+  "raceDistance": "282.30 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Buenos-Aires-Grand-Prix-1955.xhtml?oid=7822"
+    }
+  ],
+  "track": "Autódromo 17 de Octubre in Buenos Aires/Argentina",
+  "type": "item",
+  "winnersAverageSpeed": "118.235 km/h"
+}

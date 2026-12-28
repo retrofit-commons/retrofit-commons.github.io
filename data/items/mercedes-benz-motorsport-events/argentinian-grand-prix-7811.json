@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "16.01.1955",
+  "designation": "III. Gran Premio de la Republica Argentina",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "3.912 km",
+  "name": "Argentinian Grand Prix, 16.01.1955",
+  "raceDistance": "375.552 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Argentinian-Grand-Prix-1955.xhtml?oid=7811"
+    }
+  ],
+  "track": "Autódromo 17 de Octubre in Buenos Aires/Argentina",
+  "type": "item",
+  "winnersAverageSpeed": "120.876 km/h"
+}

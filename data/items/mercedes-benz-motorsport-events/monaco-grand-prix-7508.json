@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "22.04.1935",
+  "designation": "VII. Grand Prix de Monaco",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "3.180 km",
+  "name": "Monaco Grand Prix, 22.04.1935",
+  "raceDistance": "318.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Monaco-Grand-Prix-1935.xhtml?oid=7508"
+    }
+  ],
+  "track": "City circuit in Monte-Carlo/Monaco",
+  "type": "item",
+  "winnersAverageSpeed": "93.6 km/h"
+}

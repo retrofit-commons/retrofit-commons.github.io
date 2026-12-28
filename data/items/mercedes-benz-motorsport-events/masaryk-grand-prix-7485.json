@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "26.09.1937",
+  "designation": "VII. Velká Cena Masarykova",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "29.142 klm",
+  "name": "Masaryk Grand Prix, 26.09.1937",
+  "raceDistance": "437.1 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Masaryk-Grand-Prix-1937.xhtml?oid=7485"
+    }
+  ],
+  "track": "Masarykoy Okruh (Masaryk circuit) near Brünn/Tschechoslowakei",
+  "type": "item",
+  "winnersAverageSpeed": "138.4 km/h"
+}

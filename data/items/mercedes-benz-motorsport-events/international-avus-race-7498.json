@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "26.05.1935",
+  "designation": "V. Internationales AVUS-Rennen",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "19.573 km",
+  "name": "International AVUS race, 26.05.1935",
+  "raceDistance": "97,865 km (Elimination race) + 195,730 km (Final)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/International-AVUS-Race-1935.xhtml?oid=7498"
+    }
+  ],
+  "track": "AVUS circuit in Berlin/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "238.6 km/h"
+}

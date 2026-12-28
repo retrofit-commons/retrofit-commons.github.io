@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "12.05.1935",
+  "designation": "IX. Gran Premio di Tripoli",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "13.1 km",
+  "name": "Tripoli Grand Prix, 12.05.1935",
+  "raceDistance": "524.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Tripoli-Grand-Prix-1935.xhtml?oid=7503"
+    }
+  ],
+  "track": "Autodromo di Mellaha near Tripoli/Libya",
+  "type": "item",
+  "winnersAverageSpeed": "198.0 km/h"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "04.07.1954",
+  "designation": "XLI. Grand Prix de l'Automobile Club de France",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "8.302 km",
+  "name": "French Grand Prix, 04.07.1954",
+  "raceDistance": "506.422 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/French-Grand-Prix-1954.xhtml?oid=7821"
+    }
+  ],
+  "track": "Circuit de Reims-Gueux near Reims/France",
+  "type": "item",
+  "winnersAverageSpeed": "186.638 km/h"
+}

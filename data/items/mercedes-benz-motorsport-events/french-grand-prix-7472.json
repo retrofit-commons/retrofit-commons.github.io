@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "03.07.1938",
+  "designation": "XXIV. Grand Prix de l'Automobile Club de France",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.826 km",
+  "name": "French Grand Prix, 03.07.1938",
+  "raceDistance": "500.586 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/French-Grand-Prix-1938.xhtml?oid=7472"
+    }
+  ],
+  "track": "Circuit de Reims-Gueux near Reims/France",
+  "type": "item",
+  "winnersAverageSpeed": "162.8 km/h"
+}

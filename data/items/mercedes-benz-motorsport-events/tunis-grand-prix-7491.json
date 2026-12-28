@@ -1,0 +1,19 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "17.05.1936",
+  "designation": "Gran Prix de Tunisie",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "12.714 km",
+  "location": "Tunis",
+  "name": "Tunis Grand Prix, 17.05.1936",
+  "raceDistance": "381.42 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Tunis-Grand-Prix-1936.xhtml?oid=7491"
+    }
+  ],
+  "track": "Road circuit near Carthage/Tunisia",
+  "type": "item",
+  "winnersAverageSpeed": "160.3 km/h"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "21.08.1938",
+  "designation": "V. Grosser Preis der Schweiz für Automobile",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.280 km",
+  "name": "Swiss Grand Prix, 21.08.1938",
+  "raceDistance": "364.0 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Swiss-Grand-Prix-1938.xhtml?oid=7462"
+    }
+  ],
+  "track": "Bremgarten circuit near Bern/Switzerland",
+  "type": "item",
+  "winnersAverageSpeed": "143.6 km/h"
+}

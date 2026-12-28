@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "30.05.1937",
+  "designation": "VI. Internationales AVUS-Rennen",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "19.286 km",
+  "name": "International AVUS Race, 30.05.1937",
+  "raceDistance": "136.55 km (elimination race) + 154.83 km (final)",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/International-AVUS-Race-1937.xhtml?oid=7493"
+    }
+  ],
+  "track": "AVUS circuit in Berlin/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "261.7 km/h"
+}

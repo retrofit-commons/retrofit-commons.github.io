@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "23.08.1936",
+  "designation": "III. Grosser Preis der Schweiz für Automobile",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.280 km",
+  "name": "Swiss Grand Prix, 23.08.1936",
+  "raceDistance": "509.6 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Swiss-Grand-Prix-1936.xhtml?oid=7523"
+    }
+  ],
+  "track": "Bremgarten circuit near Bern/Switzerland",
+  "type": "item"
+}

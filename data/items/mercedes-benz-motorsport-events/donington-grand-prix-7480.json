@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "22.10.1938",
+  "designation": "IV. Donington Grand Prix",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "5.029 km",
+  "name": "Donington Grand Prix, 22.10.1938",
+  "raceDistance": "402.3 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Donington-Grand-Prix-1938.xhtml?oid=7480"
+    }
+  ],
+  "track": "Donington Park Circuit near Castle Donington, North West Leicestershire/UK",
+  "type": "item"
+}

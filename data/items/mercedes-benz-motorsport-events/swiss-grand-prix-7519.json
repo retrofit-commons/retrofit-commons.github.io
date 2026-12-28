@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "26.08.1934",
+  "designation": "I. Grosser Preis der Schweiz für Automobile",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "7.280 km",
+  "name": "Swiss Grand Prix, 26.08.1934",
+  "raceDistance": "509.60 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Swiss-Grand-Prix-1934.xhtml?oid=7519"
+    }
+  ],
+  "track": "Bremgarten course near Bern/Switzerland",
+  "type": "item"
+}

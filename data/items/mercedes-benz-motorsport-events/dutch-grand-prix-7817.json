@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "19.06.1955",
+  "designation": "Grote Prijs van Nederland V",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "4.193 km",
+  "name": "Dutch Grand Prix, 19.06.1955",
+  "raceDistance": "419.3 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Dutch-Grand-Prix-1955.xhtml?oid=7817"
+    }
+  ],
+  "track": "Circuit Park Zandvoort near Zandvoort/Netherlands",
+  "type": "item",
+  "winnersAverageSpeed": "144.268 km/h"
+}

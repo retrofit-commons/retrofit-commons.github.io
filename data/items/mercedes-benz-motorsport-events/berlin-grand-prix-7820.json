@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "19.09.1954",
+  "designation": "I. Großer Preis von Berlin",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "498.00 km",
+  "name": "Berlin Grand Prix, 19.09.1954",
+  "raceDistance": "8.300 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Berlin-Grand-Prix-1954.xhtml?oid=7820"
+    }
+  ],
+  "track": "AVUS circuit in Berlin/Germany",
+  "type": "item",
+  "winnersAverageSpeed": "213.45 km/h"
+}

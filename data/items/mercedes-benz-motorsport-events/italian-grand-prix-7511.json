@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/motorsport-event.schema.json",
+  "date": "09.09.1934",
+  "designation": "XII. Gran Premio d'Italia",
+  "kind": "kinds/motorsport-event",
+  "lapLength": "4.310 km",
+  "name": "Italian Grand Prix, 09.09.1934",
+  "raceDistance": "499.96 km",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/Italian-Grand-Prix-1934.xhtml?oid=7511"
+    }
+  ],
+  "track": "Autodromo di Monza in Monza/Italy",
+  "type": "item",
+  "winnersAverageSpeed": "105.0 km/h"
+}
