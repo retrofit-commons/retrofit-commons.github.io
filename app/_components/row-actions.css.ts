@@ -4,6 +4,9 @@ import { globalStyle, style } from "@vanilla-extract/css"
 
 export const actions = style({ display: "inline-flex" })
 
+export const room = style({ display: "inline-block", width: 24, height: 24 })
+export const rooms = style({ display: "inline-block", width: 48, height: 24 })
+
 const button = style({ display: "inline-flex", width: 24, height: 24, alignItems: "center", justifyContent: "center", color: "var(--mantine-color-anchor)" })
 
 /** A button showing the outline of a 24 by 24 drawing, in the link's colour. */
