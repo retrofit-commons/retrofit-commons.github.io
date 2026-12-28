@@ -70,6 +70,8 @@ export const carModels: readonly CarModels[] = [
   { car: "items/mercedes-benz/s-class-140", model: /^S[- ]?(?:CLASS|320|350|420|500|600)(?!\d)/u, from: 1992, to: 1999 },
   { car: "items/mercedes-benz/sl-r129", model: /^(?:SL[- ]?(?:CLASS|280|320|500|600)|300SL|500SL|600SL|SL)(?!\d)/u, from: 1990, to: 2002 },
   { car: "items/mercedes-benz/e-class-124", model: /^(?:E[- ]?(?:CLASS|300|320|420|500)|(?:260|300)(?:E|TE|CE|D|TD)|400E|500E)(?!\d)/u, from: 1986, to: 1995 },
+  { car: "items/mercedes-benz/m-class-166", model: /^(?:AMG )?(?:ML[- ]?(?:CLASS|250|350|400|550|63)|GLE[- ]?(?:CLASS|300|350|400|43|450|550|63))(?!\d)/u, from: 2012, to: 2019 },
+  { car: "items/mercedes-benz/sprinter-907", model: /^SPRINTER \(VS30\)/u, from: 2019 },
   { car: "items/mercedes-benz/190-w201", model: /^190/u, from: 1984, to: 1993 },
   { car: "items/mercedes-benz/s-class-126", model: /^(?:300SE|300SD|350SD|380SE|420SEL|500SEL|500SEC|560SEL|560SEC)/u, from: 1981, to: 1991 },
   { car: "items/mercedes-benz/e-class-211", model: /^(?:E[- ]?CLASS|E ?(?:280|300|320|350|500|550|55|63)(?!\d))/u, from: 2003, to: 2009 },

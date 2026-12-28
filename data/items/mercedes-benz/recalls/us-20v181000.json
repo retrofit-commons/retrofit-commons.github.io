@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/national-highway-traffic-safety-administration",
+  "category": "recall",
+  "causes": [
+    "Daimler Vans USA, LLC (DVUSA) is recalling certain 2019 Freightliner Sprinter and Mercedes-Benz Sprinter vehicles.  The rear part of the fender liner on the front axle may contact and chafe the brake hose, possibly resulting in a loss of brake fluid."
+  ],
+  "code": "20V181000",
+  "consequence": "Loss of brake fluid can extend the distance needed to stop the vehicle, increasing the risk of a crash.",
+  "date": "2020-03",
+  "evidence": "official",
+  "name": "structure: frame and members (US 20V181000)",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for SPRINTER (VS30), model years 2019. NHTSA names models and model years, not body codes.",
+  "remedy": "DVUSA will notify owners, and Mercedes-Benz or Freightliner Sprinter dealers will inspect and replace the brake hoses, as necessary.  Additionally, the fender liners will be modified.  All services will be performed free of charge.  The recall began May 8, 2020.  Owners may contact DVUSA customer service at 1-877-762-8267.  DVUSA's number for this recall is VS3BRADVER.",
+  "sources": [
+    {
+      "retrieved": "2026-12-28",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=20V181000"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

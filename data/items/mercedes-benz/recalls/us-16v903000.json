@@ -10,7 +10,7 @@
   "date": "2016-12",
   "evidence": "official",
   "name": "air bags: sensor (US 16V903000)",
-  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLS63, GL350, GL550, model years 2016, 2017. NHTSA names models and model years, not body codes.",
+  "notes": "United States recall; it does not by itself cover a car sold elsewhere. NHTSA lists it for AMG GLE43, AMG GLE63, AMG GLS63, GL350, GL550, GLE300D, GLE350, GLE350D, GLE400, GLE450, GLE550E, GLE63S, model years 2016, 2017. NHTSA names models and model years, not body codes.",
   "remedy": "MBUSA will notify owners, and dealers will update the OCS software, free of charge.  Owners may contact MBUSA customer service at 1-800-367-6372.",
   "sources": [
     {
@@ -20,10 +20,7 @@
   ],
   "type": "issue",
   "when": [
-    {
-      "from": 2016,
-      "of": "items/mercedes-benz/gl-class-x166/model-year",
-      "to": 2017
-    }
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-166"
   ]
 }
