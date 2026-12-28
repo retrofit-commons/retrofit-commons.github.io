@@ -1,8 +1,7 @@
 import { Anchor, Table, TableScrollContainer, TableTbody, TableTd, TableTh, TableThead, TableTr, Text, VisuallyHidden } from "@mantine/core"
 import type { ReactNode } from "react"
 import type { Page } from "../../src/derive.ts"
-import { correctionUrl } from "../../src/github.ts"
-import { RowActions } from "./contribute.tsx"
+import { RowActions } from "./row-actions.tsx"
 import { Section } from "./sections.tsx"
 
 /** More characters than this wrap to a tall narrow column. */
@@ -48,7 +47,7 @@ export function Compared({ page }: Readonly<{ page: Page }>): ReactNode {
                     <TableTd key={columns[index]} miw={value.length > longValue ? "18rem" : undefined}>{value}</TableTd>
                   ))}
                   <TableTd>
-                    <RowActions name={record.text} correction={correctionUrl(record.text, record.link, files, values.map((value, index) => `${columns[index] ?? ""}: ${value}`).join("\n"))} file={files[0]} />
+                    <RowActions name={record.text} path={record.link} files={files} says={values.map((value, index) => `${columns[index] ?? ""}: ${value}`).join("\n")} />
                   </TableTd>
                 </TableTr>
               ))}

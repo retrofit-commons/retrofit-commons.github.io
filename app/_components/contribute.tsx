@@ -34,19 +34,3 @@ export function Contribute({ actions }: Readonly<{ actions: readonly Action[] }>
     </Group>
   )
 }
-
-/** The same for one row or fact, as icons that name what they are about to a screen reader. */
-export function RowActions({ name, correction, file }: Readonly<{ name: string; correction: string; file: string | undefined }>): ReactNode {
-  return (
-    <Group gap={0} wrap="nowrap" data-pagefind-ignore>
-      <Anchor href={correction} display="inline-flex" p={5} aria-label={`Suggest a correction to ${name}`} title="Suggest a correction">
-        <MessageSquareWarning size={14} aria-hidden="true" />
-      </Anchor>
-      {file === undefined ? null : (
-        <Anchor href={sourceUrl(file)} display="inline-flex" p={5} aria-label={`View the source of ${name}`} title="View source">
-          <FileText size={14} aria-hidden="true" />
-        </Anchor>
-      )}
-    </Group>
-  )
-}
