@@ -46,6 +46,11 @@ function namedBy(model: Model, record: Node, edges: readonly Edge[]): string[] {
   return [...limits, ...edges.flatMap((each) => Object.values(each.roles).flat())]
 }
 
+/** An item's data without its dimensions' values, each of which is a node of its own: a car's variants are most of its bytes, and every host that shares a statement with it is sent it. */
+function withoutValues(record: Node, dimensions: ReadonlySet<string> | undefined): Node["data"] {
+  return dimensions === undefined ? record.data : Object.fromEntries(Object.entries(record.data).filter(([key]) => !dimensions.has(key)))
+}
+
 /** The part of the model that the pages of `host` read. */
 export function hostData(model: Model, host: string): HostData {
   const bySource = Map.groupBy(model.edges, (each) => each.source)
@@ -107,12 +112,17 @@ export function hostData(model: Model, host: string): HostData {
   // In the model's own order, which the order of rows follows.
   const sent = [...model.nodes.values()].filter((each) => nodes.has(each.id))
   const files = [...new Set(sent.flatMap((each) => model.files(each.id)))]
+  const dimensions = new Map<string, Set<string>>()
+  for (const { owner, dimension } of model.nodes.values()) {
+    if (owner === undefined || dimension === undefined) continue
+    dimensions.set(owner, (dimensions.get(owner) ?? new Set<string>()).add(dimension))
+  }
   const place = new Map(files.map((file, index) => [file, index]))
 
   return {
     files,
     records: [...model.records.keys()].filter((id) => nodes.has(id)),
-    nodes: sent.map((each) => ({ ...each, from: model.files(each.id).map((file) => place.get(file) ?? -1) })),
+    nodes: sent.map((each) => ({ ...each, data: withoutValues(each, dimensions.get(each.id)), from: model.files(each.id).map((file) => place.get(file) ?? -1) })),
     kinds: [...model.kinds],
     relations: [...model.relations],
     edges: model.edges.filter((each) => edges.has(each)),
