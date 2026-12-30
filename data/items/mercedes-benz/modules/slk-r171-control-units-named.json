@@ -1,0 +1,21 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units named for the SLK-Class (R171)",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/171-series-SLK-Roadsters-2004---2008.xhtml?oid=453315"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class_(R171)"
+    }
+  ],
+  "text": "A rollover sensor sends data to the central control unit of the restraint systems, which can trigger the belt tensioners and head and thorax airbags. The SLK 55 AMG Black Series has a revised engine control unit (ECU). No part numbers or complete list of control units have been found.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/slk-r171"
+  ]
+}

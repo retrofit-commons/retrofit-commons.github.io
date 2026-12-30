@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and buses named for the S-Class (W140)",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/140-series-S-Class-Saloons-1991---1994.xhtml?oid=4924"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://mercedes-benz-publicarchive.com/marsClassic/en/instance/ko/140-series-S-Class-Saloons-1994---1998.xhtml?oid=4938"
+    }
+  ],
+  "text": "The W140 introduced a CAN bus with five nodes. The new engine and drive management control modules communicated over a common data channel. PARKTRONIC used an electronic control unit to work out the distance to an obstacle, and an electronic transmission control unit adapted gear changes to the driving situation. No part numbers or complete list of control units have been found.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/s-class-140"
+  ]
+}

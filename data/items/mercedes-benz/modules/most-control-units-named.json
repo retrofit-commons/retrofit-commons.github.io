@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units named on the MOST bus",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_COMAND"
+    }
+  ],
+  "text": "The COMAND-APS head units are based on the MOST bus. The MOST network replaced the D2B optical network used by the earlier COMAND systems, and the COMAND-APS name distinguishes the MOST units from the D2B ones. No part numbers or complete list of control units have been found.",
+  "type": "note",
+  "when": [
+    "items/buses/most"
+  ]
+}
