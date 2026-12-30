@@ -1,0 +1,41 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W05"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes W05 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes F1 W05 Hybrid (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_F1_W05_Hybrid"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "w05": {
+      "code": "W05",
+      "cylinderArrangement": "V6 (90°), turbocharged",
+      "displacement": "1.6 L",
+      "engineType": "Mercedes-Benz PU106A Hybrid",
+      "forwardGears": "8",
+      "name": "F1 W05",
+      "powerHp": 840,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes F1 W05 Hybrid (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_F1_W05_Hybrid"
+        }
+      ]
+    }
+  }
+}

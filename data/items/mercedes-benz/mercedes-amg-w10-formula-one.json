@@ -1,0 +1,42 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W10"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes W10 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-AMG F1 W10 EQ Power+ (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_AMG_F1_W10_EQ_Power%2B"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "w10": {
+      "code": "W10",
+      "cylinderArrangement": "V6 (90°), turbocharged",
+      "displacement": "1.6 L",
+      "engineType": "Mercedes-AMG F1 M10 EQ Power+",
+      "forwardGears": "8",
+      "name": "F1 W10",
+      "powerHp": 1000,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes-AMG F1 W10 EQ Power+ (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_AMG_F1_W10_EQ_Power%2B"
+        }
+      ],
+      "wheelbase": "3726 mm"
+    }
+  }
+}

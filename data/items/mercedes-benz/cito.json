@@ -1,0 +1,39 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "aliases": [
+    "O520"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "Cito (O520)",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-Benz Cito (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Cito"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "o520": {
+      "code": "O520",
+      "engineType": "OM 904, diesel-electric drive",
+      "name": "Cito O520",
+      "powerKw": 125,
+      "productionPeriod": "1999-2003",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes-Benz Cito (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Cito"
+        }
+      ]
+    }
+  }
+}

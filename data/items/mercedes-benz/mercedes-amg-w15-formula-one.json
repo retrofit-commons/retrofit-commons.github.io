@@ -1,0 +1,39 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W15"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes W15 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-AMG F1 W15 E Performance (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_W15"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "w15": {
+      "code": "W15",
+      "cylinderArrangement": "V6, turbocharged",
+      "displacement": "1.6 L",
+      "engineType": "Mercedes-AMG F1 M15 E Performance",
+      "name": "F1 W15",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes-AMG F1 W15 E Performance (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_W15"
+        }
+      ]
+    }
+  }
+}
