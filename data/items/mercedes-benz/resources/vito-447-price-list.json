@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Vito (W447) panel and crew van price list, prices effective from July 2026",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Vito panel and crew van price list (Mercedes-Benz)",
+      "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/vito-panel-crew-van.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/vito-panel-crew-van.pdf",
+  "when": [
+    "items/mercedes-benz/vito-447"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Viano (W639) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Viano Operating Instructions (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-is/pdf/mercedes-benz-vans-viano-2013-j%C3%BAn%C3%AD-w639-owners-manual-1.pdf"
+    }
+  ],
+  "text": "The Viano operating instructions (English, edition 06-13, order no. 6462 7301 02, stated as relating to vehicles for the German market) name an airbag control unit with crash sensors, control units and sensors for the restraint systems, the automatic climate control blower, an electric sliding door control unit, remote controls synchronised with the auxiliary heating receiver, engine electronics and diagnostics connections. No data bus is described. This is the Viano manual, so the Vito may differ. No price list from an official domain was retrieved; the UK media site's Viano price list link returned a web page instead of the PDF. These lists are taken from a text search of the document and may not be complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/vito-639"
+  ]
+}

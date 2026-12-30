@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Unimog price list, basic description, May 2025",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Unimog Preisliste / price list, Mai 2025 (Mercedes-Benz)",
+      "url": "https://bb-portal.mercedes-benz-trucks.com/zeiginfo.php?session=87c452d244df09bc8b3faa1e888ca1dd&benutzer=0&addr=66.249.75.203&port=52023&kat=mbisall&auftrag=DE%2Fde%2FUnimog_ModeluebersichtOverview_Mai2025.pdf&sprache=de&L=&dn_name=Unimog_ModeluebersichtOverview_Mai2025.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://bb-portal.mercedes-benz-trucks.com/zeiginfo.php?session=87c452d244df09bc8b3faa1e888ca1dd&benutzer=0&addr=66.249.75.203&port=52023&kat=mbisall&auftrag=DE%2Fde%2FUnimog_ModeluebersichtOverview_Mai2025.pdf&sprache=de&L=&dn_name=Unimog_ModeluebersichtOverview_Mai2025.pdf",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

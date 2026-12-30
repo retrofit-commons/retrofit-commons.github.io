@@ -1,0 +1,20 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Actros owner's manual, edition 04-14",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Actros, Arocs, Antos Operating Instructions (Mercedes-Benz)",
+      "url": "https://manuals.daimlertruck.com/truckownermanuals/assets/Actros_963-964/pdf/BADiBA_SFTP_Actros_Antos963_Arocs964_04-14_1_en_GB.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://manuals.daimlertruck.com/truckownermanuals/assets/Actros_963-964/pdf/BADiBA_SFTP_Actros_Antos963_Arocs964_04-14_1_en_GB.pdf",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs"
+  ]
+}
