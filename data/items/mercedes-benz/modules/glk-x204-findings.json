@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLK-Class (X204) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLK-Class (X204) owner's manual, 2013 (ÄJ 2013-Ka) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ng/pdf/mercedes-glk-suv-2013-x204-owners-manual-1.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2013 (ÄJ 2013-Ka), English, the en-ng (Nigeria) edition. The manual names these: the airbag control unit; the ABS control unit; control units with event and fault data memories. It also describes the diagnostics connection and the fuse boxes, but prints no list of data buses. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/glk-x204"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLC (X254) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLC (X254) owner's manual, 2022 (NA2022-09b) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-glc-suv-2022-march-x254-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLC (X254) price list, MBXC254PL/1025, December 2025 production, dated 07.10.2025 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50019-glc-my8065-update-sr-07-10-2512-05-v1-05-12-25-online.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2022 (NA2022-09b), English, the en-qa (Qatar) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBXC254PL/1025, December 2025 production, dated 07.10.2025. Option codes as printed, covering paint, upholstery, equipment and wheels: 197 obsidian black; 831 graphite grey; 922 high-tech silver; 956 alpine grey solid; 970 spectral blue; 993 patagonia red; 550 trailer coupling with ESP trailer stabilisation; 7U3 sports seats; DRP Refinement package; DSC Touring package; P20 Driving Assistance package Plus; RRE, RRN, RVO, RVP, RWL, RWM and RWN wheels. Further codes in the same list: 101A ARTICO man-made leather, black; 111A ARTICO man-made leather, black; 118A ARTICO man-made leather, neva grey/black; 188 verde silver metallic; 194A ARTICO man-made leather, sienna brown/black; 251A AMG leather, black; 297A AMG leather, power red/black; 601A ARTICO man-made leather/MICROCUT microfibre, black; 734 MANUFAKTUR high-tech silver magno; 818 MANUFAKTUR graphite grey magno; 851A AMG nappa leather, black; 878A AMG nappa leather, titanium grey pearl/black; 885 MANUFAKTUR opalite white bright metallic; Y05 Seat belts, red. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/glc-x254"
+  ]
+}

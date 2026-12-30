@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQS (V297) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQS (V297) owner's manual, 2022 (ÄJ2022-1a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-sa/pdf/mercedes-eqs-saloon-2022-march-v297-mbux-owners-manual-01.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQS (V297) price list, MBV297PL/0426, December 2025 production, dated 11.06.2026 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50797-eqs.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2022 (ÄJ2022-1a), English, the en-sa (Saudi Arabia) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBV297PL/0426, December 2025 production, dated 11.06.2026. Option codes as printed, covering paint, upholstery, equipment and wheels: 197 obsidian black; 595 nautic blue; 922 high-tech silver; 854 MBUX High-End Rear Seat Entertainment; DR1 Rear Luxury Lounge package; DR2 Extended Rear Luxury Lounge package; 00R, RWX and RWY wheels. Further codes in the same list: 229A Leather, neva grey/balao brown; 231A Leather, black/space grey; 346 onyx black metallic; 801A Nappa leather, black/space grey; 805A Nappa leather, macchiato beige/space grey; 811A Nappa leather, black/balao brown; 818 MANUFAKTUR graphite grey magno; 821A Nappa leather, black/biscay blue; 831 graphite grey metallic; 842 sodalite blue metallic; 885 MANUFAKTUR opalite white metallic; 993 MANUFAKTUR patagonia red metallic. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

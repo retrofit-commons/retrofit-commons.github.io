@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLA (X156) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLA (X156) owner's manual, January 2017 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-gla-suv-2017-january-x156-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLA (X156) price list, MBX156PL/0116, effective 1 January 2016 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/7074-glaclasspricelistjanuary2016.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition January 2017, English, the en-bh (Bahrain) edition. The manual names these: the restraint system control unit; the ABS control unit; control units with event and fault data memories. It also describes the diagnostics connection, the fuse boxes and an emergency call system, but prints no list of data buses. United Kingdom price list, MBX156PL/0116, effective 1 January 2016. Option codes as printed, covering paint, upholstery, equipment and wheels: 531 COMAND Online; 773 Carbon Fibre package; B26 AMG Aerodynamic package; DA1 Premium package; DA2 Premium Plus package; DA3 Night package; DA6 Executive package; DA7 Driving Assistance package; DP0 Premium package (also listed as DA1); DP1 Premium Plus package (also listed as DA2); DP3 Executive package (also listed as DA6); P34 Exclusive package; P39 AMG Exclusive package; P60 AMG Night package; P71 AMG Dynamic Plus package; 633, 635, 655, 664, 754, 758 and 778 wheels. Further codes in the same list: 105 sahara beige; 111 black; 118 crystal grey; 162 south seas blue; 175 elbaite green; 191 cosmos black; 235 Active Parking Assist including PARKTRONIC; 459 AMG RIDE CONTROL sports suspension; 550 Tow bar; 589 jupiter red; 592 northern lights violet; 621 Intelligent Light System headlamps; 650 cirrus white; 662 designo magno mountain grey; 761 polar silver; 787 mountain grey; 801 lava black; 804 hazelnut brown; 810 Harman Kardon Logic 7 surround sound; 811 perforated black RED CUT; 855 sahara beige/black; 990 orient bronze; H50 silver wave design; H51 anthracite wave design; H79 light aluminium with longitudinal grain; U21 AMG Performance exhaust. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/gla-x156"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in B-Class (W246) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "B-Class (W246) owner's manual, 2011 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-mn/pdf/mercedes-b-class-hatchback-2011-w246-owners-manual-01.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "B-Class (W246) price list, MBW246PL/0518, effective 1 June 2018 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/29148-BClassMYupdate1805180621v1210618chrome.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2011, English, the en-mn (Mongolia) edition. The manual names these: the airbag control unit; the ABS control unit; control units with fault data memories. It also describes the diagnostics connection and the fuse boxes, but prints no list of data buses. United Kingdom price list, MBW246PL/0518, effective 1 June 2018. Option codes as printed, covering paint, upholstery, equipment and wheels: 22P Lane Tracking package; DP2 Driving Assistance package; 531 COMAND Online; DP0 Premium equipment line; DP1 Premium Plus equipment line; DP3 Executive equipment line; DP8 Exclusive Edition Plus equipment line; P34 Exclusive package; P39 AMG Exclusive package; P55 Night package; R15, 646 and 678 wheels. Further codes in the same list: 105 sahara beige; 111 black; 118 crystal grey; 191 cosmos black; 201 black; 204 hazelnut brown; 207 cranberry red; 589 jupiter red; 650 cirrus white; 661 black; 736 high-gloss black ash wood; 761 polar silver; 787 mountain grey; 821 perforated black RED CUT; 890 cavansite blue; 990 orient bronze; H53 line pattern; H74 carbon fibre look; U40 Rear dividing net, restricts the movement of items from the luggage. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/b-class-w246"
+  ]
+}
