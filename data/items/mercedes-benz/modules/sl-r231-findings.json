@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in SL-Class (R231) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "SL-Class (R231) owner's manual, 2013 (Edition B 2014) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-sl-roadster-2013-r231-operators-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "SL-Class (R231) price list, MBR231PL/0116, effective 1 January 2016 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/7089-the_new_sl_ebrochure.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2013 (Edition B 2014), English, the en-ca (Canada) operator's manual. The manual names these: the air bag control unit with its crash sensors; the ABS control unit; the MAGIC SKY CONTROL control unit; control units with data memories and malfunction memory; event data recorders. It also describes the diagnostics connection, the fuse boxes and an emergency call system, but prints no list of data buses. United Kingdom price list, MBR231PL/0116, effective 1 January 2016. Option codes as printed, covering paint, upholstery, equipment and wheels: 23P Driving Assistance package; 401 comfort-ventilated seats; 432 active multi-contour seats; 487 Active Body Control; 773 AMG exterior carbon-fibre package; 810 Harman Kardon sound system; 386 convenience telephony; 606 19-inch AMG multi-spoke wheels; B07 AMG ceramic composite brakes; 811 Bang & Olufsen BeoSound AMG sound system; 883 door closing aid; B14 AMG carbon-fibre engine cover; P60 Night package; U70 red-painted brake calipers; 657, 658, 659, 662, 752, 785, 788, 799 and R82 wheels. Further codes in the same list: 149 polar white; 183 magnetite black; 197 obsidian black; 201 black; 207 bengal red; 211 black; 218 crystal grey/black; 246 Analogue clock; 285 Wind deflector, electrically operated; 297 selenite grey magno; 403 AIRSCARF, neck-level heating; 501 black; 505 ginger beige/espresso brown; 507 bengal red; 515 porcelain; 526 dolomite brown; 590 fire opal; 729 satin-finish light brown poplar; 731 high-gloss brown burr walnut; 736 high-gloss black ash; 739 light longitudinal-grain aluminium; 775 iridium silver; 801 black; 805 ginger beige/espresso brown; 807 bengal red; 814 saddle brown/black; 815 porcelain/black; 877 Ambient lighting; 896 brilliant blue; 915 Fuel tank, 75-litre capacity; 992 selenite grey; 996 hyacinth red; H73 AMG carbon fibre; H74 light carbon grain aluminium; H76 dark longitudinal-grain aluminium; P17 KEYLESS-GO Comfort package; X10 sand; X17 classic red; X18 tuscany beige pearl; X24 sienna brown; X26 titanium grey pearl; X30 platinum white; X34 titanium grey pearl/ginger beige; X35 light brown; X46 deep white. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/sl-r231"
+  ]
+}

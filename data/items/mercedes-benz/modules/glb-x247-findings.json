@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLB (X247) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLB (X247) owner's manual, August 2022 (ÄJ2022-2a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-glb-suv-2022-august-x247-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLB (X247) price list, MBX247PL/0426, November 2025 production, dated 01.04.2026 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50475-glb-my8065-update-sr-01-04-2603-31-v1-31-03-26-online.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition August 2022 (ÄJ2022-2a), English, the en-qa (Qatar) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBX247PL/0426, November 2025 production, dated 01.04.2026. Option codes as printed, covering paint, upholstery, equipment and wheels: 920 spectral blue; 922 high-tech silver; 956 alpine grey solid; 993 patagonia red; 550 Towing package; P79 Driving Assistance package; 01R, RTG, RTU and RVT wheels. Further codes in the same list: 149 polar white non-metallic; 191 cosmos black metallic; 311A ARTICO man-made leather/Bertrix fabric, black; 696 night black non-metallic; 787 mountain grey metallic. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

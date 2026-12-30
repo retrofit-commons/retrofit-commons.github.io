@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in AMG GT (C190) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "AMG GT (C190) owner's manual, 2019 (ÄJ2019-1b) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-om/pdf/mercedes-amg-gt-coupe-2019-april-c190-audio20-owners-manual-1.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2019 (ÄJ2019-1b), English, the en-om (Oman) edition, Audio 20 version. The manual refers to electronic control units in general, with their fault and event data memories, and names these: a remote locking system control unit; a communication module; the HERMES communication module. A licence notice mentions DTCP-MOST. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/amg-gt-c190"
+  ]
+}

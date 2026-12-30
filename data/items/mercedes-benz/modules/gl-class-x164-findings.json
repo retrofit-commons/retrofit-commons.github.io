@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GL-Class (X164) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GL-Class (X164) owner's manual, 2009 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-jo/pdf/mercedes-gl-suv-2009-x164-owners-manual-01.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2009, English, the en-jo (Jordan) edition. The manual names these: the airbag control unit; the engine control unit; the front and rear control units (the climate control operating panels); control units with fault data memories. It also describes the fuse boxes, but prints no list of data buses. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/gl-class-x164"
+  ]
+}

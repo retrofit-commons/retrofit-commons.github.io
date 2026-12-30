@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQB (X243) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQB (X243) owner's manual, 2022 (ÄJ2022-1a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-is/pdf/mercedes-eqb-suv-2022-mars-x243-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQB (X243) price list, MBX243PL/1224, September 2024 production, dated 11.07.2024 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/46897-eqb-update-10-2412-10-v1-10-12-24-online.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2022 (ÄJ2022-1a), English, the en-is (Iceland) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBX243PL/1224, September 2024 production, dated 11.07.2024. Option codes as printed, covering paint, upholstery, equipment and wheels: 191 cosmos black; 922 high-tech silver; 993 patagonia red; P79 Driving Assistance package; 04R, RVU, RVW and RVY wheels. Further codes in the same list: 101A ARTICO man-made leather, black; 149 polar white non-metallic; 158A ARTICO man-made leather, sage grey/black; 651A ARTICO man-made leather/MICROCUT microfibre, black with; 662 MANUFAKTUR mountain grey magno; 787 mountain grey metallic; 970 spectral blue metallic. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqb-x243"
+  ]
+}

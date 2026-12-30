@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLE (W167) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLE (W167) owner's manual, 2022 (ÄJ2022-1a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-sa/pdf/mercedes-gle-suv-2022-march-v167-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLE (W167) price list, July 2026 production, dated 26.06.2026 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50922-the-mercedes-benz-gle-suv-coupe-facelift-price-list-807003.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2022 (ÄJ2022-1a), English, the en-sa (Saudi Arabia) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, July 2026 production, dated 26.06.2026. Option codes as printed, covering paint, upholstery, equipment and wheels: 032U mystic blue; 040U black; 149 polar white; 190U silicon grey; 197U obsidian black; 385U Côte d'Azur light blue; 489 dark petrol; 659U opalite white magno; 734U high-tech silver magno; 842U sodalite blue; 885U opalite white bright; 886U Ireland mid-green; 922U high-tech silver; 956U alpine grey; 993U patagonia red; 231A, 234A and 235A leather; 601A ARTICO/microfibre black; 801A, 804A, 885A and 887A nappa leather; 873A, 875A, 877A and 884A AMG nappa; 430 Off Road Engineering package; 490 E-ACTIVE BODY CONTROL; DCS Classic Styling package; DEL Executive Lounge package; DEN Extended Night package; DPP AMG Performance package (named in a footnote); DPR Premier Styling package; H31 oak trim; H86 carbon-fibre trim; RPH, RPJ, RRU, RWA, RXT, RXU and RXV wheels. Further codes in the same list: 550 Trailer Coupling with ESP Stabilisation. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/gle-w167"
+  ]
+}

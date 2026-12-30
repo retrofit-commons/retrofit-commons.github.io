@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in AMG SL (R232) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "AMG SL (R232) owner's manual, September 2022 (ÄJ2022-2a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-jo/pdf/mercedes-amg-sl-roadster-2022-september-r232-mbux-owners-manual-01.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "AMG SL (R232) price list, MBR232PL/1025, December 2025 production, dated 21.10.2025 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49887-mercedes-amg-sl-my806056-update-sr-21-10-2510-21-v1-21-10-25-online.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition September 2022 (ÄJ2022-2a), English, the en-jo (Jordan) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBR232PL/1025, December 2025 production, dated 21.10.2025. Option codes as printed, covering paint, upholstery, equipment and wheels: 885 opalite white bright; 888 hyper blue; 970 spectral blue; 992 selenite grey; 993 patagonia red bright; 388 MANUFAKTUR black foliation; 4U4 black brake callipers; 4U8 black callipers for ceramic brakes; 750 AMG exterior chrome package; 835A MANUFAKTUR nappa macchiato beige/titanium grey; DPU Ultimate package; P20 Driving Assistance package; P71 AMG Dynamic Plus package; P90 V8 Exterior Styling package; U15 colour accent matching the callipers; RVC and RWG wheels. Further codes in the same list: 054 AMG monza grey magno; 197 obsidian black metallic; 230U Indicolite Blue; 470U Colorado Beige solid; 592U Northern Light Violet metallic; 593 MANUFAKTUR spectral blue magno; 61U MANUFAKTUR roof liner in DINAMICA microfibre, black; 644U Brilliant Blue magno; 659 MANUFAKTUR opalite white magno; 69U MANUFAKTUR roof liner in DINAMICA microfibre, neva grey; 740 Soft top, black; 747 Soft top, red; 751 Soft top, grey; 801A nappa leather, black; 804A nappa leather, sienna brown/black; 807A nappa leather, red pepper/black; 808A nappa leather, sage grey/black; 824A MANUFAKTUR nappa leather, truffle brown/black; 825A MANUFAKTUR nappa leather, crystal white/black; 914 sun yellow non-metallic; 922 high-tech silver metallic; 956 MANUFAKTUR alpine grey solid; H70 AMG aluminium; H73 AMG carbon fibre; H80 Black piano-lacquer look; H97 Open-pore grey birch wood. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/sl-r232"
+  ]
+}

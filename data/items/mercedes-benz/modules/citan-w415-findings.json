@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Citan (W415) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Citan (W415) owner's manual, 01-19, listed under November 2018 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-is/pdf/mercedes-benz-vans-citan-2018-n%C3%B3vember-c415-owners-manual-1.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 01-19, listed under November 2018, English, the en-is (Iceland) edition (Mercedes calls the series 415). The manual names these: the restraint system control unit; the CAREG control unit and a unit abbreviated UCH (both in the fuse table); electronic control units with data memories. It also describes the diagnostics connection, the fuse boxes and an emergency call system, but prints no list of data buses. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/citan-w415"
+  ]
+}

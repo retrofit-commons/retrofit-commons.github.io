@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "EQS (V297) price list, MBV297PL/0426, December 2025 production, dated 11.06.2026",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQS (V297) price list, MBV297PL/0426, December 2025 production, dated 11.06.2026 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50797-eqs.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50797-eqs.pdf",
+  "when": [
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

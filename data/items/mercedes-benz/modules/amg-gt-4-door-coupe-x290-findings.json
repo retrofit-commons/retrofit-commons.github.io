@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in AMG GT 4-Door Coupé (X290) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "AMG GT 4-Door Coupé (X290) owner's manual, July 2022 (ÄJ2022-2a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-om/pdf/mercedes-amg-gt-4-door-coupe-2022-july-x290-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "AMG GT 4-Door Coupé (X290) price list, MBX290PL/0925, June 2025 production, dated 25.03.2025 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49922-mercedes-amg-gt-4d-my806-update-sr-25-03-2511-03-v1-03-11-25-online.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition July 2022 (ÄJ2022-2a), English, the en-om (Oman) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBX290PL/0925, June 2025 production, dated 25.03.2025. Option codes as printed, covering paint, upholstery, equipment and wheels: 922U high-tech silver; 993U patagonia red bright; P79 Driving Assistance package; RWE 21-inch AMG forged wheels. Further codes in the same list: 124 MANUFAKTUR classic grey solid; 149 polar white non-metallic; 197 obsidian black metallic; 255 MANUFAKTUR olive metallic; 297 MANUFAKTUR selenite grey magno; 385 MANUFAKTUR Côte d'Azur light blue metallic; 501A Exclusive nappa leather, black; 507A Exclusive nappa leather, red pepper/black; 528A Exclusive nappa leather, titanium grey pearl/black; 554A Exclusive nappa STYLE leather, saddle brown/black; 564A Exclusive nappa STYLE leather, truffle brown/black; 565A Exclusive nappa leather, macchiato beige/magma grey; 593 MANUFAKTUR spectral blue magno; 658 MANUFAKTUR copper orange magno; 660 MANUFAKTUR rubellite red metallic; 677 MANUFAKTUR kalahari gold magno; 685 MANUFAKTUR yellowstone solid; 818 MANUFAKTUR graphite grey magno; 831 graphite grey metallic; 885 MANUFAKTUR opalite white bright; 922 high-tech silver metallic; 934 MANUFAKTUR vintage blue solid; 952A Exclusive MANUFAKTUR nappa leather, yacht blue/black; 954A Exclusive MANUFAKTUR nappa leather, sienna brown/black; 957A Exclusive MANUFAKTUR nappa leather, classic red/black; 958A Exclusive MANUFAKTUR nappa leather, neva grey/black; 959A Exclusive MANUFAKTUR nappa leather, deep white/black; 970 spectral blue metallic; 993 MANUFAKTUR patagonia red bright; H73 AMG carbon fibre; H77 AMG matt carbon fibre. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290"
+  ]
+}

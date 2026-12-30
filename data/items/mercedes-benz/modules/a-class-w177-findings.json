@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in A-Class (W177) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "A-Class (W177) owner's manual, 2022 (ÄJ2022-1a) (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-sa/pdf/mercedes-a-class-hatchback-2022-march-w177-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "A-Class (W177) price list, MBWV177PL/0426, April 2026 production, dated 11.06.2026 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50753-a-class-my807-update-sr-01-04-2606-11-v1-11-06-26-online.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2022 (ÄJ2022-1a), English, the en-sa (Saudi Arabia) edition. The manual refers to electronic control units in general, with their fault and event data memories, and names these: the airbag control unit; a telephone control unit (Tel7); the HERMES and RAMSES communication modules. It also describes the diagnostics connection, the fuse boxes and the emergency call system, but prints no list of data buses. United Kingdom price list, MBWV177PL/0426, April 2026 production, dated 11.06.2026. Option codes as printed, covering paint, upholstery, equipment and wheels: 149 polar white; 191 cosmos black; 662 mountain grey magno; 787 mountain grey; 922 high-tech silver; 956 alpine grey solid; P79 Driving Assistance package; 25R, R31, RQT, RRG, RSZ, RTI, RTJ, RUH and RZD wheels. Further codes in the same list: 101A ARTICO man-made leather, black; 105A ARTICO man-made leather, macchiato beige/black; 211A leather, black; 259A leather, titanium grey pearl/black with contrast stitching in yellow; 277A leather, red pepper/black; 311A ARTICO man-made leather/Bertrix fabric, black; 651A ARTICO man-made leather/MICROCUT microfibre black; 671A ARTICO man-made leather/MICROCUT microfibre, black with yellow stitching; 696 night black non-metallic. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

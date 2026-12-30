@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in SLS AMG (C197) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "SLS AMG (C197) owner's manual, 2010 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-sls-coupe-2010-c197-owners-manual-01.pdf"
+    }
+  ],
+  "text": "Owner's manual, edition 2010, English, the en-qa (Qatar) edition. The manual names these: the airbag control unit; the engine control unit; control units with fault data memories. It also describes the fuse boxes, but prints no list of data buses. These lists may not be complete: they come only from the documents named here, and equipment differs by market, model year and variant.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/sls-c197"
+  ]
+}
