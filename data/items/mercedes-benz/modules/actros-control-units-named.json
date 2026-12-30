@@ -1,0 +1,17 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units named for the Actros",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+    }
+  ],
+  "text": "An engine control unit designated MR monitors engine operating conditions through sensors. On the first-generation Actros, the electronics are networked over CAN in a system called IES (Integrated Electronics System). No part numbers or complete list of control units have been found.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}
