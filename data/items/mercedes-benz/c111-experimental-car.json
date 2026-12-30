@@ -1,0 +1,41 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C111"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C111 experimental car",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-Benz C111 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "c111-ii": {
+      "code": "C111",
+      "engineLayout": "rear mid-engine, rear-wheel drive",
+      "forwardGears": "5",
+      "name": "C111/II",
+      "productionPeriod": "1970-1979",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes-Benz C111 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+        }
+      ],
+      "unitsProduced": "17",
+      "wheelbase": "2620 mm"
+    }
+  }
+}

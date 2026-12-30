@@ -1,0 +1,43 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C112"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C112 concept",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-Benz C112 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C112"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "c112": {
+      "code": "C112",
+      "cylinderArrangement": "V12 (60°)",
+      "displacement": "6.0 L",
+      "engineType": "Mercedes-Benz M120",
+      "forwardGears": "6",
+      "kerbWeight": "1569 kg",
+      "name": "C112",
+      "productionPeriod": "1991",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes-Benz C112 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C112"
+        }
+      ],
+      "wheelbase": "2700 mm"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "C11"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "C11 sports prototype",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-Benz C11 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C11"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "c11": {
+      "code": "C11",
+      "cylinderArrangement": "V8 (90°), turbocharged",
+      "displacement": "4973 cc",
+      "engineType": "Mercedes-Benz M119",
+      "forwardGears": "5",
+      "name": "C11",
+      "powerRpm": "7000 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes-Benz C11 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C11"
+        }
+      ],
+      "wheelbase": "2770 mm"
+    }
+  }
+}

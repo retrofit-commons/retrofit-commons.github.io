@@ -1,0 +1,42 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "aliases": [
+    "W07"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/car",
+  "maker": "organisations/mercedes-benz",
+  "name": "Mercedes W07 (Formula One)",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes F1 W07 Hybrid (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_F1_W07_Hybrid"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz vehicles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
+    }
+  ],
+  "type": "item",
+  "variant": {
+    "w07": {
+      "code": "W07",
+      "cylinderArrangement": "V6 (90°), turbocharged",
+      "displacement": "1.6 L",
+      "engineType": "Mercedes-Benz PU106C Hybrid",
+      "forwardGears": "8",
+      "name": "F1 W07",
+      "powerHp": 900,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "title": "Mercedes F1 W07 Hybrid (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_F1_W07_Hybrid"
+        }
+      ],
+      "wheelbase": "3500 mm"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "aliases": [
+    "NG"
+  ],
+  "configurationsPartial": true,
+  "kind": "kinds/commercial-vehicle",
+  "maker": "organisations/mercedes-benz",
+  "name": "New Generation trucks (NG)",
+  "notes": "Cab-over trucks, produced 1973 to 1988. Engines of 95 to 320 kW; 10 to 26 tonnes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Mercedes-Benz NG (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_NG"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "List of Mercedes-Benz trucks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks"
+    }
+  ],
+  "type": "item"
+}
