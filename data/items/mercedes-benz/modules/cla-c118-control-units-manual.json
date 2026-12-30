@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units named in the CLA (C118) owner's manual",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "CLA Coupé owner's manual, September 2022 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-cla-coupe-2022-september-c118-mbux-owners-manual-1.pdf"
+    }
+  ],
+  "text": "The September 2022 CLA Coupé owner's manual refers to an airbag control unit and a telephone control unit, and says electronic control units store operating data. It gives no list of control units and no part numbers.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/cla-c118"
+  ]
+}
