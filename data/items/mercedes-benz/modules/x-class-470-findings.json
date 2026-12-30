@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in X-Class (W470) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "X-Клас Керівництво з експлуатації (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/uk-ua/pdf/mercedes-benz-vans-x-class-pickup-2018-%D1%81%D1%96%D1%87%D0%B5%D0%BD%D1%8C-x470-comand-i%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D1%96%D1%8F-%D0%B7-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B3%D0%BE%D0%B2%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "Preisliste X-Klasse, Vienna Autoshow 2018 press release (Mercedes-Benz)",
+      "url": "https://presse.mercedes-benz.at/News_Detail.aspx?id=60367&menueid=10014"
+    }
+  ],
+  "text": "Owner's manual (Ukrainian, COMAND, edition 12-17, order no. T470 0009 31): names electronic control units with fault and event memories, an ABS control unit, and control units and sensors for the airbags and belt tensioners. No English edition was found and no data bus is described.\n\nPrice list (Austria, German, valid from September 2017; the record links the press release page because the PDF has no direct address), equipment codes: L12 halogen headlamps; LG7 and L22 LED lamps; L16 fog lamps; FY1 anti-theft package; FX9 KEYLESS-GO; F64, F68 mirrors; H20, H22 heat-insulating and tinted glass; W70 dark rear glass; W1B rear window protection; W85 powered rear window; FE8, FE2 power windows; D14 roof rails; LC4 overhead control panel; VV2 load securing rails; T1A side steps; E57 trailer electrics; Q22 fixed tow coupling; RY2 tyre pressure monitoring; RM7, RM1, RM0 tyres; R87, R1K spare wheels; R1A, R1C alloy wheels; SF1, SF2 electric seats; S02, SL1 manual seats; H15, H16 seat heating; SE4, SE5 lumbar support; SD1 i-Size mounts; V5J, V5E floor covering and net; H06 air conditioning; HH4 THERMOTRONIC; HZ0 electric booster heater; BA3 Active Brake Assist; JW5 Lane Keeping Assist; JA9 Traffic Sign Assist; E07 hill start assist; E2D downhill speed regulation; Y16 extinguisher; EZ6 parking package with 360 degree camera; EZ8 PARKTRONIC; JS1 360 degree camera; FR8 reversing camera; EJ8 Audio 20 USB; EA1 Audio 20 CD; EY5 emergency call; EY3 Mercedes me connect communication module; EV5, EG9 Garmin MAP PILOT pre-installation and unit; EJ9 COMAND Online; E1D digital radio; E67 eight speakers; FF2 centre console with 1-DIN slot; GK6 six-speed manual; G7A seven-speed automatic; ZG3 selectable four-wheel drive with reduction gear; A71 rear differential lock; MS1 cruise control; MJ8 start-stop; CF7 comfort suspension; C2B raised suspension; X4F chassis; D0A, D0B, D0R, D0S, D0G, D0N, D0O load bed cover, protection and styling bar options; J1C, F2I, F2S, F1B, F1G, F1I, F71, JF1, LB9, LC7, B1A, C1J, C1A, CL3, S1F, S1H, SF1 trim and convenience items; Z1Y Line PROGRESSIVE and Z1Z Line POWER. Some codes mark standard rather than optional equipment. These lists are taken from a text search of the document and may not be complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/x-class-470"
+  ]
+}

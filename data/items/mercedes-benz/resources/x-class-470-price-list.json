@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "X-Class (W470) price list, valid from September 2017",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Preisliste X-Klasse, Vienna Autoshow 2018 press release (Mercedes-Benz)",
+      "url": "https://presse.mercedes-benz.at/News_Detail.aspx?id=60367&menueid=10014"
+    }
+  ],
+  "type": "resource",
+  "url": "https://presse.mercedes-benz.at/News_Detail.aspx?id=60367&menueid=10014",
+  "when": [
+    "items/mercedes-benz/x-class-470"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Unimog documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Unimog Preisliste / price list, Mai 2025 (Mercedes-Benz)",
+      "url": "https://bb-portal.mercedes-benz-trucks.com/zeiginfo.php?session=87c452d244df09bc8b3faa1e888ca1dd&benutzer=0&addr=66.249.75.203&port=52023&kat=mbisall&auftrag=DE%2Fde%2FUnimog_ModeluebersichtOverview_Mai2025.pdf&sprache=de&L=&dn_name=Unimog_ModeluebersichtOverview_Mai2025.pdf"
+    }
+  ],
+  "text": "The Unimog price list (German and English, May 2025, basic description section, models U219 to U535 in the UGE and UHE ranges plus U4000 and U5000) names no electronic control unit or data bus. Codes: Z01 left-hand steering; Z03 right-hand steering; C50 VarioPilot changeover steering; M4X Euro VI engine option; VP5, VP6 alternative model designations; Z9Z, ZL4, Z4B, ZL9 delivery specification codes for export, CoC and German homologation or their omission; V0Q General Safety Regulation phase 1 package. The retrieved file is only five pages and lists no prices for the codes read here. Its address carries a session parameter and may stop working. No owner's manual PDF was retrieved. These lists are taken from a text search of the document and may not be complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

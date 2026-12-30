@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Sprinter (907) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Sprinter Operator's Manual (Mercedes-Benz)",
+      "url": "https://dam.oneweb.mercedes-benz.com/api/public/content/a4932924-c266-4eeb-b223-184385bf2777-my24_907_sprinter_owners-manual_edition-b_no-cover-2__e7eb6cc2-b28e-452d-8943-2fb9bf39846a.pdf?v=c5ee8ef3"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "Sprinter panel van models price list (Mercedes-Benz)",
+      "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/sprinter-panel-van.pdf"
+    }
+  ],
+  "text": "Operator's manual (English, US and Canadian wording; model year 2024 and edition B are taken from the file name, and the PDF was created in October 2023): names electronic control units, control units and sensors for the restraint systems, an air bag control unit holding accident data, an event data recorder, the Onboard Logic Unit (OLU) for commercial customers with its own control units and wireless antennas, a parameterisable special module, the vehicle's permanently installed communication module (used for online updates and eCall) and a diagnostics connection.\n\nPrice list (UK panel van, prices effective from July 2026), option codes: C83 heavier rear springs; CN3, CN2, FK3 bumper and grille finishes; K61, K63 exhaust tailpipe options; D13 roof rack rails; D51, D62, D93 partition options; K13 71 l tank; KL5 fuel filter with water separator; G43 9G-TRONIC; GD8, GD9 six-speed manual; T16, T50, T51 sliding door options; W73 rear step; FU5 mirrors without indicators; P47, P48 mud flaps; C1N, C1R, C1V, C2A, C2I, C2V, CB1, CB2, CB4, CB8 suspension; CW2 lowering deletion; RF1, RF8, RF9 tyre makes; RG3, RG8, RH2, RH3 tyre sizes; RM0, RM1 tyres; RD8, RL5, RL7, RM2, RS3, RS6 wheels and covers; V3L, V40 floor; S78, T74, T75, T85 grab handles; H08, H11, H12, H13, H72, HH2, HH4, HH7, HK4, H04 heating, ventilation and air conditioning; F2W, P3Z winter packages; FM3 wet wiper system; F61, F84 mirrors; V31, V42 panelling and rails; P2N, P2O seat packages; H15, H16, J1D, S04, S22, S25, S28, SB1, SB2, SB3, SB4, SB9, SE4, SE5, SF1, SF2, SK0, SK1 seating; CK8, CL2, CL3 steering wheel; FE9, FF3, FF4, FF8, FG8, FJ1, FJ5, SZ7, SZ8, VV2 storage and load securing; VF4, VF6 upholstery; E1D digital radio; JH3 LTE communication module; E1E navigation; E4S smartphone integration; E1B wireless charging tray; E2I additional battery; E30 battery main switch; E36 isolating relay; ED1 AGM battery; E46, ES2, ES5 sockets and charging; EL9, EP7 loudspeakers; FY7 remote key; H1B, J2B, J4V, J92, JD6 tachograph options; ED5 parameterisable special module; ED8 electrical pre-installation for PSM; SH1, SH2, SH9 airbags; B25 electric parking brake; BE2 folding handbrake; BH1 HOLD function; Y10, Y16, Y26, Y44 safety kit and chock; ET4 DISTRONIC; JA9 Traffic Sign Assist; JF7 Moving-off Information Assist; JW0 reversing warning; JW2 bulb failure indicator deactivation; JW5 Lane Keeping Assist; JB6, JB7 parking packages; K51 misfuelling protection; L13, L44, L71, LA1, LB3, LB9, LC2, LC4, LG7 lighting; MD4 speed limiter; X13, X16, XA4, XG4, XG5, XG9, XH2, XH3, XL2, XL4 weight variants; E43 trailer socket; Q22, Q50 tow bars; Q67 rear towing eye; QA7, QA8 increased towing. These lists are taken from a text search of the document and may not be complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

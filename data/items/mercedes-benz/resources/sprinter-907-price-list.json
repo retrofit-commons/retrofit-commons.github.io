@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Sprinter (907) panel van price list, prices effective from July 2026",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Sprinter panel van models price list (Mercedes-Benz)",
+      "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/sprinter-panel-van.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/sprinter-panel-van.pdf",
+  "when": [
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

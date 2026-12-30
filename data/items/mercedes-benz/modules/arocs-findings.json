@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Arocs documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Actros, Arocs, Antos Operating Instructions (Mercedes-Benz)",
+      "url": "https://manuals.daimlertruck.com/truckownermanuals/assets/Actros_963-964/pdf/BADiBA_SFTP_Actros_Antos963_Arocs964_04-14_1_en_GB.pdf"
+    }
+  ],
+  "text": "Control units and data connections named in the Actros, Arocs and Antos operating instructions (English, edition 04-14, order no. 6462 9519 02): a central gateway, instrument cluster with a CAN connection to it, restraint system control unit, steering control unit, brake system and trailer ABS, drive control (standard and programmable special module, PSM), transmission control, electronic retarder, electronic air processing unit, level control with its handheld control unit, front and rear tyre pressure monitoring, adaptive route calculator control unit, driver assistance systems, reversing camera, driver's and front passenger's door control units, BlueTec exhaust aftertreatment, auxiliary heating, engine management and engine electronics, airbag, steering wheel angle sensor, anti-theft alarm (ATA), hydrodynamic turbo retarder clutch, hydraulic additional drive (HAD), battery isolator switch, telephone, fleet management and FleetBoard, Toll Collect and heavy vehicle fee equipment, single SAM with base module (GM), tachograph and a diagnostics connection. It covers model series 963 and 964 only, not earlier Actros generations. The on-board computer has a diagnosis menu that lists the control units fitted to the vehicle. The edition is from 2014, so later model years may differ; the market variant is British English. These lists are taken from a text search of the document and may not be complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/arocs"
+  ]
+}

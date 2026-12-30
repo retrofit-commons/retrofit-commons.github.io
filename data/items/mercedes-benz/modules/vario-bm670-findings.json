@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Vario (670) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Vario Operating Instructions (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-is/pdf/mercedes-benz-vans-vario-2012-september-w670-owners-manual-1.pdf"
+    }
+  ],
+  "text": "The Vario operating instructions (English, edition 670 J 09-12, order no. 6462 7609 02, stated as relating to vehicles for the German market) name an airbag control unit with its sensor (SRS), a low-voltage protection function in the auxiliary heating control unit, diesel engine electronics and diagnostics connections. No data bus is described. No price list was found. These lists are taken from a text search of the document and may not be complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/vario-bm670"
+  ]
+}
