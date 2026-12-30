@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "C-Class Electric (W520) price list, from July 2026 production",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "C-Class Electric (W520) price list, from July 2026 production (Mercedes-Benz)",
+      "url": "https://tools.mercedes-benz.co.uk/current/passenger-cars/e-brochures/c-class-electric.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://tools.mercedes-benz.co.uk/current/passenger-cars/e-brochures/c-class-electric.pdf",
+  "when": [
+    "items/mercedes-benz/c-class-electric-w520"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQC (N293) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQC (N293) owner's manual, January 2022 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-eqc-suv-2022-january-n293-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQC (N293) price list, from July 2022 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/45350-EQCupdate10240229v1290224online.pdf"
+    }
+  ],
+  "text": "Owner's manual edition January 2022 (293 584 76 03, edition 2022-1a), English, Dominican Republic site (en-do). Units and modules the manual names: an airbag control unit; a telephone control unit for two-way radio (listed in the radio equipment data); the HERMES communication module (Hardware for Enhanced Remote services); the RAMSES communication module (Router And Mobile SErviceS); multimedia head unit variants (NTG designations: NTG6, NTG7, NTG7RSU); a rear seat entertainment unit (DAI RSE); a mobile phone signal compensator (ECE DE003/DE004); a radio component listed only as NRCS2P; a car sharing module; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from July 2022 production (Model Year 803). Option, paint, trim, wheel and package codes printed in it: 831 graphite grey metallic paint; 297 MANUFAKTUR selenite grey magno paint; RRR 20-inch AMG alloy wheels, high-gloss black; 885 MANUFAKTUR opalith white paint; RWI 21-inch AMG multi-spoke alloy wheels, high-sheen finish; 197 obsidian black metallic paint; RWK 21-inch AMG multi-spoke alloy wheels, high-sheen rim flange; 550 Trailer coupling with ESP trailer stabilisation; 09U Vehicle Monitoring; 08U Vehicle Set-up. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqc-n293"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in SLK (R172) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "SLK (R172) owner's manual, August 2017 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-slk-roadster-2017-august-r172-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "SLK (R172) price list, effective January 2016 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/7079-slkclasspricelistjanuary2016.pdf"
+    }
+  ],
+  "text": "Owner's manual edition August 2017 (172 584 10 02, edition 2017-2a, printed as the SLC manual), English, Dominican Republic site (en-do). Units and modules the manual names: a restraint system control unit; an ABS control unit; the MAGIC SKY CONTROL roof control unit; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, effective January 2016 (printed as the SLK list, Model Year 806). Option, paint, trim, wheel and package codes printed in it: 996 designo hyacinth red metallic paint; 211 black leather; 811 black nappa leather; 201 black upholstery without red stitching; 208 crystal grey without red stitching; 205 sahara beige leather; R35 17\" alloy wheels (4), 10-spoke design; 483 Dynamic Handling package; R32 18-inch 5-spoke alloy wheels; 486 sports suspension; 22R 18-inch 5-twin-spoke alloy wheels; 782 18\" AMG alloy wheels (4), 5-spoke design; 790 18\" AMG alloy wheels (4), 5-spoke design, painted; 796 18\" AMG alloy wheels (4), 10-spoke design; 760 18\" AMG alloy wheels (4), 10-spoke design; 250 AMG Driver's package; P30 AMG Performance package; 213 Direct Steering; 600 headlamp cleaning system; 621 Intelligent Light System headlamps; 281 AMG Performance multi-function steering wheel; P64 Memory package; P49 Mirror package; 283 AIRGUIDE wind deflectors; B15 roll-over bars with brushed aluminium inserts; 873 heated seats; 889 KEYLESS-GO; 412 panoramic roof with MAGIC SKY CONTROL; 415 panoramic vario-roof; 876 Interior Lighting package; 877 ambient interior lighting, solar red; 230 PARKTRONIC with Parking Guidance; 22P Driving Assistance package; 345 rain-sensing wipers; 509 Becker MAP PILOT navigation; 527 COMAND Online with Media Interface; 512 COMAND Online with 6-disc changer; 518 Media Interface; 810 Surround sound system, Harman Kardon Logic 7 with Dolby Digital 5.1; 801 black nappa leather; 501 black Exclusive nappa leather; 260 omission of boot lid model designation; 246 analogue clock; 301 ashtray and cigarette lighter; 309 cup holders; 403 AIRSCARF neck-level heating; 875 heated windscreen wash; 880 remote roof control in key; 581 THERMOTRONIC climate control. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/slk-r172"
+  ]
+}

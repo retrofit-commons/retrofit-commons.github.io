@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLA (H247) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLA (H247) owner's manual, August 2022 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lb/pdf/mercedes-gla-suv-2022-august-h247-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLA (H247) price list, from September 2026 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50978-gla-sr062023.pdf"
+    }
+  ],
+  "text": "Owner's manual edition August 2022 (247 584 36 12, edition 2022-2a), English, Lebanon site (en-lb). Units and modules the manual names: an airbag control unit; a telephone control unit for two-way radio (listed in the radio equipment data); the HERMES communication module (Hardware for Enhanced Remote services); the RAMSES communication module (Router And Mobile SErviceS); a car sharing module; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from September 2026 production (Model Year 807.5). Option, paint, trim, wheel and package codes printed in it: 993 MANUFAKTUR patagonia red metallic; R74 18-inch 5-twin-spoke alloy wheels, tremolite grey; 191 cosmos black metallic; 01R 18-inch 5-twin-spoke alloy wheels, black; 149 polar white non-metallic; RTG 19-inch AMG 5-twin-spoke alloy wheels; 956 MANUFAKTUR alpine grey solid; RTU 20-inch AMG alloy wheels; 787 mountain grey metallic; RVT 20-inch AMG multi-spoke alloy wheels; RXT 20-inch AMG 5-twin-spoke alloy wheels, matt black; RTW 20-inch AMG 5-twin-spoke alloy wheels, matt black with sheen rim flange; RWQ 21-inch AMG cross-spoke alloy wheels, matt black; P79 Driving Assistance package; 550 Towing package. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/gla-h247"
+  ]
+}

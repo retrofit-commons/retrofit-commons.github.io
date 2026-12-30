@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in CLA (C117) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "CLA (C117) owner's manual, March 2016 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-cla-coupe-2016-march-c117-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "CLA (C117) price list, from June 2016 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/27809-claclasscoupeshootingbrakebrochure2012.pdf"
+    }
+  ],
+  "text": "Owner's manual edition March 2016 (117 584 39 03), English, Qatar site (en-qa). Units and modules the manual names: a restraint system control unit; an ABS control unit; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from June 2016 production (CLA Coupé and Shooting Brake). Option, paint, trim, wheel and package codes printed in it: B26 AMG Aerodynamics package; U70 red-painted brake calipers; R31 18-inch 5-twin-spoke alloy wheels; 612 18\" AMG alloy wheels (4), 5-twin-spoke design; 791 18\" AMG alloy wheels (4), multi-spoke design, painted; 646 18\" AMG alloy wheels (4), multi-spoke design, painted; 774 18\" AMG alloy wheels (4), 5-spoke design; 693 19\" AMG alloy wheels (4), multi-spoke design, painted; 756 18\" AMG alloy wheels (4), 10-spoke design, painted; 780 19\" AMG alloy wheels (4), multi-spoke design, painted; 638 19\" AMG alloy wheels (4), cross-spoke design, painted; 787 19\" AMG alloy wheels (4), multi-spoke design, painted; 99R 19\" AMG alloy wheels (4), cross-spoke design, painted; 281 AMG Performance steering wheel in nappa leather and DINAMICA microfibre; P34 Exclusive package; 801 lava black leather upholstery; P39 AMG Exclusive package; 275 Memory package; 250 AMG Driver's package; P71 AMG DYNAMIC PLUS package; PAH AMG DINAMICA Cockpit package; 773 AMG Exterior Carbon Fibre Trim package; 942 Load Compartment package; P49 Mirror package; 30P Stowage package; 459 AMG RIDE CONTROL sports suspension; 631 LED High Performance headlamps; 550 trailer coupling; 371 black with blue highlights upholstery; 873 heated front seats; 293 rear side airbags; 531 COMAND Online system; 810 Harman Kardon Logic 7 surround sound; B28 AMG carbon fibre exterior mirror housings; H73 AMG interior carbon fibre trim; U21 AMG Performance exhaust system; 608 Adaptive Highbeam Assist; B59 DYNAMIC SELECT driving modes; 889 KEYLESS-GO; 218 reversing camera; 991U designo polar silver magno paint; U17 omission of red designo seat belts; 58U grey roof lining; 877 12-colour ambient lighting; U22 four-way lumbar support; 875 heated windscreen wash; 413 panoramic sliding sunroof; 840 privacy glass; 400 rear armrest with through-loading; U40 rear dividing net; 857 8-inch media display; 537 DAB digital radio; 357 Garmin MAP PILOT navigation; 11U Mercedes me connect remote online; 22P Lane Tracking package; DP2 Driving Assistance package. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/cla-c117"
+  ]
+}

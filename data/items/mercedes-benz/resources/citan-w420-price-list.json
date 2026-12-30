@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Citan (W420) price list, prices effective January 2026",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Citan (W420) price list, prices effective January 2026 (Mercedes-Benz)",
+      "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/citan-panel-van.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/citan-panel-van.pdf",
+  "when": [
+    "items/mercedes-benz/citan-w420"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQS SUV (X296) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQS SUV (X296) owner's manual, March 2023 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-gb/pdf/mercedes-eqs-suv-2023-march-x296-mbux-owners-manual-2.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQS SUV (X296) price list, from July 2026 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/51334-eqs-suv.pdf"
+    }
+  ],
+  "text": "Owner's manual edition March 2023 (F296 0082 02), British English (en-gb). Units and modules the manual names: an airbag control unit; a communication module (online services, software updates or external hotspots); the HERMES communication module (Hardware for Enhanced Remote services); the RAMSES communication module (Router And Mobile SErviceS); multimedia head unit variants (NTG designations: NTG6, NTG6N, NTG7, NTG7RSU); a rear seat entertainment unit (DAI RSE); a mobile phone signal compensator (ECE DE003/DE004); a radio component listed only as NRCS2P; an emergency call system; radar sensors; locking system radio components (keys, aerials and related modules). It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from July 2026 production (Model Year 807, dated 29.10.2026). Option, paint, trim, wheel and package codes printed in it: 801A Nappa leather black / space grey; 805A nappa leather macchiato beige / space grey; H08 Anthracite linestructure lime wood trim; H39 Ship's deck open-pore walnut wood trim; RWX 21-inch AMG multi-spoke alloy wheels; RPA 22-inch AMG multi-spoke alloy wheels; P55 Night package; DR1 Rear Luxury Package (also printed as DRL); DER Extended Rear Luxury package; DRL Rear Luxury Package; 197U Obsidian Black Metallic; 842U Sodalite Blue Metallic; 922U High-tech Silver Metallic; 885U MANUFAKTUR Opalite White Bright Metallic; 993U MANUFAKTUR patagonia red metallic; 956U MANUFAKTUR alpine grey solid. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqs-suv-x296"
+  ]
+}

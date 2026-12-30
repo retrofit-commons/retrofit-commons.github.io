@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "GLS (X167) price list, from July 2025 production",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLS (X167) price list, from July 2025 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49368-gls-my806-update-sr-08-04-2506-03-v1-03-06-25-online.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49368-gls-my806-update-sr-08-04-2506-03-v1-03-06-25-online.pdf",
+  "when": [
+    "items/mercedes-benz/gls-x167"
+  ]
+}

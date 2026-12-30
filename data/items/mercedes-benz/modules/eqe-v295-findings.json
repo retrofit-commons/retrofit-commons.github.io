@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQE (V295) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQE (V295) owner's manual, March 2024 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-gb/pdf/mercedes-eqe-saloon-2024-march-v295-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQE (V295) price list, from December 2025 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49913-eqe-saloon-my8065-update-sr-07-10-2511-03-v1-03-11-25-online.pdf"
+    }
+  ],
+  "text": "Owner's manual edition March 2024 (F295 0075 02), British English (en-gb). Units and modules the manual names: an airbag control unit; a communication module (online services, software updates or external hotspots); the HERMES communication module (Hardware for Enhanced Remote services); the RAMSES communication module (Router And Mobile SErviceS); multimedia head unit variants (NTG designations: NTG6, NTG6N, NTG7, NTG7Q, NTG7QHIGLF, NTG7QLF, NTG7QMIDLF, NTG7QPREF, NTG7QPRELF, NTG7RSU); a rear seat entertainment unit (DAI RSE); a mobile phone signal compensator (ECE DE003/DE004); a radio component listed only as NRCS2P; an emergency call system; tyre pressure sensors with a tyre pressure monitor control unit or ECU; radar sensors; locking system radio components (keys, aerials and related modules). It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from December 2025 production (Model Year 806.5). Option, paint, trim, wheel and package codes printed in it: P79 Driving Assistance package; P20 Driving Assistance package Plus; 842 sodalite blue metallic; 50R 20-inch multi-spoke alloy wheels; 922 high-tech silver metallic; RRH 19-inch AMG 5-twin-spoke alloy wheels; 219A neva grey/biscay blue leather; 197 obsidian black metallic; 956 MANUFAKTUR alpine grey solid; RWI 21-inch AMG multi-spoke alloy wheels, black with sheen rim flange; 831 graphite grey metallic; RTM 20-inch AMG 5-twin-spoke alloy wheels; RWL 21-inch AMG multi-spoke alloy wheels; RWK 21-inch AMG multi-spoke alloy wheels, second finish; DLI Luxury Interior package; 821A quilted nappa leather black / biscay blue; DRP Refinement package; DSC Hyperscreen package; RWN 21-inch AMG alloy wheels (AMG Performance package); DPP AMG Performance package; 801A quilted nappa leather black / space grey. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqe-v295"
+  ]
+}

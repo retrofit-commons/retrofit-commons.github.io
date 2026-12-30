@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "SLK (R172) price list, effective January 2016",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "SLK (R172) price list, effective January 2016 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/7079-slkclasspricelistjanuary2016.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/documents/original/7079-slkclasspricelistjanuary2016.pdf",
+  "when": [
+    "items/mercedes-benz/slk-r172"
+  ]
+}
