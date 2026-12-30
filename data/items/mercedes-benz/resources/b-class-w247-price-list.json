@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "B-Class (W247) price list, from March 2025 production",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "B-Class (W247) price list, from March 2025 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49157-b-class-ved-update-04-2503-31-v1-31-03-25-online.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/applications/original/49157-b-class-ved-update-04-2503-31-v1-31-03-25-online.pdf",
+  "when": [
+    "items/mercedes-benz/b-class-w247"
+  ]
+}

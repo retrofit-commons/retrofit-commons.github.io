@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GL-Class (X166) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GL-Class (X166) owner's manual, 2012 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-gl-suv-2012-x166-owners-manual-1.pdf"
+    }
+  ],
+  "text": "Owner's manual edition 2012 (166 584 07 81), English, Sri Lanka site (en-lk). Units and modules the manual names: an airbag control unit; an ABS control unit; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. No official factory price list PDF was found for this series.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/gl-class-x166"
+  ]
+}

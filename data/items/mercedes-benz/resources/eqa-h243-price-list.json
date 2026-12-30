@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "EQA (H243) price list, from April 2026 production",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQA (H243) price list, from April 2026 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50793-eqa-sr1123.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50793-eqa-sr1123.pdf",
+  "when": [
+    "items/mercedes-benz/eqa-h243"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "AMG GT (C192) price list, from January 2025 production",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "AMG GT (C192) price list, from January 2025 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/46579-mercedes-amg-gt-c192-my8055-update-10-2410-04-v1-04-10-24-online.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/applications/original/46579-mercedes-amg-gt-c192-my8055-update-10-2410-04-v1-04-10-24-online.pdf",
+  "when": [
+    "items/mercedes-benz/amg-gt-c192"
+  ]
+}

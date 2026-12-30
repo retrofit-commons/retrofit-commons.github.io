@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in B-Class (W245) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "B-Class (W245) owner's manual, 2008 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2008-w245-owners-manual-1.pdf"
+    }
+  ],
+  "text": "Owner's manual edition 2008 (layout dated 17 October 2008), British English, Dominican Republic site (en-do). Units and modules the manual names: an airbag control unit; an ABS control unit. It refers to electronic control units in general. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. No official factory price list PDF was found for this series.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/b-class-w245"
+  ]
+}

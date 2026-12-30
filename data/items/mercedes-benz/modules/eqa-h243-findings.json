@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQA (H243) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQA (H243) owner's manual, August 2022 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-eqa-suv-2022-august-h243-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQA (H243) price list, from April 2026 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50793-eqa-sr1123.pdf"
+    }
+  ],
+  "text": "Owner's manual edition August 2022 (243 584 82 03, edition 2022-2a), English, Bahrain site (en-bh). Units and modules the manual names: an airbag control unit; a telephone control unit for two-way radio (listed in the radio equipment data); the HERMES communication module (Hardware for Enhanced Remote services); the RAMSES communication module (Router And Mobile SErviceS); a car sharing module; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from April 2026 production (Model Year 807). Option, paint, trim, wheel and package codes printed in it: 191 cosmos black metallic; 04R 18-inch AMG multi-spoke alloy wheels; 149 polar white non-metallic; RVY 19-inch 10-spoke alloy wheels; 993 MANUFAKTUR patagonia red metallic; RVW 20-inch AMG multi-spoke alloy wheels; 922 high-tech silver metallic; RVU 20-inch AMG multi-spoke alloy wheels, aerodynamically optimised; 787 mountain grey metallic; 550 Towing package; P79 Driving Assistance package. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqa-h243"
+  ]
+}

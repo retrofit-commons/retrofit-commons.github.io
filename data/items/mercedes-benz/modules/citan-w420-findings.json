@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in Citan (W420) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "Citan (W420) owner's manual, 2023-03 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ng/pdf/mercedes-benz-vans-citan-2023-may-c420-mbux-owners-manual-2.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "Citan (W420) price list, prices effective January 2026 (Mercedes-Benz)",
+      "url": "https://tools.mercedes-benz.co.uk/current/vans/pricelists/citan-panel-van.pdf"
+    }
+  ],
+  "text": "Owner's manual edition 2023-03 (420 584 96 05), English, Nigeria site (en-ng). Units and modules the manual names: an airbag control unit; a communication module (online services, software updates or external hotspots); multimedia head unit variants (NTG designations: NTG6N, NTG7); an emergency call system; tyre pressure sensors with a tyre pressure monitor control unit or ECU; radar sensors; locking system radio components (keys, aerials and related modules). It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, prices effective January 2026 (Citan BASE, PRO and SELECT panel and crew van). Option, paint, trim, wheel and package codes printed in it: GK6 Transmission, 6-speed, manual; T16 Sliding door right; T17 Sliding door right with window; T20 Sliding door left with window; W46 Hinged windows in sliding doors; T19 Sliding door left; W50 Rear door, double-wing, 180 degrees, w/o window; W65 Tailgate; W70 privacy glazing in rear (black glass); W78 Window in tailgate/rear door with wipe/wash system; L16 Front fog lamps; LG7 LED High Performance headlamps; L12 Headlamps featuring halogen technology; RM0 All-season tyres; RM7 Summer tyres; R87 Spare wheel; R2C 40.6 cm (16-inch) 10-spoke light-alloy wheels; R2D 40.6 cm (16-inch) steel wheels with wheel hub caps; R2E 40.6 cm (16-inch) steel wheels with wheel trims; R2F 40.6 cm (16-inch) 5-twin-spoke design wheels; R2H 40.6 cm (16-inch) multi-spoke light-alloy wheels; V3L All-weather floormats; V4V Plastic flooring in passenger compartment, front; HH4 THERMOTRONIC automatic climate control; H06 Air-conditioning system; F58 Mirror in driver’s sunblind; H10 Seat heating for driver and co-driver; SA8 Seat comfort package; SD1 i-Size child seat securing system; SF6 Driver’s seat, height-adjustable w/ lumbar support; SL1 Co-driver’s seat; SL2 Co-driver’s seat, height-adjustable; SL3 Driver’s seat, height-adjustable; VF4 Fabric Caluma black; C6L Multifunction steering wheel; CL1 Height and rake adjustable steering wheel; FG1 Armrest with stowage compartment; FQ3 Glove compartment, co-driver’s side, closed; VH4 Norwich black fabric; H20 Heat-insulating glass all round; MA8 Reinforced alternator; E1K Navigation package; EI0 Wireless charging system for mobile devices; EX8 Digital Extra: MBUX Navigation Plus; E1D Digital radio (DAB); E3O MBUX multimedia system with 9.5-inch display; E4S Smartphone Integration; EC5 Pre-installation for Digital Extras; EW6 Digital Extra: Remote Services Plus; EY2 Digital Extra: Live Traffic Information; FX7 KEYLESS starting; JK5 Instrument cluster with colour display; MS1 Cruise control; SK5 Automatic co-driver airbag deactivation; SA4 Airbag, driver and co-driver; SH5 Thorax-sidebags and windowbags, front; B25 Electrical parking brake; F49 Windscreen, heated; LA1 Highbeam Assist; BA3 Active Brake Assist; E07 Hill-Start Assist; EY6 Breakdown management; FR8 Reversing camera; JA5 Light and rain sensor; JB4 Active Lane Keeping Assist; JQ1 Traffic Sign Assist; JQ2 ATTENTION ASSIST; F2U Rear parking aid; Y10 First aid kit; Y44 Warning triangle; RR7 TIREFIT; RY2 Tyre pressure monitoring front/rear, wireless; FY2 Double Lock; FZ5 Alarm, NOT Thatcham Approved; F68 Exterior mirrors, heated and electronically adjustable; V29 Plastic flooring in boot/load compartment; V43 Wood flooring; VA2 Load space int. trim up to roof (wood); D51 Full-width partition with window; D50 Full-length partition; Q22 Trailer coupling, rigid coupling head; I5B Enhanced payload. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/citan-w420"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in EQE SUV (X294) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQE SUV (X294) owner's manual, March 2024 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-gb/pdf/mercedes-eqe-suv-2024-march-x294-mbux-owners-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "EQE SUV (X294) price list, from July 2026 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/applications/original/50796-eqe-suv.pdf"
+    }
+  ],
+  "text": "Owner's manual edition March 2024 (F294 0052 02), British English (en-gb). Units and modules the manual names: an airbag control unit; a communication module (online services, software updates or external hotspots); the HERMES communication module (Hardware for Enhanced Remote services); the RAMSES communication module (Router And Mobile SErviceS); multimedia head unit variants (NTG designations: NTG6, NTG6N, NTG7, NTG7Q, NTG7QHIGLF, NTG7QLF, NTG7QMIDLF, NTG7QPREF, NTG7QPRELF, NTG7RSU); a rear seat entertainment unit (DAI RSE); a mobile phone signal compensator (ECE DE003/DE004); a radio component listed only as NRCS2P; an emergency call system; tyre pressure sensors with a tyre pressure monitor control unit or ECU; radar sensors; locking system radio components (keys, aerials and related modules). It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, from July 2026 production (Model Year 807). Option, paint, trim, wheel and package codes printed in it: P20 Driving Assistance package Plus; RWX 21-inch AMG multi-spoke alloy wheels; 956 MANUFAKTUR alpine grey solid; 993 MANUFAKTUR patagonia red solid; RPE 22-inch AMG multi-spoke alloy wheels, aerodynamically optimised; 922 high-tech silver metallic; RWZ 21-inch AMG 5-twin-spoke alloy wheels, matt black; 992 selenite grey metallic; RPF 22-inch AMG multi-spoke alloy wheels; RYM 22\" AMG alloy wheels, multi-spoke design, painted matt tantalum grey; DLI Luxury Interior package; 814A nappa leather in balao brown/neva grey; 550 Towing package; PAG Hyperscreen package. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294"
+  ]
+}

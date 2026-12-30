@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in GLC (X253) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "GLC (X253) owner's manual, January 2021 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-qa/pdf/mercedes-glc-suv-2021-january-x253-mbux-owners-manual-1.pdf"
+    }
+  ],
+  "text": "Owner's manual edition January 2021 (253 584 13 15), English, Qatar site (en-qa). Units and modules the manual names: an airbag control unit; a communication module (online services, software updates or external hotspots); a rear seat entertainment unit (DAI RSE); a mobile phone signal compensator (ECE DE003/DE004); a car sharing module; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. No official factory price list PDF was found for this series.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/glc-x253"
+  ]
+}

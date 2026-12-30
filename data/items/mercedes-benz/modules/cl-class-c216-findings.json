@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
+  "date": "2026-12-30",
+  "name": "Control units and options named in CL-Class (C216) documents",
+  "noteType": "gap",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "CL-Class (C216) owner's manual, Edition A 2013 (Mercedes-Benz)",
+      "url": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-cl-coupe-2012-c216-operators-manual-1.pdf"
+    },
+    {
+      "retrieved": "2026-12-30",
+      "title": "CL-Class (C216) price list, effective April 2014 (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/27574-clclasspricelistapril2014.pdf"
+    }
+  ],
+  "text": "Owner's manual Edition A 2013 (216 584 17 82), English, Canadian operator's manual (en-ca). Units and modules the manual names: an airbag control unit; an emergency call system; radar sensors. It refers to electronic control units in general. It also describes the diagnostics connection. It names no data bus (CAN, LIN or FlexRay) by that term. Manuals cover all equipment variants and market differences, so a named unit is not necessarily fitted to a given car. UK price list, effective April 2014 (CL-Class Coupé). Option, paint, trim, wheel and package codes printed in it: 811 black Passion leather upholstery; 818 Alpaca Grey/Basalt Grey upholstery; 814 Cashmere Beige/Savanna Beige upholstery; 797 19\" AMG alloy wheels (4), 5-triple-spoke design; 783 20\" AMG alloy wheels (4), 5-twin-spoke design; 771 20\" AMG alloy wheels (4), 5-twin-spoke design; P45 Front Seat Entertainment package; 250 AMG Driver's package; 773 AMG Exterior Carbon Fibre Trim Package; H73 AMG Interior Carbon Fibre Trim package; 289 wood- and leather-trimmed steering wheel; Y95 designo wood- and leather-trimmed steering wheel; P30 AMG Performance package; 281 AMG Performance steering wheel; 540 electric rear roller blind; 443 heated steering wheel; 863 TV tuner; Y10 designo Selection package; 876 ambient lighting; 521 black designo upholstery; Y73 designo roof lining in black nappa leather; Y90 designo roof lining in black fabric; 23P Driving Assistance package; 301 Smoker's package; 432 front seats with multi-contour and massage; 401 comfort ventilated front seats; 310 front double cup holder; 231 garage door opener; 889 Keyless-Go; 435 folding rear head restraints; 308 rear refrigerator; 218 reversing camera; 282 ski bag; 799 Diamond White metallic paint; 736 black ash wood trim; 731 dark brown burr walnut trim; H14 light burr walnut trim; H18 brown poplar trim; 682 fire extinguisher; 610 Night View Assist Plus; 475 tyre pressure monitoring. Some are standard fit on certain trims, not every code in the document is necessarily given here, and some equipment is listed without one, so this list is not complete.",
+  "type": "note",
+  "when": [
+    "items/mercedes-benz/cl-class-c216"
+  ]
+}

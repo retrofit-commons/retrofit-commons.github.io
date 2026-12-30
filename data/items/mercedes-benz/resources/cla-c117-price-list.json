@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "CLA (C117) price list, from June 2016 production",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-30",
+      "title": "CLA (C117) price list, from June 2016 production (Mercedes-Benz)",
+      "url": "https://mercedes-benz-media.co.uk/assets/documents/original/27809-claclasscoupeshootingbrakebrochure2012.pdf"
+    }
+  ],
+  "type": "resource",
+  "url": "https://mercedes-benz-media.co.uk/assets/documents/original/27809-claclasscoupeshootingbrakebrochure2012.pdf",
+  "when": [
+    "items/mercedes-benz/cla-c117"
+  ]
+}
