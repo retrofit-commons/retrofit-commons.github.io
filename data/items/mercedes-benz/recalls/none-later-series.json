@@ -1,6 +1,6 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/note.schema.json",
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "name": "No recall identified for these series",
   "noteType": "empty-search",
   "sources": [
@@ -21,14 +21,19 @@
   "text": "No recall in the National Highway Traffic Safety Administration's recall files or in the Driver and Vehicle Standards Agency's recall data has been matched to these series by model name and years. Those data name models, not body codes, so a recall under a shared name may concern one of them. Other countries' recalls have not been searched.",
   "type": "note",
   "when": [
+    "items/maybach/240-series-maybach-saloons-2002-2013",
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w247",
     "items/mercedes-benz/fintail-110",
-    "items/mercedes-benz/sl-w113",
     "items/mercedes-benz/g-class-460-series",
     "items/mercedes-benz/g-class-461",
     "items/mercedes-benz/mb100",
+    "items/mercedes-benz/mb700-truck",
+    "items/mercedes-benz/mb800-truck",
     "items/mercedes-benz/sk",
+    "items/mercedes-benz/sl-w113",
+    "items/mercedes-benz/tourrider",
     "items/mercedes-benz/vaneo-w414",
-    "items/mercedes-benz/zetros",
-    "items/mercedes-benz/b-class-w245"
+    "items/mercedes-benz/zetros"
   ]
 }
