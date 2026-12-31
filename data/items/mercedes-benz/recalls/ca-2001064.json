@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 136,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles are equipped with a heated windshield washer bottle which may be defective.  The sheathing material on the electrical connection of the hose may overheat and cause surrounding plastic and insulation to melt.  This could eventually result in a an engine compartment fire.  Correction: Heated windshield washer bottle hose will be replaced."
+  ],
+  "code": "CA-2001064",
+  "date": "2001-03-14",
+  "name": "Other (Canada 2001064)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CL CLASS, S CLASS, model years 2001. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cl-class-c215",
+    "items/mercedes-benz/s-class-220"
+  ]
+}

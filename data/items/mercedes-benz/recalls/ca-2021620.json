@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 63,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the cable duct under the starter-generator may not be properly attached. As a result, the wiring harness could contact the transmission carrier. If this happens, the wiring could short circuit. \r\n\r\nSafety Risk: \r\nA short circuit can create the risk of a fire. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to secure the cable duct under the starter-generator."
+  ],
+  "code": "CA-2021620",
+  "date": "2021-10-07",
+  "name": "Electrical (Canada 2021620)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2021
+    }
+  ]
+}

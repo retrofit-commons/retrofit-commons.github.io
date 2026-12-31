@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 251,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, corrosion within the exhaust channel of the intake manifold may occur and lead to leakage of exhaust gas.  This situation could result in possible damage to the fuel return line and heat damage to the insulation at the front wall and under specific circumstances a possible risk of fire causing property damage and personal injury.  Correction: Dealers will replace the intake manifold."
+  ],
+  "code": "CA-2010033",
+  "date": "2010-02-08",
+  "name": "Engine (Canada 2010033)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2003. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

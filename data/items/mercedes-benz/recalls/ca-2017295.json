@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 193,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the tire pressure label located on the B-pillar may not contain the correct front axle tire pressure information. Incorrect tire pressure could lead to tire failure, resulting in loss of vehicle control increasing the risk of a crash causing injury and/or damage to property. Correction: Dealers will inspect, and if necessary, replace the tire pressure label."
+  ],
+  "code": "CA-2017295",
+  "date": "2017-06-07",
+  "name": "Label (Canada 2017295)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER 2500, SPRINTER 3500, model years 2016. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2016
+    }
+  ]
+}

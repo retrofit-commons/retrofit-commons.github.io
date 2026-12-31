@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 113,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the nuts used to anchor seat belt buckles of the second row seat may not have been manufactured correctly.  The screw threads in the nuts may be missing.  The seat belt buckles could separate from the seat assembly during a vehicle crash.  If a separation occurred in a crash, seat occupants may not be properly restrained, increasing the risk of personal injury.  Correction: Dealers will inspect and, if necessary, replace second row seats."
+  ],
+  "code": "CA-2006076",
+  "date": "2006-04-10",
+  "name": "Seats and restraints (Canada 2006076)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for R CLASS, model years 2006. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2006,
+      "of": "items/mercedes-benz/r-class-251/model-year",
+      "to": 2006
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 859,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the trunk lid springs could fail in the closed trunk lid position due to extensive exposure to very high temperatures.  This failure only occurs in the closed position and causes the trunk lid to fail to spring open upon being unlocked, thereby providing warning to the owner of the broken spring condition.  Correction:  Dealers will replace the trunk lid springs."
+  ],
+  "code": "CA-2004184",
+  "date": "2004-06-03",
+  "name": "Other (Canada 2004184)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CL CLASS, S CLASS, model years 2003, 2004. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cl-class-c215",
+    "items/mercedes-benz/s-class-220"
+  ]
+}

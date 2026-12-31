@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles equipped with an anti-lock brake system (ABS) and without electronic stability control (ESC) may not comply with Canada Motor Vehicle Safety Standard (CMVSS) 105 - Hydraulic and Electric Brake Systems. The brake system indicator tell-tale may not illuminate during the lamp function check when the ignition is initially turned to the “ON” (run) position, which is contrary to the requirements of the standard. Correction: Dealers will correct the coding of the  instrument cluster software."
+  ],
+  "code": "CA-2017530",
+  "date": "2017-10-27",
+  "name": "Lights and instruments (Canada 2017530)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER 2500, SPRINTER 3500, model years 2003. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

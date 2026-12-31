@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 120,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the pyro fuse housing may not have been manufactured properly. As a result, the pyro fuse could loosen and cause damage to the electrical wiring. If this happens, there could be a loss of power to the wheels. Additionally, the pyro fuse may not work during a crash or part of the fuse could detach and be propelled towards the driver's feet. \r\nUPDATE - After Mercedes-Benz notified Transport Canada about this problem, they determined that there are no Canadian vehicles affected by it. Accordingly, this safety recall was withdrawn. \r\n\r\nSafety Risk: \r\nThere is no safety risk, as there are no Canadian vehicles affected by this problem. \r\n\r\nCorrective Actions: \r\nThis is not a recall. This notice was published for information only."
+  ],
+  "code": "CA-2024455",
+  "date": "2024-08-09",
+  "name": "High voltage (Canada 2024455)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CLA CLASS, EQB CLASS, model years 2024, 2025. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/eqb-x243"
+  ]
+}

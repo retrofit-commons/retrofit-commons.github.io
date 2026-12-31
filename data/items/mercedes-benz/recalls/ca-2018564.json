@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 363,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, an incorrect cover for the starter battery may have been installed and may not fully cover the battery (positive) electrical cable. In the event of a crash, components could come in to contact with the cable, creating a short circuit, and increasing the risk of a fire causing injury and/or damage to property. Additionally, if on-board electrical system voltage is lost, post-crash functions (e.g. emergency door unlocking, activation of hazard warning lamps after crash) might not be available. However, the unlocking and opening of the doors from inside the vehicle would not be affected. Correction: Dealers will install a new battery cover with the correct dimensions to cover the electrical cable."
+  ],
+  "code": "CA-2018564",
+  "date": "2018-10-15",
+  "name": "Structure (Canada 2018564)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, E CLASS, model years 2018. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

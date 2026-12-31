@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue:\r\nOn certain vehicles, a software problem could cause the rearview camera image not to appear on the central display. Canadian regulations require the rearview image to display when the transmission is shifted into reverse gear. \r\n \r\nSafety Risk: \r\nA rearview camera image that does not display could reduce a driver's ability to see behind the vehicle while backing up. This could increase the risk of a crash. \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to update the software."
+  ],
+  "code": "CA-2021349",
+  "date": "2021-06-04",
+  "name": "Visual system (Canada 2021349)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2019, 2020, 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2021
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the clutch disk may not have been welded to the clutch hub correctly. This could cause the clutch disk to separate from the hub, resulting in a loss of motive power and increasing the risk of a crash causing injury and/or damage to property. Correction: Dealers will replace the dual clutch."
+  ],
+  "code": "CA-2016234",
+  "date": "2016-05-17",
+  "name": "Powertrain (Canada 2016234)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CLA CLASS, model years 2016. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/cla-c117/model-year",
+      "to": 2016
+    }
+  ]
+}

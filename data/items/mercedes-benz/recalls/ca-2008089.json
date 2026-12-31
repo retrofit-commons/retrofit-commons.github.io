@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 81,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may have been assembled with an improperly manufactured Signal Acquisition and Actuation Module (SAM-F).  This could interrupt electrical supply to, and impede the functioning of, the wiper system, steering wheel adjustment, headlamp and turn signal operation.  Loss of wiper function could hamper the driver's visibility, while a loss of headlamp illumination would render the vehicle less visible to other motorists and pedestrians, as well as affecting the driver's visibility during hours of darkness, possibly resulting in a vehicle crash, causing property damage and/or personal injury or death.  Correction: Dealers will replace the SAM-F module."
+  ],
+  "code": "CA-2008089",
+  "date": "2008-03-19",
+  "name": "Electrical (Canada 2008089)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CL CLASS, S CLASS, model years 2008. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cl-class-c216",
+    "items/mercedes-benz/s-class-221"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 367,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the screws that attach the intermediate bearing for the steering shaft may not be properly tightened. Over time, the screws may loosen and cause a rattling noise or a change in steering feel. If a driver continues to operate the vehicle, the screws could detach completely and cause a loss of steering control. \r\n \r\nSafety Risk: \r\nA loss of steering could create the risk of a crash.\r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to replace the screws on the steering spindle intermediate bearing."
+  ],
+  "code": "CA-2020076",
+  "date": "2020-02-26",
+  "name": "Steering (Canada 2020076)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

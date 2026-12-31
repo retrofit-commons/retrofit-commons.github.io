@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn a small number of vehicles, the right-rear door lock may not latch properly. As a result, the door could open while driving. Also, if a person tries to forcefully open the right-rear door while the child safety lock is activated, the door lock could become damaged. If this happens, passengers may not be able to open the door from inside the vehicle. \r\nNote: This recall is an expansion of Transport Canada recall no. 2021-285.\r\n\r\nSafety Risk: \r\nA door that opens while driving could create an increased risk of injury. A door that cannot be opened from inside the vehicle may make it difficult to get out in an emergency. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealer to replace the right-rear door lock."
+  ],
+  "code": "CA-2024505",
+  "date": "2024-09-06",
+  "name": "Structure (Canada 2024505)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for G CLASS, model years 2019, 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/g-class-463/model-year",
+      "to": 2020
+    }
+  ]
+}

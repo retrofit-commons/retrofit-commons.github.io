@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 32,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain cars, the airbag system may not turn off the airbag when a child seat is used in the front passenger seat. In the event of a crash with an airbag deployment, this could create a risk of injury to a child. Correction: Dealers will replace the passenger seat cushion. Note: Child seats should not be used in the front passenger seat until the recall is completed."
+  ],
+  "code": "CA-2018410",
+  "date": "2018-08-03",
+  "name": "Airbag (Canada 2018410)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CLS CLASS, E CLASS, model years 2018. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

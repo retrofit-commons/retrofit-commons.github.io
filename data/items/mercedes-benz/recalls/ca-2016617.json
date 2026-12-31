@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the electric power steering control unit may have been manufactured with improperly soldered contacts. If the pins of the control unit were to lose complete contact, it could lead to a short circuit within the control unit, increasing the risk of a fire causing injury and/or damage to property. In addition, the condition could result in a loss of power steering assist, which would increase steering effort and increase the risk of a crash resulting in injury and/or damage to property. Correction: Dealers will replace the electric power steering control module."
+  ],
+  "code": "CA-2016617",
+  "date": "2016-12-13",
+  "name": "Steering (Canada 2016617)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SL CLASS, model years 2013. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2013,
+      "of": "items/mercedes-benz/sl-r231/model-year",
+      "to": 2013
+    }
+  ]
+}

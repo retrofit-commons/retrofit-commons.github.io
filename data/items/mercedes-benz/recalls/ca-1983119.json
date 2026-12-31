@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "THE PLASTIC BUSHING OF THE CONTROL PRESSURE LINKAGE OF THE AUTOMATIC TRANSMISSION COULD DEFORM AND PREVENT THE THROTTLE LEVER FROM RETURNING TO THE IDLE POSITION. THIS COULD RESULT IN LOSS OF VEHICLE CONTROL."
+  ],
+  "code": "CA-1983119",
+  "date": "1983-12-20",
+  "name": "Not entered (Canada 1983119)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for 450, model years 1977, 1978, 1979, 1980. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-116",
+    "items/mercedes-benz/sl-r107"
+  ]
+}

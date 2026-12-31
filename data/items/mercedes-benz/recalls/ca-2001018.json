@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 119,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles were equipped with an incorrect SAM (Signal Acquisition and Activation Module) electronic control unit that does not cause the front side marker lights to illuminate as soon as the master lighting switch is moved to the headlamps \"ON\" position.  Correction:  Headlamp function will be checked and, the incorrect SAM unit will be replaced."
+  ],
+  "code": "CA-2001018",
+  "date": "2001-01-29",
+  "name": "Lights and instruments (Canada 2001018)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 2001. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2001,
+      "of": "items/mercedes-benz/c-class-203/model-year",
+      "to": 2001
+    }
+  ]
+}

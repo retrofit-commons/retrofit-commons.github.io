@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 69,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may have been equipped with seat belt pretensioner igniters that do not meet specifications. This could cause the affected pretentioners to fail to deploy properly in the event of a crash (where deployment is warranted), which could increase the risk of injury to vehicle occupants. Correction: Dealers will replace the affected front seat belt pretentioners."
+  ],
+  "code": "CA-2017202",
+  "date": "2017-04-11",
+  "name": "Seats and restraints (Canada 2017202)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for METRIS, model years 2016. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/vito-447/model-year",
+      "to": 2016
+    }
+  ]
+}

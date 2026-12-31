@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may fail to conform to Canada Motor Vehicle Safety Standard (CMVSS) 206 – Door Lock and Door Retention Components. The left (driver's side) door locks may indicate a locked position, even when the door is not locked, which is contrary to the requirements of the standard. Correction: Dealers will inspect the left door locks, and replace them as necessary."
+  ],
+  "code": "CA-2017642",
+  "date": "2017-12-19",
+  "name": "Structure (Canada 2017642)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, GLS CLASS, S CLASS, model years 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

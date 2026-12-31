@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 52,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the outside of the driver's sun visor does not have the required airbag warning label. Canadian regulations require that information about the airbag system is provided on both sides of the sun visor. \r\n\r\nSafety Risk: \r\nThis label provides a driver with information about the airbags and/or child restraint safety recommendations. Not following these recommendations could create an increased risk of injury. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to replace the driver's sun visor."
+  ],
+  "code": "CA-2021052",
+  "date": "2021-02-08",
+  "name": "Label (Canada 2021052)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLA CLASS, model years 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/gla-h247/model-year",
+      "to": 2021
+    }
+  ]
+}

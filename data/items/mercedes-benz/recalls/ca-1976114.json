@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 637,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "POSSIBILITY THAT THE WELDING PROCESS ON THE LEFT FRONT FRAME MEMBERS WAS NOT PERFORMED CORRECTLY."
+  ],
+  "code": "CA-1976114",
+  "date": "1976-10-08",
+  "name": "Structure (Canada 1976114)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for 450, model years 1972, 1973, 1974. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-116",
+    "items/mercedes-benz/sl-r107"
+  ]
+}

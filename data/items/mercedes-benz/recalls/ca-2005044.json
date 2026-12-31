@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 247,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicle equipped with 16 inch tires and operated in hot ambient conditions, the rubber and metal portions of the valve stem may experience separation or cracking.  This condition may lead to loss of air pressure at the valve stem and subsequent rapid loss of pressure in the tire that could result in a loss of vehicle directional control with minimal advance warning.  Correction: Dealers will replace the tire valve stems."
+  ],
+  "code": "CA-2005044",
+  "date": "2005-02-25",
+  "name": "Wheels (Canada 2005044)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2003, 2004. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

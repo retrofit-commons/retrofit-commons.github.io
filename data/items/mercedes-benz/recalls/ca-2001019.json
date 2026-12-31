@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 727,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may experience inadvertent driver and passenger side air bag deployments due to a production problem in the air bag modules.  Correction:  Driver and passenger door mounted side air bag modules will be replaced.  Module wiring within the doors will be inspected and replaced if necessary."
+  ],
+  "code": "CA-2001019",
+  "date": "2001-01-29",
+  "name": "Seats and restraints (Canada 2001019)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for E CLASS, model years 1997. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1997,
+      "of": "items/mercedes-benz/e-class-210/model-year",
+      "to": 1997
+    }
+  ]
+}

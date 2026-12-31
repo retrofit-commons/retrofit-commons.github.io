@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "This recall was replaced by Transport Canada Recall No. 2021-216. \r\n\r\nIssue: \r\nOn certain vehicles, the power steering return hoses may detach at their connection points. If this happens, power steering fluid can leak. This would result in a loss of power steering assist and power steering fluid could leak onto the road. \r\n\r\nSafety Risk: \r\nA loss of power steering assist may result in a sudden increase in steering effort, especially at low speeds. This could increase the risk of a crash. A power steering fluid leak could create a road hazard. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to check the power steering return hose connections. Dealers will install a clamp at the connection point, if needed."
+  ],
+  "code": "CA-2020517",
+  "date": "2020-10-29",
+  "name": "Steering (Canada 2020517)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2015, 2016, 2017, 2018, 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

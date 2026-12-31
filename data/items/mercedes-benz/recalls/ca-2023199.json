@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the vehicle type printed on the compliance label is incorrect. The vehicle type should be \"MPV/VTUM\" instead of \"PC/VT\". Canadian regulations require the vehicle type to be identified on the compliance label.  \r\n\r\nSafety Risk: \r\nThis small error does not affect safety. \r\n\r\nCorrective Actions: \r\nThis is not a recall. Mercedes-Benz has made changes to ensure that all new vehicles have the correct vehicle type printed on the compliance label."
+  ],
+  "code": "CA-2023199",
+  "date": "2023-03-31",
+  "name": "Label (Canada 2023199)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLA CLASS, GLB CLASS, model years 2020, 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/glb-x247"
+  ]
+}

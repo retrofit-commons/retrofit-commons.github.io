@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain CL203 vehicles fail to comply with the requirements of C.M.V.S.S. no. 209, \"seat belt assemblies.\" the right rear seat belt buckle was incorrectly manufactured. During a vehicle crash, it is possible for the seat belt buckles to crack, increasing the risk of injury to the seat occupant. Correction: Dealers will replace any right rear seat belt buckle identified by lot stamping number 22429."
+  ],
+  "code": "CA-2002054",
+  "date": "2002-03-21",
+  "name": "Seats and restraints (Canada 2002054)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CL CLASS, model years 2002. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2002,
+      "of": "items/mercedes-benz/cl-class-c215/model-year",
+      "to": 2002
+    }
+  ]
+}

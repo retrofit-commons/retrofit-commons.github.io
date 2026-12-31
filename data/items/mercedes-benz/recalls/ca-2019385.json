@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 46,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the passenger-front airbag may not meet manufacturer specifications. This could cause the airbag not to inflate properly in a crash.\r\n \r\nSafety Risk: \r\nAn airbag that does not work properly could create an increased risk of injury in a crash.\r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct them to take their vehicle to a dealer to replace the passenger-front airbag."
+  ],
+  "code": "CA-2019385",
+  "date": "2019-08-07",
+  "name": "Airbag (Canada 2019385)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SL CLASS, model years 2018, 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/sl-r231/model-year",
+      "to": 2019
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 432,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nThis recall is for certain vehicles inspected under Mercedes-Benz recall 7891003 (Transport Canada recall 2019-668) that require a second inspection. \r\nOn certain vehicles, the sunroof glass may not be properly attached to the sliding roof frame. Over time, the glass can become loose and could separate from the vehicle. Note: This recall affects 2006 and 2007 models originally equipped with a sunroof. Additionally, some 2001-2011 models may have had an affected sunroof installed during a repair. \r\n\r\nSafety Risk: \r\nA sunroof that detaches from the vehicle could create a road hazard for others and increase the risk of a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the bonding of the sunroof glass. Dealers will replace the sliding roof, if necessary."
+  ],
+  "code": "CA-2021478",
+  "date": "2021-07-23",
+  "name": "Structure (Canada 2021478)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, CLK CLASS, CLS CLASS, E CLASS, model years 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/clk-209",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

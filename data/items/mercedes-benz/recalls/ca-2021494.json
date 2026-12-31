@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 350,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the passenger seat belt assemblies may contain defective automatic locking retractors (ALR). As a result, the seat belts may not properly lock to secure a child seat. \r\nNote: The vehicle's lower universal anchorage system (UAS) is not affected by this defect and may still be used to secure a child seat.\r\n\r\nSafety Risk: \r\nA seat belt that is used to secure a child restraint but is not properly locked could increase the risk of injury in a crash.\r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the seat belts. They will be replaced, if necessary."
+  ],
+  "code": "CA-2021494",
+  "date": "2021-08-06",
+  "name": "Seats and restraints (Canada 2021494)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for METRIS, SPRINTER, model years 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-907",
+    "items/mercedes-benz/vito-447"
+  ]
+}

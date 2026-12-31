@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 312,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the seat belt latch plate in the second seating row outboard seats might retract into the area between the C-pillar paneling and the rear side paneling. This could hinder the access to the seat belt latch plate for the outboard seat occupants. If a rear seat passenger does not fasten the seat belt, the risk of injury in the event of a crash could increase. Correction: Dealers will add a buffer element to the C-pillar paneling. Note: This is an expansion of recall 2018-136."
+  ],
+  "code": "CA-2018541",
+  "date": "2018-10-03",
+  "name": "Seats and restraints (Canada 2018541)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLC CLASS, model years 2016, 2017, 2018. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/glc-x253/model-year",
+      "to": 2018
+    }
+  ]
+}

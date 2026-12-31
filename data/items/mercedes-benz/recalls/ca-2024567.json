@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the wiring harness for an acceleration sensor may not have been routed properly. As a result, the wiring could become damaged in a crash and cause the driver- and passenger-front airbags to deploy with too much force. \r\n\r\nSafety Risk: \r\nAn airbag that inflates with too much force could create an increased risk of injury in a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to inspect and, if necessary, re-route the wiring harness."
+  ],
+  "code": "CA-2024567",
+  "date": "2024-09-27",
+  "name": "Airbag (Canada 2024567)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, model years 2021, 2022. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2022
+    }
+  ]
+}

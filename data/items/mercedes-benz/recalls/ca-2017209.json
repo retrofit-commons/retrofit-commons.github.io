@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 19,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the steering coupling bolt connection may have been incorrectly torqued. The vibrations during vehicle operation could allow the nut to loosen and come off the retaining bolt. This could lead to a separation of the steering coupling from the steering shaft causing the vehicle to lose the ability to steer which would increase the risk of a crash causing injury and/or damage to property. Correction: Dealers will inspect and torque the steering coupling bolt, as necessary."
+  ],
+  "code": "CA-2017209",
+  "date": "2017-04-11",
+  "name": "Steering (Canada 2017209)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, GLK CLASS, model years 2013. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/glk-x204"
+  ]
+}

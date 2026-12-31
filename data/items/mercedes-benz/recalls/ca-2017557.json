@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 16,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may not comply with Canada Motor Vehicle Safety Standard 208 - Occupant Protection in Frontal Impacts. The airbag control module may have been programmed with incorrect software. This could affect how the passenger airbag and seat belt force limiter are deployed in a crash, affecting compliance to the standard and increasing the risk of injury and/or damage to property. Correction: Dealers will reprogram the airbag module. Note: This recall affects C-Class coupe models only."
+  ],
+  "code": "CA-2017557",
+  "date": "2017-11-15",
+  "name": "Airbag (Canada 2017557)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2017
+    }
+  ]
+}

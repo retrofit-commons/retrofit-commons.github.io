@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 237,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain electric vehicles, the wheel bolts may not have been tightened properly. Over time, the wheel bolts could loosen and cause a loss of vehicle stability. \r\n\r\nSafety Risk: \r\nA loss of vehicle stability could cause a loss of control and increase the risk of a crash.  \r\n\r\nCorrective Actions:  \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to replace the wheel bolts."
+  ],
+  "code": "CA-2026148",
+  "date": "2026-03-27",
+  "name": "Wheels (Canada 2026148)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for G CLASS, model years 2025. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, long-term exposure to high absolute humidity and temperature, combined with high temperature cycling, may eventually degrade the propellant contained in the passenger-front airbag. This could cause the airbag to deploy with more force than normal. If the airbag inflator ruptures, fragments could be propelled toward vehicle occupants or cause damage to the airbag assembly, preventing its proper function. \r\n\r\nSafety Risk: \r\nIf the vehicle is involved in a crash requiring an airbag deployment, the airbag inflator could rupture and create a risk of injury. \r\n\r\nCorrective Action: \r\nOwners will be notified by mail and instructed to take their vehicle to a dealer to have the passenger-front airbag module replaced. Note: The Canadian climate results in the propellant degrading slowly. This recall is being conducted as a precaution to address future risk. It is expected that all airbag inflators will be replaced before their function would be affected. Additional note: This recall supersedes recall 2018-648."
+  ],
+  "code": "CA-2019455",
+  "date": "2019-09-04",
+  "name": "Airbag (Canada 2019455)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER 2500, SPRINTER 3500, model years 2010, 2011, 2012, 2013, 2014, 2015, 2016. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2010,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2016
+    }
+  ]
+}

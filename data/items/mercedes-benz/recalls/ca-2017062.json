@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the starting current limiter could be overloaded under certain conditions. In the event the starter is blocked, a very high electric current could flow through the starting current limiter during repeated engine starting attempts. The high electric draw could cause the starting current limiter to overheat causing the surrounding components to melt which would increase the risk of fire causing injury and/or damage to property. Correction : Dealers will install an additional fuse in the electrical line to the starter."
+  ],
+  "code": "CA-2017062",
+  "date": "2017-02-09",
+  "name": "Engine (Canada 2017062)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for B CLASS, C CLASS, CLA CLASS, E CLASS, GLA CLASS, GLC CLASS, model years 2015, 2016, 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

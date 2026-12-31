@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 82,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the front passenger airbag diffusor may not have been properly secured to the diffusor frame at time of assembly. This could affect airbag deployment, and potentially increase the risk of injury in a crash. Correction: Dealers will replace the front passenger airbag."
+  ],
+  "code": "CA-2014270",
+  "date": "2014-07-02",
+  "name": "Airbag (Canada 2014270)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SL CLASS, SLK CLASS, model years 2014. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/slk-r172"
+  ]
+}

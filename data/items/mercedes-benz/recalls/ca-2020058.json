@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the exhaust gas recirculation (EGR) pipe may not be completely sealed. This could cause hot exhaust gas to leak into the engine compartment. As a result, nearby components (like the oil separator) could be damaged. \r\n\r\nSafety Risk:\r\nAn exhaust leak in the engine compartment could damage components and create the risk of a fire.\r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect and repair the screw connections and flange seals on the EGR pipe."
+  ],
+  "code": "CA-2020058",
+  "date": "2020-02-13",
+  "name": "Engine (Canada 2020058)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 27,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the flange that attaches the fuel filter to the tank could eventually develop a crack and allow fuel to leak.  Although any such leakage would be in an area where vehicle temperatures are too low for ignition, fuel leakage, in the presence of an external ignition source, could result in a fire causing property damage and/or personal injury. Correction: Dealers will inspect and, if necessary, replace the fuel filter."
+  ],
+  "code": "CA-2012401",
+  "date": "2012-11-30",
+  "name": "Fuel system (Canada 2012401)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for S CLASS, model years 2011. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2011,
+      "of": "items/mercedes-benz/s-class-221/model-year",
+      "to": 2011
+    }
+  ]
+}

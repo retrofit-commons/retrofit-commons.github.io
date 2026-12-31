@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "ON VEHICLES EQUIPPED WITH THE SUPPLEMENTAL RESTRAINT SYSTEM, AN ELECTRICAL PLUG ON THE AIR BAG MODULE MAY HAVE AN INSUFFICIENT PUSH/PULL FORCE. IF THIS IS THE CASE, THE AIR BAG MAY NOT DEPLOY IN A MAJOR ACCIDENT.   CORRECTION: AIR BAG UNIT WILL BE EXCHANGED FOR ONE WITH AN INTEGRAL CONNECTOR."
+  ],
+  "code": "CA-1987056",
+  "date": "1987-05-28",
+  "name": "Seats and restraints (Canada 1987056)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for 190, 300, model years 1986, 1987. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/190-w201",
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126"
+  ]
+}

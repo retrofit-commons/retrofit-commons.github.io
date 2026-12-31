@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 335,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the fuel pump assembly may not have been properly secured. This could cause an electrical short which would disable the fuel pump, potentially causing the engine to stall and resulting in a loss of motive power. This could also result in a fuel leak which, in the presence of an ignition source, could result in a fire. These issues could result in injury and/or damage to property.  Correction: Dealers will inspect and re-secure the fuel pump assembly."
+  ],
+  "code": "CA-2015098",
+  "date": "2015-03-10",
+  "name": "Fuel system (Canada 2015098)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 2015. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2015
+    }
+  ]
+}

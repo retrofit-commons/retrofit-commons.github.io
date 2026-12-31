@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the rear fog lamps may not turn on when they are switched on. \r\n \r\nSafety Risk: \r\nRear fog lamps that do not turn on could decrease the vehicle’s visibility and increase the risk of a crash. \r\n \r\nCorrective Actions: \r\nThe company will notify owners by mail. Owners will be instructed to take their vehicle to a dealer to update the software settings in the body controller."
+  ],
+  "code": "CA-2019146",
+  "date": "2019-03-19",
+  "name": "Lights and instruments (Canada 2019146)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER 2500, SPRINTER 3500, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

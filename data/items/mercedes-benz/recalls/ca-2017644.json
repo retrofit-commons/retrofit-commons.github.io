@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain plug-in hybrid vehicles may fail to comply with the requirements of Canada Motor Vehicle Safety Standard (CMVSS) 110 - Tire Selection and Rims. The tire pressure certification label on the B-pillar incorrectly states seating capacity figures and tire dimensions on front and rear axles, and therefore fails to comply with requirements of the standard. In the event the incorrect tires were installed on the vehicle, the vehicle's speed calibration would be incorrect. Correction: Dealers will inspect the tire pressure certification label on the B-pillar, and replace it if necessary."
+  ],
+  "code": "CA-2017644",
+  "date": "2017-12-19",
+  "name": "Label (Canada 2017644)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, model years 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/m-class-166/model-year",
+      "to": 2017
+    }
+  ]
+}

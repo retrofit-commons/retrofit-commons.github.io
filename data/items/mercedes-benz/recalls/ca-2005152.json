@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 568,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, a hose clamp that secures the power steering fluid cooler hose may not provide sufficient clamping force, which could allow the hose to disconnect from the cooler.  The resulting loss of power steering fluid could damage the power steering pump and may diminish the steering power assist function, which could lead to a crash.  Correction: Dealers will replace the power steering hose clamp."
+  ],
+  "code": "CA-2005152",
+  "date": "2005-05-18",
+  "name": "Steering (Canada 2005152)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for ML CLASS, model years 2006. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2006,
+      "of": "items/mercedes-benz/m-class-164/model-year",
+      "to": 2006
+    }
+  ]
+}

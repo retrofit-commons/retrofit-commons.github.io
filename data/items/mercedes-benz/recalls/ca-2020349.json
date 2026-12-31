@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nCertain vans were built without specific parts to improve handling and stability. Without these parts, the vans may not meet the vehicle stability requirements of Canadian regulations. \r\n\r\nSafety Risk: \r\nPoor vehicle handling and stability could increase the risk of a crash. \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your van to a dealer to replace the stabilizer bar on the front axle, and replace the shock absorbers and install a stabilizer bar on the rear axle."
+  ],
+  "code": "CA-2020349",
+  "date": "2020-07-29",
+  "name": "Suspension (Canada 2020349)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

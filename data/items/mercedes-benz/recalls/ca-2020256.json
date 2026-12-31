@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 38,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the propeller shaft may not be properly attached to the intermediate bearing. As a result, the propeller shaft joint could wear out. This could cause vibrations that the airbag (SRS) control unit interprets as a crash and deploy the front airbags.\r\n \r\nSafety Risk: \r\nA sudden deployment of the front airbags without a crash could create a risk of injury. This could also startle the driver, which may lead to a crash. \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the propeller shaft and replace it, if necessary."
+  ],
+  "code": "CA-2020256",
+  "date": "2020-06-10",
+  "name": "Powertrain (Canada 2020256)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for METRIS, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/vito-447/model-year",
+      "to": 2019
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, moisture could enter the driver-side door lock microswitch and cause it to corrode. As a result, the microswitch may fail to automatically engage the parking brake and/or the auto park feature when the door is opened. If this happens, the vehicle could roll away.\r\nNote: This problem could also cause the radio and/or interior lights to remain on after exiting the vehicle.\r\n\r\nSafety Risk: \r\nA parked vehicle that rolls away could create the risk of an injury or a crash.\r\n\r\nCorrective Actions:\r\nTo reduce the safety risk, Mercedes-Benz recommends that you should always use the parking brake when you park. Mercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to replace the driver-side door lock."
+  ],
+  "code": "CA-2026364",
+  "date": "2026-07-24",
+  "name": "Structure (Canada 2026364)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for A CLASS, C CLASS, CLA CLASS, CLE CLASS, GLA CLASS, GLB CLASS, GLC CLASS, model years 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/cle-c236",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glb-x247",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

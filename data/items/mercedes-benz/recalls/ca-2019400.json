@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 93,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the middle-rear seat belt may not be properly attached to the vehicle body. As a result the seat belt could detach immediately when used, making the middle seating position unavailable. In the unlikely chance that a person did not notice the seat belt was loose, it may come loose while driving or in a crash. \r\n \r\nSafety Risk: \r\nA seat belt that is not properly attached could create an increased risk of injury in a crash. \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct them to take their vehicle to a dealer to inspect the middle-rear seat belt. If the seat belt is not properly attached, it will be reinstalled correctly."
+  ],
+  "code": "CA-2019400",
+  "date": "2019-08-13",
+  "name": "Seats and restraints (Canada 2019400)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLA CLASS, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/gla-x156/model-year",
+      "to": 2019
+    }
+  ]
+}

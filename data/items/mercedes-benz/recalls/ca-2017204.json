@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 162,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles equipped with 6-cylinder diesel engines, the engine control unit may misinterpret a signal in the event of a crash. In the event of a crash, the airbag control unit transmits a signal via the CAN bus network to the engine control unit in order to shut off the engine and fuel pump. Should a crash result in damage that affects the CAN bus, the engine and fuel pump may not be automatically switched off. If a fuel line or hose were also damaged in the crash, fuel leakage might occur, which in the presence of an ignition source, could lead to a fire causing injury and/or damage to property. Correction: Dealers will re-program the engine control unit with new software."
+  ],
+  "code": "CA-2017204",
+  "date": "2017-04-11",
+  "name": "Engine (Canada 2017204)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for R CLASS, model years 2013. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2013,
+      "of": "items/mercedes-benz/r-class-251/model-year",
+      "to": 2013
+    }
+  ]
+}

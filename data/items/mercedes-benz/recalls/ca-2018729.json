@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 850,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain S-Class, AMG S 63 and Maybach S 560 models, the steering boot may not be positioned correctly. When the steering assistant is active, this could cause the Hands-off Detection feature not to detect when the driver removes their hands from the steering wheel. This may create a situation where dash warnings prompting the driver to grasp the steering wheel are not displayed as well as a failure to initiate a system function which brings the vehicle to a complete stop. This could create an increased risk of a crash causing injury and/or damage to property. Correction: Dealers will check the position of the steering boot and correct it, if necessary."
+  ],
+  "code": "CA-2018729",
+  "date": "2018-12-20",
+  "name": "Steering (Canada 2018729)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for MAYBACH S-CLASS, S CLASS, model years 2018. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2018
+    }
+  ]
+}

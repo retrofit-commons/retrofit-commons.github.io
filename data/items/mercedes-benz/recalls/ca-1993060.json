@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "DURING THE REMOVAL AND INSTALLATION OF THE AIR FILTER HOUSING WHILE  PERFORMING SERVICE, IT IS POSSIBLE THAT THE VACUUM HOSE COULD BE  MISROUTED AND DAMAGE TO THE VACUUM CHECK VALVE COULD OCCUR. IF THE CHECK  VALVE IS DAMAGED, A LOSS OF SUFFICIENT BRAKE BOOST WILL OCCUR. \r\nCORRECTION: VEHICLES WILL BE INSPECTED AND, IF NECESSARY, THE VACUUM HOSE  TO THE VACUUM BRAKE BOOSTER WILL BE REPLACED WITH A NEWLY DESIGNED  PREFORMED HOSE WITH A RELOCATED CHECK VALVE."
+  ],
+  "code": "CA-1993060",
+  "date": "1993-04-28",
+  "name": "Brakes (Canada 1993060)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for 500, model years 1990, 1991, 1992. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/sl-r129"
+  ]
+}

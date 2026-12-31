@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 313,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the wiring harness for the power steering control unit may have been damaged during production. As a result, moisture may enter the wiring harness and cause a loss of power steering assist or a short circuit. \r\n\r\nSafety Risk: \r\nA loss of power steering assist may result in a sudden increase in steering effort, especially at low speeds. This could increase the risk of a crash. A short circuit could create a fire risk. \r\n\r\nCorrective Action: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the wiring harness for the steering control unit and replace it, if necessary."
+  ],
+  "code": "CA-2020512",
+  "date": "2020-10-27",
+  "name": "Steering (Canada 2020512)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, GLC CLASS, model years 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

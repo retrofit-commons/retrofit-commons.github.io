@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 505,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, a software problem in the electronic stability program (ESP) control unit could cause ESP warning messages not to meet certain requirements of Canadian regulations. This could also cause the malfunction indicator light not to turn on in certain conditions. \r\n\r\nSafety Risk: \r\nWarning messages that don't meet the requirements could create confusion and increase the risk of a crash.   \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to update the ESP control unit software."
+  ],
+  "code": "CA-2025215",
+  "date": "2025-04-17",
+  "name": "Lights and instruments (Canada 2025215)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for G CLASS, model years 2025. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}
