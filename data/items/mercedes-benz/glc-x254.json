@@ -125,6 +125,21 @@
       ],
       "to": "2026"
     },
+    "glc-200-d": {
+      "displacement": "1993 cc",
+      "engineType": "OM654 diesel",
+      "forwardGears": "9",
+      "from": "2024",
+      "gearboxType": "automatic",
+      "name": "GLC 200d",
+      "powerHp": 163,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "glc-200-glc-300-4matic": {
       "engineType": "254",
       "from": "2022",
@@ -215,6 +230,35 @@
         }
       ],
       "to": "2026"
+    },
+    "glc-350-e": {
+      "batteryCapacity": "31.2 kWh",
+      "engineType": "M254 plug-in hybrid",
+      "forwardGears": "9",
+      "gearboxType": "automatic",
+      "name": "GLC 350e",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "systemOutput": "313 hp combined"
+    },
+    "glc-450-d": {
+      "displacement": "2989 cc",
+      "engineType": "OM656 diesel",
+      "forwardGears": "9",
+      "from": "2023",
+      "gearboxType": "automatic",
+      "name": "GLC 450d",
+      "powerHp": 367,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
     }
   }
 }

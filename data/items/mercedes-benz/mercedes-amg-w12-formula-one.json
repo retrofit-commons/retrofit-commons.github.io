@@ -16,5 +16,17 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "w12": {
+      "engineType": "Mercedes-AMG F1 M12 E Performance",
+      "name": "W12",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_W12"
+        }
+      ]
+    }
+  }
 }

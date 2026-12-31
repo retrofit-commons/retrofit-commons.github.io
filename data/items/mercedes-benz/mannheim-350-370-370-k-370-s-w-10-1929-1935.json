@@ -1,5 +1,27 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "roadster": {
+      "name": "Roadster",
+      "notes": "Two-door and four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W10"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door saloon or limousine.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W10"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

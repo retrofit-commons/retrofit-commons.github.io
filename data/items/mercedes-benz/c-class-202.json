@@ -32,6 +32,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "C-Class (W202)",
+  "phase": {
+    "facelift": {
+      "from": "1997",
+      "name": "Facelift",
+      "notes": "Mild mid-life facelift: darker rear lamp lenses, new wheels, reshaped bumpers, colour-coded side skirts, small interior trim changes and the radio aerial moved from the wing into the rear window. Supercharger and Kompressor badging for the revised C 200 and C 230; ASR standard except on the C 180 and C 220 Diesel.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W202)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

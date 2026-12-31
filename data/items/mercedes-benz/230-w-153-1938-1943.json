@@ -1,5 +1,47 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet-a": {
+      "name": "Cabriolet A",
+      "notes": "Two seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W153"
+        }
+      ]
+    },
+    "cabriolet-b": {
+      "name": "Cabriolet B",
+      "notes": "Two doors, four seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W153"
+        }
+      ]
+    },
+    "cabriolet-d": {
+      "name": "Cabriolet D",
+      "notes": "Four doors, four seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W153"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W153"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

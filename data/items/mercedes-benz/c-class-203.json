@@ -44,6 +44,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "C-Class (W203)",
+  "phase": {
+    "facelift": {
+      "from": "2004",
+      "name": "Facelift",
+      "notes": "Early 2004 (2005 model year in North America). Restyled interior with revised instrument cluster and centre console on all three body styles; changes to grilles, headlamps, bumpers, side skirts and wheels. New M272 and OM642 V6 engines followed later in the year (2006 model year in North America).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W203)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

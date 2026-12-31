@@ -1,5 +1,16 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "bus": {
+      "name": "Bus",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Travego"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Travego",
@@ -10,5 +21,30 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Travego"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om-470": {
+      "cylinderArrangement": "6-cylinder in-line",
+      "engineType": "OM 470 diesel (Euro VI)",
+      "name": "OM 470",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Travego"
+        }
+      ]
+    },
+    "om-471": {
+      "cylinderArrangement": "6-cylinder in-line",
+      "displacement": "12.8 litres",
+      "engineType": "OM 471 diesel (Euro VI)",
+      "name": "OM 471",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Travego"
+        }
+      ]
+    }
+  }
 }

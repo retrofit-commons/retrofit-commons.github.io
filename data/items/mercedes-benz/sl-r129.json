@@ -20,6 +20,40 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "SL-Class (R129)",
+  "phase": {
+    "1997-equipment-changes": {
+      "from": "1997",
+      "name": "1997 equipment changes",
+      "notes": "Further equipment changes, including a panoramic roof.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R129)"
+        }
+      ]
+    },
+    "facelift": {
+      "name": "Facelift",
+      "notes": "Minor facelift for the 1996 model year: new front wing vents, body-coloured bumpers, five-speed automatic for the V8 and V12, side airbags and wider availability of xenon headlamps. Separately, the 1994 model year changed the model names (500 SL became SL 500).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R129)"
+        }
+      ]
+    },
+    "second-facelift": {
+      "from": "1998",
+      "name": "Second facelift",
+      "notes": "Late 1998: new mirrors, bumpers, 17-inch wheels and new V6 and V8 engines.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R129)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

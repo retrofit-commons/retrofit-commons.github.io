@@ -1,8 +1,32 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "dump-truck": {
+      "name": "Dump truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "SK",
+  "phase": {
+    "facelift": {
+      "from": "1994",
+      "name": "Facelift",
+      "notes": "The last facelift of the SK, with a new front design.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +34,79 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om401-la": {
+      "cylinderArrangement": "V6",
+      "displacement": "9.6 L",
+      "engineType": "OM401 LA",
+      "name": "OM401 LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    },
+    "om402-la": {
+      "cylinderArrangement": "V8",
+      "displacement": "12.8 L",
+      "engineType": "OM402 LA",
+      "name": "OM402 LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    },
+    "om423-la": {
+      "cylinderArrangement": "V10",
+      "displacement": "18.3 L",
+      "engineType": "OM423 LA",
+      "name": "OM423 LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    },
+    "om441": {
+      "cylinderArrangement": "V6",
+      "displacement": "11.0 L",
+      "engineType": "OM441",
+      "name": "OM441",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    },
+    "om442-14-6": {
+      "cylinderArrangement": "V8",
+      "displacement": "14.6 L",
+      "engineType": "OM442",
+      "name": "OM442",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    },
+    "om442-15-1": {
+      "cylinderArrangement": "V8",
+      "displacement": "15.1 L",
+      "engineType": "OM442",
+      "name": "OM442",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SK"
+        }
+      ]
+    }
+  }
 }

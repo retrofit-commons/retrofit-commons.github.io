@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "SL Pagoda (W113)",
+  "phase": {
+    "refresh": {
+      "from": "1967",
+      "name": "Mid-life refresh",
+      "notes": "Autumn 1967: collapsible telescopic steering column and padded steering wheel hub.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W113"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

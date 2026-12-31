@@ -1,5 +1,16 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "bus": {
+      "name": "Bus",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Tourismo"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Tourismo",
@@ -10,5 +21,17 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Tourismo"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om-470": {
+      "engineType": "Mercedes-Benz BlueEfficiency Power OM 470",
+      "name": "OM 470",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Tourismo"
+        }
+      ]
+    }
+  }
 }

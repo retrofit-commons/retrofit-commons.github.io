@@ -27,5 +27,18 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQC"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "eqc": {
+      "engineType": "2x asynchronous electric motors",
+      "gearboxType": "Single speed with fixed ratio",
+      "name": "EQC",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQC"
+        }
+      ]
+    }
+  }
 }

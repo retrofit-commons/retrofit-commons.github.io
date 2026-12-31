@@ -3,6 +3,17 @@
   "aliases": [
     "NG"
   ],
+  "body": {
+    "tractor-unit": {
+      "name": "Tractor unit",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_NG"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",

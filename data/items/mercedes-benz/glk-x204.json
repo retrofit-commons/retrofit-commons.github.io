@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "GLK-Class (X204)",
+  "phase": {
+    "update": {
+      "from": "2012",
+      "name": "Update",
+      "notes": "Shown at the 2012 New York show. In the United States it arrived as a 2013 model, with sales from summer 2012 and the GLK 250 BlueTEC 4MATIC following in early 2013. The changes are not described.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLK-Class"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

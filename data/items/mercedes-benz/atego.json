@@ -1,8 +1,65 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "cab-over-engine": {
+      "name": "Cab over engine",
+      "notes": "Given as L/S.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Atego",
+  "phase": {
+    "2004-model": {
+      "from": "2004",
+      "name": "2004 model",
+      "notes": "A new model.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    },
+    "2013-model": {
+      "from": "2013",
+      "name": "2013 model",
+      "notes": "Another new model.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "2010",
+      "name": "Facelift",
+      "notes": "Front closer in style to the Actros, standard multifunction steering wheel, redesigned instrument cluster, new seat fabrics, Euro V BlueTec engines and an optional permanent magnet retarder.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    },
+    "launch": {
+      "from": "1998",
+      "name": "Launch",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +67,105 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "12-tonne-2005": {
+      "cylinderArrangement": "four-cylinder",
+      "from": "2005",
+      "name": "12-tonne version of 2005",
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    },
+    "bluetec-hybrid": {
+      "engineType": "OM924LA hybrid",
+      "gearboxType": "G85-6",
+      "motorOutput": "44 kW",
+      "name": "BlueTec Hybrid",
+      "powerKw": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    },
+    "om904la": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "4.25-litre",
+      "engineType": "OM904LA diesel",
+      "from": "2004",
+      "name": "OM904LA",
+      "powerKw": 130,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ],
+      "to": "2013"
+    },
+    "om906la-170-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "6.4-litre",
+      "engineType": "OM906LA",
+      "from": "2004",
+      "name": "OM906LA (170 kW)",
+      "powerKw": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ],
+      "to": "2013"
+    },
+    "om906la-205-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "6.4-litre",
+      "engineType": "OM906LA",
+      "from": "2004",
+      "name": "OM906LA (205 kW)",
+      "powerKw": 205,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ],
+      "to": "2013"
+    },
+    "om934": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "5.1-litre",
+      "engineType": "OM934",
+      "from": "2013",
+      "name": "OM934",
+      "ratedOutput": "four ratings, 115 to 170 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    },
+    "om936": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "7.7-litre",
+      "engineType": "OM936",
+      "from": "2013",
+      "name": "OM936",
+      "ratedOutput": "three ratings, 175 to 220 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Atego"
+        }
+      ]
+    }
+  }
 }

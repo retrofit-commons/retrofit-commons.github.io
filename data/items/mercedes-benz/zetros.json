@@ -1,8 +1,40 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "dump-truck": {
+      "name": "Dump truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ]
+    },
+    "tractor-unit": {
+      "name": "Tractor unit",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Zetros",
+  "phase": {
+    "facelift": {
+      "name": "Facelift",
+      "notes": "Presented in 2019. More powerful engine and more variants; one 12.8-litre inline six diesel is used across the facelifted range.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +42,92 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "euro-iii-265-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "12.8-litre (12,816 cc)",
+      "engineType": "Euro III diesel",
+      "forwardGears": "16",
+      "from": "2019",
+      "gearboxType": "manual with pneumatically assisted cable shift",
+      "name": "Zetros Euro III, 265 kW",
+      "powerKw": 265,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ],
+      "torqueNm": 1800
+    },
+    "euro-iii-310-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "12.8-litre (12,816 cc)",
+      "engineType": "Euro III diesel",
+      "forwardGears": "16",
+      "from": "2019",
+      "gearboxType": "manual with pneumatically assisted cable shift",
+      "name": "Zetros Euro III, 310 kW",
+      "powerKw": 310,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ],
+      "torqueNm": 2100
+    },
+    "euro-iii-350-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "12.8-litre (12,816 cc)",
+      "engineType": "Euro III diesel",
+      "forwardGears": "16",
+      "from": "2019",
+      "gearboxType": "manual with pneumatically assisted cable shift",
+      "name": "Zetros Euro III, 350 kW",
+      "powerKw": 350,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ],
+      "torqueNm": 2300
+    },
+    "euro-v-330-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "12.8-litre (12,816 cc)",
+      "engineType": "Euro V diesel",
+      "forwardGears": "16",
+      "from": "2019",
+      "gearboxType": "manual with pneumatically assisted cable shift",
+      "name": "Zetros Euro V, 330 kW",
+      "powerKw": 330,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ],
+      "torqueNm": 2200
+    },
+    "euro-v-375-kw": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "12.8-litre (12,816 cc)",
+      "engineType": "Euro V diesel",
+      "forwardGears": "16",
+      "from": "2019",
+      "gearboxType": "manual with pneumatically assisted cable shift",
+      "name": "Zetros Euro V, 375 kW",
+      "powerKw": 375,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Zetros"
+        }
+      ],
+      "torqueNm": 2400
+    }
+  }
 }

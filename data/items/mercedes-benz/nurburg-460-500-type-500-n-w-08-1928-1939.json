@@ -1,5 +1,46 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Various two-door and four-door cabriolets.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W08"
+        }
+      ]
+    },
+    "pullman-saloon": {
+      "name": "Pullman saloon",
+      "notes": "Six-seat Pullman-Limousine.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W08"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W08"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Torpedo-bodied six-seat Tourenwagen.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W08"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

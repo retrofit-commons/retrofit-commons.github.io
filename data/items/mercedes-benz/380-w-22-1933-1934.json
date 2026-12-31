@@ -1,5 +1,56 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "bare-chassis": {
+      "name": "Bare chassis",
+      "notes": "Also listed in this form.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_380_%281933%29"
+        }
+      ]
+    },
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Various two-door cabriolets.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_380_%281933%29"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_380_%281933%29"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_380_%281933%29"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Torpedo-bodied two-door Tourenwagen.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_380_%281933%29"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

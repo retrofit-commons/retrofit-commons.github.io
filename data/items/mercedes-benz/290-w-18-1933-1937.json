@@ -1,5 +1,57 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Various two-door and four-door cabriolets, on both the shorter and longer chassis.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W18"
+        }
+      ]
+    },
+    "pullman-saloon": {
+      "name": "Pullman saloon",
+      "notes": "Four-door six-seat Pullman-Limousine with six side windows, longer chassis.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W18"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "notes": "Longer chassis, from 1936.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W18"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door: six side windows on the shorter chassis (1933 to 1937), four side windows on the longer chassis (1934 to 1937).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W18"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Torpedo-bodied four-door Tourenwagen on the shorter chassis; six-seat on the longer chassis.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W18"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

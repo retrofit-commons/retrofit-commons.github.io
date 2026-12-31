@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "M-Class (W163)",
+  "phase": {
+    "facelift": {
+      "from": "2001",
+      "name": "Facelift",
+      "notes": "For the 2002 model year. New lamp lenses, bumpers and wheels on most versions, side indicators moved into the mirrors and interior trim changes. The ML 500 replaced the ML 430 and an ML 400 CDI was added in Europe.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

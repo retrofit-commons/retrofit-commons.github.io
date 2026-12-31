@@ -32,6 +32,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "S-Class (W220)",
+  "phase": {
+    "facelift": {
+      "from": "2002-09",
+      "name": "Facelift",
+      "notes": "Larger and more upright grille, clear headlamp housings, revised tail lights and lower air intakes, and improvements to COMAND and other interior features.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W220)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

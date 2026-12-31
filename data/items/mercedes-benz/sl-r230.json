@@ -20,6 +20,30 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "SL-Class (R230)",
+  "phase": {
+    "facelift": {
+      "from": "2006",
+      "name": "Facelift",
+      "notes": "Shown in Geneva. New engines for the SL 350 and SL 500, more performance for the SL 55 AMG and SL 600, an SL 65 AMG, improved Active Body Control and changes to the bumper, lamps, wheels, interior and roof mechanism.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R230)"
+        }
+      ]
+    },
+    "second-facelift": {
+      "from": "2008",
+      "name": "Second facelift",
+      "notes": "Shown in Geneva. New front end with single-bar grille and two bonnet domes, revised engines and a 6.2-litre V8 for the SL 63 AMG.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R230)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

@@ -56,6 +56,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "C-Class (W205)",
+  "phase": {
+    "facelift": {
+      "from": "2018",
+      "name": "Facelift",
+      "notes": "For the 2019 model year. Standard LED headlamps with further LED options, larger optional displays with smartphone integration, more semi-autonomous driving aids, updated interior with steering wheel touch controls, new comfort control system and revised petrol and diesel engines.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

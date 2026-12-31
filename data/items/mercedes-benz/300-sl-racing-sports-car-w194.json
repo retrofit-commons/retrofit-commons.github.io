@@ -3,6 +3,27 @@
   "aliases": [
     "W194"
   ],
+  "body": {
+    "coupe": {
+      "name": "Coupé",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
@@ -19,5 +40,46 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "300-sl-1953-development-car": {
+      "from": "1953",
+      "fuelSystem": "mechanical direct fuel injection",
+      "gearboxDesign": "gearbox on the rear axle",
+      "name": "300 SL (W194) 1953 development car",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+        }
+      ]
+    },
+    "300-sl-3-1-litre": {
+      "cylinderArrangement": "straight-six",
+      "displacement": "3.1 litres",
+      "from": "1952",
+      "name": "300 SL (W194), 3.1-litre Carrera Panamericana version",
+      "ratedOutput": "177 bhp",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+        }
+      ]
+    },
+    "300-sl-3-litre": {
+      "cylinderArrangement": "straight-six",
+      "displacement": "3-litre",
+      "engineType": "overhead-camshaft engine derived from the M186 (also called M194), three twin-barrel Solex carburettors",
+      "from": "1952",
+      "name": "300 SL (W194), 3-litre",
+      "ratedOutput": "about 175 hp; detuned to 166 bhp for the 1952 Le Mans race",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+        }
+      ]
+    }
+  }
 }

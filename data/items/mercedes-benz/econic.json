@@ -3,6 +3,19 @@
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Econic",
+  "phase": {
+    "facelift": {
+      "from": "2014",
+      "name": "Facelift",
+      "notes": "New headlamps and a revised front grille.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Econic"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +23,27 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Econic"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om926": {
+      "engineType": "Mercedes Benz OM926",
+      "name": "OM926",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Econic"
+        }
+      ]
+    },
+    "om936": {
+      "engineType": "Mercedes Benz OM936",
+      "name": "OM936",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Econic"
+        }
+      ]
+    }
+  }
 }

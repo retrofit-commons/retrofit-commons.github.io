@@ -53,6 +53,22 @@
         }
       ]
     },
+    "gt-50": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "3.0-litre",
+      "engineType": "M256 turbocharged, mild hybrid assistance and electrically driven supercharger",
+      "forwardGears": "9",
+      "gearboxType": "AMG Speedshift TCT automatic (torque converter)",
+      "name": "GT 50",
+      "powerKw": 270,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
+        }
+      ],
+      "torqueNm": 500
+    },
     "gt-53-4matic-290-661": {
       "code": "290.661",
       "engineType": "256.930",
@@ -88,6 +104,23 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/x290"
+        }
+      ]
+    },
+    "gt-63-s-e-performance": {
+      "batteryCapacity": "4.8 kWh",
+      "cylinderArrangement": "V8",
+      "displacement": "4.0-litre",
+      "engineType": "M177 twin-turbocharged plug-in hybrid",
+      "forwardGears": "9",
+      "gearboxType": "AMG Speedshift MCT automatic (wet clutch)",
+      "motorOutput": "150 kW",
+      "name": "GT 63 S E Performance",
+      "powerKw": 470,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9"
         }
       ]
     }

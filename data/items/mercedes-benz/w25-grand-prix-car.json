@@ -16,5 +16,18 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "w25": {
+      "engineType": "M25",
+      "forwardGears": "5",
+      "name": "W25",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W25"
+        }
+      ]
+    }
+  }
 }

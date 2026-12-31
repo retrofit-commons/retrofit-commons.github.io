@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "SL-Class (R231)",
+  "phase": {
+    "facelift": {
+      "from": "2016",
+      "name": "Facelift",
+      "notes": "Mid-cycle facelift for the 2017 model year. Revised front end, grille and side vents, adaptive LED headlamps, changed tail lamp lenses and bumpers, further driver assistance and the 9G-Tronic automatic for the SL 400 and SL 500.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R231)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

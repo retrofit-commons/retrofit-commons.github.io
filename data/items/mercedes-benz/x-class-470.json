@@ -27,5 +27,48 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "x220d": {
+      "cylinderArrangement": "I4",
+      "displacement": "2.3 L",
+      "engineType": "OM699 turbo diesel",
+      "forwardGears": "6",
+      "gearboxType": "manual",
+      "name": "X220d",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class"
+        }
+      ]
+    },
+    "x250d": {
+      "cylinderArrangement": "I4",
+      "displacement": "2.3 L",
+      "engineType": "OM699 twin-turbo diesel",
+      "gearboxType": "6-speed manual or 7-speed automatic",
+      "name": "X250d",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class"
+        }
+      ]
+    },
+    "x350d": {
+      "cylinderArrangement": "V6",
+      "displacement": "3.0 L",
+      "engineType": "OM642 turbo diesel",
+      "forwardGears": "7",
+      "gearboxType": "automatic",
+      "name": "X350d",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class"
+        }
+      ]
+    }
+  }
 }

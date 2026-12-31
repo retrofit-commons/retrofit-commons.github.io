@@ -29,6 +29,60 @@
   ],
   "type": "item",
   "variant": {
+    "eqv-300": {
+      "engineType": "electric",
+      "from": "2020",
+      "gearboxType": "single-speed drive",
+      "name": "EQV 300",
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    },
+    "evito": {
+      "engineType": "electric",
+      "from": "2018",
+      "gearboxType": "single-speed drive",
+      "name": "eVito",
+      "powerPs": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ],
+      "to": "2020"
+    },
+    "evito-tourer": {
+      "engineType": "electric",
+      "from": "2020",
+      "gearboxType": "single-speed drive",
+      "name": "eVito Tourer",
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    },
+    "metris": {
+      "displacement": "2.0-litre (1991 cc)",
+      "engineType": "M274 turbo petrol",
+      "from": "2015",
+      "name": "Metris",
+      "powerPs": 211,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ],
+      "to": "2022"
+    },
     "v-200-cdi-447-811": {
       "code": "447.811",
       "engineType": "651",
@@ -62,6 +116,33 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w447"
+        }
+      ]
+    },
+    "v-260": {
+      "displacement": "2.0-litre (1991 cc)",
+      "engineType": "M274 turbo petrol",
+      "from": "2015",
+      "name": "V 260",
+      "powerPs": 211,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ],
+      "to": "2022"
+    },
+    "v-300-d": {
+      "displacement": "1950 cc",
+      "engineType": "OM654 diesel",
+      "from": "2019",
+      "name": "V 300 d",
+      "powerPs": 237,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
         }
       ]
     },
@@ -102,6 +183,19 @@
         }
       ]
     },
+    "vito-110-cdi-om622": {
+      "displacement": "1698 cc",
+      "engineType": "OM622",
+      "from": "2020",
+      "name": "Vito 110 CDI",
+      "powerPs": 114,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    },
     "vito-111-cdi-447-601": {
       "code": "447.601",
       "engineType": "622.951",
@@ -126,6 +220,19 @@
         }
       ]
     },
+    "vito-114-cdi-om622": {
+      "displacement": "1698 cc",
+      "engineType": "OM622",
+      "from": "2020",
+      "name": "Vito 114 CDI",
+      "powerPs": 136,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    },
     "vito-116-cdi-447-601": {
       "code": "447.601",
       "engineType": "651.950",
@@ -135,6 +242,44 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/w447"
+        }
+      ]
+    },
+    "vito-116-cdi-om654": {
+      "displacement": "1950 cc",
+      "engineType": "OM654",
+      "from": "2020",
+      "name": "Vito 116 CDI",
+      "powerPs": 160,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    },
+    "vito-119": {
+      "engineType": "OM651",
+      "from": "2014",
+      "name": "Vito 119",
+      "powerPs": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
+        }
+      ]
+    },
+    "vito-124-cdi-om654": {
+      "displacement": "1950 cc",
+      "engineType": "OM654",
+      "from": "2020",
+      "name": "Vito 124 CDI",
+      "powerKw": 174,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vito"
         }
       ]
     },

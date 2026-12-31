@@ -1,5 +1,36 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_770"
+        }
+      ]
+    },
+    "pullman-saloon": {
+      "name": "Pullman saloon",
+      "notes": "Four-door, six-seat Pullman limousine.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_770"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Touring car, six seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_770"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

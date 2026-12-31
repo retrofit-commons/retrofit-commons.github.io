@@ -1,5 +1,77 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet-a": {
+      "name": "Cabriolet A",
+      "notes": "Two or three seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    },
+    "cabriolet-b": {
+      "name": "Cabriolet B",
+      "notes": "Two doors, four seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    },
+    "cabriolet-d": {
+      "name": "Cabriolet D",
+      "notes": "Four doors, four seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    },
+    "landaulet": {
+      "name": "Landaulet",
+      "notes": "Six seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    },
+    "pullman-saloon": {
+      "name": "Pullman saloon",
+      "notes": "Pullman-Limousine, six seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Two-door or four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Tourenwagen, six seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W143"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

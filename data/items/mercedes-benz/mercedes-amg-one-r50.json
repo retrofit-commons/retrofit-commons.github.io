@@ -3,6 +3,18 @@
   "aliases": [
     "R50"
   ],
+  "body": {
+    "coupe": {
+      "name": "Coupé",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

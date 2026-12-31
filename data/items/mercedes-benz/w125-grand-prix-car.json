@@ -19,5 +19,23 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "w125": {
+      "cylinderArrangement": "straight-eight",
+      "displacement": "5.66-litre (5663 cc)",
+      "engineType": "M125 supercharged, double overhead camshafts",
+      "forwardGears": "4",
+      "from": "1937",
+      "gearboxType": "manual constant-mesh",
+      "name": "W125",
+      "ratedOutput": "about 560 to 595 hp in race trim; up to 637 bhp measured on the test bed at 5,800 rpm",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W125"
+        }
+      ]
+    }
+  }
 }

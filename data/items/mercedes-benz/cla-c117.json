@@ -32,6 +32,29 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "CLA (C117, X117)",
+  "phase": {
+    "2016-model-update": {
+      "name": "2016 model update",
+      "notes": "The 2016 model added CarPlay as an option.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "2017",
+      "name": "Facelift",
+      "notes": "Restyled headlights and tail lights, with LED lighting available.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

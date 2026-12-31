@@ -1,5 +1,87 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Various two-door and four-door cabriolets, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "cabriolet-coupe": {
+      "name": "Cabriolet Coupé",
+      "notes": "320 N (short wheelbase): three seats, removable roof.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "pullman-cabriolet": {
+      "name": "Pullman-Cabriolet",
+      "notes": "Four-door six-seat, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "pullman-saloon": {
+      "name": "Pullman saloon",
+      "notes": "Six-light Pullman-Limousine, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "notes": "Two-door, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "streamlined-saloon": {
+      "name": "Streamlined saloon",
+      "notes": "Four-door Stromlinien-Limousine, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Torpedo-bodied six-seat Tourenwagen, 320 (regular wheelbase).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W142"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

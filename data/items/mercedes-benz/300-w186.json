@@ -32,6 +32,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "300 (W186, W189)",
+  "phase": {
+    "300c": {
+      "from": "1955-09",
+      "name": "300c partial facelift",
+      "notes": "Larger rear window and optional Borg-Warner three-speed automatic. A short run of 300b cars took on some of these changes before the 300c was launched.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W186"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
