@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bouten op de dwarsbalk of de koppelingsinrichting kunnen mogelijk losraken"
+  ],
+  "code": "NL-MGP210017",
+  "date": "2021-01-08",
+  "name": "Trailer coupling (Netherlands MGP210017)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210017"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

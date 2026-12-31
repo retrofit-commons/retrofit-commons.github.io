@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10033,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De achteras(sen) zijn mogelijk onjuist gelast. Hierdoor kan er scheurvorming in de achteras(sen) ontstaan. Een gescheurde as kan herkenbaar zijn door olielekkage."
+  ],
+  "code": "NL-MGP170504",
+  "date": "2017-10-02",
+  "name": "Axles, wheels, rims and tyres (Netherlands MGP170504)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AROCS, ATEGO, AXOR and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170504"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego",
+    "items/mercedes-benz/axor"
+  ]
+}

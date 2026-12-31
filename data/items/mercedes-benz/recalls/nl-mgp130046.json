@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 226,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De remleiding van de vooras kan tegen de cabinelagerophanging schuren. De kans is aanwezig dat de remleiding kan doorschuren."
+  ],
+  "code": "NL-MGP130046",
+  "date": "2013-04-17",
+  "name": "Brakes (Netherlands MGP130046)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ANTOS and no model year or body code, so this is placed on the vehicles of those lines in production from 2007 to 2013, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP130046"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/antos"
+  ]
+}

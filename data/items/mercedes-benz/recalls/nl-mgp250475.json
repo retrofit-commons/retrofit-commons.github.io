@@ -1,0 +1,34 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 39,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De printplaat van de voorste korte-afstandssensor kan afwijken, waardoor objecten mogelijk niet goed worden herkend en rijhulpsystemen zonder waarschuwing kunnen uitvallen."
+  ],
+  "code": "NL-MGP250475",
+  "date": "2026-01-15",
+  "name": "Electrical system (Netherlands MGP250475)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, C-KLASSE, EQA, EQE, G-KLASSE, GLA, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2020 to 2026, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250475"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

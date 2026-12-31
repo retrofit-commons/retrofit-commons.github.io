@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4049,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Van de gordelspanner linksachter is de samenstelling van het drijfgas mogelijk niet juist."
+  ],
+  "code": "NL-MGP170611",
+  "date": "2017-12-05",
+  "name": "Occupant protection (Netherlands MGP170611)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170611"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

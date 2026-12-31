@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 94,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bevestigingsmoer van de bovenste  wieldraagarm aan het fuseestuk is met een onvoldoende aanhaalmoment vastgezet. Hierdoor kan de moer losraken."
+  ],
+  "code": "NL-MGP170107",
+  "date": "2017-02-20",
+  "name": "Suspension (Netherlands MGP170107)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLE, ML and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170107"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2135,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De verzegeling aan de voorkant van het stuurhuis kan mogelijk water in de voorste voetruimtes doorlaten."
+  ],
+  "code": "NL-MGP200374",
+  "date": "2020-08-04",
+  "name": "Steering (Netherlands MGP200374)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLB and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200374"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

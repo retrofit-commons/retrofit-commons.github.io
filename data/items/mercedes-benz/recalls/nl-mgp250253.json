@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 88,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De afdekkappen van de onderrijbeveiliging kunnen losraken waardoor deze en de profielafdichting in het verkeer terecht kunnen komen."
+  ],
+  "code": "NL-MGP250253",
+  "date": "2025-07-18",
+  "name": "Body (Netherlands MGP250253)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-ACTROS and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250253"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

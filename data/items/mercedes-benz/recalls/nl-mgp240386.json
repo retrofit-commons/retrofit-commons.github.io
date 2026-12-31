@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2654,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De instellingen van de parkeerhulp zijn mogelijk niet juist, waardoor bepaalde functies van de rijhulpsystemen kunnen uitvallen."
+  ],
+  "code": "NL-MGP240386",
+  "date": "2024-11-19",
+  "name": "Brakes (Netherlands MGP240386)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLE, E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240386"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

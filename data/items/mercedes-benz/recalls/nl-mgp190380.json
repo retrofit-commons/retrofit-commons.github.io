@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3487,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Op de rand van het hitteschild onder de reservewielbak kunnen scheuren optreden. Bij meerdere scheuren kunnen kleine deeltjes van de hittebeschermingsplaat loskomen."
+  ],
+  "code": "NL-MGP190380",
+  "date": "2019-09-04",
+  "name": "Other (Netherlands MGP190380)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190380"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

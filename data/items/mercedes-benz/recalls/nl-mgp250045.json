@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 13246,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij een hoge laadtoestand is er kans op interne kortsluiting in een batterij cel."
+  ],
+  "code": "NL-MGP250045",
+  "date": "2025-02-27",
+  "name": "Electrical system (Netherlands MGP250045)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names EQA, EQB and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250045"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243"
+  ]
+}

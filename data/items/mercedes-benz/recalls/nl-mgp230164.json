@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 310,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bovenste B-stijl bekleding en de gordelstijl bekleding voldoet niet aan de vooropgestelde specificaties en kan daardoor bij breuk scherpe delen bevatten."
+  ],
+  "code": "NL-MGP230164",
+  "date": "2023-04-24",
+  "name": "Occupant protection (Netherlands MGP230164)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names EQB and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230164"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqb-x243"
+  ]
+}

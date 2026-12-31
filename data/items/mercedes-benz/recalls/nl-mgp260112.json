@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2580,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De wielen kunnen mogelijk losraken door gebruik van verkeerde wielbouten."
+  ],
+  "code": "NL-MGP260112",
+  "date": "2026-05-05",
+  "name": "Axles, wheels, rims and tyres (Netherlands MGP260112)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names G-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2020 to 2026, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP260112"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 85093,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Een onderdeel van het parkeervergrendelingssysteem van de automatische versnellingsbak, kan ongebruikelijk slijten en het veilig parkeren van het voertuig belemmeren."
+  ],
+  "code": "NL-MGP220506",
+  "date": "2023-01-19",
+  "name": "Other (Netherlands MGP220506)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SPRINTER and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220506"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

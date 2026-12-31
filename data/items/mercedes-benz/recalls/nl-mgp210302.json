@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 39871,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het aansluitpunt van de retourleiding van de hydraulische stuurbekrachtiging is mogelijk niet juist vastgemaakt hierdoor kan de stuurbekrachtiging uitvallen."
+  ],
+  "code": "NL-MGP210302",
+  "date": "2021-06-24",
+  "name": "Steering (Netherlands MGP210302)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SPRINTER and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210302"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

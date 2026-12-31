@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 89,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het ABS-ventiel bij de vooras is onjuist gepositioneerd. Hierdoor kan bij maximale belasting en de volledige stuuruitslag  de band  met de remleiding tussen het ABS ventiel en vooras remcilinder in aanraking komen en kan de leiding doorschuren."
+  ],
+  "code": "NL-MGP160459",
+  "date": "2017-01-17",
+  "name": "Brakes (Netherlands MGP160459)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160459"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

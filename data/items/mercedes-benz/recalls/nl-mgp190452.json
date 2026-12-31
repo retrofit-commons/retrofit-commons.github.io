@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 452091,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het drijfgas van de passagiersairbag is mogelijk door blootstelling aan een hoge vochtigheidsgraad en een hoge temperatuur aangetast. Hierdoor kunnen de gasgeneratoren van de airbag mogelijk overmatige interne druk cre�ren."
+  ],
+  "code": "NL-MGP190452",
+  "date": "2019-10-09",
+  "name": "Occupant protection (Netherlands MGP190452)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, E-KLASSE, GLK and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190452"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glk-x204"
+  ]
+}

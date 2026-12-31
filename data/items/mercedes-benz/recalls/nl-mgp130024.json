@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5779,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Van de voertuigen met een benzinemotor kan de flens van het, in de brandstoftank gemonteerde, brandstoffilter  gaan lekken."
+  ],
+  "code": "NL-MGP130024",
+  "date": "2013-03-11",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP130024)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, CL, E-KLASSE, GLK, S-KLASSE, SL and no model year or body code, so this is placed on the vehicles of those lines in production from 2007 to 2013, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP130024"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/sl-r230",
+    "items/mercedes-benz/sl-r231"
+  ]
+}

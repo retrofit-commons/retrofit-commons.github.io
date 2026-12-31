@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 802,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bevestiging van de akoestische dempingsmat en de positie van de kabelboom achter de bekleding van de B-stijl voldoen niet aan de vooropgestelde bevestigingsspecificaties."
+  ],
+  "code": "NL-MGP220430",
+  "date": "2022-11-16",
+  "name": "Occupant protection (Netherlands MGP220430)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220430"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3225,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het materiaal van de olietoevoerleiding naar de turbolader is niet sterk genoeg. Als gevolg kan de olietoevoerleiding scheurvorming vertonen en gaan lekken."
+  ],
+  "code": "NL-MGP200264",
+  "date": "2020-05-28",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP200264)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, E-KLASSE, G-KLASSE, S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200264"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

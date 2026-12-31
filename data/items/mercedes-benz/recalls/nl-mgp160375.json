@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2376,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij de asmodulatoren op de voor- en achteras, de proportionele-relaisventielen en de aanhangwagenregelventielen kan een foutieve interne druksensor gemonteerd zijn."
+  ],
+  "code": "NL-MGP160375",
+  "date": "2016-09-21",
+  "name": "Brakes (Netherlands MGP160375)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS, ANTOS, AROCS, ATEGO, ECONIC and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160375"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego",
+    "items/mercedes-benz/econic"
+  ]
+}

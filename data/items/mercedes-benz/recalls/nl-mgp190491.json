@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7153,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De aangebrachte oppervlaktebescherming van het hoofd- en hulpblad van de twee bladveren van de vooras beschermt mogelijk niet goed. Als gevolg kan er spanningscorrosie ontstaan en breuk van de bladveer optreden."
+  ],
+  "code": "NL-MGP190491",
+  "date": "2019-11-11",
+  "name": "Suspension (Netherlands MGP190491)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190491"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 15203,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De software stuurt de motorregeleenheid mogelijk niet juist aan."
+  ],
+  "code": "NL-MGP220032",
+  "date": "2022-02-01",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP220032)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, CLS, E-KLASSE, GLE and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220032"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

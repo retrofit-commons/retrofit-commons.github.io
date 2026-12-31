@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3115,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Als gevolg van verontreiniging door kool- en granulaatstof kan de ontluchtingsfunctie van het afschakel- en veiligheidsventiel in de luchtdroger beïnvloed worden. Hierdoor kan de reguliere ontluchtingsdruk van 18,5 bar oplopen tot boven de 40 bar."
+  ],
+  "code": "NL-MGP150001",
+  "date": "2015-01-15",
+  "name": "Brakes (Netherlands MGP150001)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names UNIMOG and no model year or body code, so this is placed on the vehicles of those lines in production from 2009 to 2015, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP150001"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

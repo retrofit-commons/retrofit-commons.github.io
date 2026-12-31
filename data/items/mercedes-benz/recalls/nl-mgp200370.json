@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9334,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De vergrendeling van de rugleuning van de linker achterbank werkt mogelijk niet juist."
+  ],
+  "code": "NL-MGP200370",
+  "date": "2020-07-27",
+  "name": "Seats (Netherlands MGP200370)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, C-KLASSE, E-KLASSE, EQC, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200370"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

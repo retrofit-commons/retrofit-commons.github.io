@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 24587,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De kabelboom van de versnellingsbak is mogelijk niet goed gemonteerd. Als gevolg kan de aandrijfas tegen de kabelboom schuren en de kabelboom kan doorslijten."
+  ],
+  "code": "NL-MGP220314",
+  "date": "2022-11-29",
+  "name": "Electrical system (Netherlands MGP220314)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-KLASSE, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220314"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

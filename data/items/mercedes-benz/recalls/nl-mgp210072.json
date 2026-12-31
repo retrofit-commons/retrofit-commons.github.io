@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1217,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De zekering voor beveiliging van de luchtvering is mogelijk, door verkeerde vermelding in de zekeringslijst, met een hogere sterke geplaatst."
+  ],
+  "code": "NL-MGP210072",
+  "date": "2021-02-11",
+  "name": "Electrical system (Netherlands MGP210072)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SPRINTER and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210072"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

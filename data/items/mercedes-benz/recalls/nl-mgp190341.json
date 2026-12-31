@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 535,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Door een softwarefout kan het signaal van het hydrostatische stuurapparaat (ICM) naar het versnellingsbakcontrolemodule (TCM) ontbreken. Hierdoor kan de versnellingsbakomkeergroep in de mechanische aandrijfmodus worden geschakeld."
+  ],
+  "code": "NL-MGP190341",
+  "date": "2019-07-31",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP190341)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names UNIMOG and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190341"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2879,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De kabelboom van de versnellingsbak is mogelijk niet goed gemonteerd. Als gevolg kan deze tegen de voorste andrijfas schuren en doorslijten."
+  ],
+  "code": "NL-MGP240151",
+  "date": "2024-05-06",
+  "name": "Electrical system (Netherlands MGP240151)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240151"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

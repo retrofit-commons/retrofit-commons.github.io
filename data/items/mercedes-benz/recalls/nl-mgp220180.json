@@ -1,0 +1,37 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 14156,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De hands-off herkenning van het stuur (leer met stuurverwarming) werkt niet of niet goed."
+  ],
+  "code": "NL-MGP220180",
+  "date": "2022-05-05",
+  "name": "Other (Netherlands MGP220180)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, C-KLASSE, CLS, E-KLASSE, EQS, S-KLASSE, SL and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220180"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

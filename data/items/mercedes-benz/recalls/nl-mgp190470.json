@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9793,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Mogelijk is de bestuurdersairbag niet met de vier benodigde bevestigingsmoeren bevestigd."
+  ],
+  "code": "NL-MGP190470",
+  "date": "2019-10-24",
+  "name": "Occupant protection (Netherlands MGP190470)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG A 35, CLA, EQC, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190470"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

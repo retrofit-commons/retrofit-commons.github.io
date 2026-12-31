@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 264,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bout waarmee de gordelbevestiging rechts achter vastzit kan bij een hoge belasting van de gordel losraken. Dit is een gevolg van een fout bij het lassen van de plaatmoer in het chassis."
+  ],
+  "code": "NL-MGP160249",
+  "date": "2016-06-29",
+  "name": "Occupant protection (Netherlands MGP160249)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ML and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160249"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

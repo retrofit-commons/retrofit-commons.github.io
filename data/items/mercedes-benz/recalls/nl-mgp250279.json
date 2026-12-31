@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 331,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het achterbankframe heeft mogelijk geen aanslag waardoor de achterbank verder kan verschuiven dan het vastgestelde eindpunt."
+  ],
+  "code": "NL-MGP250279",
+  "date": "2025-08-08",
+  "name": "Seats (Netherlands MGP250279)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250279"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

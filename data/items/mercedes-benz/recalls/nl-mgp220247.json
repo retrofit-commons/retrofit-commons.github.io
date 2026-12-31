@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 94,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De stang van de niveausensor aan de achteras voor de automatische koplamp hoogteregeling is mogelijk niet correct gemonteerd."
+  ],
+  "code": "NL-MGP220247",
+  "date": "2022-07-01",
+  "name": "Lights and reflectors (Netherlands MGP220247)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLB and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220247"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

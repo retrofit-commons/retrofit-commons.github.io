@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 15268,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het remvloeistofreservoir is mogelijk foutief gemonteerd. Hierdoor kan het reservoir losraken en de remvloeistof uit het reservoir stromen."
+  ],
+  "code": "NL-MGP160259",
+  "date": "2016-07-01",
+  "name": "Brakes (Netherlands MGP160259)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names V-KLASSE, VITO and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160259"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 199,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Van de betreffende voertuigtypen is er kans op losraken van stuurhuisbevestigingsbouten doordat deze niet goed zijn vastgezet."
+  ],
+  "code": "NL-MGP190534",
+  "date": "2019-12-11",
+  "name": "Steering (Netherlands MGP190534)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS 93X, ACTROS 963, AROCS 964, ATEGO 967 and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190534"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego"
+  ]
+}

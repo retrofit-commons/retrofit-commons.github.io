@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 44,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Tijdens een bezoek aan de werkplaats is mogelijk software aangepast die niet is bedoeld voor de ingebouwde elektronische stabiliteitsprogramma (ESP-regeleenheid)."
+  ],
+  "code": "NL-MGP210614",
+  "date": "2021-12-17",
+  "name": "Steering (Netherlands MGP210614)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CITAN and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210614"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415",
+    "items/mercedes-benz/citan-w420"
+  ]
+}

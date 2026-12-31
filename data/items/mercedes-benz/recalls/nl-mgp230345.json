@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 181,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het label met informatie over de airbag aan de buiten- en binnenkant van de zonneklep van de passagiersstoel kan ontbreken."
+  ],
+  "code": "NL-MGP230345",
+  "date": "2023-08-22",
+  "name": "Occupant protection (Netherlands MGP230345)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CITAN, T-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230345"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415",
+    "items/mercedes-benz/citan-w420"
+  ]
+}

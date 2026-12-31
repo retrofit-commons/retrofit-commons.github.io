@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 66004,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De beweegbare stang, van de niveausensor aan de achterasvering,  kan vast komen te zitten. Als gevolg daarvan kan ook de luchtveerbalg scheuren."
+  ],
+  "code": "NL-MGP120405",
+  "date": "2012-11-21",
+  "name": "Suspension (Netherlands MGP120405)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2006 to 2012, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP120405"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

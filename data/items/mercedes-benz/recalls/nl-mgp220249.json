@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 222,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bestuurders- en passagiersstoel zijn mogelijk niet goed vastgeschroefd."
+  ],
+  "code": "NL-MGP220249",
+  "date": "2022-07-01",
+  "name": "Seats (Netherlands MGP220249)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SL and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220249"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

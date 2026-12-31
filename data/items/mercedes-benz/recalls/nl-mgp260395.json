@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 374,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De noodoproepfunctie in de communicatiemodule  is mogelijk niet geactiveerd."
+  ],
+  "code": "NL-MGP260395",
+  "date": "2026-11-03",
+  "name": "Occupant protection (Netherlands MGP260395)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLA, GLA, GLB, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2020 to 2026, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP260395"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/glb-x247",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

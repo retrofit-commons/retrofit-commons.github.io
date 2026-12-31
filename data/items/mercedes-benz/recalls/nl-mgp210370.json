@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 20647,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De achterdeuren kunnen mogelijk door de instelling van de vergrendeling en het slot niet volledig gesloten worden, hoewel ze lijken te zijn gesloten. Bepaalde rijmanoeuvres kunnen ertoe leiden dat de achterdeuren tijdens het rijden geopen worden."
+  ],
+  "code": "NL-MGP210370",
+  "date": "2021-07-12",
+  "name": "Doors, bonnet and tailgates (Netherlands MGP210370)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names G-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210370"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

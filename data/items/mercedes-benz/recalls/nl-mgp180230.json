@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 76,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Een lasnaad, in de aandrijfas tussen de eerste en tweede achteras, kan scheuren en breken."
+  ],
+  "code": "NL-MGP180230",
+  "date": "2018-05-15",
+  "name": "Drivetrain (Netherlands MGP180230)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS, ANTOS, AROCS and no model year or body code, so this is placed on the vehicles of those lines in production from 2012 to 2018, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP180230"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs"
+  ]
+}

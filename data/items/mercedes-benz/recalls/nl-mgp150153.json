@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 93,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Van een bepaalde productieserie band van het merk Continental (205/75 R16C 110/108R Van Contact 100 - 3711) kan het rubber ter plaatse van de zijkant van het karkas losraken."
+  ],
+  "code": "NL-MGP150153",
+  "date": "2015-05-11",
+  "name": "Axles, wheels, rims and tyres (Netherlands MGP150153)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SPRINTER and no model year or body code, so this is placed on the vehicles of those lines in production from 2009 to 2015, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP150153"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906"
+  ]
+}

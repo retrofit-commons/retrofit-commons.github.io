@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3613,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De batterij van het secundaire boordnetwerk kan zich ontladen door een softwarefout."
+  ],
+  "code": "NL-MGP230413",
+  "date": "2023-10-20",
+  "name": "Electrical system (Netherlands MGP230413)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230413"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

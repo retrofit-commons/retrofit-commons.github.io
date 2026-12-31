@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 27198,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De afvoerleiding van het brandstoffilter kan doorschuren door contact met de bodemplaat."
+  ],
+  "code": "NL-MGP230038",
+  "date": "2023-02-03",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP230038)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names V-KLASSE, VITO and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230038"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447"
+  ]
+}

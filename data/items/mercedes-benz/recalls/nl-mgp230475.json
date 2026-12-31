@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 24,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De schroefverbinding van de veerstroppen aan de vooras is mogelijk niet met het vereiste aanhaalmoment nagetrokken. Als gevolg kan de schroefverbinding, de veerbeugel en veerplaat losraken."
+  ],
+  "code": "NL-MGP230475",
+  "date": "2023-12-12",
+  "name": "Suspension (Netherlands MGP230475)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ATEGO 967 and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230475"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/atego"
+  ]
+}

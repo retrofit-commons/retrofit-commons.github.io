@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 60465,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De extra accu onder de rechter voorstoel kan zijn uitgeleverd zonder boven afdekking waardoor er risico op kortsluiting bestaat als een geleidend voorwerp onder deze stoel wordt opgeborgen."
+  ],
+  "code": "NL-MGP200019",
+  "date": "2020-01-17",
+  "name": "Electrical system (Netherlands MGP200019)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names VITO and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200019"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

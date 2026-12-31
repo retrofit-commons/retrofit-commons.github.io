@@ -1,0 +1,40 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8122,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij bepaalde 80A zekeringen kan mogelijk een onderbreking of een overgangsweerstand optreden."
+  ],
+  "code": "NL-MGP240117",
+  "date": "2024-04-04",
+  "name": "Electrical system (Netherlands MGP240117)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, C-KLASSE, CLE, E-KLASSE, EQE, EQS, GLC, S-KLASSE, SL and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240117"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 30031,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De regeleenheid voor de zitherkenning van de bijrijder is mogelijk foutief  ingebouwd. Hierdoor kan een drukslang knikken en de inzittende als kinderzitje worden herkend."
+  ],
+  "code": "NL-MGP170158",
+  "date": "2017-03-10",
+  "name": "Occupant protection (Netherlands MGP170158)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170158"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

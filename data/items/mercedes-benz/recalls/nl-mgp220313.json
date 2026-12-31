@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5506,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De kabelboom naar de motorregeleenheid kan tegen de motorkap schuren en beschadigen."
+  ],
+  "code": "NL-MGP220313",
+  "date": "2022-08-25",
+  "name": "Electrical system (Netherlands MGP220313)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220313"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

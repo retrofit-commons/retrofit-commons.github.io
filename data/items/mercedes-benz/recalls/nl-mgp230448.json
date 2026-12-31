@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 143,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De voorruit, achterruit en de vaste zijruiten zijn mogelijk niet goed verlijmd aan het voertuig."
+  ],
+  "code": "NL-MGP230448",
+  "date": "2023-11-20",
+  "name": "Windows, wipers and washers (Netherlands MGP230448)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, EQE, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230448"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}
