@@ -1,9 +1,42 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "cab-over-chassis-truck": {
+      "name": "Cab over chassis truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB700"
+        }
+      ]
+    },
+    "rolling-chassis": {
+      "name": "Rolling chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB700"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "MB700 truck",
+  "phase": {
+    "mb800": {
+      "from": "1996-06",
+      "name": "MB800 facelift",
+      "notes": "Arrived around June 1996, when assembly in Turkey began. More rounded look, headlamps in the bumper instead of the grille and a softer dashboard design; the engine was unchanged.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB700"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-26",

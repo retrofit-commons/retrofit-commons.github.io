@@ -1,8 +1,32 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "tractor-unit": {
+      "name": "Tractor unit",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Axor"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Axor",
+  "phase": {
+    "facelift": {
+      "from": "2005",
+      "name": "Facelift",
+      "notes": "The Axor had until then been sold only as a tractor unit; from the facelift, the former Atego models above 18 t became part of the Axor range.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Axor"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +34,43 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Axor"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om457": {
+      "cylinderArrangement": "inline 6",
+      "displacement": "11967 cc",
+      "engineType": "OM457 turbodiesel with unit injectors",
+      "name": "OM457",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Axor"
+        }
+      ]
+    },
+    "om906": {
+      "cylinderArrangement": "inline 6",
+      "displacement": "6374 cc",
+      "engineType": "OM906 turbodiesel with unit injectors",
+      "name": "OM906",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Axor"
+        }
+      ]
+    },
+    "om926": {
+      "cylinderArrangement": "inline 6",
+      "displacement": "7201 cc",
+      "engineType": "OM926 turbodiesel with unit injectors",
+      "name": "OM926",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Axor"
+        }
+      ]
+    }
+  }
 }

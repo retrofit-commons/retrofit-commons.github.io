@@ -1,5 +1,16 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "dump-truck": {
+      "name": "Dump truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Arocs"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Arocs",

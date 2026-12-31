@@ -281,6 +281,42 @@
       "to": "2012-06",
       "unitsProduced": "321"
     },
+    "g-350-china": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "2.0-litre (1991 cc)",
+      "engineType": "M264 turbo",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "automatic",
+      "name": "G 350 (China)",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ],
+      "to": "2024",
+      "torqueNm": 370
+    },
+    "g-350-d-2019": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "2.9-litre (2925 cc)",
+      "engineType": "OM656",
+      "forwardGears": "9",
+      "from": "2019",
+      "gearboxType": "automatic",
+      "name": "G 350 d",
+      "powerKw": 210,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ],
+      "to": "2024",
+      "torqueNm": 600
+    },
     "g-400-cdi-cabriolet-463-309": {
       "code": "463.309",
       "engineType": "628.962",
@@ -309,6 +345,22 @@
       "to": "2006-09",
       "unitsProduced": "4,147"
     },
+    "g-400-d-2019": {
+      "engineType": "OM656",
+      "forwardGears": "9",
+      "from": "2019",
+      "gearboxType": "automatic",
+      "name": "G 400 d",
+      "powerKw": 243,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ],
+      "to": "2024",
+      "torqueNm": 700
+    },
     "g-500-cabriolet-463-254": {
       "code": "463.254",
       "engineType": "113.962",
@@ -322,6 +374,24 @@
       ],
       "to": "2008-06",
       "unitsProduced": "490"
+    },
+    "g-500-g-550-2018": {
+      "cylinderArrangement": "V8",
+      "displacement": "4.0-litre (3982 cc)",
+      "engineType": "M176 twin-turbo",
+      "forwardGears": "9",
+      "from": "2018",
+      "gearboxType": "automatic",
+      "name": "G 500/G 550",
+      "powerKw": 310,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ],
+      "to": "2023",
+      "torqueNm": 610
     },
     "g-500-long-wheelbase-wagon-463-241": {
       "code": "463.241",
@@ -364,6 +434,36 @@
       ],
       "to": "2012-05",
       "unitsProduced": "165"
+    },
+    "g-63-2018": {
+      "cylinderArrangement": "V8",
+      "displacement": "4.0-litre",
+      "engineType": "M177 twin-turbo",
+      "forwardGears": "9",
+      "from": "2018",
+      "gearboxType": "AMG Speedshift TCT automatic",
+      "name": "G 63",
+      "powerKw": 430,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ],
+      "to": "2024",
+      "torqueNm": 850
+    },
+    "g-63-4x4-squared": {
+      "forwardGears": "9",
+      "gearboxType": "automatic",
+      "name": "G 63 4x4²",
+      "powerHp": 585,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
     }
   }
 }

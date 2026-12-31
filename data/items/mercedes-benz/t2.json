@@ -1,8 +1,59 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "chassis": {
+      "name": "Chassis",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    },
+    "minibus": {
+      "name": "Minibus",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    },
+    "truck": {
+      "name": "Truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    },
+    "van": {
+      "name": "Van",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "T2",
+  "phase": {
+    "facelift": {
+      "from": "1981",
+      "name": "Facelift",
+      "notes": "First-generation T2 only: most visibly a new black plastic grille.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +61,27 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om314": {
+      "engineType": "OM314",
+      "name": "OM314",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    },
+    "om352": {
+      "engineType": "OM352",
+      "name": "OM352",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T2"
+        }
+      ]
+    }
+  }
 }

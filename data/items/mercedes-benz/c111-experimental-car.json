@@ -3,6 +3,18 @@
   "aliases": [
     "C111"
   ],
+  "body": {
+    "berlinetta": {
+      "name": "Berlinetta",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
@@ -21,6 +33,19 @@
   ],
   "type": "item",
   "variant": {
+    "c111-i": {
+      "displacement": "3600 cc",
+      "engineType": "M 950 F 3-rotor Wankel",
+      "forwardGears": "5",
+      "gearboxType": "manual",
+      "name": "C111 I",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+        }
+      ]
+    },
     "c111-ii": {
       "code": "C111",
       "engineLayout": "rear mid-engine, rear-wheel drive",
@@ -36,6 +61,48 @@
       ],
       "unitsProduced": "17",
       "wheelbase": "2620 mm"
+    },
+    "c111-ii-d": {
+      "cylinderArrangement": "I5",
+      "displacement": "3005 cc",
+      "engineType": "OM 617 turbo-diesel",
+      "forwardGears": "5",
+      "gearboxType": "manual",
+      "name": "C111 II-D",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+        }
+      ]
+    },
+    "c111-iii": {
+      "cylinderArrangement": "I5",
+      "displacement": "3005 cc",
+      "engineType": "OM 617 turbo-diesel",
+      "forwardGears": "5",
+      "gearboxType": "manual",
+      "name": "C111 III",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+        }
+      ]
+    },
+    "c111-iv": {
+      "cylinderArrangement": "V8",
+      "displacement": "4520 cc",
+      "engineType": "M 117 twin-turbo",
+      "forwardGears": "5",
+      "gearboxType": "manual",
+      "name": "C111 IV",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C111"
+        }
+      ]
     }
   }
 }

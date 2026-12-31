@@ -20,6 +20,29 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "Sprinter (W906)",
+  "phase": {
+    "2014-model-year-facelift": {
+      "name": "2014 model year facelift",
+      "notes": "2014 model year: three-slat grille and, for North America, a four-cylinder OM651 diesel and a seven-speed automatic.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "2013",
+      "name": "Facelift",
+      "notes": "More driver assistance systems, Euro VI compliance, new grille and headlamps, and interior and radio changes.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
@@ -29,6 +52,156 @@
   ],
   "type": "item",
   "variant": {
+    "m-271": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "1796 cc",
+      "engineType": "M 271 supercharged, petrol and natural gas",
+      "name": "M 271",
+      "powerPs": 156,
+      "productionPeriod": "from about 2014",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "m-272": {
+      "cylinderArrangement": "V6",
+      "displacement": "3498 cc",
+      "engineType": "M 272 petrol",
+      "from": "2006",
+      "name": "M 272",
+      "powerPs": 258,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-642-184-ps": {
+      "cylinderArrangement": "V6",
+      "displacement": "2987 cc",
+      "engineType": "OM 642 diesel",
+      "from": "2006",
+      "name": "OM 642 (184 PS)",
+      "powerPs": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-642-190-ps": {
+      "cylinderArrangement": "V6",
+      "engineType": "OM 642",
+      "name": "OM 642 (190 PS)",
+      "powerPs": 190,
+      "productionPeriod": "from about 2014",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-646-109-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 646 diesel",
+      "from": "2006",
+      "name": "OM 646 (109 PS)",
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-646-129-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 646 diesel",
+      "from": "2006",
+      "name": "OM 646 (129 PS)",
+      "powerPs": 129,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-646-150-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 646 diesel",
+      "from": "2006",
+      "name": "OM 646 (150 PS)",
+      "powerPs": 150,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-646-88-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 646 diesel",
+      "from": "2006",
+      "name": "OM 646 (88 PS)",
+      "powerPs": 88,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-651-129-ps": {
+      "displacement": "2143 cc",
+      "engineType": "OM 651 two-stage turbo diesel",
+      "name": "OM 651 (129 PS)",
+      "powerPs": 129,
+      "productionPeriod": "from about 2014",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-651-163-ps": {
+      "displacement": "2143 cc",
+      "engineType": "OM 651 two-stage turbo diesel",
+      "name": "OM 651 (163 PS)",
+      "powerPs": 163,
+      "productionPeriod": "from about 2014",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-651-95-ps": {
+      "displacement": "2143 cc",
+      "engineType": "OM 651 two-stage turbo diesel",
+      "name": "OM 651 (95 PS)",
+      "powerPs": 95,
+      "productionPeriod": "from about 2014",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
     "sprinter-3-0t-chassis-cab-3-250-mm-906-111": {
       "code": "906.111",
       "engineType": "646 / 651 / 642 / 271 / 272",

@@ -1,8 +1,53 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "bus": {
+      "name": "Bus",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Citaro",
+  "phase": {
+    "2005-update": {
+      "from": "2005",
+      "name": "2005 update",
+      "notes": "Timed with the arrival of Euro IV engines; included an exterior facelift giving a less angular look and matching changes to the interior panelling.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "2006",
+      "name": "Facelift",
+      "notes": "Much more substantial facelift with a revised front and rear design.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "second-generation": {
+      "from": "2011-05",
+      "name": "Second generation (C2)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +55,97 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "m447hlag": {
+      "engineType": "M447hLAG",
+      "name": "M447hLAG",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "m936g": {
+      "engineType": "M936G",
+      "name": "M936G",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om457hla": {
+      "engineType": "OM457hLA",
+      "name": "OM457hLA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om457la": {
+      "engineType": "OM457LA",
+      "name": "OM457LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om470": {
+      "engineType": "OM470",
+      "name": "OM470",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om906hla": {
+      "engineType": "OM906hLA",
+      "name": "OM906hLA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om926la": {
+      "engineType": "OM926LA",
+      "name": "OM926LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om936": {
+      "engineType": "OM936",
+      "name": "OM936",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    },
+    "om936h": {
+      "engineType": "OM936h",
+      "name": "OM936h",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro"
+        }
+      ]
+    }
+  }
 }

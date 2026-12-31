@@ -20,6 +20,29 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "EQS (V297)",
+  "phase": {
+    "facelift": {
+      "from": "2024-04",
+      "name": "Facelift",
+      "notes": "Released on 10 April 2024. Stand-up bonnet ornament, new front face with chrome slats, small interior changes and more battery capacity.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS"
+        }
+      ]
+    },
+    "second-facelift": {
+      "name": "Second facelift",
+      "notes": "Unveiled on 14 April 2026. Changed grille, headlamps and tail lamps; EQS 400, 450+, 500 4MATIC and 580 4MATIC moved to an 800-volt system with 112 or 122 kWh battery packs; yoke steering wheel with steer-by-wire offered.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

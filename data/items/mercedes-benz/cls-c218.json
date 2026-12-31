@@ -32,6 +32,30 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "CLS (C218, X218)",
+  "phase": {
+    "cls-63-amg-update": {
+      "from": "2013-04",
+      "name": "CLS 63 AMG update",
+      "notes": "CLS 63 AMG only: more power and torque.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_%28C218%29"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "2014",
+      "name": "Facelift",
+      "notes": "For the 2015 model year. New front end, Multibeam LED headlamps, darker tail lamps, new steering wheel, larger free-standing COMAND display, revised diesel model names, added CLS 400 and CLS 220d, updated CLS 350d engine and nine-speed automatic on all models except the CLS 400.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_%28C218%29"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

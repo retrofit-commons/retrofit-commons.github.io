@@ -44,6 +44,30 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "C-Class (W204)",
+  "phase": {
+    "cgi-update": {
+      "from": "2009-11",
+      "name": "CGI engine update",
+      "notes": "CGI engines replaced the Kompressor units. 2010 cars had revised turn signals in the door mirrors.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "2011-03",
+      "name": "Facelift",
+      "notes": "First previewed in December 2010, launched at the 2011 Detroit show, on sale in Europe from March 2011. LED daytime running lights and tail lamps, new bonnet and bumpers, heavily reworked interior, engine start-stop, further driver assistance, updated telematics, engine and gearbox changes including a new 3.5-litre V6 for the C 350; MCT transmission for the C 63 AMG.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

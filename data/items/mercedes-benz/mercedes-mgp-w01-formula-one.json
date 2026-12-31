@@ -16,5 +16,19 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "w01": {
+      "engineType": "Mercedes-Benz FO 108X",
+      "forwardGears": "7",
+      "gearboxType": "semi-automatic carbon-fibre sequential gearbox with reverse gear",
+      "name": "MGP W01",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_MGP_W01"
+        }
+      ]
+    }
+  }
 }

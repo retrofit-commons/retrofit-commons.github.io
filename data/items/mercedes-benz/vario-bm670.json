@@ -3,6 +3,38 @@
   "aliases": [
     "BM670"
   ],
+  "body": {
+    "minibus": {
+      "name": "Minibus",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ]
+    },
+    "truck": {
+      "name": "Truck",
+      "notes": "Two-door and four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ]
+    },
+    "van": {
+      "name": "Van",
+      "notes": "Three-door and four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",

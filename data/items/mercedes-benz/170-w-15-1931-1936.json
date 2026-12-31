@@ -1,5 +1,43 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W15"
+        }
+      ]
+    },
+    "coupe": {
+      "name": "Coupé",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W15"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W15"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W15"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

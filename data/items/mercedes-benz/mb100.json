@@ -1,8 +1,50 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "minibus": {
+      "name": "Minibus",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
+        }
+      ]
+    },
+    "pickup": {
+      "name": "Pickup",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
+        }
+      ]
+    },
+    "van": {
+      "name": "Van",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "MB100",
+  "phase": {
+    "facelift": {
+      "from": "1992",
+      "name": "Facelift",
+      "notes": "W631 model: slanted radiator and a longer front end, partly to improve crash safety. Separately, the original MB100 series grew out of the earlier N1300 through a further facelift.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +52,35 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om615": {
+      "cylinderArrangement": "I4",
+      "displacement": "2.0 L",
+      "engineType": "OM615 diesel",
+      "forwardGears": "4",
+      "gearboxType": "manual",
+      "name": "OM615",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
+        }
+      ]
+    },
+    "om616": {
+      "cylinderArrangement": "I4",
+      "displacement": "2.4 L",
+      "engineType": "OM616 diesel",
+      "forwardGears": "4",
+      "gearboxType": "manual",
+      "name": "OM616",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_MB100"
+        }
+      ]
+    }
+  }
 }

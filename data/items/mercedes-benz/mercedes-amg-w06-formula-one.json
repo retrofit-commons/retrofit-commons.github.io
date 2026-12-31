@@ -16,5 +16,19 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "w06": {
+      "engineType": "Mercedes-Benz PU106B Hybrid",
+      "forwardGears": "8",
+      "gearboxType": "semi-automatic seamless shift sequential gearbox with 8 forward and 1 reverse gears",
+      "name": "W06",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes_F1_W06_Hybrid"
+        }
+      ]
+    }
+  }
 }

@@ -1,5 +1,67 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Standard length; several types of long-bodied cabriolet on the long wheelbase (from 1934).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W21"
+        }
+      ]
+    },
+    "landaulet": {
+      "name": "Landaulet",
+      "notes": "Six-seat, with a cabriolet-style folding roof over the third row only; long wheelbase (from 1934).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W21"
+        }
+      ]
+    },
+    "pullman-saloon": {
+      "name": "Pullman saloon",
+      "notes": "Four-door Pullman-Limousine, long wheelbase (from 1934).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W21"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door, standard length (also listed from 1935); four-door long saloon on the long wheelbase (from 1934).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W21"
+        }
+      ]
+    },
+    "sport-roadster": {
+      "name": "Sport-Roadster",
+      "notes": "Standard length.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W21"
+        }
+      ]
+    },
+    "tourer": {
+      "name": "Tourer",
+      "notes": "Torpedo-bodied Tourenwagen: two-door on the standard length, six-seat on the long wheelbase (from 1934).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W21"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

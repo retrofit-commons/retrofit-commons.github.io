@@ -1,6 +1,25 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kind.schema.json",
   "dimensions": {
+    "body": {
+      "fields": {
+        "code": {
+          "type": "text"
+        }
+      },
+      "name": "Body"
+    },
+    "phase": {
+      "fields": {
+        "from": {
+          "type": "period"
+        },
+        "to": {
+          "type": "period"
+        }
+      },
+      "name": "Phase"
+    },
     "variant": {
       "fields": {
         "acceleration": {

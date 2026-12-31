@@ -1,5 +1,67 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/car.schema.json",
+  "body": {
+    "cabrio-limousine": {
+      "name": "Cabrio-Limousine",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W136"
+        }
+      ]
+    },
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Two-door, two and four seats.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W136"
+        }
+      ]
+    },
+    "pickup": {
+      "name": "Pickup",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W136"
+        }
+      ]
+    },
+    "roadster": {
+      "name": "Roadster",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W136"
+        }
+      ]
+    },
+    "saloon": {
+      "name": "Saloon",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W136"
+        }
+      ]
+    },
+    "van": {
+      "name": "Van",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W136"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

@@ -32,6 +32,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "AMG GT (C190, R190)",
+  "phase": {
+    "facelift": {
+      "from": "2017",
+      "name": "Facelift",
+      "notes": "Also described as a mild facelift for that model year on the base GT; announced alongside the GT C roadster and Edition 50. More power from the M178 engine in the GT and GT S; Panamericana grille standard on all variants.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
@@ -67,6 +80,23 @@
           "url": "https://sportlichleicht.com/models/r190"
         }
       ]
+    },
+    "gt-black-series": {
+      "cylinderArrangement": "V8",
+      "displacement": "4.0-litre (3982 cc)",
+      "engineType": "M178 LS2 twin-turbocharged, flat-plane crankshaft",
+      "forwardGears": "7",
+      "from": "2021",
+      "gearboxType": "dual-clutch",
+      "name": "GT Black Series",
+      "powerKw": 537,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+        }
+      ],
+      "torqueNm": 800
     },
     "gt-c-190-380": {
       "code": "190.380",
@@ -107,6 +137,22 @@
         }
       ]
     },
+    "gt-r-pro": {
+      "cylinderArrangement": "V8",
+      "displacement": "4.0-litre (3982 cc)",
+      "engineType": "M178 twin-turbocharged",
+      "forwardGears": "7",
+      "gearboxType": "dual-clutch",
+      "name": "GT R Pro",
+      "powerKw": 430,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+        }
+      ],
+      "torqueNm": 700
+    },
     "gt-s-190-378": {
       "code": "190.378",
       "engineType": "178.980",
@@ -131,6 +177,43 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/r190"
+        }
+      ]
+    },
+    "gt-track-series": {
+      "from": "2022",
+      "name": "GT Track Series",
+      "powerKw": 540,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+        }
+      ]
+    },
+    "gt3": {
+      "cylinderArrangement": "V8",
+      "displacement": "6208 cc",
+      "engineType": "naturally aspirated M159",
+      "from": "2016",
+      "name": "GT3",
+      "powerHp": 542,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
+        }
+      ]
+    },
+    "gt4": {
+      "engineType": "M178",
+      "from": "2017",
+      "name": "GT4",
+      "ratedOutput": "up to 375 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT"
         }
       ]
     }

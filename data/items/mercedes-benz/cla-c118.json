@@ -32,6 +32,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "CLA (C118, X118)",
+  "phase": {
+    "facelift": {
+      "from": "2023-01",
+      "name": "Facelift",
+      "notes": "The manual transmission was discontinued.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
@@ -170,6 +183,19 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/c118"
+        }
+      ]
+    },
+    "cla-250-e": {
+      "engineType": "M282 plug-in hybrid",
+      "from": "2020",
+      "motorOutput": "75 kW",
+      "name": "CLA 250 e",
+      "powerKw": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA"
         }
       ]
     }

@@ -1,5 +1,16 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "single-decker-rigid-bus": {
+      "name": "Single-decker rigid bus",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Tourrider"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Tourrider",
@@ -10,5 +21,18 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Tourrider"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om-471": {
+      "engineType": "Mercedes-Benz OM 471 diesel (Detroit Diesel DD13)",
+      "gearboxType": "Allison B500R",
+      "name": "Tourrider",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Tourrider"
+        }
+      ]
+    }
+  }
 }

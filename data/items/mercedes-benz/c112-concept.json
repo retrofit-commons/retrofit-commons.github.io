@@ -3,6 +3,18 @@
   "aliases": [
     "C112"
   ],
+  "body": {
+    "coupe": {
+      "name": "Coupé",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C112"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

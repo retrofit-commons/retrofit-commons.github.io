@@ -67,6 +67,36 @@
       ],
       "to": "2027"
     },
+    "amg-gle-53-hybrid": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "2999 cc",
+      "engineType": "hybrid",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLE 53 Hybrid",
+      "ratedOutput": "400 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    },
+    "amg-gle-63": {
+      "cylinderArrangement": "V8",
+      "displacement": "3982 cc",
+      "engineType": "twin-turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLE 63",
+      "powerKw": 420,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    },
     "amg-gle-63-s-4matic": {
       "engineType": "177",
       "from": "2018",
@@ -145,6 +175,21 @@
       ],
       "to": "2027"
     },
+    "gle-350-e": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "1991 cc",
+      "engineType": "plug-in hybrid",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLE 350e",
+      "ratedOutput": "245 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    },
     "gle-350-gle-450-4matic": {
       "engineType": "256",
       "from": "2018",
@@ -158,6 +203,21 @@
       ],
       "to": "2027"
     },
+    "gle-400-e": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "1991 cc",
+      "engineType": "plug-in hybrid",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLE 400e",
+      "ratedOutput": "280 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    },
     "gle-450-4matic-coupe": {
       "engineType": "256",
       "from": "2019",
@@ -170,6 +230,22 @@
         }
       ],
       "to": "2027"
+    },
+    "gle-450-d": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "2927 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "from": "2023",
+      "gearboxType": "9G-Tronic",
+      "name": "GLE 450d",
+      "powerKw": 273,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
     },
     "gle-580-4matic": {
       "engineType": "176",

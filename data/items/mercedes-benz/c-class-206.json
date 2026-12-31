@@ -44,6 +44,18 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "C-Class (W206)",
+  "phase": {
+    "facelift": {
+      "name": "Facelift",
+      "notes": "Unveiled on 17 August 2026. More upright grille with illuminated surround, new bumpers and headlamps, star-shaped rear lamp graphics on the saloon (the estate keeps the earlier rear lamps), newer MBUX on MB.OS, revised steering wheel with physical controls, engines revised ahead of Euro 7 and retuned suspension.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
@@ -206,6 +218,20 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/s206"
+        }
+      ]
+    },
+    "c-350-e": {
+      "cylinderArrangement": "I4",
+      "displacement": "2.0 L",
+      "engineType": "M254 PHEV turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic automatic",
+      "name": "C350e",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)"
         }
       ]
     },

@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "EQA (H243)",
+  "phase": {
+    "facelift": {
+      "from": "2024",
+      "name": "Facelift",
+      "notes": "Revealed in August 2023 for the 2024 model year; orders opened in the first quarter of 2024 and deliveries began in the second. New grille and optional front bumper, new tail lamp graphics, three-spoke steering wheel with capacitive controls, larger infotainment screen, new wheels and colours and Plug & Charge.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQA"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

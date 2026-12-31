@@ -1,8 +1,53 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "cabover-truck": {
+      "name": "Cabover truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Actros",
+  "phase": {
+    "2019-revision": {
+      "name": "2019 Actros",
+      "notes": "Shown in September 2018. Two colour displays in place of the conventional instruments, Android Auto and Apple CarPlay, cameras instead of outside mirrors and Active Drive Assist for semi-automated driving.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "second-generation": {
+      "from": "2003",
+      "name": "Second generation",
+      "notes": "Upgraded interior and exterior parts including bi-xenon headlamps, Euro 3 compliance and a lighter rear axle.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "third-generation": {
+      "from": "2008",
+      "name": "Third generation",
+      "notes": "Appeared as the last facelift of the earlier Actros, with automatic transmission as standard and slightly altered bi-xenon headlamps.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-24",
@@ -10,5 +55,155 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "black-edition": {
+      "engineType": "OM502LA",
+      "name": "Actros Black Edition",
+      "powerPs": 612,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "eactros-300": {
+      "batteryCapacity": "336 kWh (291 kWh usable)",
+      "engineType": "electric",
+      "name": "eActros 300",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "eactros-400": {
+      "batteryCapacity": "448 kWh (388 kWh usable)",
+      "engineType": "electric",
+      "name": "eActros 400",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "eactros-longhaul": {
+      "batteryCapacity": "over 600 kWh",
+      "engineType": "electric",
+      "name": "eActros LongHaul",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om470la": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "10.7 litres",
+      "engineType": "OM470LA diesel",
+      "from": "2011",
+      "gearboxType": "12- or 16-speed Powershift",
+      "name": "OM470LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om471la": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "12.8 litres",
+      "engineType": "OM471LA diesel",
+      "from": "2011",
+      "gearboxType": "12- or 16-speed Powershift",
+      "name": "OM471LA",
+      "ratedOutput": "422 to 530 PS in Euro 6 form",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om473la": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "15.6 litres",
+      "engineType": "OM473LA diesel",
+      "from": "2011",
+      "gearboxType": "12- or 16-speed Powershift",
+      "name": "OM473LA",
+      "ratedOutput": "517 to 625 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om501la": {
+      "cylinderArrangement": "V6",
+      "displacement": "12-litre",
+      "engineType": "OM501LA turbocharged diesel",
+      "forwardGears": "16",
+      "from": "1996",
+      "gearboxType": "manual or automated",
+      "name": "OM501LA",
+      "ratedOutput": "310 to 480 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om502la": {
+      "cylinderArrangement": "V8",
+      "displacement": "16-litre",
+      "engineType": "OM502LA turbocharged diesel",
+      "forwardGears": "16",
+      "from": "1996",
+      "gearboxType": "manual or automated",
+      "name": "OM502LA",
+      "ratedOutput": "350 to 652 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om541la": {
+      "cylinderArrangement": "V6",
+      "displacement": "12-litre",
+      "engineType": "OM541LA",
+      "from": "2008",
+      "gearboxType": "12- or 16-speed Powershift automated manual",
+      "name": "OM541LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    },
+    "om542la": {
+      "cylinderArrangement": "V8",
+      "displacement": "16-litre",
+      "engineType": "OM542LA",
+      "from": "2008",
+      "gearboxType": "12- or 16-speed Powershift automated manual",
+      "name": "OM542LA",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Actros"
+        }
+      ]
+    }
+  }
 }

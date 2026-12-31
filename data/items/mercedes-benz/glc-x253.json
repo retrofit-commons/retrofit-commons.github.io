@@ -32,6 +32,18 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "GLC (X253, C253)",
+  "phase": {
+    "facelift": {
+      "name": "Facelift",
+      "notes": "Unveiled at the 2019 Geneva Motor Show as a 2020 model, with the Coupé following at the 2019 New York show. Updated MBUX with voice activation, new engines, new steering wheel and 12.3-inch digital instrument display.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
@@ -55,6 +67,37 @@
       ],
       "to": "2023-03"
     },
+    "amg-glc-43-facelift": {
+      "cylinderArrangement": "V6",
+      "engineType": "M276",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLC 43",
+      "powerKw": 287,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "amg-glc-43-pre-facelift": {
+      "cylinderArrangement": "six-cylinder",
+      "displacement": "2996 cc",
+      "engineType": "twin-turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLC 43",
+      "powerPs": 367,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "amg-glc-63-4matic-coupe-253-388": {
       "code": "253.388",
       "engineType": "177.980",
@@ -69,6 +112,36 @@
       ],
       "to": "2023-03"
     },
+    "amg-glc-63-facelift": {
+      "cylinderArrangement": "V8",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLC 63",
+      "powerKw": 350,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "amg-glc-63-pre-facelift": {
+      "cylinderArrangement": "V8",
+      "displacement": "3982 cc",
+      "engineType": "twin-turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLC 63",
+      "powerPs": 476,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "amg-glc-63-s-4matic-coupe-253-389": {
       "code": "253.389",
       "engineType": "177.980",
@@ -82,6 +155,36 @@
         }
       ],
       "to": "2023-03"
+    },
+    "amg-glc-63-s-facelift": {
+      "cylinderArrangement": "V8",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLC 63 S",
+      "powerKw": 375,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "amg-glc-63-s-pre-facelift": {
+      "cylinderArrangement": "V8",
+      "displacement": "3982 cc",
+      "engineType": "twin-turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "AMG GLC 63 S",
+      "powerPs": 510,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
     },
     "glc-200-4matic-coupe-253-343": {
       "code": "253.343",
@@ -139,6 +242,22 @@
       ],
       "to": "2021-08"
     },
+    "glc-200-d-facelift": {
+      "displacement": "1950 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 200d",
+      "powerKw": 120,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
     "glc-200-eq-boost-4matic-coupe-253-381": {
       "code": "253.381",
       "engineType": "264.920",
@@ -166,6 +285,36 @@
         }
       ],
       "to": "2023-03"
+    },
+    "glc-200-facelift": {
+      "engineType": "M264",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 200",
+      "powerKw": 145,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "glc-200-pre-facelift": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "1991 cc",
+      "engineType": "turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 200",
+      "powerPs": 184,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
     },
     "glc-220-d-4matic-coupe-253-305": {
       "code": "253.305",
@@ -195,6 +344,36 @@
       ],
       "to": "2023-03"
     },
+    "glc-220-d-facelift": {
+      "displacement": "1950 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 220d",
+      "powerKw": 143,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "glc-220-d-pre-facelift": {
+      "displacement": "2143 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 220d",
+      "powerPs": 170,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "glc-250-4matic-coupe-253-346": {
       "code": "253.346",
       "engineType": "274.920",
@@ -223,6 +402,35 @@
       ],
       "to": "2019-04"
     },
+    "glc-250-d-pre-facelift": {
+      "displacement": "2143 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 250d",
+      "powerPs": 204,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
+    "glc-250-pre-facelift": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "1991 cc",
+      "engineType": "turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 250",
+      "powerPs": 211,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "glc-300-4matic-coupe-253-349": {
       "code": "253.349",
       "engineType": "274.920",
@@ -236,6 +444,21 @@
         }
       ],
       "to": "2019-05"
+    },
+    "glc-300-4matic-facelift": {
+      "engineType": "M264",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 300 4MATIC",
+      "powerKw": 190,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
     },
     "glc-300-d-4matic-coupe-253-319": {
       "code": "253.319",
@@ -251,6 +474,22 @@
       ],
       "to": "2023-03"
     },
+    "glc-300-d-facelift": {
+      "displacement": "1950 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 300d",
+      "powerKw": 180,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
     "glc-300-de-4matic-coupe-253-311": {
       "code": "253.311",
       "engineType": "654.920",
@@ -264,6 +503,23 @@
         }
       ],
       "to": "2023-03"
+    },
+    "glc-300-de-facelift": {
+      "engineType": "plug-in hybrid diesel",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "motorOutput": "77 kW",
+      "name": "GLC 300de",
+      "powerKw": 143,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "systemOutput": "225 kW combined",
+      "to": "2022"
     },
     "glc-300-e-4matic-coupe-253-353": {
       "code": "253.353",
@@ -279,6 +535,20 @@
       ],
       "to": "2023-03"
     },
+    "glc-300-e-facelift": {
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 300e",
+      "ratedOutput": "245 kW",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
     "glc-300-eq-boost-4matic-coupe-253-384": {
       "code": "253.384",
       "engineType": "264.920",
@@ -292,6 +562,36 @@
         }
       ],
       "to": "2023-03"
+    },
+    "glc-300-facelift": {
+      "engineType": "M274",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 300",
+      "powerKw": 155,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "glc-300-pre-facelift": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "1991 cc",
+      "engineType": "turbo",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 300",
+      "powerPs": 245,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
     },
     "glc-350-d-4matic-coupe-253-325": {
       "code": "253.325",
@@ -307,6 +607,21 @@
       ],
       "to": "2019-04"
     },
+    "glc-350-d-pre-facelift": {
+      "cylinderArrangement": "V6",
+      "displacement": "2987 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 350d",
+      "powerPs": 258,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "glc-350-e-4matic-coupe-253-354": {
       "code": "253.354",
       "engineType": "274.920",
@@ -321,6 +636,19 @@
       ],
       "to": "2019-04"
     },
+    "glc-350-e-pre-facelift": {
+      "cylinderArrangement": "inline-four",
+      "displacement": "1991 cc",
+      "engineType": "turbo plug-in hybrid",
+      "name": "GLC 350e",
+      "ratedOutput": "320 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
+    },
     "glc-400-d-4matic-coupe-253-323": {
       "code": "253.323",
       "engineType": "656.929",
@@ -334,6 +662,35 @@
         }
       ],
       "to": "2023-03"
+    },
+    "glc-400-d-facelift": {
+      "cylinderArrangement": "six-cylinder",
+      "displacement": "2925 cc",
+      "engineType": "diesel",
+      "forwardGears": "9",
+      "from": "2020",
+      "gearboxType": "9G-Tronic",
+      "name": "GLC 400d",
+      "powerKw": 243,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ],
+      "to": "2022"
+    },
+    "glc-f-cell": {
+      "engineType": "electric motor fed by a fuel cell and battery",
+      "from": "2018",
+      "motorOutput": "211 PS",
+      "name": "GLC F-CELL",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC"
+        }
+      ]
     }
   }
 }

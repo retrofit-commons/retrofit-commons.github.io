@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "M-Class and GLE (W166)",
+  "phase": {
+    "facelift": {
+      "from": "2015",
+      "name": "Facelift",
+      "notes": "Released in 2015 and shown at the New York Auto Show in April; the M-Class was renamed GLE at this point.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

@@ -19,5 +19,37 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "w154-m154": {
+      "cylinderArrangement": "V12",
+      "displacement": "3-litre (2961 cc)",
+      "engineType": "M154 supercharged",
+      "forwardGears": "5",
+      "from": "1938",
+      "gearboxType": "manual",
+      "name": "W154 (M154)",
+      "ratedOutput": "about 425 to 474 hp",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W154"
+        }
+      ]
+    },
+    "w154-m163": {
+      "engineType": "M163, two-stage supercharging",
+      "forwardGears": "5",
+      "from": "1939",
+      "gearboxType": "manual",
+      "name": "W154 (M163)",
+      "ratedOutput": "476 bhp at 7,800 rpm on the test bed",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W154"
+        }
+      ]
+    }
+  }
 }

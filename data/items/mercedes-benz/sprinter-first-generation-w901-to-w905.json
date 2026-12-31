@@ -3,10 +3,65 @@
   "aliases": [
     "W903"
   ],
+  "body": {
+    "minibus": {
+      "name": "Minibus",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "pickup": {
+      "name": "Pickup",
+      "notes": "Two-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "van": {
+      "name": "Van",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Sprinter, first generation (W901 to W905)",
+  "phase": {
+    "2000-update": {
+      "from": "2000",
+      "name": "2000 styling update",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "2002-update": {
+      "from": "2002",
+      "name": "2002 styling update",
+      "notes": "Technical changes included standard electronic stability control from 2002.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-26",
@@ -21,6 +76,138 @@
   ],
   "type": "item",
   "variant": {
+    "m-111": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2295 cc",
+      "engineType": "M 111 petrol",
+      "name": "214, 314, 414",
+      "powerPs": 143,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "maxion-hsd": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2.5-litre",
+      "engineType": "Maxion HSD diesel",
+      "name": "Maxion HSD (Brazil and Argentina)",
+      "ratedOutput": "95 or 115 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-601": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2299 cc",
+      "engineType": "OM 601 diesel",
+      "name": "208 D to 408 D",
+      "powerPs": 79,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-602-102-ps": {
+      "cylinderArrangement": "five-cylinder",
+      "displacement": "2874 cc",
+      "engineType": "OM 602 diesel",
+      "name": "210 D to 412 D (102 PS)",
+      "powerPs": 102,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-602-122-ps": {
+      "cylinderArrangement": "five-cylinder",
+      "displacement": "2874 cc",
+      "engineType": "OM 602 diesel",
+      "name": "210 D to 412 D (122 PS)",
+      "powerPs": 122,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-602-129-hp": {
+      "engineType": "OM 602 turbodiesel",
+      "name": "OM 602 turbodiesel (129 hp)",
+      "powerHp": 129,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-611-109-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 611 diesel",
+      "from": "2000",
+      "name": "OM 611 CDI (109 PS)",
+      "powerPs": 109,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-611-129-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 611 diesel",
+      "from": "2000",
+      "name": "OM 611 CDI (129 PS)",
+      "powerPs": 129,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-611-82-ps": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "2148 cc",
+      "engineType": "OM 611 diesel",
+      "from": "2000",
+      "name": "OM 611 CDI (82 PS)",
+      "powerPs": 82,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
+    "om-612-om-647": {
+      "cylinderArrangement": "five-cylinder",
+      "displacement": "2685 cc",
+      "engineType": "OM 612 or OM 647 diesel",
+      "from": "2000",
+      "name": "OM 612 or OM 647 CDI",
+      "powerPs": 156,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+        }
+      ]
+    },
     "sprinter-first-generation-w901-to-w905": {
       "engineLayout": "FR layout; F4 layout",
       "engineType": "Phase I 1995–2000:; 2.3L I4 \"OM601\" 79 hp Diesel; 2.9L I5 \"OM602\" 102 hp Turbodiesel; 2.9L I5 \"OM602\" 129 hp Turbodiesel; 2.3L I4 \"M111\" 143 hp DOHC 16v MPI; 2.5L I4 \"Maxion HSD\" 95–115 hp Turbodiesel (derived from 300Tdi, Argentina); Phase II 2000–2006:; 2.1L I4 \"OM611\" 82 hp CDI; 2.1L I4 \"OM611\" 109 hp CDI; 2.1L I4 \"OM611\" 129 hp CDI; 2.7L I5 \"OM612\"/\"OM647\" 156 hp CDI; 2.3L I4 \"M111\" 143 hp DOHC 16V MPI",

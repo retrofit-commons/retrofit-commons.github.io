@@ -44,6 +44,32 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "123 series",
+  "phase": {
+    "second-series": {
+      "from": "1979-08",
+      "name": "Second series",
+      "notes": "Smaller steering wheel, smoother toggle switches, altered belt buckles and smaller headrests. Within this period the W126 S-Class climate control panel was adopted (1981 model year) and a five-speed manual gearbox followed in February 1982, not offered in North America or with the 3-litre turbodiesel.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+        }
+      ],
+      "to": "1982-08"
+    },
+    "third-series": {
+      "from": "1982-09",
+      "name": "Third series",
+      "notes": "Rectangular headlights and power steering standard, reshaped front seat backs for more rear knee room, less wind noise at the roof trim, no chrome on the air vents and an optional driver's airbag.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+        }
+      ],
+      "to": "1986-01"
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

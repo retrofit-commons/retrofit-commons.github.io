@@ -32,6 +32,28 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "R-Class (W251)",
+  "phase": {
+    "2007-update": {
+      "name": "2007 update",
+      "notes": "Changes announced in May 2007 added engine choices and rear-wheel drive on selected versions.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R-Class"
+        }
+      ]
+    },
+    "facelift": {
+      "name": "Facelift",
+      "notes": "Shown at the 2010 New York show, for the 2011 model year. Altered front and rear ends, grille, mirrors and tail lamps.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R-Class"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

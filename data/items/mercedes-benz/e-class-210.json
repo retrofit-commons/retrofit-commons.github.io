@@ -32,6 +32,41 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "E-Class (W210)",
+  "phase": {
+    "common-rail-diesels": {
+      "from": "1998-06",
+      "name": "Common-rail diesels",
+      "notes": "Common-rail OM611 diesels.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
+        }
+      ]
+    },
+    "facelift": {
+      "from": "1999-08",
+      "name": "Facelift",
+      "notes": "Major facelift for the 2000 model year: changed front end, bumpers, tail lamps, mirrors and interior, multifunction steering wheel, standard ESP and window airbags, revised diesels and a six-speed manual in place of the five-speed on engines up to 2.8 litres.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
+        }
+      ]
+    },
+    "minor-update": {
+      "from": "1997-03",
+      "name": "Minor update",
+      "notes": "Radio-frequency keyless locking with electronic drive authorisation; standard Brake Assist, traction control and front side airbags; flexible service intervals; M112 V6 engines in place of M104 straight-sixes.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W210)"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

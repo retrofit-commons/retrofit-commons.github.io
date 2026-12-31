@@ -44,6 +44,30 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "Stroke 8 (W114, W115)",
+  "phase": {
+    "facelift": {
+      "from": "1973-08",
+      "name": "Facelift",
+      "notes": "W114: lower bonnet line, lower and wider radiator grille, one front bumper in place of two and lower headlamps.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W114"
+        }
+      ]
+    },
+    "major-facelift": {
+      "from": "1974",
+      "name": "Major facelift",
+      "notes": "W114 and W115: revised engine and transmission choices, including a 230 (M115 enlarged to 2.3 litres) in place of the 220.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W114"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

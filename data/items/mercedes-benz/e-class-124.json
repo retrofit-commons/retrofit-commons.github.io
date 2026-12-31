@@ -56,6 +56,30 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "W124 series",
+  "phase": {
+    "facelift": {
+      "from": "1989-09",
+      "name": "Facelift",
+      "notes": "1990 model year in the United States. Side cladding panels with chrome strip, chrome details and body-coloured mirrors; coincided with the arrival of the 24-valve M104 engine.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+        }
+      ]
+    },
+    "second-facelift": {
+      "from": "1993-08",
+      "name": "Second facelift",
+      "notes": "More extensive: the car took the E-Class name, with a new front end whose grille is integrated into the bonnet and revised lamps and boot lid.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

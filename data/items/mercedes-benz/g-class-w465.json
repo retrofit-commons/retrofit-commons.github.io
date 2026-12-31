@@ -19,5 +19,72 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_vehicles"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "g-450-d": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "3.0-litre (2990 cc)",
+      "engineType": "OM656 diesel, 48-volt hybrid system",
+      "forwardGears": "9",
+      "from": "2024",
+      "gearboxType": "automatic",
+      "name": "G 450 d",
+      "ratedOutput": "270 kW plus 15 kW hybrid assistance",
+      "ratedTorque": "750 Nm plus 200 Nm",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    },
+    "g-500-g-550": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "3.0-litre (2999 cc)",
+      "engineType": "M256 turbo, 48-volt hybrid system",
+      "forwardGears": "9",
+      "from": "2024",
+      "gearboxType": "automatic",
+      "name": "G 500/G 550",
+      "ratedOutput": "330 kW plus 15 kW hybrid assistance",
+      "ratedTorque": "560 Nm plus 200 Nm",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    },
+    "g-580-with-eq-technology": {
+      "engineType": "four electric motors",
+      "forwardGears": "2",
+      "from": "2024",
+      "name": "G 580 with EQ Technology",
+      "powerKw": 432,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ],
+      "torqueNm": 1165
+    },
+    "g-63": {
+      "cylinderArrangement": "V8",
+      "displacement": "4.0-litre (3982 cc)",
+      "engineType": "M177 turbo, 48-volt hybrid system",
+      "forwardGears": "9",
+      "from": "2024",
+      "gearboxType": "AMG Speedshift TCT automatic",
+      "name": "G 63",
+      "ratedOutput": "430 kW plus 15 kW hybrid assistance",
+      "ratedTorque": "850 Nm plus 200 Nm",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    }
+  }
 }

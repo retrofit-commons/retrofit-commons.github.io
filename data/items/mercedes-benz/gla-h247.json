@@ -29,6 +29,21 @@
   ],
   "type": "item",
   "variant": {
+    "gla-180": {
+      "displacement": "1.3-litre (1332 cc)",
+      "engineType": "M282",
+      "forwardGears": "7",
+      "from": "2020",
+      "gearboxType": "7G-DCT",
+      "name": "GLA 180",
+      "powerKw": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
+        }
+      ]
+    },
     "gla-180-d": {
       "engineType": "654",
       "from": "2020",
@@ -37,6 +52,34 @@
         {
           "retrieved": "2026-12-24",
           "url": "https://sportlichleicht.com/models/h247"
+        }
+      ]
+    },
+    "gla-200": {
+      "displacement": "1.3-litre (1332 cc)",
+      "engineType": "M282",
+      "forwardGears": "7",
+      "from": "2020",
+      "gearboxType": "7G-DCT",
+      "name": "GLA 200",
+      "powerKw": 120,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
+        }
+      ]
+    },
+    "gla-200-4matic": {
+      "displacement": "1.3-litre (1332 cc)",
+      "engineType": "M282",
+      "from": "2020",
+      "name": "GLA 200 4MATIC",
+      "powerKw": 120,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
         }
       ]
     },
@@ -95,6 +138,20 @@
         }
       ]
     },
+    "gla-250-e": {
+      "engineType": "M282 plug-in hybrid",
+      "forwardGears": "8",
+      "gearboxType": "dual-clutch",
+      "motorOutput": "75 kW",
+      "name": "GLA 250 e",
+      "powerKw": 116,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
+        }
+      ]
+    },
     "gla-35-4matic": {
       "engineType": "260",
       "from": "2020",
@@ -105,6 +162,36 @@
           "url": "https://sportlichleicht.com/models/h247"
         }
       ]
+    },
+    "gla-45": {
+      "engineType": "M139",
+      "forwardGears": "8",
+      "from": "2020",
+      "gearboxType": "dual-clutch",
+      "name": "AMG GLA 45",
+      "powerKw": 285,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
+        }
+      ],
+      "to": "2024"
+    },
+    "gla-45-s": {
+      "engineType": "M139",
+      "forwardGears": "8",
+      "from": "2020",
+      "gearboxType": "dual-clutch",
+      "name": "AMG GLA 45 S",
+      "powerKw": 310,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLA"
+        }
+      ],
+      "to": "2024"
     }
   }
 }

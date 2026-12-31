@@ -44,6 +44,30 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "S-Class (W140)",
+  "phase": {
+    "1995-update": {
+      "from": "1995",
+      "name": "1995 update",
+      "notes": "Two-tone exterior became single-colour, low-beam xenon headlamps added and rear indicator lenses became clear; this change later arrived as 1996.5 models in Europe and 1997 models in the United States.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+        }
+      ]
+    },
+    "update": {
+      "from": "1994-04",
+      "name": "Update",
+      "notes": "Shown in Geneva in March 1994 and on sale in April 1994.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W140"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",

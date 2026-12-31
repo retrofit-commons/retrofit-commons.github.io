@@ -3,6 +3,48 @@
   "aliases": [
     "W460"
   ],
+  "body": {
+    "cabriolet": {
+      "name": "Cabriolet",
+      "notes": "Two-door, short wheelbase convertible.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    },
+    "chassis-cab": {
+      "name": "Chassis cab",
+      "notes": "Two-door cab chassis (pickup truck).",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    },
+    "estate": {
+      "name": "Estate",
+      "notes": "Station wagon: three-door short wheelbase, three-door long wheelbase and five-door long wheelbase.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    },
+    "panel-van": {
+      "name": "Panel van",
+      "notes": "Three-door, short or long wheelbase.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",

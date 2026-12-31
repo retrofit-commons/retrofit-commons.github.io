@@ -3,11 +3,35 @@
   "aliases": [
     "Kurzhauber"
   ],
+  "body": {
+    "chassis-cab": {
+      "name": "Chassis cab",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    }
+  },
   "configurationsPartial": true,
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Kurzhauber short-bonnet trucks",
   "notes": "Produced from 1959. The list of trucks names a longer-bonnet form as well.",
+  "phase": {
+    "facelift": {
+      "from": "1982",
+      "name": "Facelift",
+      "notes": "Trucks built in Brazil only: squared-off black plastic grille holding rectangular headlamps.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-30",
@@ -20,5 +44,165 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Mercedes-Benz_trucks"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "1924": {
+      "engineType": "OM 355 LA",
+      "gearboxType": "ZF",
+      "name": "1924",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "2624": {
+      "engineType": "OM 355 LA",
+      "gearboxType": "ZF",
+      "name": "2624",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-1013-north-america": {
+      "engineType": "OM 352",
+      "name": "L 1013 (North America)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-1113-north-america": {
+      "engineType": "OM 352",
+      "name": "L 1113 (North America)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-1116-north-america": {
+      "engineType": "turbocharged OM 352A",
+      "name": "L 1116 (North America)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-1316-north-america": {
+      "engineType": "turbocharged OM 352A",
+      "name": "L 1316 (North America)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-1418-north-america": {
+      "cylinderArrangement": "inline-five",
+      "displacement": "9.6-litre",
+      "engineType": "OM 355/5",
+      "name": "L 1418 (North America)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-323": {
+      "cylinderArrangement": "inline-six",
+      "engineType": "diesel",
+      "name": "L 323",
+      "powerPs": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-327": {
+      "cylinderArrangement": "inline-six",
+      "engineType": "diesel",
+      "name": "L 327",
+      "powerPs": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-332-b": {
+      "cylinderArrangement": "six-cylinder",
+      "engineType": "diesel",
+      "name": "L 332 B (later L 334 B)",
+      "ratedOutput": "172 to 180 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-337": {
+      "cylinderArrangement": "six-cylinder",
+      "engineType": "diesel",
+      "name": "L 337",
+      "ratedOutput": "172 to 180 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "l-lp-1113-b": {
+      "cylinderArrangement": "inline-six",
+      "displacement": "5675 cc",
+      "engineType": "OM 352 direct-injection diesel",
+      "from": "1967",
+      "name": "L/LP 1113 B",
+      "powerPs": 130,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "ls-1418-north-america": {
+      "cylinderArrangement": "inline-five",
+      "displacement": "9.6-litre",
+      "engineType": "OM 355/5",
+      "name": "LS 1418 (North America)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    },
+    "om-366-north-america": {
+      "engineType": "OM 366",
+      "name": "OM 366 family (North America, later listings)",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_short-bonnet_trucks"
+        }
+      ]
+    }
+  }
 }

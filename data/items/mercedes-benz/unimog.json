@@ -1,5 +1,34 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "dump-truck": {
+      "name": "Dump truck",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "pickup": {
+      "name": "Pickup",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "tractor-unit": {
+      "name": "Tractor unit",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Unimog",
@@ -10,5 +39,189 @@
       "url": "https://en.wikipedia.org/wiki/Unimog"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "403": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "3.8-litre",
+      "name": "403",
+      "powerPs": 54,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "406-416-om-312": {
+      "cylinderArrangement": "six-cylinder",
+      "engineType": "OM 312",
+      "from": "1963",
+      "name": "406/416 (OM 312)",
+      "powerPs": 65,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "406-416-om-352": {
+      "engineType": "OM 352 direct-injection",
+      "from": "1964",
+      "name": "406/416 (OM 352)",
+      "ratedOutput": "65 to 84 PS; 110 PS in the 416",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "421": {
+      "displacement": "2.2-litre",
+      "engineType": "diesel",
+      "name": "421",
+      "powerPs": 40,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "424": {
+      "from": "1976",
+      "name": "424 series",
+      "powerKw": 124,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "425": {
+      "engineType": "OM 352",
+      "from": "1974",
+      "name": "425",
+      "ratedOutput": "120 PS, later 125 PS",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "m-130": {
+      "engineType": "M 130 petrol",
+      "name": "M 130",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "m-136": {
+      "engineType": "M 136 petrol",
+      "name": "M 136",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "m-180": {
+      "engineType": "M 180 petrol",
+      "name": "M 180",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-312": {
+      "engineType": "OM 312 diesel",
+      "name": "OM 312",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-314": {
+      "engineType": "OM 314 diesel",
+      "name": "OM 314",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-352": {
+      "engineType": "OM 352 diesel",
+      "name": "OM 352",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-353": {
+      "engineType": "OM 353 diesel",
+      "name": "OM 353",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-615": {
+      "engineType": "OM 615 diesel",
+      "name": "OM 615",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-616": {
+      "engineType": "OM 616 diesel",
+      "name": "OM 616",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-621": {
+      "engineType": "OM 621 diesel",
+      "name": "OM 621",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    },
+    "om-636": {
+      "engineType": "OM 636 diesel",
+      "name": "OM 636",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Unimog"
+        }
+      ]
+    }
+  }
 }

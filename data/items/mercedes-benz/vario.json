@@ -1,5 +1,37 @@
 {
   "$schema": "https://retrofit-commons.github.io/schema/kinds/commercial-vehicle.schema.json",
+  "body": {
+    "minibus": {
+      "name": "Minibus",
+      "notes": "Four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ]
+    },
+    "truck": {
+      "name": "Truck",
+      "notes": "Two-door and four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ]
+    },
+    "van": {
+      "name": "Van",
+      "notes": "Three-door and four-door.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ]
+    }
+  },
   "kind": "kinds/commercial-vehicle",
   "maker": "organisations/mercedes-benz",
   "name": "Vario",
@@ -10,5 +42,127 @@
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
     }
   ],
-  "type": "item"
+  "type": "item",
+  "variant": {
+    "om-602-de-la-90-kw": {
+      "cylinderArrangement": "five-cylinder",
+      "displacement": "2874 cc",
+      "engineType": "OM 602 DE LA turbo diesel",
+      "from": "1996",
+      "name": "512D, 612D, 812D",
+      "powerKw": 90,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2001"
+    },
+    "om-904-la-100-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "1996",
+      "name": "OM 904 LA (100 kW)",
+      "powerKw": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2006"
+    },
+    "om-904-la-110-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "2001",
+      "name": "OM 904 LA (110 kW)",
+      "powerKw": 110,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2006"
+    },
+    "om-904-la-112-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "1998",
+      "name": "OM 904 LA (112 kW)",
+      "powerKw": 112,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2001"
+    },
+    "om-904-la-115-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "2009",
+      "name": "OM 904 LA (115 kW)",
+      "powerKw": 115,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2013"
+    },
+    "om-904-la-130-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "2003",
+      "name": "OM 904 LA (130 kW)",
+      "powerKw": 130,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2013"
+    },
+    "om-904-la-75-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "1996",
+      "name": "OM 904 LA (75 kW)",
+      "powerKw": 75,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2001"
+    },
+    "om-904-la-95-kw": {
+      "cylinderArrangement": "four-cylinder",
+      "displacement": "4249 cc",
+      "engineType": "OM 904 LA turbo diesel",
+      "from": "2006",
+      "name": "OM 904 LA (95 kW)",
+      "powerKw": 95,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Vario"
+        }
+      ],
+      "to": "2013"
+    }
+  }
 }

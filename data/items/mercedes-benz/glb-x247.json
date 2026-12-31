@@ -20,6 +20,19 @@
   "kind": "kinds/car",
   "maker": "organisations/mercedes-benz",
   "name": "GLB (X247)",
+  "phase": {
+    "facelift": {
+      "from": "2023",
+      "name": "Facelift",
+      "notes": "For the 2024 model year. New headlamps and tail lamps, updated MBUX with wireless Apple CarPlay and Android Auto, 48-volt mild-hybrid system and new colour and wheel choices.",
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ]
+    }
+  },
   "sources": [
     {
       "retrieved": "2026-12-23",
@@ -29,6 +42,36 @@
   ],
   "type": "item",
   "variant": {
+    "glb-180": {
+      "displacement": "1.3-litre (1332 cc)",
+      "engineType": "M282",
+      "forwardGears": "7",
+      "from": "2019",
+      "gearboxType": "7G-DCT",
+      "name": "GLB 180",
+      "powerKw": 100,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ]
+    },
+    "glb-180-d": {
+      "displacement": "2.0-litre (1951 cc)",
+      "engineType": "OM654 diesel",
+      "forwardGears": "8",
+      "from": "2019",
+      "gearboxType": "dual-clutch",
+      "name": "GLB 180 d",
+      "powerKw": 85,
+      "sources": [
+        {
+          "retrieved": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLB"
+        }
+      ]
+    },
     "glb-200": {
       "engineType": "282",
       "from": "2019",
