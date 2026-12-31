@@ -1,0 +1,18 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/resource.schema.json",
+  "name": "Mercedes-Benz Classic Parts Search, series 140",
+  "publisher": "organisations/mercedes-benz",
+  "resourceType": "other",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Mercedes-Benz Classic Parts Search",
+      "url": "https://partssearch.mercedes-benz-classic.com/series/detail/140"
+    }
+  ],
+  "type": "resource",
+  "url": "https://partssearch.mercedes-benz-classic.com/series/detail/140",
+  "when": [
+    "items/mercedes-benz/s-class-140"
+  ]
+}
