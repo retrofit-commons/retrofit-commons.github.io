@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 760,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De remslangen op de achteras kunnen doorschuren tegen omliggende onderdelen."
+  ],
+  "code": "NL-MGP250091",
+  "date": "2025-04-10",
+  "name": "Brakes (Netherlands MGP250091)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, CLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250091"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

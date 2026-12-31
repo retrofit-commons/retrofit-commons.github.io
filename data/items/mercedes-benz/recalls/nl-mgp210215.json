@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 186,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Door een ontoereikende massaverbinding kan de passagiersairbag bij een eventuele elektrostatische lading mogelijk onbedoeld worden geactiveerd."
+  ],
+  "code": "NL-MGP210215",
+  "date": "2021-05-03",
+  "name": "Occupant protection (Netherlands MGP210215)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210215"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 149,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De paraboolveer op de achteras is onvoldoende sterk geproduceerd. Hierdoor kan de veer breken."
+  ],
+  "code": "NL-MGP150208",
+  "date": "2015-07-03",
+  "name": "Suspension (Netherlands MGP150208)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ATEGO and no model year or body code, so this is placed on the vehicles of those lines in production from 2009 to 2015, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP150208"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/atego"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 101,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De schroefbevestiging van de tankspanband is mogelijk niet goed vastgeschroefd. Als gevolg kan de brandstoftank losraken en met de draaiende aandrijfas in contact komen."
+  ],
+  "code": "NL-MGP240064",
+  "date": "2024-02-28",
+  "name": "Other (Netherlands MGP240064)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE PLUG-IN-HYBRID and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240064"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

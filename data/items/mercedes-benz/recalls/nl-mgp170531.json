@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 253,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De linker voorremleiding kan tijdens de montage beschadigd zijn. Hierdoor kan in de remleiding een vernauwing zijn ontstaan."
+  ],
+  "code": "NL-MGP170531",
+  "date": "2017-11-27",
+  "name": "Brakes (Netherlands MGP170531)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names VITO and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170531"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

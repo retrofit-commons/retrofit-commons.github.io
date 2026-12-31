@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1951,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij voertuigen gebouwd tussen maart 2014 en mei 2014 kunnen bij de activatie van de passagiersairbag, aan de voorzijde, delen van de airbagmodule losraken."
+  ],
+  "code": "NL-MGP140165",
+  "date": "2014-07-30",
+  "name": "Occupant protection (Netherlands MGP140165)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SL, SLK and no model year or body code, so this is placed on the vehicles of those lines in production from 2008 to 2014, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP140165"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r230",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/slk-r171",
+    "items/mercedes-benz/slk-r172"
+  ]
+}

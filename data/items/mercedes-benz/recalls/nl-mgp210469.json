@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 69,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De massaverbinding van de 48V-kabelboom aan de voertuigcarrosserie kan losraken, waarbij vonkoverslag kan optreden."
+  ],
+  "code": "NL-MGP210469",
+  "date": "2021-09-21",
+  "name": "Electrical system (Netherlands MGP210469)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210469"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

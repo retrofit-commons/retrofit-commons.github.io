@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 12,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De kabelboom van de achteras kan beschadigd raken door een foutieve bevestiging."
+  ],
+  "code": "NL-MGP240073",
+  "date": "2024-03-14",
+  "name": "Electrical system (Netherlands MGP240073)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240073"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

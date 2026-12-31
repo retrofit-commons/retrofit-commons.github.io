@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2612,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het 48-volt massapunt in de motorruimte is mogelijk niet goed bevestigd. Hierdoor kan de elektrische overgangsweerstand toenemen aan het verbindingspunt."
+  ],
+  "code": "NL-MGP240071",
+  "date": "2024-03-07",
+  "name": "Electrical system (Netherlands MGP240071)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLS, E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240071"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

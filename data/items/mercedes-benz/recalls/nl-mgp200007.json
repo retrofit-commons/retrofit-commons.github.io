@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4783,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De middelste achter veiligheidsgordelsluiting is mogelijk niet correct bevestigd. De veiligheidsriemgordelsluiting wordt in dit geval alleen op zijn plaats worden gehouden door de zitbank."
+  ],
+  "code": "NL-MGP200007",
+  "date": "2020-01-03",
+  "name": "Occupant protection (Netherlands MGP200007)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200007"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3460,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Mogelijk zijn te lange schokdempers op de achteras gemonteerd. Bij volledig uitveren van de achteras kan kracht worden uitgeoefend op de remslangen. Hierdoor kan de remleiding aan de wielzijde losraken."
+  ],
+  "code": "NL-MGP190185",
+  "date": "2019-04-04",
+  "name": "Brakes (Netherlands MGP190185)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190185"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

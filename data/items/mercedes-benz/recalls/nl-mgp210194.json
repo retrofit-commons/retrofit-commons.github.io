@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 249689,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bevestigingsklem van de gasleidingen van het inertiseringssysteem kan mogelijk zijn klemkracht verliezen."
+  ],
+  "code": "NL-MGP210194",
+  "date": "2021-04-14",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP210194)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210194"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

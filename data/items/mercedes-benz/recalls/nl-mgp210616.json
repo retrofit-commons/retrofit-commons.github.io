@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 51049,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het NOx-emissiegedrag is verhoogd."
+  ],
+  "code": "NL-MGP210616",
+  "date": "2021-12-17",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP210616)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, B-KLASSE, G-KLASSE, S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210616"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

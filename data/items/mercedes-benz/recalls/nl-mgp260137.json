@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 46,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De zijdelingse korteafstandsradarsystemen zijn niet goed ingesteld waardoor de automatische rijhulpsystemen niet goed werken."
+  ],
+  "code": "NL-MGP260137",
+  "date": "2026-04-17",
+  "name": "Electrical system (Netherlands MGP260137)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AROCS, ATEGO and no model year or body code, so this is placed on the vehicles of those lines in production from 2020 to 2026, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP260137"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego"
+  ]
+}

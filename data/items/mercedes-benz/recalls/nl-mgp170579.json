@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 47,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bevestigingsbouten van de veiligheidsgordels aan de linkerkant van het voertuig zijn mogelijk niet correct vastgedraaid."
+  ],
+  "code": "NL-MGP170579",
+  "date": "2017-11-20",
+  "name": "Occupant protection (Netherlands MGP170579)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CITAN and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170579"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415"
+  ]
+}

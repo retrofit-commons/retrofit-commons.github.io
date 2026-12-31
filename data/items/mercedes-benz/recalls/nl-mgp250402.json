@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3088,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De electronische rij-assistentie (o.a. actieve remassistentie, spoor assistentie, Distronic), kan zonder enige waarschuwing, gedeactiveerd worden door onjuiste software."
+  ],
+  "code": "NL-MGP250402",
+  "date": "2026-01-12",
+  "name": "Electrical system (Netherlands MGP250402)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2020 to 2026, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250402"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

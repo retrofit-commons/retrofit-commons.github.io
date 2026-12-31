@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 79,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Door een softwarefout in de Airmatic-regeleenheid zal de carrosserie bij een verhoogd voertuigniveau van de  Airmatic pas bij een snelheid van 80 km/h in plaats van bij 60 km/h verlaagd worden."
+  ],
+  "code": "NL-MGP160015",
+  "date": "2016-01-13",
+  "name": "Suspension (Netherlands MGP160015)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ML and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160015"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

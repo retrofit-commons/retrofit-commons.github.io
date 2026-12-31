@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 557209,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het drijfgas van de bestuurders en passagiersairbag is mogelijk door blootstelling aan een hoge vochtigheidsgraad en een hoge temperatuur aangetast. Hierdoor kunnen de gasgeneratoren van de airbag mogelijk overmatige interne druk creëren."
+  ],
+  "code": "NL-MGP220263",
+  "date": "2022-07-14",
+  "name": "Occupant protection (Netherlands MGP220263)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG SLS, C-KLASSE, E-KLASSE, GLK and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220263"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

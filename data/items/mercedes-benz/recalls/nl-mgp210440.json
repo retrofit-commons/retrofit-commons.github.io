@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 557,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De stekkerbevestiging van de zij-crashsensoren kan mogelijk losraken tijdens de levensduur van het voertuig."
+  ],
+  "code": "NL-MGP210440",
+  "date": "2021-09-06",
+  "name": "Occupant protection (Netherlands MGP210440)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, CLS, E-KLASSE, EQC, GLC, S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210440"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

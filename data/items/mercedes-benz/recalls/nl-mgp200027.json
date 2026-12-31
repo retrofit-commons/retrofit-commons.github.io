@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5806,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bladveren op de achteras kunnen breken."
+  ],
+  "code": "NL-MGP200027",
+  "date": "2020-01-23",
+  "name": "Suspension (Netherlands MGP200027)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SPRINTER and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200027"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

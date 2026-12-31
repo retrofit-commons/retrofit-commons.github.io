@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2549,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij gebruik  als vuilniswagen, kan door veelvuldig in- en uitstappen, het gordelslot meer dan 90 graden verbuigen. Hierdoor kunnen de staaldraden van de gordelslotbevestigingskabel breken."
+  ],
+  "code": "NL-MGP170341",
+  "date": "2017-06-30",
+  "name": "Occupant protection (Netherlands MGP170341)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ECONIC and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170341"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/econic"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 130,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De afdekkap van de accu-aansluitpunten van de stuurbekrachtigingspomp op de sleepas heeft geen afvoer waardoor regen- en spatwater blijft staan wat corrosie kan veroorzaken aan de accuverbindingspunten."
+  ],
+  "code": "NL-MGP250213",
+  "date": "2025-06-26",
+  "name": "Electrical system (Netherlands MGP250213)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-ACTROS, E-ECONIC and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250213"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/econic"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 128,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bevestigingen tussen de stabilisator en stabilisatorstang die dient voor de geleidingsfunctie van de cabineophanging (in rij- en zijwaarts richting) kunnen mogelijk niet met het vereiste aanhaalmoment zijn vastgedraaid."
+  ],
+  "code": "NL-MGP210431",
+  "date": "2021-08-16",
+  "name": "Body (Netherlands MGP210431)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS 963, ACTROS 964 and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210431"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

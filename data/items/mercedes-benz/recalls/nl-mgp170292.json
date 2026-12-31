@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5636,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De mengverhouding van het drijfgas in de ontsteker van de passagiersairbag klopt mogelijk niet. Als gevolg daarvan zal de ontsteker bij activeren dan niet ontsteken."
+  ],
+  "code": "NL-MGP170292",
+  "date": "2017-07-06",
+  "name": "Occupant protection (Netherlands MGP170292)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, B-KLASSE, CLA, E-KLASSE, GLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170292"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

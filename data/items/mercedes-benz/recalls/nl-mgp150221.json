@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4907,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Zekeringen kunnen gedraaid of gekanteld in de zekeringhouder van het interieur aan de passagierszijde zijn gemonteerd. Het contact van zo'n zekering kan daardoor onderbreken."
+  ],
+  "code": "NL-MGP150221",
+  "date": "2015-07-15",
+  "name": "Occupant protection (Netherlands MGP150221)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, B-KLASSE, CLA, GLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2009 to 2015, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP150221"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

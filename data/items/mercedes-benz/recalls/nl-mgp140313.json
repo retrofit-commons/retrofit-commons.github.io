@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 45,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De mogelijkheid bestaat dat er een defect elektronisch component in de regeleenheid van het elektrisch bekrachtigd stuurhuis is gebruikt."
+  ],
+  "code": "NL-MGP140313",
+  "date": "2014-12-09",
+  "name": "Steering (Netherlands MGP140313)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2008 to 2014, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP140313"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

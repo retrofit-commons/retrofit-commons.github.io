@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 200,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Er kan een verkeerde mengverhouding in het ontstekingsmechanisme van de linker raamairbag zitten.Hierdoor werkt de raamairbag niet zoals bedoeld."
+  ],
+  "code": "NL-MGP170271",
+  "date": "2017-05-18",
+  "name": "Occupant protection (Netherlands MGP170271)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLA, GLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170271"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

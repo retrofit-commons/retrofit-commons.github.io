@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 516,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De elektrische bekabeling die de voeding van de cabine verzorgt kan bij het scheidingspunt niet juist bevestigd zijn en als gevolg hiervan los liggen."
+  ],
+  "code": "NL-MGP160198",
+  "date": "2016-06-07",
+  "name": "Electrical system (Netherlands MGP160198)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names UNIMOG and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160198"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 367,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De werking van de waarschuwingsmelding van de veiligheidsgordel is mogelijk onjuist."
+  ],
+  "code": "NL-MGP200433",
+  "date": "2020-09-17",
+  "name": "Occupant protection (Netherlands MGP200433)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, C-KLASSE, E-KLASSE, S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200433"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

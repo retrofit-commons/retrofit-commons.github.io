@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 49,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "In de software van de airbagregeleenheid zit een fout."
+  ],
+  "code": "NL-MGP240228",
+  "date": "2024-07-09",
+  "name": "Occupant protection (Netherlands MGP240228)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLS and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240228"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257"
+  ]
+}

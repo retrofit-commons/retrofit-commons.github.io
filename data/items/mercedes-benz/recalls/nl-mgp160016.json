@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 102,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De batterijlader-printplaat voor de hoogvoltaccu is niet juist gefabriceerd. Hierdoor kan de batterijlader tijdens het rijden onterecht een aangesloten laadkabel herkennen."
+  ],
+  "code": "NL-MGP160016",
+  "date": "2016-01-13",
+  "name": "Drivetrain (Netherlands MGP160016)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, GLC, M-KLASSE, S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160016"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

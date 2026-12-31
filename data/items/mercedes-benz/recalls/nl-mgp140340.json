@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 47007,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij voertuigen met een OM651 motor is het materiaal en/of de afmeting van de afdichtring van de motorkettingspanner niet juist. Hierdoor dicht de afdichtring niet goed af."
+  ],
+  "code": "NL-MGP140340",
+  "date": "2015-01-05",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP140340)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names V-KLASSE, VIANO, VITO and no model year or body code, so this is placed on the vehicles of those lines in production from 2009 to 2015, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP140340"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

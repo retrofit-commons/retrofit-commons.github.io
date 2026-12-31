@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De gedwongen verlaging van de chassishoogte bij voertuigen met een opbouw als afzetkipperbak of afrolkipperbak werkt mogelijk niet."
+  ],
+  "code": "NL-MGP240176",
+  "date": "2024-06-03",
+  "name": "Other (Netherlands MGP240176)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names E-ACTROS and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240176"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

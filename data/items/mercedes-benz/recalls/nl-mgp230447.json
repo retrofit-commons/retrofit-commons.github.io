@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 298,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De remslang linksachter kan een verkeerde lengte hebben. Als gevolg kan deze verdraaid zijn gemonteerd, beschadigen en lekraken."
+  ],
+  "code": "NL-MGP230447",
+  "date": "2023-11-20",
+  "name": "Brakes (Netherlands MGP230447)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230447"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

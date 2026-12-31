@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1819,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De achterste wielkastbekleding aan de vooras is mogelijk niet volledig vergrendeld."
+  ],
+  "code": "NL-MGP250461",
+  "date": "2025-12-18",
+  "name": "Body (Netherlands MGP250461)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS 963, E-ACTROS and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250461"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

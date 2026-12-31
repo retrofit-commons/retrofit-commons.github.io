@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 46541,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De maximaal toegestane bedrijfstemperatuur van individuele diodes op de dynamogelijkrichterbrug kan worden overschreden en kortsluiting veroorzaken."
+  ],
+  "code": "NL-MGP210123",
+  "date": "2021-03-05",
+  "name": "Electrical system (Netherlands MGP210123)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210123"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

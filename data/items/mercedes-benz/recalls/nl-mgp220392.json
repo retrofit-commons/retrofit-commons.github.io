@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 101,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Een steun van het versnellingsbakoliecarter is mogelijk onjuist gemonteerd met als gevolg dat er olielekkage kan optreden, de aandrijving kan plotseling wegvallen of de aangedreven wielen kunnen blokkeren."
+  ],
+  "code": "NL-MGP220392",
+  "date": "2022-12-09",
+  "name": "Drivetrain (Netherlands MGP220392)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names G-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2016 to 2022, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP220392"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

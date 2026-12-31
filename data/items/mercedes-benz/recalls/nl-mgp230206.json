@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 109,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De wielbouten en de ontluchtingsnippels van de remmen zijn mogelijk niet goed vast gezet."
+  ],
+  "code": "NL-MGP230206",
+  "date": "2023-05-26",
+  "name": "Axles, wheels, rims and tyres (Netherlands MGP230206)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2017 to 2023, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP230206"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

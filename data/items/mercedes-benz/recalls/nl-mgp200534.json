@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 47832,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het middelste gordelslot achteraan, kan mogelijk bij het vastklikken van de gordel, onder het zitkussen gedrukt worden."
+  ],
+  "code": "NL-MGP200534",
+  "date": "2020-12-07",
+  "name": "Occupant protection (Netherlands MGP200534)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLE and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200534"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2738,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Bij Michelin vrachtwagenbanden van het type X MULTI Z en X LINE ENERGY Z in de maat 355/50 R 22.5 kan een rondom lopende scheur in de zijwand van de band ontstaan."
+  ],
+  "code": "NL-MGP260120",
+  "date": "2026-04-21",
+  "name": "Axles, wheels, rims and tyres (Netherlands MGP260120)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ACTROS, E-ACTROS and no model year or body code, so this is placed on the vehicles of those lines in production from 2020 to 2026, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP260120"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

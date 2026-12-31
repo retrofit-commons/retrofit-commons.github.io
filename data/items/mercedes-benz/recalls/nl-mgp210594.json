@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 137616,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Het NOx-emissiegedrag is mogelijk verhoogd."
+  ],
+  "code": "NL-MGP210594",
+  "date": "2021-12-02",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP210594)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, B-KLASSE, CLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210594"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118"
+  ]
+}

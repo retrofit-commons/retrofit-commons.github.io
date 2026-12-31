@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 41117,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "Door trillingen van een kabelbeugel aan de motor op het contactpunt van de plus- en massakabel kan tussen de motor en versnellingsbak schade aan de isolatie optreden."
+  ],
+  "code": "NL-MGP170057",
+  "date": "2017-02-06",
+  "name": "Electrical system (Netherlands MGP170057)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names ATEGO and no model year or body code, so this is placed on the vehicles of those lines in production from 2011 to 2017, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP170057"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/atego"
+  ]
+}

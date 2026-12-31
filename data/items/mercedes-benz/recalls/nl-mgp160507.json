@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 282,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De mogelijkheid bestaat dat 2 van de 4 bouten van de trekhaakkogel niet correct zijn aangedraaid, wat kan leiden tot overbelasting van de overige bouten."
+  ],
+  "code": "NL-MGP160507",
+  "date": "2016-12-19",
+  "name": "Trailer coupling (Netherlands MGP160507)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names SPRINTER and no model year or body code, so this is placed on the vehicles of those lines in production from 2010 to 2016, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP160507"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 200000,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De communicatiemodulesoftware voor het noodhulpsysteem (e-call) bevat een softwarefout."
+  ],
+  "code": "NL-MGP190027",
+  "date": "2019-02-19",
+  "name": "Other (Netherlands MGP190027)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names A-KLASSE, AMG GT, B-KLASSE, C-KLASSE, CLA, CLS, E-KLASSE, G-KLASSE, GLA, GLC, S-KLASSE, SL, SLC and no model year or body code, so this is placed on the vehicles of those lines in production from 2013 to 2019, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP190027"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/slk-r172"
+  ]
+}

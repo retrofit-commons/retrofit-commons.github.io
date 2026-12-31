@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 19,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bevestigingsbout van de brandstoftankbeugel is mogelijk niet voldoende vastgezet."
+  ],
+  "code": "NL-MGP210237",
+  "date": "2021-05-17",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP210237)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names AMG GT, E-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2015 to 2021, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP210237"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

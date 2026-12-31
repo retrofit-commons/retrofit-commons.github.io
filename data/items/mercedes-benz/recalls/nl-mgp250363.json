@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 112,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De rijhulpsystemen werken niet of niet goed door onjuiste software."
+  ],
+  "code": "NL-MGP250363",
+  "date": "2025-10-10",
+  "name": "Electrical system (Netherlands MGP250363)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names CLA and no model year or body code, so this is placed on the vehicles of those lines in production from 2019 to 2025, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP250363"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

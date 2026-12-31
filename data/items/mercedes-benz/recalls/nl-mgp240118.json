@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 21854,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De software van de regeleenheid van de automatische versnellingsbak bevat een fout waardoor bij specifieke omstandigheden de aandrijving weg kan vallen."
+  ],
+  "code": "NL-MGP240118",
+  "date": "2024-04-04",
+  "name": "Drivetrain (Netherlands MGP240118)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names GLE, GLS and no model year or body code, so this is placed on the vehicles of those lines in production from 2018 to 2024, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP240118"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

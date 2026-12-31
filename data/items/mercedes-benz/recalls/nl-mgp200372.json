@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 292,
+  "authority": "organisations/rdw",
+  "category": "recall",
+  "causes": [
+    "De bevestigingsbouten van zowel de olieaanvoerleiding als de olieafvoerleiding zijn mogelijk niet goed vastgemaakt."
+  ],
+  "code": "NL-MGP200372",
+  "date": "2020-08-04",
+  "name": "Engine, fuel, lubrication and cooling (Netherlands MGP200372)",
+  "notes": "Dutch recall, with its cause in Dutch as published. RDW names C-KLASSE, E-KLASSE, GLC, GLS, S-KLASSE and no model year or body code, so this is placed on the vehicles of those lines in production from 2014 to 2020, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "RDW open data: recalls",
+      "url": "https://opendata.rdw.nl/resource/j9yg-7rg9.json?referentiecode_rdw=MGP200372"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/gls-x167",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}
