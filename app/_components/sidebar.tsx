@@ -2,7 +2,7 @@
 
 import { ActionIcon, Box, Flex, List, NavLink, Text } from "@mantine/core"
 import { ChevronDown, ChevronRight } from "lucide-react"
-import { type ReactNode, useRef, useState } from "react"
+import { type ReactNode, useEffect, useRef, useState } from "react"
 import { type Branch, childrenAt } from "../../src/navigation.ts"
 
 let loading: Promise<Branch[]> | undefined
@@ -95,10 +95,14 @@ function Tree({ items, trail, path }: Readonly<{ items: readonly Branch[]; trail
   )
 }
 
+/** Drawn once the page is in the browser: the page already carries the tree as data, and drawing it into every page as well takes the built site towards GitHub Pages' size limit. */
 export function Sidebar({ items, path }: Readonly<{ items: readonly Branch[]; path: string }>): ReactNode {
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => { setMounted(true) }, [])
+
   return (
     <nav aria-label="Pages">
-      <Tree items={items} trail={[]} path={path} />
+      {mounted ? <Tree items={items} trail={[]} path={path} /> : null}
     </nav>
   )
 }
