@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the 12-volt starter battery may not be properly secured by its mounting bracket. In a crash, the battery may shift and the terminals might disconnect. This could interrupt power to the vehicle, which would affect multiple post-crash systems. It is also possible that the battery could detach from the vehicle. Note: A loose battery could cause rattling or knocking noises from the engine compartment while driving. \r\n\r\nSafety Risk: \r\nA failure of the post-crash systems could increase the risk of injury. A battery that detaches from the vehicle could create a road hazard for others and increase the risk of a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct them to take their vehicle to a dealer to replace the battery mounting bracket."
+  ],
+  "code": "CA-2019398",
+  "date": "2019-08-12",
+  "name": "Electrical (Canada 2019398)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 2018, 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2019
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 698,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain S 560 and Maybach S 560 models, the plugs used to close oil ports on the engine could fail. If this happens, oil can leak from the engine. If the engine oil level drops, a red warning message would display in the instrument cluster. If a driver continues to operate the vehicle, the engine could run out of oil and fail. \r\n \r\nSafety Risk: \r\nAn oil leak on the road surface could become a hazard for other road users. An engine that fails would result in a sudden loss of engine power. Both of these conditions could increase the risk of a crash.\r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to replace the closure plugs. You should avoid sudden acceleration and driving the vehicle at high engine speeds until the recall repairs are completed. If you detect any of the warnings listed, you should contact a dealership to have your vehicle inspected."
+  ],
+  "code": "CA-2020121",
+  "date": "2020-03-22",
+  "name": "Engine (Canada 2020121)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for S CLASS, S CLASS COUPE, model years 2018, 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2018,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2019
+    }
+  ]
+}

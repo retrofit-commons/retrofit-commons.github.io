@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 50,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the engine control unit software may be incorrect. This would result in reduced engine performance of 300kW (600Nm) instead of the specified 320kW (700Nm) listed within vehicle certification documents. Correction: Dealers will replace the engine control unit."
+  ],
+  "code": "CA-2016512",
+  "date": "2016-10-18",
+  "name": "Engine (Canada 2016512)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, model years 2015, 2016. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2015,
+      "of": "items/mercedes-benz/m-class-166/model-year",
+      "to": 2016
+    }
+  ]
+}

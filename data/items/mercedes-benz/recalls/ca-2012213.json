@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 32,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain C63 AMG coupe vehicles fail to conform to Canada Motor Vehicle Safety Standard 108 – Lighting System and Retroreflective Devices.  These vehicles were inadvertently programmed with incorrect calibration software during vehicle assembly.  As a result, the Daytime Running Lamp (DRL) system was not activated.  A lack of DRL illumination could render the vehicle less visible to other motorists and to pedestrians during daylight hours, possibly resulting in a crash causing property damage and/or personal injury.  Correction: Dealers will reprogram the Body Control Module."
+  ],
+  "code": "CA-2012213",
+  "date": "2012-07-13",
+  "name": "Lights and instruments (Canada 2012213)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 2012. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2012,
+      "of": "items/mercedes-benz/c-class-204/model-year",
+      "to": 2012
+    }
+  ]
+}

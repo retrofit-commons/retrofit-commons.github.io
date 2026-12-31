@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn one vehicle, the rear passenger seat rails may not have been manufactured properly. As a result, the seats could move in a crash. \r\n\r\nSafety Risk: \r\nA seat that moves in a crash could create an increased risk of injury. \r\n\r\nCorrective Actions:\r\nMercedes-Benz will notify the owner by mail and advise them to take their vehicle to a dealership to inspect and, if necessary, replace the rear seat structure for the rear seats."
+  ],
+  "code": "CA-2025119",
+  "date": "2025-03-07",
+  "name": "Seats and restraints (Canada 2025119)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLA CLASS, model years 2025. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2025,
+      "of": "items/mercedes-benz/gla-h247/model-year",
+      "to": 2025
+    }
+  ]
+}

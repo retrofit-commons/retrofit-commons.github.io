@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 806,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the rear spoiler might not be properly attached. This could cause the spoiler to detach from the vehicle. \r\n\r\nSafety Risk: \r\nA spoiler that detaches from the vehicle could create a hazard for other drivers and nearby people.\r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the rear spoiler. It will be repaired as necessary."
+  ],
+  "code": "CA-2020382",
+  "date": "2020-08-17",
+  "name": "Structure (Canada 2020382)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLB CLASS, model years 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/glb-x247/model-year",
+      "to": 2020
+    }
+  ]
+}

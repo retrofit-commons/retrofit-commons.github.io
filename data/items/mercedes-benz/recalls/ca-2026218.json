@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, a software problem could cause the instrument cluster display to go blank while driving. As a result, you may not be able to see certain information about the vehicle, including the speedometer, fuel gauge, warning lights and malfunction tell-tales. \r\n\r\nSafety Risk: \r\nWarnings, tell-tales and gauges that don't display could increase the risk of a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to update the infotainment control unit software."
+  ],
+  "code": "CA-2026218",
+  "date": "2026-05-01",
+  "name": "Lights and instruments (Canada 2026218)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, CLE CLASS, E CLASS, GLC CLASS, model years 2024, 2025, 2026. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cle-c236",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

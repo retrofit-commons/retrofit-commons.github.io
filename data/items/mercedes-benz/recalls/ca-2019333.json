@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 54,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nCertain vans were built with the wrong type of glass in one or both of the rear-side windows. Tempered glass was used in place of laminated glass. As a result, the vehicles may not meet the ejection mitigation requirements of the Canadian regulations. \r\n \r\nSafety Risk: \r\nVans built with incorrect side window glass could create a risk of ejection and injury in a rollover or side-impact crash. \r\n \r\nCorrective Actions: \r\nThe company will notify owners by mail and instruct them to take their van to a dealer to replace the tempered window glass with laminated glass."
+  ],
+  "code": "CA-2019333",
+  "date": "2019-07-03",
+  "name": "Visual system (Canada 2019333)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, SPRINTER 2500, SPRINTER 3500, SPRINTER 4500, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2019
+    }
+  ]
+}

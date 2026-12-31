@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 234,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nCertain E 53 and E 63 S models may have been built without a limiter for the adjustment of the front passenger seat. As a result, the seat could be positioned too far forward. \r\n\r\nSafety Risk: \r\nA seat that is positioned too far forward could create an increased risk of injury to the front passenger in a crash where the airbag deploys.\r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the adjustment range of the front passenger seat. The dealer will install an adjustment range limiter if it is missing."
+  ],
+  "code": "CA-2020534",
+  "date": "2020-11-10",
+  "name": "Seats and restraints (Canada 2020534)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for E CLASS, model years 2019, 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/e-class-213/model-year",
+      "to": 2020
+    }
+  ]
+}

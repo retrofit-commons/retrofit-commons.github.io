@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the bolt for the 12V ground connection under the driver seat may not have been properly tightened. As a result, the connection could loosen and overheat. \r\n\r\nSafety Risk: \r\nA loose or overheated ground connection could create the risk of a fire. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to inspect and, if necessary, repair the 12V ground connection."
+  ],
+  "code": "CA-2023651",
+  "date": "2023-12-08",
+  "name": "Electrical (Canada 2023651)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, model years 2021, 2022. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2022
+    }
+  ]
+}

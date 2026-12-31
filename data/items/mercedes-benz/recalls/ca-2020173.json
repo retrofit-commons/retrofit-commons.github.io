@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 439,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the windshield wipers were not adjusted correctly at the factory. This could cause the driver’s wiper to clear a slightly smaller area of the windshield than it should. Canadian regulations require a minimum percentage of the windshield glass area that is cleaned by the wiper.\r\n\r\nSafety Risk: \r\nThis small error would not affect a driver’s visibility and is unlikely to affect safety. \r\n \r\nCorrective Actions: \r\nThis is not a recall. This notice is for information only. The company has made changes to ensure that all new vehicles have windshield wipers that are adjusted correctly."
+  ],
+  "code": "CA-2020173",
+  "date": "2020-04-20",
+  "name": "Visual system (Canada 2020173)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for A CLASS, model years 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/a-class-w177/model-year",
+      "to": 2019
+    }
+  ]
+}

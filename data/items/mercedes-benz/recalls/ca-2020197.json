@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue:\r\nOn certain vehicles, the symbol on the rear door that indicates the child safety lock setting is incorrect. This could cause a person to set the child safety lock incorrectly. As a result, a child may be able to open a rear door from the inside of the vehicle. Alternatively, it may not be possible for a person to open the rear doors from the inside even if the doors are unlocked. \r\n \r\nSafety Risk: \r\nIf the child safety lock is not set correctly, a child may be able to open a rear door while with the vehicle is moving. Alternatively, the wrong setting could delay exiting the vehicle in an emergency. Both of these issues could increase the risk of injury. \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to cover the incorrectly embossed lock symbol on the rear doors with the correct labeling."
+  ],
+  "code": "CA-2020197",
+  "date": "2020-05-05",
+  "name": "Other (Canada 2020197)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for G CLASS, model years 2019, 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2019,
+      "of": "items/mercedes-benz/g-class-463/model-year",
+      "to": 2020
+    }
+  ]
+}

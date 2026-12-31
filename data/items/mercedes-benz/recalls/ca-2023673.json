@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 110,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the plastic panel located between the windshield and the panoramic sunroof may not have been attached correctly during a prior service repair. Over time, the panel could loosen and separate from the vehicle. \r\nNote: This is an expansion of Transport Canada recall 2021-170. \r\n\r\nSafety Risk: \r\nA panel that detaches from a moving vehicle could create a road hazard for others and increase the risk of a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to replace the front roof panel."
+  ],
+  "code": "CA-2023673",
+  "date": "2023-12-15",
+  "name": "Structure (Canada 2023673)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, CLA CLASS, GLA CLASS, GLC CLASS, model years 2014, 2015, 2016, 2017, 2018, 2019, 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

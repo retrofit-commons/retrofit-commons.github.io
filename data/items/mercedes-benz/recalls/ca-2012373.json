@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the four bolts securing the secondary hood latch striker plate may have been insufficiently tightened and could loosen. If two or more bolts were to loosen, the secondary latch could become ineffective. If the engine hood was not closed properly, both primary hood locks were not latched and the driver were to ignore the hood open warning message in the instrument cluster, the ineffective secondary latch could allow the hood to open while driving, increasing the risk of a crash causing injury and/or property damage. Correction: dealers will inspect and retighten bolts if necessary."
+  ],
+  "code": "CA-2012373",
+  "date": "2012-11-05",
+  "name": "Structure (Canada 2012373)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CLS CLASS, model years 2012. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2012,
+      "of": "items/mercedes-benz/cls-c218/model-year",
+      "to": 2012
+    }
+  ]
+}

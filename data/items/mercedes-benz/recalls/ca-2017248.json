@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 356,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may have incorrect Electronic Stability Program (ESP) software installed. In the event a driver assist system (e.g. adaptive cruise control) initiates automatic braking and aborts again during the early stage of brake pressure increase, a low residual pressure could remain in the hydraulic brake system. As a result, the braking system could continue applying minimal pressure with the brake pad contacting the rotor, and may heat up when driving is continued. Constant brake pad application over longer periods of driving could lead to the brake fluid heating in the brake caliper, resulting in higher pressure in the brake system.  This could reduce brake performance, and increase the risk of a fire causing injury and/or damage to property. Correction: Dealers will update the software for the ESP."
+  ],
+  "code": "CA-2017248",
+  "date": "2017-05-10",
+  "name": "Brakes (Canada 2017248)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SLC CLASS, SLK CLASS, model years 2016, 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/slk-r172/model-year",
+      "to": 2017
+    }
+  ]
+}

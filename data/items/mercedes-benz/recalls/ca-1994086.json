@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 255,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain C220 vehicles, the cruise control linkage may not have been sufficiently lubricated and could bind, thereby not allowing the throttle to return to its fully closed position.  A stuck throttle could result in loss of vehicle control and a crash without prior warning.  Correction: Cruise control linkage will be replaced with a sealed and lubricated-for-life linkage."
+  ],
+  "code": "CA-1994086",
+  "date": "1994-05-06",
+  "name": "Engine (Canada 1994086)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 1994. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1994,
+      "of": "items/mercedes-benz/c-class-202/model-year",
+      "to": 1994
+    }
+  ]
+}

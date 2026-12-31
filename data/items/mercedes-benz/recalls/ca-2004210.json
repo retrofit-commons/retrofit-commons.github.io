@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "The electronic monitoring system of the Sensotronic Brake Control (SBC) is designed to monitor the pressure gradient within the high pressure line of the brake system.  If an unacceptable pressure gradient is detected, the system will switch, as it is designed to do, into the hydraulic function mode.  DaimlerChrysler AG has determined that in certain instances, if vehicles are not routinely serviced and have extremely high mileage combined with a high number of brake actuations or a high brake actuation frequency, the pump motor of the SBC may run out of permissible tolerances, thereby triggering the hydraulic function mode.  Correction:  Dealers will re-program the SBC hydraulic unit.  A software update will provide a clear maintenance notice on the vehicle display and assure continuous pump speed operation within tolerances."
+  ],
+  "code": "CA-2004210",
+  "date": "2004-06-24",
+  "name": "Brakes (Canada 2004210)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for E CLASS, SL CLASS, model years 2003, 2004, 2005. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/sl-r230"
+  ]
+}

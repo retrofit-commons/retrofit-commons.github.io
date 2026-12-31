@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 468,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "THE CRUISE CONTROL ACTUATOR LOCATED ON THE WHEEL WELL IS SUBJECT TO EXCESSIVE CORROSION AND THEREFORE WILL BE RE-LOCATED.  THERE IS A POSSIBILITY THAT CORROSION COULD CAUSE THE CRUISE CONTROL MECHANISM TO FAIL TO OPERATE AS DESIRED."
+  ],
+  "code": "CA-1976148",
+  "date": "1977-01-24",
+  "name": "Engine (Canada 1976148)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for 450, model years 1973, 1974, 1975. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-116",
+    "items/mercedes-benz/sl-r107"
+  ]
+}

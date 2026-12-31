@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the seat belt anchor fittings of the front seats might not be mounted correctly.  As a result, the connection at the seat belt anchor fitting could release under heavy loading.  This may affect the restraint performance of the seat belt and result in an increased risk of injury in the event of a crash.  Correction: Dealers will inspect the seat belt anchor fittings."
+  ],
+  "code": "CA-2013409",
+  "date": "2013-11-20",
+  "name": "Seats and restraints (Canada 2013409)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for S CLASS, model years 2014. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2014,
+      "of": "items/mercedes-benz/s-class-222/model-year",
+      "to": 2014
+    }
+  ]
+}

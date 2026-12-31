@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 14,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles equipped with an optional emergency exit window, the adhesive bond between the glass and the hinge on the side of the window may loosen, which could cause the glass to separate from the vehicle.  A window separating from the vehicle could strike another vehicle or a stationary object, causing property damage and/or personal injury.  Correction: Dealers will replace the affected window."
+  ],
+  "code": "CA-2010449",
+  "date": "2010-12-16",
+  "name": "Visual system (Canada 2010449)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2010, 2011. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2010,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2011
+    }
+  ]
+}

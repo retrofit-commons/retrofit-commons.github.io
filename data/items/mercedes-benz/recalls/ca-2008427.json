@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 104,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may contain a front strut with an incorrectly manufactured radial knuckle.  Over time, the radial knuckle may fail, which could adversely affect vehicle handling and stability.  A loss of vehicle control may result in a crash causing property damage, personal injury or death.  Correction: Dealers will inspect and, if necessary, replace the front strut."
+  ],
+  "code": "CA-2008427",
+  "date": "2008-11-26",
+  "name": "Suspension (Canada 2008427)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for S CLASS, model years 2007. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2007,
+      "of": "items/mercedes-benz/s-class-221/model-year",
+      "to": 2007
+    }
+  ]
+}

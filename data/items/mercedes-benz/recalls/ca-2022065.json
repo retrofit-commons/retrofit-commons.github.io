@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 34,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, if the hazard lights are switched on while the ignition is off, the lights on some interior switches may not work. When the ignition and lights are turned on, the lights on the switches may stay off. Canadian regulations require certain switches to light up when the ignition is on and the lights are switched on. \r\nNote: If the hazard lights are switched off, then the ignition is cycled to off - and back on again - the switch lights should work properly. \r\nAdditional note: This is an expansion of Mercedes-Benz recall 5493102 (Transport Canada Recall No. 2020-062). \r\n\r\nSafety Risk: \r\nWhile there is a low risk to safety, lighting of important switches is required by Canadian regulations. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to update the instrument cluster software."
+  ],
+  "code": "CA-2022065",
+  "date": "2022-02-16",
+  "name": "Lights and instruments (Canada 2022065)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLA CLASS, model years 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/gla-h247/model-year",
+      "to": 2021
+    }
+  ]
+}

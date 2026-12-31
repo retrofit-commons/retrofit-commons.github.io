@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 14,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles fail to comply with the requirements of CMVSS 206 - Door Locks and Door Retention Components.  The front and rear passenger-side door latches may have been switched during vehicle assembly.  This could result in a passenger front door which cannot be opened by merely pulling on the interior handle and a rear door that can be opened with a simple pull of the interior door handle even if locked.  Such a condition could affect the safe exiting of the vehicle in the event of a crash or protection of children from inadvertent opening of the rear door.  Correction: Dealers will replace, if necessary, any incorrectly installed door latch assemblies."
+  ],
+  "code": "CA-2009139",
+  "date": "2009-05-13",
+  "name": "Other (Canada 2009139)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for S CLASS, model years 2009. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2009,
+      "of": "items/mercedes-benz/s-class-221/model-year",
+      "to": 2009
+    }
+  ]
+}

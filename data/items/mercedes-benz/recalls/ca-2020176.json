@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 36,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain AMG GT C and GT R models, the ground wire for the communication module may not have been installed. As a result, the emergency call feature may not work properly. This could cause difficulty speaking to the call center and the vehicle location may not be sent. \r\n\r\nSafety Risk: \r\nIf the emergency call feature does not work correctly, there could be a delay in response from emergency services.\r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to repair the wiring harness for the communication module."
+  ],
+  "code": "CA-2020176",
+  "date": "2020-04-23",
+  "name": "Electrical (Canada 2020176)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for AMG GT, model years 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 49,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the screws that attach the oil lines to the turbocharger may not have been properly tightened. If the screws are not properly tightened, oil could leak onto hot surfaces in the engine bay.\r\n \r\nSafety Risk: \r\nEngine oil that leaks onto a hot surface could cause a fire.\r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect and repair the turbocharger oil feed and return line mounting, as necessary."
+  ],
+  "code": "CA-2020282",
+  "date": "2020-06-22",
+  "name": "Engine (Canada 2020282)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, E CLASS, GLC CLASS, model years 2019, 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

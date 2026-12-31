@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 599,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may fail to comply with the requirements of Canada Motor Vehicle Safety Standards (CMVSS) 201 - Occupant Protection. The latch securing the center console doors might not meet the requirements of the standard, specifically the longitudinal load tests. In the event of a crash, if longitudinal loads exceed those specified in the standard, items secured in the center console might exit the compartment, which may increase the risk of injury to vehicle occupants. Correction: Dealers will remove the bumper stop for the center console armrest latch."
+  ],
+  "code": "CA-2017061",
+  "date": "2017-02-09",
+  "name": "Structure (Canada 2017061)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, GLE COUPE, GLS CLASS, model years 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

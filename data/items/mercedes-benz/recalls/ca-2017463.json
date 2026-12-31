@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 138,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the unloaded vehicle weight (UVW) label located within the engine compartment, which may be required by intermediate and final-stage manufacturers, may be incorrect. Correction: A production change has been undertaken to remedy this error and has been deemed to be non-safety related. Under a Service Campaign Bulletin, dealers will replace the label with a revised one that contains the correct vehicle weight data."
+  ],
+  "code": "CA-2017463",
+  "date": "2017-09-25",
+  "name": "Label (Canada 2017463)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER 2500, SPRINTER 3500, model years 2016. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2016
+    }
+  ]
+}

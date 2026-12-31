@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "THE THROTTLE BUSHING ON THE ACCELERATOR CONTROL BOWDEN CABLE COULD  FATIGUE AND BREAK DUE TO HEAT EFFECTS. IF THIS OCCURS, THE ENGINE WILL  RETURN TO IDLE AND ACCELERATOR CONTROL WILL BE LOST.  CORRECTION: THE THROTTLE BUSHING ON THE ACCELERATOR CONTROL BOWDEN CABLE  WILL BE REPLACED WITH ONE MADE OF MORE HEAT RESISTANT MATERIAL."
+  ],
+  "code": "CA-1993076",
+  "date": "1993-05-31",
+  "name": "Engine (Canada 1993076)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for 300, model years 1987, 1988, 1989, 1990, 1991. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-124",
+    "items/mercedes-benz/s-class-126",
+    "items/mercedes-benz/sl-r129"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 224,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain motorhomes built on a Mercedes Sprinter cutaway or Mercedes chassis, the radio volume control module connected to the Mercedes chassis electrical system can cause improper operation of various electrical systems. This can result in an engine stall, and/or interference with the proper operation of the airbag system. Additionally, dash warning lights, exterior running lights can also be affected. Failure of these electrical systems will increase the risk of a crash causing injury and/or damage to property. Correction: Dealers will remove the radio volume module and harness from the chassis electrical system."
+  ],
+  "code": "CA-2017247",
+  "date": "2017-05-10",
+  "name": "Electrical (Canada 2017247)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2014, 2015, 2016, 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2014,
+      "of": "items/mercedes-benz/sprinter-906/model-year",
+      "to": 2017
+    }
+  ]
+}

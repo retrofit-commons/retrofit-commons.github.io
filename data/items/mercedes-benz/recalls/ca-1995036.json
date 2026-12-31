@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 37,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, metal particles (machine flash) may be present in the ABS/traction control speed sensor mounting holes.  These particles can come loose, attach to the sensor or rotor, and falsely indicate a wheel lock condition during normal braking.  This false wheel lock signal could cause premature ABS function at the rear brakes which could increase stopping distances.  Correction: Affected vehicles will be inspected for possible metal particles attached to the sensor rotor and, if necessary, cleaned."
+  ],
+  "code": "CA-1995036",
+  "date": "1995-02-24",
+  "name": "Brakes (Canada 1995036)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for S CLASS, model years 1995. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 1995,
+      "of": "items/mercedes-benz/s-class-140/model-year",
+      "to": 1995
+    }
+  ]
+}

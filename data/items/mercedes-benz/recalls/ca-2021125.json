@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the lines for the under-hood fire prevention system may not be properly connected. As a result, the system may not reduce the chance of an engine fire after a crash. \r\n\r\nSafety Risk: \r\nThere could be an increased risk of an engine compartment fire after a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the under-hood argon gas line connections in the fire prevention system. They will be repaired, if necessary."
+  ],
+  "code": "CA-2021125",
+  "date": "2021-03-08",
+  "name": "Engine (Canada 2021125)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLC CLASS, model years 2021. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2021,
+      "of": "items/mercedes-benz/glc-x253/model-year",
+      "to": 2021
+    }
+  ]
+}

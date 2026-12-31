@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain C-Class cabriolet models equipped with the PRE-SAFE system, the front seat belts may not retract completely to their storage position. Canadian regulations require seat belts to retract fully when not in use. \r\n\r\nSafety Risk: \r\nIf the seat belt does not fully retract, the occupant may find the operation of the seat belt inconvenient and not wear it.  This could increase the risk of injury in a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to inspect the function of the front seat belt retractors and adjust the dampening foam, if necessary."
+  ],
+  "code": "CA-2021045",
+  "date": "2021-02-03",
+  "name": "Seats and restraints (Canada 2021045)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for C CLASS, model years 2017, 2018, 2019, 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2017,
+      "of": "items/mercedes-benz/c-class-205/model-year",
+      "to": 2020
+    }
+  ]
+}

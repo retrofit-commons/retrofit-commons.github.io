@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the gross axle weight ratings (GAWR) are higher than the allowable maximum load for the tires. As a result, the tires could be overloaded. Driving a vehicle with tires that are overloaded could cause poor handling and/or a tire failure. \r\n\r\nSafety Risk: \r\nPoor handling or a tire failure could cause a loss of control and increase the risk of a crash. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to replace the tire and loading information labels on the B-pillar and fuel filler door and provide you with an add-on for the owner's manual. The dealer will also inspect the tires and, if necessary, replace them."
+  ],
+  "code": "CA-2022343",
+  "date": "2022-06-14",
+  "name": "Label (Canada 2022343)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for METRIS, model years 2016, 2017, 2018, 2019. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2016,
+      "of": "items/mercedes-benz/vito-447/model-year",
+      "to": 2019
+    }
+  ]
+}

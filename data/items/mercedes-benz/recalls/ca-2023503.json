@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the recovery eye (tow hook) may not screw into the front crossmember properly. As a result, the recovery eye could become loose when a vehicle is being loaded or transported. \r\n\r\nSafety Risk: \r\nA towing eye that comes loose during loading or transport could create an increased risk of crash and/or injury. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealership to inspect the front crossmember and replace it if necessary."
+  ],
+  "code": "CA-2023503",
+  "date": "2023-09-08",
+  "name": "Structure (Canada 2023503)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLC CLASS, model years 2023. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2023,
+      "of": "items/mercedes-benz/glc-x254/model-year",
+      "to": 2023
+    }
+  ]
+}

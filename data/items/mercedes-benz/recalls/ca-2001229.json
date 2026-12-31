@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 57,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain ML320, ML500 and ML55 vehicles, the left front upper control arm may not meet the specified strength requirements. The control arm could fail, increasing the risk of a crash.  Correction: Dealers will replace the left front upper control arm. All vehicles are still in dealer inventory. No owner notification will be necessary."
+  ],
+  "code": "CA-2001229",
+  "date": "2001-09-14",
+  "name": "Suspension (Canada 2001229)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for ML CLASS, model years 2002. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2002,
+      "of": "items/mercedes-benz/m-class-163/model-year",
+      "to": 2002
+    }
+  ]
+}

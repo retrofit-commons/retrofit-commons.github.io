@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain GL350, ML350 and R350 BlueTEC vehicles, the diesel fuel filter may have an O-ring that was not properly lubricated during assembly, which could lead to a diesel fuel leakage.  As a result, diesel fuel may be deposited on the road and create a risk a crash.  Correction: Dealers will replace the fuel filter."
+  ],
+  "code": "CA-2010375",
+  "date": "2010-10-29",
+  "name": "Fuel system (Canada 2010375)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GL CLASS, ML CLASS, R CLASS, model years 2011. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/r-class-251"
+  ]
+}

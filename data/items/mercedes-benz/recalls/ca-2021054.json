@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 894,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the left backup light could stay on when the transmission is not in reverse gear. \r\n \r\nSafety Risk: \r\nA reverse light that does not work properly could result in road users being confused of the driver's intentions, and increase the risk of a crash. \r\n \r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealer to replace the control unit for the left rear tail lamp."
+  ],
+  "code": "CA-2021054",
+  "date": "2021-02-08",
+  "name": "Lights and instruments (Canada 2021054)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, model years 2020. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/gle-w167/model-year",
+      "to": 2020
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may fail to comply with the requirements of Canada Motor Vehicle Safety Standards (CMVSS) 208 - Occupant Protection in Frontal Impacts and CMVSS 212 - Windshield Mounting. The bonding of the windshield might not meet specifications of the 212 standard. This could result in the possibility of the windshield separating in the event of a crash, and in the case of a head-on collision warranting deployment of the passenger frontal airbag, the windshield might not be able to support the airbag as intended, affecting compliance to the 208 standard and increasing the risk of injury to the front passenger seat occupant. Correction: Dealers will replace the windshield."
+  ],
+  "code": "CA-2017060",
+  "date": "2017-02-09",
+  "name": "Structure (Canada 2017060)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLE CLASS, GLS CLASS, model years 2016, 2017. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

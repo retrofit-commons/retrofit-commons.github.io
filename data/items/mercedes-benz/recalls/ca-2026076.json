@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 78,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain electric vehicles, the reverse sound of the pedestrian warning system may not be loud enough. Canadian regulations require electric vehicles to make a minimum sound level when operating at low speeds. \r\nNote: This recall only affects certain eSprinter models. \r\n\r\nSafety Risk: \r\nA pedestrian warning system that isn't loud enough could create an increased risk of injury for other road users. \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and advise you to take your vehicle to a dealership to update the pedestrian alert sound software."
+  ],
+  "code": "CA-2026076",
+  "date": "2026-02-20",
+  "name": "Other (Canada 2026076)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SPRINTER, model years 2025. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2025,
+      "of": "items/mercedes-benz/sprinter-907/model-year",
+      "to": 2025
+    }
+  ]
+}

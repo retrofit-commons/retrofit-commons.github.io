@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Issue: \r\nOn certain vehicles, the springs that lock the backrest for the third-row seat may not have been installed correctly. As a result, the seat backrest may not fully lock in place.  \r\n\r\nSafety Risk: \r\nA seat backrest that isn't locked could move in a crash and increase the risk of injury.  \r\n\r\nCorrective Actions: \r\nMercedes-Benz will notify owners by mail and instruct you to take your vehicle to a dealership to inspect the third-row seat, and replace the backrest if necessary. To reduce the safety risk, Mercedes-Benz recommends that you should not transport any passengers in the third-row seat until the recall repairs have been completed."
+  ],
+  "code": "CA-2022551",
+  "date": "2022-09-29",
+  "name": "Seats and restraints (Canada 2022551)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GLS CLASS, model years 2020, 2021, 2022. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2020,
+      "of": "items/mercedes-benz/gls-x167/model-year",
+      "to": 2022
+    }
+  ]
+}

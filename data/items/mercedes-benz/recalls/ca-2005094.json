@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the Sensotronic Brake Control (SBC) unit may contain a pump piston which is out of permissible tolerances.  Also, vibrations within the electrical connector may cause a loss of electrical continuity.  Both conditions may result in the system reverting to hydraulic function mode.  A loss of brake power assist would result in increased pedal effort and extended stopping distance.  Correction: Dealers will inspect and, if required, replace the SBC pump unit."
+  ],
+  "code": "CA-2005094",
+  "date": "2005-04-04",
+  "name": "Brakes (Canada 2005094)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CLS CLASS, E CLASS, SL CLASS, model years 2003, 2004, 2005, 2006. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/sl-r230"
+  ]
+}

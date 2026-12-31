@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 33,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles may have been programmed with incorrect software calibration data during the manufacturing process.  This could affect various functions such as: The electric fuel pump may not receive a signal which, in case of a crash, may prevent the fuel pump from disconnecting as designed; The maximum speed limiter may not be activated; The fuel gauge readings may be incorrect; A stuck fuel-level sensor may not be displayed in the instrument cluster; The speedometer may be out of tolerance which, as a result, may indicate inaccurate vehicle speed; The On-Board Diagnostic (OBD) system may reduce the emission level applicable to the vehicle, causing the Check Engine Light to illuminate incorrectly.  Correction: Dealers will reprogram the electronic control module."
+  ],
+  "code": "CA-2008242",
+  "date": "2008-07-09",
+  "name": "Other (Canada 2008242)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for B CLASS, C CLASS, CLK CLASS, CLS CLASS, E CLASS, GL CLASS, ML CLASS, S CLASS, SLK CLASS, model years 2003, 2004, 2005, 2006, 2007, 2008. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/clk-209",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/slk-r171"
+  ]
+}

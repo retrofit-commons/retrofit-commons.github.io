@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, the size of the electric conductor on the blower motor fuse holder may be below appropriate tolerances.  Consequently, the electric conductor of the blower motor fuse holder may dissipate more heat than the plastic fuse holder was designed to withstand, which would result in partial melting of the blower motor fuse holder and disabling of the blower motor.  Correction:  Dealers will replace the blower motor fuse holder."
+  ],
+  "code": "CA-2004154",
+  "date": "2004-05-06",
+  "name": "Electrical (Canada 2004154)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for CL CLASS, S CLASS, model years 2000, 2001. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cl-class-c215",
+    "items/mercedes-benz/s-class-220"
+  ]
+}

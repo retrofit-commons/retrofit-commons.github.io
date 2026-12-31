@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, trailer hitches, whether installed during vehicle assembly, or sold as an over-the-counter accessory and installed by the dealer, may contain inadequate welds and, as a result, could eventually fail.  This could allow the towed unit to separate from the towing vehicle, causing property damage, personal injury or death.  Correction: Dealers will repair weld the hitch assembly."
+  ],
+  "code": "CA-2008191",
+  "date": "2008-06-02",
+  "name": "Other (Canada 2008191)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for GL CLASS, ML CLASS, model years 2006, 2007, 2008. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/m-class-164"
+  ]
+}

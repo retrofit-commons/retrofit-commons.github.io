@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 41,
+  "authority": "organisations/transport-canada",
+  "category": "recall",
+  "causes": [
+    "On certain vehicles, under hard operating conditions, the engine compartment temperature can increase to a level which exceeds the design parameters for the alternator.  A damaged alternator cannot assure sufficient voltage to supply the vehicle electrical system. A damaged alternator has the potential to cause an engine compartment fire. Correction: Dealers will install a modified control unit and a new alternator."
+  ],
+  "code": "CA-2006145",
+  "date": "2006-06-16",
+  "name": "Electrical (Canada 2006145)",
+  "notes": "Canadian recall; it does not by itself cover a vehicle sold elsewhere. Transport Canada lists it for SLR MCLAREN, model years 2005, 2006. It names model lines and model years, not body codes.",
+  "sources": [
+    {
+      "retrieved": "2026-12-31",
+      "title": "Transport Canada Vehicle Recalls Database (CSV)",
+      "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": 2005,
+      "of": "items/mercedes-benz/slr-c199/model-year",
+      "to": 2006
+    }
+  ]
+}
