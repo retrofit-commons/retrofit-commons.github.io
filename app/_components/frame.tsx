@@ -8,6 +8,7 @@ import type { Branch } from "../../src/navigation.ts"
 import type { Release } from "../../src/release.ts"
 import { siteName } from "../../src/social.ts"
 import { closedMenu, plain, skipLink } from "../_theme/theme.css.ts"
+import { InBrowser } from "./in-browser.tsx"
 import { ReleaseLink } from "./release-link.tsx"
 import { repository } from "../../src/github.ts"
 import { Search } from "./search.tsx"
@@ -73,12 +74,16 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
       </Anchor>
       <AppShell.Header>
         <Group h="100%" px="md" gap="sm" wrap="nowrap">
-          <Burger ref={burger} opened={opened} onClick={toggle} hiddenFrom="md" size="sm" aria-label="Menu" aria-expanded={opened} />
+          <InBrowser room={<Box w={26} h={26} hiddenFrom="md" />}>
+            <Burger ref={burger} opened={opened} onClick={toggle} hiddenFrom="md" size="sm" aria-label="Menu" aria-expanded={opened} />
+          </InBrowser>
           <Anchor href="/" fw={700} className={plain} underline="never">
             {siteName}
           </Anchor>
           <Box ml="auto">
-            <Search />
+            <InBrowser>
+              <Search />
+            </InBrowser>
           </Box>
           <Group component="nav" aria-label="Sections" gap="sm" visibleFrom="md" wrap="nowrap">
             {sections.map((section) =>
@@ -107,24 +112,28 @@ export function Frame({ path, navigation, release, children }: Readonly<Props>):
             )}
           </Group>
           <Box visibleFrom="md">{released}</Box>
-          <ThemeToggle />
+          <InBrowser room={<Box w={34} h={34} />}>
+            <ThemeToggle />
+          </InBrowser>
         </Group>
       </AppShell.Header>
       <AppShell.Navbar p="xs" role="none" className={opened ? undefined : closedMenu}>
         <AppShell.Section grow component={ScrollArea}>
-          <Box component="nav" aria-label="Sections" hiddenFrom="md">
-            {sections.flatMap((section) => section.items ?? [section]).map((each) => drawerEntry(each))}
-            {release === null ? null : (
-              <Box px="sm">
-                <ReleaseLink release={release} repository={repository} label="Release " />
-              </Box>
-            )}
-            <Divider my="xs" />
-            <Text size="xs" c="dimmed" px="sm">
-              Browse pages
-            </Text>
-          </Box>
-          <Sidebar items={navigation} path={path} />
+          <InBrowser>
+            <Box component="nav" aria-label="Sections" hiddenFrom="md">
+              {sections.flatMap((section) => section.items ?? [section]).map((each) => drawerEntry(each))}
+              {release === null ? null : (
+                <Box px="sm">
+                  <ReleaseLink release={release} repository={repository} label="Release " />
+                </Box>
+              )}
+              <Divider my="xs" />
+              <Text size="xs" c="dimmed" px="sm">
+                Browse pages
+              </Text>
+            </Box>
+            <Sidebar items={navigation} path={path} />
+          </InBrowser>
         </AppShell.Section>
       </AppShell.Navbar>
       {/* A plain box, so that the footer is beside the main landmark and not inside it. */}
