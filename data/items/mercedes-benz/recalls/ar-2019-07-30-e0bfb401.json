@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado, aunque en casos aislados, la posibilidad que tras la correcta desactivación automática de las luces de carretera automáticas (a modo de ejemplo, debido a la acumulación de suciedad en la cámara multifunción) y la posterior activación manual de la luz de carretera, esta ya no pudiese desactivarse mediante la palanca de luz de carretera. Esto podría deslumbrar al tráfico en sentido contrario pudiendo aumentar el riesgo de accidente. De producirse esta situación, se podría desactivar la luz de carretera en cualquier momento girando el conmutador giratorio de luces a la posición de \"luz de marcha manual\"."
+  ],
+  "date": "2019-07-30",
+  "name": "Recall (Argentina 2019-07-30-e0bfb401)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Software de unidad de control del módulo de registro de señales, activación (SAM) and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

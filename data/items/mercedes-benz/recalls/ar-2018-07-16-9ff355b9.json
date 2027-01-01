@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado, aunque en casos aislados, la posibilidad que la conexión eléctrica a masa de la columna de dirección sea insuficiente y que el módulo de tubo envolvente presente una insuficiencia en los circuitos internos. De producirse esta situación, aparecerá un mensaje de advertencia del sistema airbag en el cuadro de instrumentos y adicionalmente se encenderá la luz de testigo roja del sistema airbag. Esto podría ocasionar un incorrecto funcionamiento del airbag del conductor provocando su activación sin motivo o quedando el sistema inactivo."
+  ],
+  "date": "2018-07-16",
+  "name": "Recall (Argentina 2018-07-16-9ff355b9)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names B, C, CLA, Clases A, GLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

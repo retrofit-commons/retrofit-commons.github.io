@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Por la posibilidad que pudiera entrar agua en el maletero y, por tanto, penetrar húmedad en el módulo de registro de señales y de activación. Como consecuencia, podría producirse un cortocircuito que podría dar lugar a otros funcionamientos eléctricos anómalos (entre otros, fallo del alumbrado exterior de la parte posterior). Además, en esta situación no se podría descartar por completo un peligro de incendio. En ese caso, aumentaría el riesgo de sufrir un accidente y el peligro de lesiones y no se cumplirían las prescripciones legales locales."
+  ],
+  "date": "2023-05-09",
+  "name": "Recall (Argentina 2023-05-09-6d6d89a3)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clase C 300 AMG Line       \n and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

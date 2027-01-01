@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se puedan llegar a desprender los tubos flexibles de la servodirección hidráulica en ciertas condiciones de uso. Esto podría dar lugar a la aparición de pérdidas de líquido de la dirección hidráulica y, en consecuencia, una deficiencia en la servodirección. Si el tubo flexible de la servodirección hidráulica se desprende, se podría continuar la marcha del vehículo de forma mecánica, pero el esfuerzo de la dirección aumentaría, sobre todo a baja velocidad. En la carretera, la pérdida repentina de la servodirección y del líquido de la dirección hidráulica, podrían aumentar el riesgo de accidente."
+  ],
+  "date": "2021-08-20",
+  "name": "Recall (Argentina 2021-08-20-c270697b)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Sprinter and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

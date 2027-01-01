@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Posible falla en los tubos flexibles de líquido de frenos del eje delantero: Durante la marcha podría producirse desde `puntos de roce hasta desgaste del tubo flexible de liquido de frenos, lo que conllevaría pérdida de dicho fluido."
+  ],
+  "date": "2020-07-17",
+  "name": "Recall (Argentina 2020-07-17-a322e272)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names  Modelo Sprinter and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

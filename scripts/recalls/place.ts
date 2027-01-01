@@ -8,14 +8,14 @@ const yearsBefore = 6
 
 /** The recorded vehicle whose series a three-digit code names, by the end of its file's name. */
 const byCode = new Map(globSync("data/items/mercedes-benz/*.json").flatMap((file): [string, string][] => {
-  const [, slug = "", code = ""] = /\/([^/]*-(\d{3}))\.json$/u.exec(file) ?? []
+  const [, slug = "", code = ""] = /\/([^/]*-[a-z]?(\d{3}))\.json$/u.exec(file) ?? []
 
   return code === "" ? [] : [[code, `items/mercedes-benz/${slug}`]]
 }))
 
 /** A model as a register writes it, put as the family table reads it: "C-KLASSE", "B.CLASS" and "GLC 300 4MATIC" all begin with their line. */
 export const lineOf = (model: string): string => {
-  const upper = model.toUpperCase().replace(/^(?:MERCEDES(?:-BENZ)?[- ])?(?:MERCEDES-)?(?:MAYBACH |AMG )?/u, "").replace(/[-. ]?KLASSE/u, " CLASS").replace(/^([ABCEGRSTVX])[.-]CLASS/u, "$1 CLASS").replace(/^ML\b/u, "M CLASS").replace(/^GT\b/u, "AMG GT")
+  const upper = model.toUpperCase().replace(/^CLASES? ([A-Z]{1,3})\b/u, "$1 CLASS").replace(/^(?:MERCEDES(?:-BENZ)?[- ])?(?:MERCEDES-)?(?:MAYBACH |AMG )?/u, "").replace(/[-. ]?KLASSE/u, " CLASS").replace(/^([ABCEGRSTVX])[.-]CLASS/u, "$1 CLASS").replace(/^ML\b/u, "M CLASS").replace(/^GT\b/u, "AMG GT")
   const [, letter] = /^([ABCEGS]) ?\d{2,3}(?!\d)/u.exec(upper) ?? []
 
   return letter === undefined ? upper : `${letter} CLASS`
@@ -45,10 +45,17 @@ const recorded = new Set(globSync("data/**/*.json").flatMap((each) => [...readFi
 const retrieved = new Date().toISOString().slice(0, "yyyy-mm-dd".length)
 const yearOf = (day: string): number => Number(day.slice(0, "yyyy".length))
 
+/** The vehicles whose series code a model states: alone, or after the line the vehicle belongs to, so that an engine size such as the 220 of "GLC 220 d" is not taken for one. */
+const coded = (model: string): string[] => {
+  const [first = ""] = lineOf(model).split(" ")
+
+  return (model.match(/(?<![\dA-Z])\d{3}(?!\d)/gu) ?? []).flatMap((code) => byCode.get(code) ?? []).filter((car) => /^\d{3}$/u.test(model) || car.startsWith(`items/mercedes-benz/${first.toLowerCase()}-`))
+}
+
 /** The vehicles a recall's models and years can be. */
-const carsOf = (models: readonly string[], from: number, to: number): string[] => [...new Set(models.flatMap((model) => {
-  const coded = (model.match(/(?<![\dA-Z])\d{3}(?!\d)/gu) ?? []).flatMap((code) => byCode.get(code) ?? [])
-  if (coded.length > 0) return coded
+export const carsOf = (models: readonly string[], from: number, to: number): string[] => [...new Set(models.flatMap((model) => {
+  const stated = coded(model)
+  if (stated.length > 0) return stated
 
   return families.filter((family) => family.model.test(lineOf(model))).flatMap((family) => family.cars.filter((each) => each.from <= to && each.to >= from).map((each) => `items/mercedes-benz/${each.car}`))
 }))].toSorted()

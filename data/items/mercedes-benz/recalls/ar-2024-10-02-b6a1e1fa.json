@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "La unión roscada del cable eléctrico a la caja de fusibles previos del espacio reposapiés del acompañante podría haberse ejecutado con un par insuficiente. De ser así, no se puede descartar una pérdida imprevista de la propulsión. También podría aumentar la resistencia eléctrica de paso en este punto de unión. Como consecuencia, debido a las mayores corrientes eléctricas que pueden pasar por esa unión, la temperatura en esa zona podría aumentar, lo que podría a su vez elevar el peligro de incendio. Además, podrían no cumplirse las condiciones básicas legales."
+  ],
+  "date": "2024-10-02",
+  "name": "Recall (Argentina 2024-10-02-b6a1e1fa)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names CLASE C and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

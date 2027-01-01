@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado que la unión atornillada de la caja de control de unidades de control en el compartimiento del motor no se ajuste a las especificaciones."
+  ],
+  "date": "2021-03-17",
+  "name": "Recall (Argentina 2021-03-17-d250ad67)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Modelo GLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

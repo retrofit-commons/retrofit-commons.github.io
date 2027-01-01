@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Existe la posibilidad que en caso de activarse el airbag delantero del lado del conductor, debido a cambios químicos del propelente del generador de gas del airbag, bajo ciertas condiciones climáticas y del paso de tiempo, se podría provocar la explosión del mismo."
+  ],
+  "date": "2021-04-07",
+  "name": "Recall (Argentina 2021-04-07-c1fc4a15)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clase E, ML. and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

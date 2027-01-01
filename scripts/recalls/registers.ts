@@ -1,9 +1,10 @@
 /**
- * Records the Mercedes-Benz recalls of the German, Israeli and South Korean registers, each from its own free download kept outside the repository.
+ * Records the Mercedes-Benz recalls of the German, Israeli, South Korean and Argentine registers, each from its own free download kept outside the repository.
  * Run as `node scripts/recalls/registers.ts <kba.csv> <israel.json> <korea.csv>`, with the files of:
  * https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars (Datenlizenz Deutschland, attribution 2.0),
  * https://data.gov.il/api/3/action/datastore_search?resource_id=2c33523f-87aa-44ec-a736-edbb0a82975e (Creative Commons Attribution),
- * https://www.data.go.kr/data/3048950/fileData.do (no restriction on use).
+ * https://www.data.go.kr/data/3048950/fileData.do (no restriction on use),
+ * the CSV export of the sheet behind the product alerts of https://www.argentina.gob.ar (Creative Commons Attribution 4.0).
  */
 import { createHash } from "node:crypto"
 import { readFileSync } from "node:fs"
@@ -11,8 +12,8 @@ import { z } from "zod"
 import { rowsOf } from "./csv.ts"
 import { type Listed, record } from "./place.ts"
 
-const [kbaPath, israelPath, koreaPath] = process.argv.slice(2)
-if (kbaPath === undefined || israelPath === undefined || koreaPath === undefined) throw new Error("usage: node scripts/recalls/registers.ts <kba.csv> <israel.json> <korea.csv>")
+const [kbaPath, israelPath, koreaPath, argentinaPath] = process.argv.slice(2)
+if (kbaPath === undefined || israelPath === undefined || koreaPath === undefined || argentinaPath === undefined) throw new Error("usage: node scripts/recalls/registers.ts <kba.csv> <israel.json> <korea.csv> <argentina.csv>")
 
 /** The rows of a delimited file, each by the heading of its column. */
 const table = (text: string): Record<string, string>[] => {
@@ -100,5 +101,26 @@ record("South Korea", [...Map.groupBy(korean, (row) => `${row["리콜개시일"]
     cause,
     notes: "South Korean recall, with its cause in Korean as published.",
     source: { title: "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)", url: "https://www.data.go.kr/data/3048950/fileData.do" },
+  }
+}))
+
+const argentinaSheet = "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+
+/* The Argentine sheet has no reference: a row's day and text name it. Its columns are category, day, brand, models, defect and risks. */
+const argentine = rowsOf(readFileSync(argentinaPath, "utf8")).filter(([category = "", , brand = ""]) => /^veh/iu.test(category) && /mercedes/iu.test(brand))
+record("Argentina", argentine.map(([, date = "", , models = "", cause = ""]): Listed => {
+  const published = date.trim().replaceAll("/", "-")
+
+  return {
+    reference: `${published}-${createHash("sha256").update(`${models}\n${cause}`).digest("hex").slice(0, digestLength)}`,
+    models: models.split(/\s*(?:,|\/| y )\s*/u).filter((model) => model !== ""),
+    published,
+    authority: "organisations/argentina-consumer-protection",
+    country: "Argentina",
+    prefix: "ar",
+    name: "Recall",
+    cause: cause.trim(),
+    notes: "Argentine product alert, with its text in Spanish as published.",
+    source: { title: "Argentine consumer protection product alerts, CC BY 4.0", url: argentinaSheet },
   }
 }))

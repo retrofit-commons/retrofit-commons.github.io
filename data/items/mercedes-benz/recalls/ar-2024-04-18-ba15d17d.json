@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "La posibilidad que el funcionamiento del módulo de suministro de combustible podría verse afectado en determinadas circunstancias y la bomba de combustible podría desconectarse. Como resultado, el vehículo podría perder espontáneamente su propulsión. En tal caso, podría aumentar el riesgo de sufrir un accidente y el peligro de lesiones."
+  ],
+  "date": "2024-04-18",
+  "name": "Recall (Argentina 2024-04-18-ba15d17d)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clase C, Clase E, Clase G, Clase GLC, Clase GLE, Clase S and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}
