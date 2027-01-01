@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The fixing screw connecting the base holder of the manual control device may not be correctly fitted. This can impair the control over the vehicle, increasing the risk of an accident."
+  ],
+  "code": "EU-A12/1794/19",
+  "date": "2019-11-22",
+  "name": "Safety Gate alert (European Union A12/1794/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for B class, C class, E class, S class, GLA, GLC. Passenger cars equipped with \"Easy Speed\" driving assistance for customers with reduced mobility under Mercedes-Benz recall code: 8693001. It names B class, C class, E class, GLA, GLC, S class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/394306"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

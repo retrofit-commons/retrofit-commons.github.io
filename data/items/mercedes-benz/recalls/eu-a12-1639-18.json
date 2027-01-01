@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "On vehicles featuring ‘reinforced rear springs, 16 tonnes’ the wing stay on the welded construction between the first and the second rear axle may tear away. The wing stay might completely tear off and drop onto the road. This could increase the risk of an accident for following traffic."
+  ],
+  "code": "EU-A12/1639/18",
+  "date": "2018-10-31",
+  "name": "Safety Gate alert (European Union A12/1639/18)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Arocs. Truck It names Arocs and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/338901"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/arocs"
+  ]
+}

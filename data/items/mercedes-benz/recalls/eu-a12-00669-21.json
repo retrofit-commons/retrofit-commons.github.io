@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Faulty connection of the inerting system’s gas pipes could impair the intended distribution of argon shielding gas to the points where there could be contact between the leaking refrigerant R1234yf and hot engine components in the event of an accident.This would reduce the cooling effect of the inerting gas, leading to increased risk of fire."
+  ],
+  "code": "EU-A12/00669/21",
+  "date": "2021-05-18",
+  "name": "Safety Gate alert (European Union A12/00669/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, GLC. Model series: C-class (BR 205), GLC (BR 253) It names 205, 253 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003694"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

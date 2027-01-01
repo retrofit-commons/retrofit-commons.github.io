@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The latches of the wheel-hub caps may not be able to withstand the stress while the vehicle is being driven. As a result they could become detached while the vehicle is in motion, posing a risk to the following traffic."
+  ],
+  "code": "EU-A12/00222/21",
+  "date": "2021-02-17",
+  "name": "Safety Gate alert (European Union A12/00222/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for AMG GT. AMG GT 4-door Coupé (BR 290) series. It names 290 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003163"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290"
+  ]
+}

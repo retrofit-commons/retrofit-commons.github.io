@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The rear head rests might not have been attached correctly. As a result, they could become displaced or detached from the seat in the event of an accident, increasing the risk of injury."
+  ],
+  "code": "EU-A12/00888/21",
+  "date": "2021-06-15",
+  "name": "Safety Gate alert (European Union A12/00888/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, E-Class. C-class Cabriolet (BR 205) and E-Class Cabriolet (BR 238). It names 205, 238 and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003945"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Certain vehicles might not have been equipped with the version of the driver airbag specified for the vehicle in question. This can result in incorrectly deployment of the airbag or break away of the airbag module from the steering wheel into the interior of the vehicle. This will increase the risk of injury in the event of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/00533/22",
+  "date": "2022-03-30",
+  "name": "Safety Gate alert (European Union A12/00533/22)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLB (BR 247). Passenger car, GLB (BR 247) series It names 247 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10005689"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

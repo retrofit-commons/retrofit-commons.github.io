@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The end mount of the left front seat belt assembly is not correctly installed. In the event of a rapid deceleration or an accident, the belt could become detached from its anchorage and the restraining effect would not be guaranteed, increasing the risk of injury. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/03169/26",
+  "date": "2026-11-11",
+  "name": "Safety Gate alert (European Union SR/03169/26)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for CLA-Class. Passenger car. It names CLA-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 29/10/2026",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119556"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "There may be cracks in a securing nut in the steering gear of rear-wheel-drive vehicles. The nut could consequently break if the steering system is subject to a very high lateral force, which could result in rotating parts in the steering gear affecting the casing and thereby blocking the steering system."
+  ],
+  "code": "EU-A12/0164/19",
+  "date": "2019-01-24",
+  "name": "Safety Gate alert (European Union A12/0164/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-class, E-class, CLS. Passenger car. Company recall code: 4693003. It names C-class, CLS, E-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/351466"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

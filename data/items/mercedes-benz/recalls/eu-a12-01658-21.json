@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "In certain vehicles with a calliper disc-brake system, the bolts of the brake callipers on the front axle may not meet the specifications. A brake calliper can detach during braking, which may lead to braking power being reduced and components being lost. That would increase the potential risk of accidents, including for the following traffic. The product does not comply with the requirements laid down in the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01658/21",
+  "date": "2021-12-01",
+  "name": "Safety Gate alert (European Union A12/01658/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by France. Reported for Classe E - CLS - Classe S. Passenger car It names Classe E - CLS - Classe S and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Recall of the product from end usersDate of entry into force: 02/11/2021",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004864"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257"
+  ]
+}

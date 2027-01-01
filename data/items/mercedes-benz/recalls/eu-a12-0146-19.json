@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The bolts of the rear spoiler may have been insufficiently tightened. At higher speeds, the rear spoiler could consequently detach from the vehicle. This could cause a risk of injury for other road users."
+  ],
+  "code": "EU-A12/0146/19",
+  "date": "2019-01-21",
+  "name": "Safety Gate alert (European Union A12/0146/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for E-class. Passenger car. Company recall code: 8892101 It names E-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/350599"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

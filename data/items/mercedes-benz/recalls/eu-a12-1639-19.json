@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Due to manufacturing according to wrong specifications, there might be inclusions or cracks in the camber strut connection of the right-hand wheel carrier on the rear axle. Consequently, under specific stresses the wheel carrier could break at the camber strut connection, affecting the wheel control and vehicle stability, increasing the risk of accidents."
+  ],
+  "code": "EU-A12/1639/19",
+  "date": "2019-10-24",
+  "name": "Safety Gate alert (European Union A12/1639/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class. Passenger car under Mercedes-Benz Recall code: 3594015. It names A-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/390177"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The right-hand bracket on the right-hand rear seat designed to attach the child seat to the ISOFIX anchor point may be missing.As a result, there would be no restraining effect provided by the ISOFIX lower anchorage system and the child seat would not be sufficiently secured, increasing the risk of injury in the event of an accident."
+  ],
+  "code": "EU-A12/00512/21",
+  "date": "2021-04-13",
+  "name": "Safety Gate alert (European Union A12/00512/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, CLA. Model series: CLA (BR 118), A-Class (BR 177) It names 118, 177 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003508"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c118"
+  ]
+}

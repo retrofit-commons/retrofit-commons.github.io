@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Due to improper installation, the 12V starter/generator wiring harness could come into contact with the drive shaft, causing abrasion over time. As a result, a short circuit may occur leading to an unexpected sudden loss of propulsion, increasing the risk of an accident. Moreover, strong electrical currents that may flow through the connection could cause an increase in temperature in the affected area, increasing the risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/02619/23",
+  "date": "2023-10-30",
+  "name": "Safety Gate alert (European Union A12/02619/23)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for SL-Class. Passenger car SL series (type R 232) fitted with an M177 engine It names SL-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10010601"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

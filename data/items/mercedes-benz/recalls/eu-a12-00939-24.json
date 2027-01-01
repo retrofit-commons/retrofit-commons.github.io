@@ -1,0 +1,40 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "A fuse may be faulty, which can lead to engine failure or impairment of the restraint functions and instrument cluster. This increases the risk of an accident, injuries and fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/00939/24",
+  "date": "2024-05-02",
+  "name": "Safety Gate alert (European Union A12/00939/24)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for AMG GT, C-Class, E-Class, S-Class, SL, CLE, GLC, EQE SUV, EQE, EQS SUV, EQS. Passenger car It names AMG GT, C-Class, CLE, E-Class, EQE, EQE SUV, EQS, EQS SUV, GLC, S-Class, SL and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10012475"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

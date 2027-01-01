@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The drain hose of the air conditioning system may not have been correctly installed. Consequently, condensed water could enter the passenger compartment and damage or short-circuit several electric components, causing the engine to stop or run in emergency mode while driving, increasing the risk of accident."
+  ],
+  "code": "EU-A12/1513/19",
+  "date": "2019-10-08",
+  "name": "Safety Gate alert (European Union A12/1513/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLE. Passenger car under Mercedes-Benz Recall code: 8391101 It names GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/386949"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

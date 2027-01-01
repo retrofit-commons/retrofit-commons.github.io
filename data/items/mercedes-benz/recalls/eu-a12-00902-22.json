@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The affected vehicles are equipped with high voltage battery modules. After a long mileage (approximately 100.000 km), a battery-chemical expansion of the battery cells could lead to a short circuit, increasing the risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/00902/22",
+  "date": "2022-06-30",
+  "name": "Safety Gate alert (European Union A12/00902/22)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for eVito. Passenger van / Light commercial vehicle with individual operating licenses, no EC type approval and no type, as they have individual approvals It names eVito and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10006282"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Water may ingress into the high voltage battery due to insufficient sealing of the battery casing and possible corrosion.As a result the vehicle may not be able to start, and furthermore, this could lead to increased risk of fire."
+  ],
+  "code": "EU-A12/00081/21",
+  "date": "2021-06-10",
+  "name": "Safety Gate alert (European Union A12/00081/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for eSprinter, eVito. Passenger van / Light commercial vehicle It names eSprinter, eVito and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10002920"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907",
+    "items/mercedes-benz/vito-447"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The power-assisted steering control units may have been fitted with defectively welded contacts. As a result, a permanent electrical connection between the contacts cannot be guaranteed, which could lead to loss of support to the power-assisted steering and thus an increased risk of accidents."
+  ],
+  "code": "EU-A12/0082/17",
+  "date": "2017-01-19",
+  "name": "Safety Gate alert (European Union A12/0082/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, E-Class, S-Class, SL. Passenger car. It names C-Class, E-Class, S-Class, SL and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/244684"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/sl-r230",
+    "items/mercedes-benz/sl-r231"
+  ]
+}

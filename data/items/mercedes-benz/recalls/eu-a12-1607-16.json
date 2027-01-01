@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The screw fittings on the mounting brackets of the backrests are inadequate. In the event of an accident it can cause the backrest to fold, increasing the risk of injury for passengers."
+  ],
+  "code": "EU-A12/1607/16",
+  "date": "2016-12-02",
+  "name": "Safety Gate alert (European Union A12/1607/16)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for CLA Shooting Brake. Passenger car. It names CLA Shooting Brake and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/237341"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c117"
+  ]
+}

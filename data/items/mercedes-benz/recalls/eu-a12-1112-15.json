@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null Owing to over-tight fitting of the cable harness, vibrations may result in breakage of the cable lug of the earth cable on the engine fixing bolt. As a result, the vehicle may lose all electrical power, which may in turn lead to sudden and, for the driver, unforeseeable failure of the dashboard instruments, vehicle lighting and hazard warning lights and to the loss of traction (engine cuts out)."
+  ],
+  "code": "EU-A12/1112/15",
+  "date": "2015-09-04",
+  "name": "Safety Gate alert (European Union A12/1112/15)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Atego. Lorry It names Atego and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/175813"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/atego"
+  ]
+}

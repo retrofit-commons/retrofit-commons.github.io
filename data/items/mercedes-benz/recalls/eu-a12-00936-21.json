@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The latching of the fuel delivery module to the fuel tank may be defective and could be released while the vehicle is being driven.As a result, fuel may leak from the fuel tank, posing a risk to the following traffic."
+  ],
+  "code": "EU-A12/00936/21",
+  "date": "2021-06-23",
+  "name": "Safety Gate alert (European Union A12/00936/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for S-Class. Model series: BR 223. It names 223 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003992"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-223"
+  ]
+}

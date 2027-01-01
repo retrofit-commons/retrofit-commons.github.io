@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Due to the lack of documentation, there is no confirmation that the screw connections of the turbocharger’s oil-supply and oil-return pipes were correctly executed during the assembly process. In the event of a loose screw connection, oil might leak at the oil-supply and/or oil-return pipe of the turbocharger.The leaking oil might then come into contact with hot components, increasing the risk of fire."
+  ],
+  "code": "EU-A12/01336/20",
+  "date": "2020-10-06",
+  "name": "Safety Gate alert (European Union A12/01336/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, CLS, E-Class, GLC, S-Class. Passenger cars with with a 4-cylinder petrol engine; Model series: BR 205, 213, 238, 222, 253, 257 It names 205 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10002106"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205"
+  ]
+}

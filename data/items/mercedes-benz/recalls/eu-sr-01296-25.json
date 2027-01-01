@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The inside of the transmission housing of the AMG SPEEDSHIFT automatic transmission may not meet specifications. In this case, a foreign object could become loose within the transmission and cause damage to internal components. As a result, the vehicle could lose propulsion and it may not be possible to completely rule out the wheels locking up. This would increase the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/01296/25",
+  "date": "2025-07-14",
+  "name": "Safety Gate alert (European Union SR/01296/25)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for G-Class. Passenger car. It names G-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10093799"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

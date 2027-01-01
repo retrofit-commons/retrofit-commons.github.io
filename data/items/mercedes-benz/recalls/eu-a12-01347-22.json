@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Improper tyre pressure label in the tank cap may result in the tyre pressure not being identified based on the vehicle load and thus the vehicle operating with insufficient tyre pressure. As a result, the tyre may be damaged, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01347/22",
+  "date": "2022-09-22",
+  "name": "Safety Gate alert (European Union A12/01347/22)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class (C 300 e). Passenger car, Mercedes-Benz, C-Class (model series 206) It names C-Class (C 300 e) and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10006800"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

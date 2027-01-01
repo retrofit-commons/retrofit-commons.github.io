@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "A defect in the control-unit software of the body control module may cause the rear lights to fail or to be lit too weakly if the light selector switch is operated quickly.This may prevent subsequent traffic from detecting the vehicle, increasing the risk of an accident."
+  ],
+  "code": "EU-A12/00415/20",
+  "date": "2020-03-11",
+  "name": "Safety Gate alert (European Union A12/00415/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Sprinter. Passenger van / Light commercial vehicle under Mercedes-Benz recall code: VS3HELI (8292253). It names Sprinter and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10000806"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

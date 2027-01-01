@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null In the event of significant stress on the rear seat backrest caused by an accident, the backrest is liable to move forwards owing to inadequate securing."
+  ],
+  "code": "EU-A12/0429/13",
+  "date": "2013-04-04",
+  "name": "Safety Gate alert (European Union A12/0429/13)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for B180 CDI, B200 CDI, B220 CDI, B180, B200, B250.. Passenger car It names B180, B180 CDI, B200, B200 CDI, B220 CDI, B250. and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/64840"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w246"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The wiring harness for the steering control device may have been damaged during the production process and can allow moisture to ingress into the control unit.This may lead to the loss of electric steering support, increasing the risk of accident. Moreover, a short circuit of the damaged wiring harness can occur, leading to increased risk of fire."
+  ],
+  "code": "EU-A12/00149/21",
+  "date": "2021-02-04",
+  "name": "Safety Gate alert (European Union A12/00149/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, EQC, GLC. Model series: C class (BR 205), GLC (BR 253) and EQC (BR 293). It names 205, 253, 293 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003056"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

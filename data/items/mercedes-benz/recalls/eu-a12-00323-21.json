@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The maximum permissible operating temperature of individual diodes on the alternator rectifier bridge could be exceeded and the diodes could subsequently fail. Consequently, an improper flow of current from the on-board electrical system battery through the alternator to the vehicle earth could occur.As a result, the windings in the alternator stator could be heated to such an extent that an outbreak of fire cannot be ruled out."
+  ],
+  "code": "EU-A12/00323/21",
+  "date": "2021-03-04",
+  "name": "Safety Gate alert (European Union A12/00323/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class. Vehicles equipped with a four-cylinder petrol engine. Model series: BR 205. It names 205 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003305"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205"
+  ]
+}

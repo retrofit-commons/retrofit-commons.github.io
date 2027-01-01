@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "A screw connection in the passenger airbag module and the airbag fabric may be defective. As a result, the airbag fabric could tear at the point of the screw connection if the airbag is deployed in very high temperatures. This could reduce the restraint effect of the airbag, increasing the risk of injury in the event of an accident. In addition, the burning rate of the airbag fabric may be too high."
+  ],
+  "code": "EU-A12/01008/21",
+  "date": "2021-07-06",
+  "name": "Safety Gate alert (European Union A12/01008/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLB. Model series: BR 247 It names 247 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004101"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

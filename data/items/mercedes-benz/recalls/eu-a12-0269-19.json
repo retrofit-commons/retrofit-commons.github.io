@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The locking mechanisms of the right and/or left backrest might not lock correctly. This might impair the restraining effect of the backrest so that in the event of an accident there would be an increased risk of injury to the occupants."
+  ],
+  "code": "EU-A12/0269/19",
+  "date": "2019-02-06",
+  "name": "Safety Gate alert (European Union A12/0269/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class. Passenger car. Company recall code: 9190303 It names A-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/353545"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

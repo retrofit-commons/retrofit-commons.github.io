@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The navigation software may be faulty, storing the wrong location of the vehicle. As a result, when the emergency call system (eCall) is used, the location communicated to the emergency centre might not correspond to the current vehicle location. In such cases, emergency services would not be correctly directed to the vehicle."
+  ],
+  "code": "EU-A12/1225/18",
+  "date": "2018-08-14",
+  "name": "Safety Gate alert (European Union A12/1225/18)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class. Passenger car It names A-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/328249"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

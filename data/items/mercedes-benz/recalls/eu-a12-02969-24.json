@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The pyrofuse casing may move while the vehicle is in motion, potentially damaging cables. As a result, the pyrofuse could fail during an accident or cause the separator piston to dislodge into the driver’s footwell, increasing the risk of injury. Additionally, in plug-in hybrid and electric vehicles, cable damage could lead to high-voltage system failure and loss of power without warning, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/02969/24",
+  "date": "2024-10-21",
+  "name": "Safety Gate alert (European Union A12/02969/24)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for CLA, A-Class, EQA/EQB, B-Class, GLA. Passenger car with left-hand-drive. It names A-Class, B-Class, CLA, EQA, EQB, GLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10091694"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The connection between the backrest and the seat cushion on the rear bench seat may break. If it does so, the seat cushion drops approximately 6-7 cm. In the event of an accident, a person sitting on the seat may slip out from under the seat belt. This increases the potential risk of injury."
+  ],
+  "code": "EU-A12/0010/16",
+  "date": "2016-01-07",
+  "name": "Safety Gate alert (European Union A12/0010/16)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Citan. Lorry It names Citan and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/190860"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415"
+  ]
+}

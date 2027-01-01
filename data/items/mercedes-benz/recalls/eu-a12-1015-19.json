@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "A missing torsion rod on the front axle can result in a significant change in the road performance and restricted control performance of the Electronic Stability Program (ESP). This may increase the risk of the driver losing control over the vehicle, possibly leading to an accident."
+  ],
+  "code": "EU-A12/1015/19",
+  "date": "2019-07-03",
+  "name": "Safety Gate alert (European Union A12/1015/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Sprinter. Passenger van / Light commercial vehicle under Mercedes-Benz recall code: VS3DREHSTA (3390095). It names Sprinter and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/374338"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

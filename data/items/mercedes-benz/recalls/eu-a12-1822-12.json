@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null Air in the right window airbag can leak faster than intended so, in the event of a crash, the persons travelling in the vehicle may not be sufficiently protected."
+  ],
+  "code": "EU-A12/1822/12",
+  "date": "2012-11-28",
+  "name": "Safety Gate alert (European Union A12/1822/12)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for E 220 CDI, E 250 CDI, E 350 CDI, E 200 CGI, E 250 CGI, E 300, E 350, E 350 4MATIC BlueEFFICIENCY, E. Passenger car. It names E, E 200 CGI, E 220 CDI, E 250 CDI, E 250 CGI, E 300, E 350, E 350 4MATIC BlueEFFICIENCY, E 350 CDI and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/53017"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The adjustable second seat row might not be correctly latched onto the seat rail on one side. As a result, the fastening of the second seat row might not be ensured in the event of a crash, increasing the risk of injury."
+  ],
+  "code": "EU-A12/00321/21",
+  "date": "2021-03-04",
+  "name": "Safety Gate alert (European Union A12/00321/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLB. Model series: BR 247. It names 247 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003302"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

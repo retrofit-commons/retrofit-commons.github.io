@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The crimping of the brake hoses on the steered front axles, the steered leading and trailing axles can come loose. This could cause the braking action of the service brake, depending on the steered axle affected, to partially fail. If it fails on one side, the vehicle will yaw to the side when braking. In vehicles fitted with a front axle parking brake, the front wheel could also be blocked by the parking brake. This could increase the risk of accidents."
+  ],
+  "code": "EU-A12/1219/17",
+  "date": "2017-09-01",
+  "name": "Safety Gate alert (European Union A12/1219/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Arocs, Atego, Axor. Lorry It names Actros, Arocs, Atego, Axor and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 15/08/2017",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/276704"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego",
+    "items/mercedes-benz/axor"
+  ]
+}

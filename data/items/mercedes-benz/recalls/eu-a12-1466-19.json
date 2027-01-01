@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The passenger airbag may not have been sewn together in accordance with the specifications. As a result, the seam at the edges can rip open when it is deployed. This may compromise the airbag's restraining effect in the event of an accident, increasing the risk of an injury."
+  ],
+  "code": "EU-A12/1466/19",
+  "date": "2019-09-27",
+  "name": "Safety Gate alert (European Union A12/1466/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for SL. Passenger car under Mercedes-Benz recall code: 9193002. It names SL and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/385321"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r231"
+  ]
+}

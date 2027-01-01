@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The oil-supply pipe on the turbocharger may leak. As a result, engine oil could leak onto the under-body paneling and from there onto the road, posing a risk to the following traffic.Moreover, leaking engine oil might come into contact with hot components in the engine compartment, increasing the risk of fire."
+  ],
+  "code": "EU-A12/01337/20",
+  "date": "2020-10-06",
+  "name": "Safety Gate alert (European Union A12/01337/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, B-Class, CLA, GLA, GLB. Vehicles with a 4-cylinder M282 petrol engine, model series: A-Class (BR 177), B-Class/GLA/GLB (BR 247) and CLA (BR 118). It names 118, 177, 247 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10002109"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/glb-x247"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The screw connection of the attachment of the leaf springs on the front axle can come loose. This can impair steerability and driving stability, giving rise to an increased risk of accident."
+  ],
+  "code": "EU-A12/0896/17",
+  "date": "2017-07-04",
+  "name": "Safety Gate alert (European Union A12/0896/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Antos, Arocs, Actros. Heavy goods vehicle It names Actros, Antos, Arocs and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 01/06/2017",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/268487"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs"
+  ]
+}

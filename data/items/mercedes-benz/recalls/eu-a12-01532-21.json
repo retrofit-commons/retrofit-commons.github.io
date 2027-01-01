@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The belt tensioner arm may have been manufactured with a borderline tolerance, which could cause one side of the V-ribbed belt to rub against the belt tensioner, causing it to fail. As a result, the coolant pump may stop working, causing the engine to overheat, thus compromising the impermeability of the oil sump. Consequently, oil may leak onto the road, posing a risk to the following traffic. The product does not comply with the requirements laid down in the Regulation on the approval and market surveillance of Motor Vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01532/21",
+  "date": "2021-11-10",
+  "name": "Safety Gate alert (European Union A12/01532/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, E-Class, GLC, GLE. Model series: C class (BR 205), E class (BR 213), GLC (BR 253), GLE (BR 167) It names 167, 205, 213, 253 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004562"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/gls-x167"
+  ]
+}

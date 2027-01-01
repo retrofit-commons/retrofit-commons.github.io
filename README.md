@@ -79,3 +79,4 @@ pnpm dev
 - Hardware designs under `hardware/`: CERN-OHL-W-2.0, in `LICENSES/CERN-OHL-W-2.0.txt`.
 - Code: MIT, in `LICENSES/MIT.txt`.
 - Files in `public/files/` keep their own terms.
+- Recall records taken from official registers keep those registers' terms, named in each record's source.

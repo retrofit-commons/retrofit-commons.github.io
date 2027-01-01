@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The LED multi-beam headlamps may not be adjusted in accordance with the specifications. As a result, the vehicles’ illumination range could be significantly reduced, leading to increased risk of an accident."
+  ],
+  "code": "EU-INFO/00017/21",
+  "date": "2021-02-08",
+  "name": "Safety Gate alert (European Union INFO/00017/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLC. Model series BR 253. It names 253 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003073"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253"
+  ]
+}

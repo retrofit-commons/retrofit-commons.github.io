@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The propellant mixing ratio in certain seat-belt pre-tensioner igniters may be incorrect. As a result, in the event of an accident where the front seat-belt pre-tensioners are activated, the pre-tensioners would not provide the restraint performance required if the igniter did not ignite as intended. This could put the occupants at a greater risk of injury."
+  ],
+  "code": "EU-A12/0626/17",
+  "date": "2017-05-10",
+  "name": "Safety Gate alert (European Union A12/0626/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-class, E-class, GLC, S-class. Passenger car. It names C-class, E-class, GLC, S-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/260456"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

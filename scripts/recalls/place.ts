@@ -75,7 +75,7 @@ export const record = (register: string, listed: readonly Listed[]): void => {
       continue
     }
     const window = built === undefined ? "" : ` The vehicles named were built from ${built.from} to ${built.to}.`
-    const guessed = built === undefined ? ` The register states no build window, so this is placed on the vehicles of those lines in production in the ${String(yearsBefore)} years up to publication, and may not concern each of them.` : ""
+    const guessed = built === undefined && !recall.models.every((model) => coded(model).length > 0) ? ` The register states no build window, so this is placed on the vehicles of those lines in production in the ${String(yearsBefore)} years up to publication, and may not concern each of them.` : ""
     const json = {
       $schema: "https://retrofit-commons.github.io/schema/issue.schema.json",
       ...recall.affected !== undefined && recall.affected > 0 ? { affected: recall.affected } : {},

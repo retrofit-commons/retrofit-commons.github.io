@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The connectors for the transmission oil cooler hoses may not have been correctly moulded. As a consequence, the transmission oil cooler hoses may work loose while the vehicle is being driven, leading to the loss of oil in the transmission and depriving the vehicle of forward propulsion."
+  ],
+  "code": "EU-A12/0849/18",
+  "date": "2018-06-15",
+  "name": "Safety Gate alert (European Union A12/0849/18)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLE. Passenger car with a 4-cylinder diesel engine. It names GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/318980"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/m-class-166"
+  ]
+}
