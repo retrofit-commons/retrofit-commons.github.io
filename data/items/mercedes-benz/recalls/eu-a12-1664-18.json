@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The hydraulic power steering assistance may decrease considerably while the vehicle is moving and may ultimately fail completely. At low speeds, it might be possible to steer the vehicle only with considerably more effort as a result of the failure of the power steering assistance. This could increase the risk of accident for the following traffic."
+  ],
+  "code": "EU-A12/1664/18",
+  "date": "2018-11-06",
+  "name": "Safety Gate alert (European Union A12/1664/18)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros. Truck It names Actros and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/339271"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

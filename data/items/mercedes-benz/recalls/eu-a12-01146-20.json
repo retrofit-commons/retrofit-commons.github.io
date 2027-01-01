@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The welded joints fixing the frame of the front seats may not comply with the specifications. As a result they could fail in the event of a crash, causing the seat and its occupant to move more than expected, leading to increased risk of injuries."
+  ],
+  "code": "EU-A12/01146/20",
+  "date": "2020-08-11",
+  "name": "Safety Gate alert (European Union A12/01146/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for B-Class. Model series BR 247. It names 247 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10001777"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

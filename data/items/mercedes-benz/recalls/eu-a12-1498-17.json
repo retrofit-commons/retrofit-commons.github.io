@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null In the event of an accident involving the deployment of the driver airbag, the airbag might fail to open as intended, thus increasing the risk of injury to the driver."
+  ],
+  "code": "EU-A12/1498/17",
+  "date": "2017-10-25",
+  "name": "Safety Gate alert (European Union A12/1498/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for S-Class. Passenger car It names S-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/284490"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

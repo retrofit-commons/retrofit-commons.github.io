@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Specific 12V and 48V ground connection bolts may have been secured with incorrect torque, which may lead to the wiring harnesses being not properly secured. As a result the electrical resistance at the connection points could increase. The temperature may therefore rise in this area, leading to fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/02875/25",
+  "date": "2025-07-31",
+  "name": "Safety Gate alert (European Union SR/02875/25)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for E-class, GLC-class. Passenger car. It names E-class, GLC-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10095448"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

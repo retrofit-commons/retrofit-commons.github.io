@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The four self-locking nuts used to attach the airbag might not have been correctly tightened. As a result, in the event of an accident in which the airbag was deployed, it could become detached from its base plate, failing to provide its restraining effect and increasing the risk of injuries."
+  ],
+  "code": "EU-A12/00069/19",
+  "date": "2019-12-20",
+  "name": "Safety Gate alert (European Union A12/00069/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, B-Class, CLA, EQC, GLC. Passenger car under Mercedes-Benz recall code 9192105. It names A-Class, B-Class, CLA, EQC, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10000038"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

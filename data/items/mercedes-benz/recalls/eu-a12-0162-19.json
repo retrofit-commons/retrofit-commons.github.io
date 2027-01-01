@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "No perforation has been made in the outer covering of the instrument panel to enable the deployment of the passenger airbag. In the event of an accident involving deployment of the airbag at low temperatures, sharp edges could be created on the instrument panel in the airbag's deployment area, damaging the airbag. Moreover, parts of the instrument panel may become detached, increasing the risk of injury to the occupants."
+  ],
+  "code": "EU-A12/0162/19",
+  "date": "2019-01-24",
+  "name": "Safety Gate alert (European Union A12/0162/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-class. Passenger car. Company recall code: 6890001 It names A-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/351387"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

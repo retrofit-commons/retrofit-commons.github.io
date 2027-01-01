@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Faulty locking rings may cause therings and the affected mounting bushes to be lost. In the worst-case scenario, it cannot be ruled out that the drive shaft may become detached. In such a case, the loose end of the drive shaft could damage the surrounding installation space. The loss of other components can therefore not be ruled out."
+  ],
+  "code": "EU-A12/01368/21",
+  "date": "2021-09-25",
+  "name": "Safety Gate alert (European Union A12/01368/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Arocs. Lorry It names Actros, Arocs and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004439"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

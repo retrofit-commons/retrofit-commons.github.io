@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The steering wheel may not be correctly connected with the steering gearbox. This could lead to loss of steering of the vehicle increasing the risk of accident."
+  ],
+  "code": "EU-A12/0135/19",
+  "date": "2019-01-18",
+  "name": "Safety Gate alert (European Union A12/0135/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Klasse, E-Klasse. Passenger car. Company recall code: 4692101. It names C-Klasse, E-Klasse and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/350840"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

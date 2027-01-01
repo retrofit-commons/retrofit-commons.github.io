@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The riveting of the front seat belt housing covers may be inadequate under low temperatures (below -17.5°C). In the event of an accident, the rivets could fail and release the housing cover. This can result in a loss of the seat belt’s restraining effect, increasing the risk of injury."
+  ],
+  "code": "EU-A12/0783/19",
+  "date": "2019-05-14",
+  "name": "Safety Gate alert (European Union A12/0783/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for CLS Class, AMG GT Class. Passenger car under Mercedes-Benz recall code: 9190331, 9190332, 9190333. It names AMG GT Class, CLS Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/330644"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257"
+  ]
+}

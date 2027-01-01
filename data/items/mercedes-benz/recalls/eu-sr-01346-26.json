@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The wheel bolts used do not meet the requirements and may detach, leading loss of driving stability, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/01346/26",
+  "date": "2026-04-30",
+  "name": "Safety Gate alert (European Union SR/01346/26)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for G-Klasse. Passenger car. It names G-Klasse and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 21/04/2026",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098731"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

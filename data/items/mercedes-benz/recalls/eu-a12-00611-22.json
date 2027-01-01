@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The polycarbonate panel located between the windscreen and the panoramic sunroof may not have been bonded correctly to the vehicle. As a result, it can become detached from the vehicle and fall onto the road, potentially causing an accident. The product does not comply with the Regulation on the approval and market surveillance of Motor Vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/00611/22",
+  "date": "2022-04-21",
+  "name": "Safety Gate alert (European Union A12/00611/22)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for EQS. Passenger car It names EQS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10005952"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

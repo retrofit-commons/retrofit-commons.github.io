@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The crash sensors on the 'B' pillars were not screwed correctly into place in the vehicles affected. In the event of a side impact this might possibly result in the side restraint systems being triggered either too late or not at all, possibly leading to an increased risk of injury for the driver and passengers."
+  ],
+  "code": "EU-A12/0789/15",
+  "date": "2015-06-18",
+  "name": "Safety Gate alert (European Union A12/0789/15)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C 180, C 180 Bluetec, C 200, C 200 Bluetec, C 220 Bluetec, C 250 Bluetec, C 250 Bluetec 4 Matic. Passenger car It names C 180, C 180 Bluetec, C 200, C 200 Bluetec, C 220 Bluetec, C 250 Bluetec, C 250 Bluetec 4 Matic and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/166854"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

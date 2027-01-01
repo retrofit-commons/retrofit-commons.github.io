@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The fuel delivery module may not be fuel tight, as a result of which fuel might leak out during travel or if the vehicle is parked at an angle, depending on how full the tank is. A risk of fire caused by an external ignition source may consequently arise."
+  ],
+  "code": "EU-A12/0285/16",
+  "date": "2016-03-02",
+  "name": "Safety Gate alert (European Union A12/0285/16)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for ML-, GL-, GLE-class. Passenger car It names GL-, GLE-class, ML- and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/198054"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

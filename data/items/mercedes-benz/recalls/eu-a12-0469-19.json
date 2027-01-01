@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Failure of the glow plug relay may result in an electrical short circuit and in overheating of the component. Overheating can result in smouldering of the relay, increasing the risk of fire."
+  ],
+  "code": "EU-A12/0469/19",
+  "date": "2019-03-14",
+  "name": "Safety Gate alert (European Union A12/0469/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by United Kingdom. Reported for Sprinter 906 facelift. Passenger van / Light commercial vehicles with OM651 engine under recall code: SRV1900. It names Sprinter 906 facelift and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/359014"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906"
+  ]
+}

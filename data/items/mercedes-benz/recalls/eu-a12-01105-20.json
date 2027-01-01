@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The left-hand side, rear seat-back lock does not comply with the specifications. This could lead to a failure of the seat-back locking system in the event of an accident, increasing the risk of injury."
+  ],
+  "code": "EU-A12/01105/20",
+  "date": "2020-07-27",
+  "name": "Safety Gate alert (European Union A12/01105/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class, E-Class, GLC, AMG GT, EQC. Passenger car It names AMG GT, C-Class, E-Class, EQC, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10001712"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

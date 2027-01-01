@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Cracks could occur in the high pressure lines between the fuel rail and the injectors. As a result, diesel fuel could leak into the engine compartment, increasing the risk of fire.Moreover, due to the fuel leak the engine might not start, or the emergency operating mode might be activated."
+  ],
+  "code": "EU-A12/00598/21",
+  "date": "2021-05-26",
+  "name": "Safety Gate alert (European Union A12/00598/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for CLS, E-Class. E-Class and CLS vehicles, model series BR 213 and 257, equipped with a 4-cylinder OM654 diesel engine. It names 213 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003606"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213"
+  ]
+}

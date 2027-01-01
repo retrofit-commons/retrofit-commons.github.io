@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The welding of the fuel filler neck to the fuel container may not have been performed according to specifications. In such cases, fuel may leak through the welding, posing a risk to the following traffic and increasing the risk of fire."
+  ],
+  "code": "EU-A12/1605/19",
+  "date": "2019-10-22",
+  "name": "Safety Gate alert (European Union A12/1605/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLE. Passenger car under Mercedes-Benz recall code: 4790009. It names GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/388867"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "An earth cable may be missing from the wiring harness of the communication module, which will cause the earth connection to run via the shielding of the microphone. This will impair the proper functioning of the communication module, increasing the risk that emergency call could not be made."
+  ],
+  "code": "EU-A12/00854/20",
+  "date": "2020-06-03",
+  "name": "Safety Gate alert (European Union A12/00854/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for AMG GT. Model series BR190. It names 190 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10001380"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-c190"
+  ]
+}

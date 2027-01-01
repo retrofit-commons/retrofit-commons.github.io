@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The air-conditioning system's condensed-water drainage hose may be blocked, which may cause water to enter into the vehicle's interior. Consequently, any electrical components installed there could be corroded and/or subjected to short circuits or leakage currents. As a result, the Supplemental Restraint System (SRS) control unit could stop working, the vehicle may fail to start, the engine emergency run could be activated while the vehicle is in motion, and the functioning of other components (e.g. the fuel pump, automatic/manual emergency call) could be adversely affected. This would increase the risk of injury and accident."
+  ],
+  "code": "EU-INFO/00101/21",
+  "date": "2021-04-22",
+  "name": "Safety Gate alert (European Union INFO/00101/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, B-Class. Model series: W177, W247 It names A-Class, B-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003575"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247"
+  ]
+}

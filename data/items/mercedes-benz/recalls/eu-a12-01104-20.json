@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The piston bar seal on the shock absorbers does not meet the durability requirements.This can result in tilting of the vehicle with full load when cornering, increasing the risk of an accident."
+  ],
+  "code": "EU-A12/01104/20",
+  "date": "2020-07-27",
+  "name": "Safety Gate alert (European Union A12/01104/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLE, GLS. Model series BR 167. It names 167 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10001715"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gls-x167"
+  ]
+}

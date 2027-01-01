@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The length of the brake hoses on the rear axle is incorrect. The rear axle’s brake hoses can come into contact with surrounding components, chafe over time, and leak brake fluid. This can lead to reduced braking performance in one of the two brake circuits and increase the risk of accidents and injuries. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/02420/25",
+  "date": "2025-06-26",
+  "name": "Safety Gate alert (European Union SR/02420/25)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, CLA-Class. Passenger car. It names A-Class, CLA-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10095014"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

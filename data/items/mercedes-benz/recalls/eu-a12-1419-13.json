@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The cab tilt cylinder pin locking screw may not have been tightened to the prescribed torque. As a result, it could work loose from the bushing when the vehicle is in operation causing the front end of the cylinder to fall onto the air horn or onto the road."
+  ],
+  "code": "EU-A12/1419/13",
+  "date": "2013-10-15",
+  "name": "Safety Gate alert (European Union A12/1419/13)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Econic. Trucks Mercedes-Benz Econic.Manufacturing year: January 2013 – April 2013 It names Econic and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/87122"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/econic"
+  ]
+}

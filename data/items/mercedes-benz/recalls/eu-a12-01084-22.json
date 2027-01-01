@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The screw connection of a 12V wiring harness pf the vehicles equipped with plug-in hybrid traction may have been secured with insufficient torque. As a result, the electrical resistance of the connection could increase and the temperature may therefore rise in this area, posing a risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01084/22",
+  "date": "2022-07-25",
+  "name": "Safety Gate alert (European Union A12/01084/22)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLE-Class. Passenger cars, Mercedes-Benz, GLE plug-in hybrid It names GLE-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10006358"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

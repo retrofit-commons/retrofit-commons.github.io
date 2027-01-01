@@ -1,0 +1,39 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null Following the update of the control unit coding, the coding parameters of the control unit could be defective. This could give rise to various unplanned reactions in the vehicle: the wrong airbag could be triggered in the event of an accident, the airbag control unit may not recognise the belt buckle status, the engine control unit could be coded with a false maximum speed or various assistance systems may not function."
+  ],
+  "code": "EU-A12/0457/17",
+  "date": "2017-04-04",
+  "name": "Safety Gate alert (European Union A12/0457/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, CGI, C-Class, CL, CLA, CLK, CLS, E-Class, G-Class, GL, GLA, GLC, GLE, GLS, GLK, GTS, M-Clas. Passenger car It names A-Class, C-Class, CGI, CL, CLA, CLK, CLS, E-Class, G-Class, GL, GLA, GLC, GLE, GLK, GLS, GTS, M-Clas and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/256394"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

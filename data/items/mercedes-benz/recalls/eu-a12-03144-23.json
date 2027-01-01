@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The screwed connections of the oil pressure pipe may leak even at low mileages. As a result, particularly in the case of fully unloaded vehicles on gradients, there may be an oil leakage. This can increase the risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/03144/23",
+  "date": "2025-01-29",
+  "name": "Safety Gate alert (European Union A12/03144/23)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros 963, Arocs 964. Lorry. Vehicles with type OM471 engines with HP turbochargers. It names Actros 963, Arocs 964 and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10011367"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

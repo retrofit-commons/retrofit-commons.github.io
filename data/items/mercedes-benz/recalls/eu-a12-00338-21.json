@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Due to defective screw connection, the positive 12V battery cable may come into contact with the starter and be damaged by its movement. Consequently, the damaged positive cable might be in contact with the starter housing, which could lead to a short circuit. As a result, the battery may become discharged in a short period of time, and an intermediary electrical component might be overloaded, leading to immobilisation of the vehicle and to increased the risk of fire."
+  ],
+  "code": "EU-A12/00338/21",
+  "date": "2021-03-05",
+  "name": "Safety Gate alert (European Union A12/00338/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for GLC. Model series: BR 253. Vehicles equipped with an AMG petrol engine and 4MATIC. It names 253 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10003304"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glc-x253"
+  ]
+}

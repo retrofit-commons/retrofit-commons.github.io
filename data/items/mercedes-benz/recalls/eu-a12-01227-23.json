@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Fuel may leak and the fuel line pressure may drop, leading to misfires or even engine stalling while driving, increasing the risk of an accident. Moreover, fuel leaks could pose a risk to following traffic. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01227/23",
+  "date": "2023-05-24",
+  "name": "Safety Gate alert (European Union A12/01227/23)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Class. Passenger car, model series BR 206 vehicles equipped with 4-cylinder diesel engines It names 206 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10009193"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-206"
+  ]
+}

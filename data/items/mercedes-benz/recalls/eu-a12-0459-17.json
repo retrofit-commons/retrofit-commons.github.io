@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The cable between the inner door handle and the door lock may not be strong enough to withstand the highly increased force which may be needed after an accident to unlock the door from the inside. In this case, the occupants may not be be able to leave the vehicle."
+  ],
+  "code": "EU-A12/0459/17",
+  "date": "2017-04-04",
+  "name": "Safety Gate alert (European Union A12/0459/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for G-Class. Passenger car It names G-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/256456"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

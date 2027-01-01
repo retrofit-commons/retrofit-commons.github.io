@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The screws on the rear axle might not be tightened properly, which could lead to overloading of other screw connections. This can result in loss of wheel control and consequently to loss of control over the vehicle, increasing the risk of an accident."
+  ],
+  "code": "EU-A12/01145/20",
+  "date": "2020-08-11",
+  "name": "Safety Gate alert (European Union A12/01145/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, GLA. Model series BR 156,177. It names 156 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10001763"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-x156"
+  ]
+}

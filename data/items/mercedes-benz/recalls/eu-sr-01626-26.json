@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The wheel bolts were not tightened in accordance with the torque specifications. The bolts and the wheel assembly could detach while the vehicle is in motion, increasing the risk of accidents. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/01626/26",
+  "date": "2026-06-03",
+  "name": "Safety Gate alert (European Union SR/01626/26)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-class, A-class AMG, B--class, C-class, C-class AMG, CLA, CLA AMG, CLE, E-class and others. Passenger car. It names A-class, A-class AMG, B--class, C-class, C-class AMG, CLA, CLA AMG, CLE, E-class and others and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 18/05/2026",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10099002"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

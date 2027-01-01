@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null A bolt fixing the front seats is inadequately tightened, increasing the risk of injury for the passengers in the event of an accident."
+  ],
+  "code": "EU-A12/0966/15",
+  "date": "2015-07-28",
+  "name": "Safety Gate alert (European Union A12/0966/15)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Mercedes C 180 CGI, C 220 CDI, C 250 CDI, E 200 CGI, E 250 CGI, E 220 CDI, E 250 CDI. Passenger car. It names C 220 CDI, C 250 CDI, E 200 CGI, E 220 CDI, E 250 CDI, E 250 CGI, Mercedes C 180 CGI and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/171505"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

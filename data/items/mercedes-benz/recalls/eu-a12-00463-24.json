@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The 48V ground cable bolt in the engine compartment may be incorrectly secured. This could increase electrical transition resistance at the point of connection. As a result, the high electrical currents that can flow through this connection could increase the temperature, increasing the risk of fire. Furthermore, the 48V electrical power supply failure may increase exhaust emissions. This could have a negative impact on the environment. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/00463/24",
+  "date": "2024-02-22",
+  "name": "Safety Gate alert (European Union A12/00463/24)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for AMG GT 4-Door Coupé, CLS, E-Class. Passenger car It names AMG GT 4-Door Coupé, CLS, E-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10012035"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

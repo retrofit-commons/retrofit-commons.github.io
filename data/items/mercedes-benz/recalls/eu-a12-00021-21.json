@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The bolts on the cross-member or the coupling device may not have been tightened with the correct torque.As a result, the cross-member could become detached from the vehicle whilst another vehicle is being towed, increasing the risk of an accident."
+  ],
+  "code": "EU-A12/00021/21",
+  "date": "2021-01-08",
+  "name": "Safety Gate alert (European Union A12/00021/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-Class, GLC. Model series: A-Class (BR 177), GLC (BR 253). It names 177, 253 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10002830"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

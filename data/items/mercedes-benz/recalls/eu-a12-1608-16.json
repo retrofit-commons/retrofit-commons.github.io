@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The belt feeders do not return to their standby position due to faulty encoding of the automatic belt feeder. This entirely removes the protective effect of the shoulder strap in the event of an accident."
+  ],
+  "code": "EU-A12/1608/16",
+  "date": "2016-12-02",
+  "name": "Safety Gate alert (European Union A12/1608/16)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for S-class Coupe and Cabrio. Passenger car. It names S-class Coupe and Cabrio and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/237346"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

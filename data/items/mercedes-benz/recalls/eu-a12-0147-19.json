@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The flat conductor of the starter wiring has been incorrectly positioned, damaging the insulation of the flat conductor. The direct contact between the flat conductor and the car body may consequently lead to a short circuit and fire."
+  ],
+  "code": "EU-A12/0147/19",
+  "date": "2019-01-21",
+  "name": "Safety Gate alert (European Union A12/0147/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for A-class. Passenger car. Company recall code: 5490027 It names A-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/350608"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

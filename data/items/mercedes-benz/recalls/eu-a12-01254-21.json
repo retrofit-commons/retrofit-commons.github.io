@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The housing of the temperature pressure valve of the gas installation may spontaneously fracture during refueling. If the temperature pressure valve is broken, the relevant gas tank empties completely within a couple of minutes. The consequences of an unintentional gas leak could be anything from an injury to a thermal event, depending on the environmental condition and situation. /"
+  ],
+  "code": "EU-A12/01254/21",
+  "date": "2022-03-07",
+  "name": "Safety Gate alert (European Union A12/01254/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Econic. Lorry It names Actros, Econic and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004343"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/econic"
+  ]
+}

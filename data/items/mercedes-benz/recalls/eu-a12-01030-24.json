@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "A fixation nut at the end of the positive cable in the power distribution module cabin tightened with insufficient or undefined torque could come loose and leave the driver’s cab without power. This causes the engine to shut off and results in the failure of all systems powered by the engine. Only the vehicle lighting and hazard light mechanism will continue to function. The steering and service brake continue to function. However, the parking brake can no longer be applied and it is no longer possible to use the parking brake as a secondary brake. This increases the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of Motor Vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01030/24",
+  "date": "2024-04-25",
+  "name": "Safety Gate alert (European Union A12/01030/24)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Arocs. Truck It names Actros, Arocs and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10012795"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

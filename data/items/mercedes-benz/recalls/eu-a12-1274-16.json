@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null In the vehicles concerned, incorrect axle modulators, proportional relay valves and trailer control valves from the firm WABCO have been installed. Owing to this defect, a solo-operated vehicle may unexpectedly swerve uncontrollably during normal braking. The component defect may thus result in an immediate risk to road safety."
+  ],
+  "code": "EU-A12/1274/16",
+  "date": "2016-10-04",
+  "name": "Safety Gate alert (European Union A12/1274/16)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Antos, Arocs, Atego, Econic. Lorry It names Actros, Antos, Arocs, Atego, Econic and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/228657"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego",
+    "items/mercedes-benz/econic"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Due to the combination of certain production and use conditions, an internal short circuit of a battery cell in the high-voltage battery might lead to a thermal event. There is a risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-SR/00652/26",
+  "date": "2026-12-28",
+  "name": "Safety Gate alert (European Union SR/00652/26)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for EQA-Class, EQB-Class. Passenger car. It names EQA-Class, EQB-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098010"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null The steering coupling might not have been screwed to the correct torque specification. As a consequence, the steering coupling can become detached from the steering wheel axle and it would become impossible to steer the vehicle."
+  ],
+  "code": "EU-A12/0561/17",
+  "date": "2017-04-21",
+  "name": "Safety Gate alert (European Union A12/0561/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-class, GLK-class. Passenger car It names C-class, GLK-class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/257976"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glk-x204"
+  ]
+}

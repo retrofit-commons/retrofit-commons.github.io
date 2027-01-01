@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "In the event of an independent hardware failure, the lambda control in the Engine Control Unit (ECU) software can erroneously increase the amount of injected fuel during cylinder deactivation. As a result, exhaust temperatures can increase and this can damage surrounding components (e.g. engine wiring harness, catalytic converter). This can create an unexpected loss of propulsion, increasing the risk of accidents and injuries. Moreover, this can increase the risk of fire. In addition, local statutory exhaust emission limits could be exceeded. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/03598/24",
+  "date": "2024-12-09",
+  "name": "Safety Gate alert (European Union A12/03598/24)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for S-Class. Passenger car with an 8-cylinder petrol engine. It names S-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10092360"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

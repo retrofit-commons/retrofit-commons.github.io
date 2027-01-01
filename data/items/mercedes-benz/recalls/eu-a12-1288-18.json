@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "A faulty \"Passenger Airbag Off\" light could lead to a faulty passenger presence detector going unnoticed. In the event of an accident, this could increase the risk of injury for the passenger."
+  ],
+  "code": "EU-A12/1288/18",
+  "date": "2018-08-31",
+  "name": "Safety Gate alert (European Union A12/1288/18)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for V-Class, Vito. Van It names V-Class, Vito and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/327513"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

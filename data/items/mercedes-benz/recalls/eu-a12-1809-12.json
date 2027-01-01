@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null In the case of a frontal collision, causing a rupture of the refrigerant pipe or other leaks in the air conditioner, the cooling agent may catch fire in the motor compartment."
+  ],
+  "code": "EU-A12/1809/12",
+  "date": "2012-11-28",
+  "name": "Safety Gate alert (European Union A12/1809/12)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for SL 350, SL 500, SL 63 AMG, SL 65 AMG. Passenger car It names SL 350, SL 500, SL 63 AMG, SL 65 AMG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/52850"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sl-r230",
+    "items/mercedes-benz/sl-r231"
+  ]
+}

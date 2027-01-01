@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "The level sensors of the vibration damper software may not have been installed in the correct direction which can cause the headlamp levelling to be outside the tolerance limits. If the vehicle is used with the maximum number of passengers, this will result in the oncoming traffic being affected by glare."
+  ],
+  "code": "EU-A12/00481/20",
+  "date": "2020-03-20",
+  "name": "Safety Gate alert (European Union A12/00481/20)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for AMG C 63, AMG C 63 S. C-Class AMG Coupé/Cabriolet vehicles (BR 205) under Mercedes-Benz recall code: 3295024. It names 205 and no body code.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10000898"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205"
+  ]
+}

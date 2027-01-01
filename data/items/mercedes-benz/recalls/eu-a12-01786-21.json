@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "In some cases the end mount of the seat belt on the driver’s seat may not have been fitted in accordance with the specifications, for this case the end mount of the seat belt would be held in position only by the external seat trim. In the event of adverse conditions or an accident this could seriously impair the restraining function of the seat belt and increase the risk of injury to the driver. The product does not comply with the requirements laid down in the Regulation on the approval and market surveillance of Motor Vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles."
+  ],
+  "code": "EU-A12/01786/21",
+  "date": "2021-12-17",
+  "name": "Safety Gate alert (European Union A12/01786/21)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C-Klasse. Passenger car It names C-Klasse and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10004837"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null It is possible that the control unit for the seat heating was not fitted properly to the seat frame in the vehicles affected. This might lead to interference between that control unit and the passenger presence detector, as a result of which a child seat might be incorrectly identified as an adult and the front passenger airbag thereby activated. Alternatively, an adult might be identified as a child seat and the passenger airbag thereby deactivated. As a result, in the event of an accident where the airbags are deployed, there might be an increased risk of injury for the passenger."
+  ],
+  "code": "EU-A12/0788/15",
+  "date": "2015-06-18",
+  "name": "Safety Gate alert (European Union A12/0788/15)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for C 180, C 180 Bluetec, C 200, C 200 Bluetec, C 220 Bluetec, C 250, C 250 Bluetec, C 250 Bluetec 4 Mat. Passenger car. It names C 180, C 180 Bluetec, C 200, C 200 Bluetec, C 220 Bluetec, C 250, C 250 Bluetec, C 250 Bluetec 4 Mat and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/166846"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

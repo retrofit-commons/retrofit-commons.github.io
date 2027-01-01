@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "Inadequate instructions for retrofitting a tow hitch could lead to the fastening screws on the cross bar being damaged. As a consequence, the screw connection could fail and the tow hitch may detach from the vehicle, increasing the risk of an accident."
+  ],
+  "code": "EU-A12/0523/19",
+  "date": "2019-03-22",
+  "name": "Safety Gate alert (European Union A12/0523/19)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for X-Class. Pick-up truck under Mercedes-Benz recall code: VS4AHKTORQ. It names X-Class and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/360102"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/x-class-470"
+  ]
+}

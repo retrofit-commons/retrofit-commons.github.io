@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/european-commission",
+  "category": "recall",
+  "causes": [
+    "null Incorrect steering spindles may have been fitted to the vehicles. As a result, the serration tooth flanks may not be sufficiently deep for the required transmission of power between the steering column and the steering spindle. In the worst-case scenario, the connection between the steering column and the steering spindle may slip, resulting in steering failure."
+  ],
+  "code": "EU-A12/0035/17",
+  "date": "2017-01-11",
+  "name": "Safety Gate alert (European Union A12/0035/17)",
+  "notes": "An alert of the EU's Safety Gate, notified by Germany. Reported for Actros, Antos, Arocs. Lorry It names Actros, Antos, Arocs and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: Unknown",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "European Commission Safety Gate, CC BY 4.0",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/243079"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs"
+  ]
+}
