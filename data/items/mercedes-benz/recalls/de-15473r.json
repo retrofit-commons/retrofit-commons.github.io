@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17606,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund einer fehlerhaften Verschraubung der Lenkungskupplung kann es zu einem Lenkungsverlust kommen."
+  ],
+  "code": "KBA-15473R",
+  "date": "2025-08-20",
+  "name": "Lenkungsverlust (Germany 15473R)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, EQE, GLC and no body code. The vehicles named were built from 2022-03-02 to 2025-07-23.",
+  "remedy": "Die Verschraubung der Lenkungskupplung wird nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

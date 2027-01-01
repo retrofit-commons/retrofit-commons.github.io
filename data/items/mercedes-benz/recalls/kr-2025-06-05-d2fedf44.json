@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "서비스센터에서의 리콜 작업 시 사양에 맞지 않은 퓨즈 박스로 교체되었을 수 있습니다."
+  ],
+  "date": "2025-06-05",
+  "name": "Recall (Korea 2025-06-05-d2fedf44)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names GLC 300 4MATIC, Mercedes-AMG EQE 53 4MATIC, Mercedes-AMG EQS 53 4MATIC, Mercedes-AMG SL 63 4MATIC+, S 400 d 4MATIC, S 450 4MATIC, S 450 d 4MATIC, S 500 4MATIC and no body code. The vehicles named were built from 2023-02-13 to 2023-10-06.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

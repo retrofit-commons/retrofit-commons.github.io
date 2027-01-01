@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 32,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eine nicht den vorgegebenen Anforderungen entsprechende Leistungselektronik der Antriebseinheit kann zu Antriebsverlust führen."
+  ],
+  "code": "KBA-16885R",
+  "date": "2026-08-12",
+  "name": "Antriebsverlust (Germany 16885R)",
+  "notes": "German recall, with its text in German as published. It names CLA, GLB and no body code. The vehicles named were built from 2025-10-29 to 2026-05-08.",
+  "remedy": "Als Abhilfe wird über die Mercedes-Benz Serviceorganisation bei den betroffenen Fahrzeugen die Antriebseinheit an der Hinterachse ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/glb-x247"
+  ]
+}

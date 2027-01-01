@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1822,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund einer fehlerhaften Verschraubung an einer Vorsicherungsdose kann es zu erhöhten Temperaturen und in der Folge zu einer erhöhten Brandgefahr kommen. Gleichzeitig kann das Fahrzeug seinen Antrieb verlieren. Ferner könnten gesetzliche Vorgaben nicht eingehalten werden und zudem kann ein Einfluss auf die Abgasemissionen nicht ausgeschlossen werden."
+  ],
+  "code": "KBA-13015",
+  "date": "2023-08-01",
+  "name": "Fehlerhafte Verschraubung an einer Vorsicherungsdose (Germany 13015)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Rechtslenker. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Als vorsorgliche Maßnahme ist vorgesehen, bei den betroffenen Fahrzeugen die Vorsicherungsdose zu überprüfen und ggf. auszutauschen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

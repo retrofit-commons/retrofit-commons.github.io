@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 28,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch nicht korrekt verbundene Schichten der Windschutzscheibe kann bei einem Unfall eine Delamination der Windschutzscheibe nicht vollständig ausgeschlossen werden. Zudem könnten sich Glassplitter lösen und die Abstützung des Beifahrerairbags beeinträchtigt sein."
+  ],
+  "code": "KBA-12182",
+  "date": "2022-09-26",
+  "name": "Nicht korrekt verbundene Schichten der Windschutzscheibe (Germany 12182)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Frontscheibe wird ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

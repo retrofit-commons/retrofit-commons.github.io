@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 83,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Steuergerätekonfigurationen können zu diversen Fehlern in diversen Steuergeräten führen."
+  ],
+  "code": "KBA-11740",
+  "date": "2022-07-08",
+  "name": "Nicht der Spezifikation entsprechende Steuergerätekonfigurationen können zu diversen Fehlern in diversen Steuergeräten führen. (Germany 11740)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER, V-KLASSE, VIANO, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Steuergeräte werden neu konfiguriert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907",
+    "items/mercedes-benz/vito-447"
+  ]
+}

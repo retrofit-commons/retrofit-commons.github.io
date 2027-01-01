@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 48024,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Software bedingt unter Umständen bei schneller Betätigung des Beleuchtungswahlschalters, dass die Heckbeleuchtung ausfällt, wodurch nachfolgender Verkehr das Fahrzeug nicht erkennen könnte."
+  ],
+  "code": "KBA-9190",
+  "date": "2020-02-10",
+  "name": "Fehlerhafte Software bedingt unter Umständen bei schneller Betätigung des Beleuchtungswahlschalters, dass die Heckbeleuchtung ausfällt, wodurch nachfolgender Verkehr das Fahrzeug nicht erkennen könnte. (Germany 9190)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: von Fz-Ident-Endnummern.: ...001812 bis ...450523 Es sind Fahrzeuge des Produktionszeitraumes vom 08. Februar 2019 bis 19. Juni 2019 betroffen.. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der Codierung  innerhalb der Steuergerätesoftware des Bodycontrollers.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 104,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Während eines Werkstattaufenthaltes fehlerhaft konfigurierte Steuergeräte können zu Fehlverhalten diverser Fahrzeugsysteme führen."
+  ],
+  "code": "KBA-11719",
+  "date": "2022-03-23",
+  "name": "Während eines Werkstattaufenthaltes fehlerhaft konfigurierte Steuergeräte können zu Fehlverhalten diverser Fahrzeugsysteme führen. (Germany 11719)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, CLK, E-KLASSE, G-KLASSE, SL, SLK and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Steuergeräte werden neu konfiguriert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/sl-r231",
+    "items/mercedes-benz/sl-r232",
+    "items/mercedes-benz/slk-r172"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 783,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Masseanbindung des Kommunikationsmoduls könnte nicht sichergestellt sein. In diesem Fall sind Funktionen eingeschränkt wie z.B. die Positionsbestimmung bei einem Notruf."
+  ],
+  "code": "KBA-9905",
+  "date": "2020-04-29",
+  "name": "Die Masseanbindung des Kommunikationsmoduls könnte nicht sichergestellt sein. In diesem Fall sind Funktionen eingeschränkt wie z.B. die Positionsbestimmung bei einem Notruf. (Germany 9905)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Mercedes-AMG GT, Mercedes-AMG GT C, Mercedes-AMG GT R, Mercedes-AMG GT S. It names AMG GT and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Nacharbeit des Leitungssatzes des Kommunikationsmoduls.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190"
+  ]
+}

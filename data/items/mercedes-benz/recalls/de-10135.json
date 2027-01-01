@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 117,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Austausch des nicht vorschriftenkonformen Kältemittels."
+  ],
+  "code": "KBA-10135",
+  "date": "2020-08-11",
+  "name": "Austausch des nicht vorschriftenkonformen Kältemittels. (Germany 10135)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, CLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118"
+  ]
+}

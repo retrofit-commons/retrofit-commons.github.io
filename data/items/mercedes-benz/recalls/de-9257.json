@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 776,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Rissbildung am Gasdruckregler kann zu Gasaustritt führen."
+  ],
+  "code": "KBA-9257",
+  "date": "2019-10-14",
+  "name": "Rissbildung am Gasdruckregler kann zu Gasaustritt führen. (Germany 9257)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Econic 956.4. It names ECONIC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Prüfen der Chargennummer, Austausch des Gasdruckreglers falls dieser aus einer der betroffenen Chargen stammt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/econic"
+  ]
+}

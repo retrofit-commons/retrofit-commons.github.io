@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 967,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Belastungsspezifikation entsprechende Reifen können zu Druckverlust und/oder Laufflächenablösung während der Fahrt führen. Im schlimmsten Fall kann ein plötzlicher Reifenplatzer nicht ausgeschlossen werden."
+  ],
+  "code": "KBA-12870",
+  "date": "2023-11-17",
+  "name": "Nicht der Belastungsspezifikation entsprechende Reifen können zu Druckverlust und/oder Laufflächenablösung während der Fahrt führen. Im schlimmsten Fall kann ein plötzlicher Reifenplatzer nicht ausgeschlossen werden. (Germany 12870)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, CLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Reifen werden überprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118"
+  ]
+}

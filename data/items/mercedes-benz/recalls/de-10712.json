@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1538,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund eines nicht funktionsfähigen Kondenswasser-Ablaufschlauches der Klimaanlage kann es dazu kommen, dass Kondenswasser in Kontakt mit elektrischen Bauteilen gelangt. In der Folge können u.a. das Airbag-Steuergerät, die Kraftstoffpumpe oder das Notrufsystem ausfallen."
+  ],
+  "code": "KBA-10712",
+  "date": "2021-03-29",
+  "name": "Fehlerhafter Kondenswasser-Ablaufschlauch der Klimaanlage (Germany 10712)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, B-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird der Kondenswasser-Ablauf der Klimaanlage geprüft und ggf. das Luftverteilergehäuse ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247"
+  ]
+}

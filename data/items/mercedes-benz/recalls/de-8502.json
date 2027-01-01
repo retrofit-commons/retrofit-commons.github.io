@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 34082,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Software führt zu Fehlfunktionen der Hands-off-Detection."
+  ],
+  "code": "KBA-8502",
+  "date": "2019-03-12",
+  "name": "Fehlerhafte Software führt zu Fehlfunktionen der Hands-off-Detection. (Germany 8502)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Nur Fahrzeuge mit 4Matic und der Ausstattung DISTRONIC PLUS sowie Lenkassistent. Betroffener Produktionszeitraum: 23.01.2017 - 11.09.2018 Variante/Version: P_ _ _ _1/CZAA_ _ _ _, P_ _ _ _1/CZAC_ _ _ _. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Softwareupdate des Lenkungssteuergerätes, Überprüfung und ggf. Korrektur der Lenkmanschette.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

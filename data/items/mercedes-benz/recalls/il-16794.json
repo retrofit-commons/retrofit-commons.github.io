@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "מערכת הדלק: ייתכן כי צינור הדלק עשויי לבוא במגע עם מגן חום. במקרה זה, צינור הדלק עלול להישחק עם הזמן, כתוצאה מכך, לחץ הדלק עלול לרדת"
+  ],
+  "code": "IL-16794",
+  "date": "2026",
+  "name": "Recall (Israel 16794)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names GLE 167 and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-01-01",
+      "of": "items/mercedes-benz/gle-w167/built",
+      "to": "2025-12-31"
+    }
+  ]
+}

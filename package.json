@@ -72,6 +72,7 @@
     "import:recalls": "node scripts/recalls/nhtsa.ts",
     "import:recalls-canada": "node scripts/recalls/transport-canada.ts",
     "import:recalls-netherlands": "node scripts/recalls/rdw.ts",
+    "import:recalls-registers": "node scripts/recalls/registers.ts",
     "import:recalls-uk": "node scripts/recalls/dvsa.ts",
     "knip": "turbo run _knip",
     "lint": "turbo run _lint",

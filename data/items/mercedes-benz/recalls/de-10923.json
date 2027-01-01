@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 610,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund unzureichender Abdichtung des Hochvoltbatteriegehäuses kann es bei Korrosion zu einem Feuchtigkeitseintritt kommen, wodurch ein Wiederstart des Fahrzeuges nicht möglich wäre. Darüber hinaus besteht erhöhte Brandgefahr."
+  ],
+  "code": "KBA-10923",
+  "date": "2021-07-02",
+  "name": "Aufgrund unzureichender Abdichtung des Hochvoltbatteriegehäuses kann es bei Korrosion zu einem Feuchtigkeitseintritt kommen, wodurch ein Wiederstart des Fahrzeuges nicht möglich wäre. Darüber hinaus besteht erhöhte Brandgefahr. (Germany 10923)",
+  "notes": "German recall, with its text in German as published. It names EQC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Abdichtung der Hochvoltbatterie wird nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqc-n293"
+  ]
+}

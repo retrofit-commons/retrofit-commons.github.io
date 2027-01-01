@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 149,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ausfall der Kurbelwelle kann zum Motorschaden führen."
+  ],
+  "code": "KBA-11460",
+  "date": "2021-12-29",
+  "name": "Ausfall der Kurbelwelle kann zum Motorschaden führen. (Germany 11460)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: 4-Zylinder Dieselmotor des Produktionszeitraums: 22.07.2020 bis 09.12.2020. It names E-KLASSE, GLB, GLC, GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird der Motor erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glb-x247",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

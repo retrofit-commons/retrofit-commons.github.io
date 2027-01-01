@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2779,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhaft Düse in der Kraftstoffpumpe kann zum Antriebsausfall führen."
+  ],
+  "code": "KBA-11173",
+  "date": "2021-09-29",
+  "name": "Fehlerhaft Düse in der Kraftstoffpumpe kann zum Antriebsausfall führen. (Germany 11173)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Kraftstoffsystem überprüfen und ggf. den Tank inklusive der Saugstrahlpumpe ersetzen",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

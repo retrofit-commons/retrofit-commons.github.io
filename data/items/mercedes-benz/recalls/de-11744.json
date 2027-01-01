@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 599,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ausfall der Dachbedieneinheit verhindert das manuelle Absetzen eines Notrufes."
+  ],
+  "code": "KBA-11744",
+  "date": "2022-04-01",
+  "name": "Ausfall der Dachbedieneinheit verhindert das manuelle Absetzen eines Notrufes. (Germany 11744)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: keine bekannt. It names C-KLASSE, EQS, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Software der Dachbedieneinheit wird aktualisiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

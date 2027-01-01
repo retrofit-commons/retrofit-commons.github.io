@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 430574,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Gelöste Motorraumabdichtung kann auf heiße Teile fallen und zum Brand führen."
+  ],
+  "code": "KBA-5128",
+  "date": "2015-02-10",
+  "name": "Gelöste Motorraumabdichtung kann auf heiße Teile fallen und zum Brand führen. (Germany 5128)",
+  "notes": "German recall, with its text in German as published. It names CLS, E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Als vorsorgliche Maßnahme werden bei den betroffenen Fahrzeugen vier Klammern aufder Trennwand nachgerüstet, um die Motorraumabdichtung zu fixieren.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

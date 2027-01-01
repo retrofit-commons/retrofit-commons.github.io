@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 805,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechendes Gehäuse des Hinterradgetriebes kann reißen und zu Austritt von Getriebeöl auf die Fahrbahn führen. Im weiteren Verlauf kann ein Bruch mit Unterbrechung der Kraftübertragung und Verlust der Radführung nicht ausgeschlossen werden."
+  ],
+  "code": "KBA-12394",
+  "date": "2022-12-23",
+  "name": "Mangelhafte Gehäuse des Hinterradgetriebes (Germany 12394)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: AMG G 63 4x4². It names G-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Hinterachse wird geprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

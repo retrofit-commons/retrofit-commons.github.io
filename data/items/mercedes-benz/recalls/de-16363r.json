@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 201031,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Erhöhter Verschleiß des Kreuzgelenks der Gelenkwelle kann zu einem Vortriebsverlust führen."
+  ],
+  "code": "KBA-16363R",
+  "date": "2026-04-30",
+  "name": "Vortriebsverlust (Germany 16363R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: E-Klasse (BR 213) mit M276/OM642/OM656, S-Klasse Coupé (BR 217) mit M176/M276, S-Klasse (BR 222) mit 176/M276/OM656, E-Klasse Coupé/Cabriolet (BR 238) mit M276/OM642/OM656, GLC (BR 253) mit OM642/OM651/OM656, CLS (BR 257) mit OM656. It names CLS, E-KLASSE, GLC, S-KLASSE and no body code. The vehicles named were built from 2017-10-01 to 2019-12-19.",
+  "remedy": "Überprüfung und ggf. Ersatz der Gelenkwelle.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

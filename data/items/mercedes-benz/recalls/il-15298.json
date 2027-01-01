@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: תיאור לקוי בספר הנהג בנוגע לשילוב אוטומטי של תיבת ההילוכים למצב P"
+  ],
+  "code": "IL-15298",
+  "date": "2024",
+  "name": "Recall (Israel 15298)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names SPRINTER and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-01-01",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2019-12-31"
+    }
+  ]
+}

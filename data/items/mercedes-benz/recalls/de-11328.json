@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 736,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der Gurtendbeschlag des Fahrersitzes wurde nicht der Spezifikation entsprechend montiert. In der Folge ist die Verletzungsgefahr bei Unfalleintritt erhöht."
+  ],
+  "code": "KBA-11328",
+  "date": "2021-11-01",
+  "name": "Der Gurtendbeschlag des Fahrersitzes wurde nicht der Spezifikation entsprechend montiert. In der Folge ist die Verletzungsgefahr bei Unfalleintritt erhöht. (Germany 11328)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der Gurtendbeschlag wird geprüft und ggf. korrekt montiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

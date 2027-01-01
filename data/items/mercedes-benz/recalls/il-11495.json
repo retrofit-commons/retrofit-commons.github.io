@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "מנוע ומערכותיו: הרכבת תפסים לגומית סף קיר האש, קימת אפשרות שגומיה זו תשתחרר ותגע בחלקים חמים במנוע"
+  ],
+  "code": "IL-11495",
+  "date": "2015",
+  "name": "Recall (Israel 11495)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names CLS, E-CLASS and no body code. The vehicles named were built from 2012-07-01 to 2015-02-28.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1465,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Bis zu 2 Stk. fehlende Schrauben am Achslagerbock können zu einem Lösen der restlichen Schraubverbindungen führen. In der Folge kann es zu Beeinträchtigungen der Fahr- und Bremsfunktion kommen (Schräglauf und Schiefziehen, Querstellen)."
+  ],
+  "code": "KBA-14808R",
+  "date": "2025-10-15",
+  "name": "Beeinträchtigung der Fahrstabilität (Germany 14808R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Actros 963, Arocs 964. It names ACTROS, AROCS and no body code. The vehicles named were built from 2022-05-18 to 2024-08-26.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird geprüft, ob alle vorgegebenen Schraubverbindungen an den Achslagerböcken vorhanden sind. Falls nicht, werden die fehlenden Schraubverbindungen nachgerüstet und mit dem vorgeschriebenen Drehmoment angezogen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7306,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Thermische Überlastung am Kompressor der Luftfederung führt zu Brandgefahr."
+  ],
+  "code": "KBA-9125",
+  "date": "2019-08-19",
+  "name": "Thermische Überlastung am Kompressor der Luftfederung führt zu Brandgefahr. (Germany 9125)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: -. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Entfernung der spezifischen Sicherung der Luftfederung und Austausch einzelner Leitungen gegen eine Variante mit größerem Querschnitt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

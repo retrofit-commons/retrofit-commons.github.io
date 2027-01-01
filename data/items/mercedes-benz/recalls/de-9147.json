@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 18093,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Unzulässige Abschalteinrichtung bzw. unzulässige Reduzierung der Wirksamkeit des Emissionskontrollsystems."
+  ],
+  "code": "KBA-9147",
+  "date": "2019-08-12",
+  "name": "Unzulässige Abschalteinrichtung bzw. unzulässige Reduzierung der Wirksamkeit des Emissionskontrollsystems. (Germany 9147)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: BR 166, 292, 213, 222, 212, 207, 218, 253 OM642 EU6 Dieselmotoren 2987ccm. It names E-KLASSE, GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Software des Motorsteuergerätes aktualisieren.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

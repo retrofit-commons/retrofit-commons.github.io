@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1314,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund eines beschädigten Leitungssatzes kann es zu Fehlfunktionen des Seitenairbags sowie einer ausbleibenden Warnung der Sitzverriegelung kommen."
+  ],
+  "code": "KBA-9901",
+  "date": "2020-05-08",
+  "name": "Aufgrund eines beschädigten Leitungssatzes kann es zu Fehlfunktionen des Seitenairbags sowie einer ausbleibenden Warnung der Sitzverriegelung kommen. (Germany 9901)",
+  "notes": "German recall, with its text in German as published. It names GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Verlegung des Leitungssatzes wird überprüft und ggf. korrigiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

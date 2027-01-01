@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 82637,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Es kann zu einem Ausfall der hydraulischen Lenkkraftunterstützung kommen."
+  ],
+  "code": "KBA-10735",
+  "date": "2021-05-14",
+  "name": "Es kann zu einem Ausfall der hydraulischen Lenkkraftunterstützung kommen. (Germany 10735)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Verbindungen der Rücklaufleitung der hydraulischen Lenkunterstützung werden geprüft und sofern erforderlich wird eine Schraubschelle an der Verbindungsstelle installiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

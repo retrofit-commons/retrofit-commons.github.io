@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eine ungeeignete Gelenkwelle kann zum Blockieren der Hinterachse führen."
+  ],
+  "code": "KBA-10042",
+  "date": "2020-07-17",
+  "name": "Eine ungeeignete Gelenkwelle kann zum Blockieren der Hinterachse führen. (Germany 10042)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, ATEGO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Rückrüstung der Gelenkwelle auf den Dokumentationsstand.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/atego"
+  ]
+}

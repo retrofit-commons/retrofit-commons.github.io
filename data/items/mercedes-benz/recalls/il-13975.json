@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: הוראות ההפעלה מכילות מידע שגוי ולא מלא"
+  ],
+  "code": "IL-13975",
+  "date": "2021",
+  "name": "Recall (Israel 13975)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names X-CLASS and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2019-01-01",
+      "of": "items/mercedes-benz/x-class-470/built",
+      "to": "2019-12-31"
+    }
+  ]
+}

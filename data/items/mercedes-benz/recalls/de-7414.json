@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 47,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Schrauben zur Befestigung der Sicherheitsgurte an der B- und C-Säule auf der linken Seite des Fahrzeugs könnten nicht korrekt verschraubt sein. Im Crashfall könnte dies das Verletzungsrisiko der Insassen erhöhen."
+  ],
+  "code": "KBA-7414",
+  "date": "2017-10-23",
+  "name": "Schrauben zur Befestigung der Sicherheitsgurte an der B- und C-Säule auf der linken Seite des Fahrzeugs könnten nicht korrekt verschraubt sein. Im Crashfall könnte dies das Verletzungsrisiko der Insassen erhöhen. (Germany 7414)",
+  "notes": "German recall, with its text in German as published. It names CITAN and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Verschraubungen der Sicherheitsgurte an der B- und C-Säule auf der linken Fahrzeugseite werden geprüft und gegebenenfalls korrigiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415"
+  ]
+}

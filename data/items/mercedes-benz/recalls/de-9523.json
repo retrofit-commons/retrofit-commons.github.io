@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 45,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die fehlerhaft verklebte Panoramadachscheibe kann sich vom Fahrzeug lösen und in den Verkehrsraum gelangen."
+  ],
+  "code": "KBA-9523",
+  "date": "2019-12-04",
+  "name": "Die fehlerhaft verklebte Panoramadachscheibe kann sich vom Fahrzeug lösen und in den Verkehrsraum gelangen. (Germany 9523)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Austausch der Glasscheibe des Panoramadachs.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

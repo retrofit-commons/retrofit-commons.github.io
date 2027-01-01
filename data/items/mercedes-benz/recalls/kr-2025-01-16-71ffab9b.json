@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "소프트웨어 개발 공정 오류로 인하여 엔진 컨트롤 유닛 소프트웨어의 람다 컨트롤1이 정상적으로 작동되지 않을 수 있습니다. 1람다 컨트롤(lambda control): 배기 가스 내 산소 농도를 모니터링하고 조절하는 시스템입니다. 람다 컨트롤 시스템은 산소 센서를 이용하여 배기 가스의 산소 양을 측정하고, 이를 바탕으로 연료와 공기의 비율을 조절합니다. 이렇게 함으로써 엔진의 연소 효율을 최적화하고, 연비를 개선하며, 배출가스를 줄이는 역할을 합니다."
+  ],
+  "date": "2025-01-16",
+  "name": "Recall (Korea 2025-01-16-71ffab9b)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names Maybach S 580 4MATIC, S 580 4MATIC and no body code. The vehicles named were built from 2020-07-09 to 2021-11-16.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

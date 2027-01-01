@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1291,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Rückfallebene der Bremskraftunterstützung entspricht nicht der Spezifikation. Bei einem elektrischen Fehler der Unterdruckpumpe könnte die Bremskraftunterstützung beeinträchtigt sein."
+  ],
+  "code": "KBA-13850",
+  "date": "2024-07-26",
+  "name": "Bremskraftunterstützung (Germany 13850)",
+  "notes": "German recall, with its text in German as published. It names E-SPRINTER, E-VITO, EQV and no body code. The vehicles named were built from 2022-12-23 to 2024-04-08.",
+  "remedy": "Die Software des ESP-Steuergerätes wird aktualisiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-907",
+    "items/mercedes-benz/vito-447"
+  ]
+}

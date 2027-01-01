@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "כריות אוויר: תנאי אקלים מסויימים עלולים לגרום לשינויים במנגנון כרית האוויר ולפעולת כרית האוויר לא תקינה."
+  ],
+  "code": "IL-13330",
+  "date": "2020",
+  "name": "Recall (Israel 13330)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names 164 and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2008-01-01",
+      "of": "items/mercedes-benz/m-class-164/built",
+      "to": "2009-12-31"
+    }
+  ]
+}

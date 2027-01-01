@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "공급 업체의 생산 공정 오류로 인하여 제작 과정에서 80 A 퓨즈가 손상되었을 수 있습니다. 이로 인해 작동 중 퓨즈 연결이 끊어질 수 있고, 손상된 부위로 인해 저항이 증가할 수 있습니다."
+  ],
+  "date": "2025-04-11",
+  "name": "Recall (Korea 2025-04-11-c7f746f5)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names S 500 4MATIC and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-10-24",
+      "of": "items/mercedes-benz/s-class-223/built",
+      "to": "2023-10-24"
+    }
+  ]
+}

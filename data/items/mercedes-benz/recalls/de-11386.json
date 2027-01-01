@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 210,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund einer nicht für das Fahrzeug vorgesehenen ESP-Software kann es zu einem negativen Einfluss auf die Funktionalität kommen."
+  ],
+  "code": "KBA-11386",
+  "date": "2022-01-13",
+  "name": "Aufgrund einer nicht für das Fahrzeug vorgesehenen ESP-Software kann es zu einem negativen Einfluss auf die Funktionalität kommen. (Germany 11386)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Betroffener Produktionszeitraum: 12.10.2012 bis 09.07.2015. It names CITAN and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der ESP Software",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415",
+    "items/mercedes-benz/citan-w420"
+  ]
+}

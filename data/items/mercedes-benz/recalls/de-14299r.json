@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17412,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Software des Multimediasystems kann zur dauerhaften Deaktivierung von Assistenzsystemen führen."
+  ],
+  "code": "KBA-14299R",
+  "date": "2026-01-30",
+  "name": "fehlerhaftes Assistenzsystem Querverkehrs-Assistent (Germany 14299R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: E-Klasse (BR 214) und CLE Coupe´/Cabriolet (BR 236). It names CLE-KLASSE, E-KLASSE and no body code. The vehicles named were built from 2021-11-10 to 2024-01-29.",
+  "remedy": "Software-Update des MBUX Multimediasystems und anschließend eine Zurücksetzung der Einstellungen des Parksteuergerätes. Dies kann in der Regel over-the-air ohne Werkstattaufenthalt erfolgen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

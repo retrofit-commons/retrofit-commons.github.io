@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 214,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Betätigungskräfte zur Türentriegelung nach einem Unfall erhöht, folglich wäre ein Öffnen der Türen von innen nicht möglich."
+  ],
+  "code": "KBA-6902",
+  "date": "2017-03-16",
+  "name": "Betätigungskräfte zur Türentriegelung nach einem Unfall erhöht, folglich wäre ein Öffnen der Türen von innen nicht möglich. (Germany 6902)",
+  "notes": "German recall, with its text in German as published. It names G-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der Seilzug an allen 4 Türen wird erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

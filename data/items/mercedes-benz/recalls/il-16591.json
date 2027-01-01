@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "חשמל אליקטרוניקה ומיזוג: יתכן ורתמת החיווט של יחידת הבקרה של המתח הגבוה משתפשפת על גבי מגן הגחון. בהקשר זה, הרכב עלול לאבד הנעה ללא אתראה, דבר שי"
+  ],
+  "code": "IL-16591",
+  "date": "2026",
+  "name": "Recall (Israel 16591)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names E CLASS HYBRID and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2020-01-01",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2021-12-31"
+    }
+  ]
+}

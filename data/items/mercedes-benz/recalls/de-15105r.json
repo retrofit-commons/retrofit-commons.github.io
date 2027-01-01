@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 210,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die hintere Radlaufblende an der Vorderachse kann sich vom Fahrzeug lösen und in den Verkehrsraum fallen."
+  ],
+  "code": "KBA-15105R",
+  "date": "2025-05-26",
+  "name": "Teile im Verkehrsraum (Germany 15105R)",
+  "notes": "German recall, with its text in German as published. It names ACTROS and no body code.",
+  "remedy": "Austausch der Radlaufblenden.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-12-03",
+      "of": "items/mercedes-benz/actros/built",
+      "to": "2025-01-30"
+    }
+  ]
+}

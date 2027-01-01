@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 130,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund der Verwendung unkorrekter Nieten kann sich die Position des Sitzkissens im Falle eines Unfalls verändern, wodurch erhöhtes Verletzungsrisiko besteht."
+  ],
+  "code": "KBA-3280",
+  "date": "2011-04-29",
+  "name": "Aufgrund der Verwendung unkorrekter Nieten kann sich die Position des Sitzkissens im Falle eines Unfalls verändern, wodurch erhöhtes Verletzungsrisiko besteht. (Germany 3280)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An den betroffenen Fahrzeugen wird die Doppelfahrernebensitzbank erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

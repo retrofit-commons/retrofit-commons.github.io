@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 161,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der Bowdenzug zur Entriegelung kann sich auf Grund fehlerhafter Montage aushängen, sodass die betroffene Tür nicht mehr von innen geöffnet werden kann."
+  ],
+  "code": "KBA-16240R",
+  "date": "2026-03-24",
+  "name": "keine Türöffnung von innen (Germany 16240R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: CLA (BR 174): CLA 350 4MATIC, A-Klasse (BR 177): A 180, A180 d, A 200, A 200 d, A 220, A 250 4MATIC, A 250 e, Mercedes-AMG A 35 4MATIC, GLA (BR 247): GLA 180, GLA180 d, GLA 200, GLA 200 d, GLA 200 d 4MATIC, GLA 220 4MATIC, GLA 250, GLA 250 4MATIC, GLA 250 e, Mercedes-MG GLA 35 4MATIC. It names A-KLASSE, CLA, GLA and no body code. The vehicles named were built from 2025-04-15 to 2025-09-20.",
+  "remedy": "Überprüfung und ggf. korrekte Montage der Bowdenzüge der Türen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/gla-h247"
+  ]
+}

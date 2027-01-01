@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 545,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Laserschweißung zwischen Lehnenholm und Lehnenbeschlag beim Fahrer- und Beifahrersitz entspricht möglicherweise nicht der Spezifikation. Der Sitz könnte den geforderten Belastungswerten bei einem Unfall ggf.  nicht standhalten, weshalb es dadurch zu einer erhöhten Insassenbelastung kommen kann."
+  ],
+  "code": "KBA-7764",
+  "date": "2018-04-04",
+  "name": "Mangelhafte Laserschweißung zwischen Lehnenholm und Lehnenbeschlag beim Fahrer- und Beifahrersitz (Germany 7764)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

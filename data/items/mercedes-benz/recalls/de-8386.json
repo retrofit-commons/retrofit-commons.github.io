@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 163,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Verlegung des Starter-Leitungssatzes kann zur Beschädigung der Leitungsisolation führen. In der Folge könnte es zu einem Kurzschluss und Fahrzeugbrand kommen."
+  ],
+  "code": "KBA-8386",
+  "date": "2019-01-16",
+  "name": "Fehlerhafte Verlegung des Starter-Leitungssatzes kann zur Beschädigung der Leitungsisolation führen. In der Folge könnte es zu einem Kurzschluss und Fahrzeugbrand kommen. (Germany 8386)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Als vorsorgliche Maßnahme ist vorgesehen, über die Mercedes-Benz Serviceorganisation bei den betroffenen Fahrzeugen den Flachleiter auf Beschädigung zu überprüfen und ggf. auszutauschen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177"
+  ]
+}

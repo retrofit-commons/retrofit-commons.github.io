@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 374,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Notruffunktion im Kommunikationsmodul wurde nicht aktiviert. (e-Call)"
+  ],
+  "code": "KBA-17115R",
+  "date": "2026-10-08",
+  "name": "Ausfall e-Call (Germany 17115R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: CLA (BR 174): CLA 250+, CLA 350 4MATIC / CLA (BR 178): CLA 200, CLA 220 4MATIC / GLB (BR 244): GLB 200+, GLB 250+, GLB 350 4MATIC / GLC (BR 540): GLC 250, GLC 300 4MATIC, GLC 400 4MATIC. It names CLA, GLB, GLC and no body code. The vehicles named were built from 2025-12-15 to 2026-05-06.",
+  "remedy": "Softwareaktualisierung des Kommunikationsmoduls.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/glb-x247",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

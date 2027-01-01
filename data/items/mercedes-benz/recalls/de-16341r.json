@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9319,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Radschrauben könnten nicht den Anforderungen entsprechen. In diesem Fall könnte sich die Verschraubung der Radschrauben und im weiteren Verlauf der Radverbund über die Fahrzeuglebensdauer im Fahrbetrieb lösen, was zu einer Beeinträchtigung der Fahrstabilität führen könnte. In der Folge würde sich das Unfallrisiko erhöhen."
+  ],
+  "code": "KBA-16341R",
+  "date": "2026-04-21",
+  "name": "Überbeanspruchung Radverschraubung (Germany 16341R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: BR 465. It names G-KLASSE and no body code. The vehicles named were built from 2024-01-19 to 2025-08-25.",
+  "remedy": "Ersatz der Radschrauben.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

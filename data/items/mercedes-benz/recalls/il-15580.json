@@ -1,0 +1,37 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "מערכת הדלק: ייתכן כי הגלגל המניע של משאבת הדלק עלול להתעוות ולבוא במגע עם בית משאבת הדלק, מה שיוביל להתנגדות מכנית. במקרים מסוימים,"
+  ],
+  "code": "IL-15580",
+  "date": "2024",
+  "name": "Recall (Israel 15580)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names AMG, C CLASS, CLS, E CLASS, G CLASSS, GLC, GLE GLS, GT 4 DOORS COUPE, S CLASS, SL and no body code. The vehicles named were built from 2021-01-01 to 2023-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/gls-x167",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 161618,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Undichte Steckverbindung der elektrischen Servolenkung kann durch Feuchtigkeitseintrag zum Ausfall der Servolenkung führen."
+  ],
+  "code": "KBA-6991",
+  "date": "2017-07-21",
+  "name": "Undichte Steckverbindung der elektrischen Servolenkung kann durch Feuchtigkeitseintrag zum Ausfall der Servolenkung führen. (Germany 6991)",
+  "notes": "German recall, with its text in German as published. It names E-KLASSE, GL, GLE, GLS, ML and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Steckergehäuse der elektrischen Servolenkung wird erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

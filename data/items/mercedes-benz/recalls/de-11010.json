@@ -1,0 +1,36 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2607,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund eines fehlerhaft verbauten Sensors kann es zu einer eingeschränkten Funktion der Insassenschutzsysteme im Fall eines Seitenaufpralls kommen."
+  ],
+  "code": "KBA-11010",
+  "date": "2021-07-14",
+  "name": "Aufgrund eines fehlerhaft verbauten Sensors kann es zu einer eingeschränkten Funktion der Insassenschutzsysteme im Fall eines Seitenaufpralls kommen. (Germany 11010)",
+  "notes": "German recall, with its text in German as published. It names AMG GT, CLS, E-KLASSE, EQC, G-KLASSE, GLC, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Seitencrash-Sensoren in den Türen werden überprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

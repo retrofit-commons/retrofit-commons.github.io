@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 429,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht korrekt angezogene Schrauben zur Befestigung der Hydraulikleitungs-Schellen am Arbeitszylinder können sich lösen. In der Folge kann Hydrauliköl austreten und auf die Fahrbahn gelangen. Der nachfolgende Verkehr ist gefährdet."
+  ],
+  "code": "KBA-17140R",
+  "date": "2026-10-26",
+  "name": "Ölaustritt in den Verkehrsraum (Germany 17140R)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, AROCS, EACTROS and no body code. The vehicles named were built from 2026-08-24 to 2026-09-01.",
+  "remedy": "Schrauben an den Rohrschellen für die Leitungen der Zusatzlenkung nachziehen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

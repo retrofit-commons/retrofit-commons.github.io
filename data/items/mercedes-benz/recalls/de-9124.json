@@ -1,0 +1,44 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17506,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eine nicht der Spezifikation entsprechende Software kann zu Einschränkungen der Funktionen des Bremsassistenzsystems führen. In diesem Fall würde zwar die akustische und optische Warnung des Bremsassistenten wie vorgesehen erfolgen, jedoch könnte eine autonome Teil- oder Vollbremsung ausbleiben."
+  ],
+  "code": "KBA-9124",
+  "date": "2019-08-01",
+  "name": "Fehlerhafte Software Bremsassistenzsystem (Germany 9124)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, AMG GT, B-KLASSE, C-KLASSE, CLA, CLS, E-KLASSE, EQC AMG, GLC, GLE, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Softwareaktualisierung des Radarsensorsteuergeräts.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

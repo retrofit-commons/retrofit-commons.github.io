@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 80,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eine fehlerhafte Lenkspindel könnte dazu führen, dass bei eingeschaltetem Assistenzsystem eine Warnung zur Übernahme des Lenkrades ausbleibt."
+  ],
+  "code": "KBA-11203",
+  "date": "2021-10-13",
+  "name": "Eine fehlerhafte Lenkspindel könnte dazu führen, dass bei eingeschaltetem Assistenzsystem eine Warnung zur Übernahme des Lenkrades ausbleibt. (Germany 11203)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Actros 963, welche das Fahrerassistenzsystem Active Drive Assist 2 (Sonderausstattung S2A) enthalten.. It names ACTROS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Tausch der Lenkspindel.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

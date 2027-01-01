@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3223,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Entlüftungsfunktion des Abschalt-und Sicherheitsventils kann durch Verunreinigungen beeinträchtigt werden. Dadurch kann die Lufttrocknerpatrone bersten."
+  ],
+  "code": "KBA-4888",
+  "date": "2014-10-14",
+  "name": "Die Entlüftungsfunktion des Abschalt-und Sicherheitsventils kann durch Verunreinigungen beeinträchtigt werden. Dadurch kann die Lufttrocknerpatrone bersten. (Germany 4888)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: U20, U300, U400, U500. It names UNIMOG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Einbau Druckbegrenzungsventil in Hochdruckkreis der Druckluftanlage.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

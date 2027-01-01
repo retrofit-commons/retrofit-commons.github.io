@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 537,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht geeignete verbaute Bremsleitungen führen zum Austritt von Bremsflüssigkeit und infolge zu einem verlängerten Bremsweg sowie Brandgefahr durch Kontakt mit erhitzten Bauteilen."
+  ],
+  "code": "KBA-9005",
+  "date": "2019-07-03",
+  "name": "Nicht geeignete verbaute Bremsleitungen führen zum Austritt von Bremsflüssigkeit und infolge zu einem verlängerten Bremsweg sowie Brandgefahr durch Kontakt mit erhitzten Bauteilen. (Germany 9005)",
+  "notes": "German recall, with its text in German as published. It names V-KLASSE, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die verbauten Bremsleitungen werden überprüft und ggf. durch Nachbiegen angepasst. Zusätzlich wird ein Scheuerschutz angebracht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

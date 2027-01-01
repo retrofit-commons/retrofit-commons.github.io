@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 10870,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Ölversorgung im Antriebswellenlager des Hinterachsgetriebes kann zum Abreißen der Antriebswelle und zur Blockade der Hinterräder führen. Es besteht die Gefahr eines Kontrollverlustes."
+  ],
+  "code": "KBA-12821",
+  "date": "2023-06-13",
+  "name": "Fehlerhafte Ölversorgung im Antriebswellenlager des Hinterachsgetriebes kann zum Abreißen der Antriebswelle und zur Blockade der Hinterräder führen. Es besteht die Gefahr eines Kontrollverlustes. (Germany 12821)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: 6-Zylinder Dieselmotor. It names G-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der Deckel des Hinterachsgetriebes wird ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

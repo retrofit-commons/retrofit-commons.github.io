@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 28282,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Sitzbelegungserkennung führt möglicherweise zur Deaktivierung des Beifahrerairbags."
+  ],
+  "code": "KBA-11231",
+  "date": "2021-10-22",
+  "name": "Fehlerhafte Sitzbelegungserkennung führt möglicherweise zur Deaktivierung des Beifahrerairbags. (Germany 11231)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der Software des Airbagsteuergerätes.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

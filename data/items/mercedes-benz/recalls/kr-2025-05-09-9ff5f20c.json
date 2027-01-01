@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "고전압 시동 발전기의 소프트웨어 오류로 인하여 고전압 시동 발전기 컨트롤 유닛의 처리 장치(processor)에서 과부하가 발생될 수 있습니다."
+  ],
+  "date": "2025-05-09",
+  "name": "Recall (Korea 2025-05-09-9ff5f20c)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names AMG GT 63 S E Performance, AMG S 63 E Performance and no body code. The vehicles named were built from 2022-11-04 to 2024-01-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

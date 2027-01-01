@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "생산 공정 오류로 인하여 후방 차축 캐리어의 지지대 용접이 제대로 되지 않았을 수 있습니다."
+  ],
+  "date": "2025-01-16",
+  "name": "Recall (Korea 2025-01-16-a81fb7be)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names E 200, E 300 4MATIC, E 350 e 4MATIC and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-08-12",
+      "of": "items/mercedes-benz/e-class-214/built",
+      "to": "2024-09-10"
+    }
+  ]
+}

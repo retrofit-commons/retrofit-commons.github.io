@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 138,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund einer möglichen Bewegung der Fahrerhauskabine kann es zu einem möglichen Ausfall der Lenkfunktion kommen."
+  ],
+  "code": "KBA-11059",
+  "date": "2021-09-29",
+  "name": "Aufgrund einer möglichen Bewegung der Fahrerhauskabine kann es zu einem möglichen Ausfall der Lenkfunktion kommen. (Germany 11059)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Produktionszeitraum: 29.06.2021 - 07.07.2021. It names ACTROS, AROCS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An der Schraubenverbindungen zwischen Stabilisator und Stabilisator Lenker wird ein zusätzlicher Drehwinkel von mindestens 60° aufgebracht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

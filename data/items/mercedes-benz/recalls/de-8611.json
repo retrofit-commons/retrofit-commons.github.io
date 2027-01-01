@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9049,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fußraumleuchte kann sich lösen und das Bremspedal verklemmen."
+  ],
+  "code": "KBA-8611",
+  "date": "2019-04-02",
+  "name": "Fußraumleuchte kann sich lösen und das Bremspedal verklemmen. (Germany 8611)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: nur Linkslenker. It names X-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Befestigung der Fußraumleuchte vorn auf der Fahrerseite.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/x-class-470"
+  ]
+}

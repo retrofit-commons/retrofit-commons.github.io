@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 139,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund einer fehlerhaften Verschraubung der Antriebswelle mit der Radnabe kann es zu einem Vortriebsverlust kommen."
+  ],
+  "code": "KBA-10616",
+  "date": "2021-03-18",
+  "name": "Aufgrund einer fehlerhaften Verschraubung der Antriebswelle mit der Radnabe kann es zu einem Vortriebsverlust kommen. (Germany 10616)",
+  "notes": "German recall, with its text in German as published. It names E-VITO, EQV and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Verschraubung  wird erneuert und mit dem vorgesehenen Drehmoment festgezogen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447"
+  ]
+}

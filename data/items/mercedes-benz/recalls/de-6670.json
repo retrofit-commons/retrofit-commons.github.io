@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 824,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Risse am Mantelrohr der Lenksäule könnten bei einem Unfall das Verletzungsrisiko für den Fahrer erhöhen."
+  ],
+  "code": "KBA-6670",
+  "date": "2017-01-27",
+  "name": "Risse am Mantelrohr der Lenksäule könnten bei einem Unfall das Verletzungsrisiko für den Fahrer erhöhen. (Germany 6670)",
+  "notes": "German recall, with its text in German as published. It names CITAN and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Mantelrohr mit elektrischer Servolenkung wird erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415"
+  ]
+}

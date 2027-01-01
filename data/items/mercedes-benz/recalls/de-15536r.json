@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 787,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Sensor des ABA-Assistenzsystems ist höher parametriert als tatsächlich verbaut."
+  ],
+  "code": "KBA-15536R",
+  "date": "2025-11-11",
+  "name": "Vorschriftenabweichung Assistenzsystem (Germany 15536R)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, AROCS, ATEGO, EACTROS, ECONIC and no body code. The vehicles named were built from 2025-06-05 to 2025-06-23.",
+  "remedy": "Parameter im Steuergerät Frontradarsensor wird geändert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs",
+    "items/mercedes-benz/atego",
+    "items/mercedes-benz/econic"
+  ]
+}

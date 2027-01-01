@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2249,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Lagerzapfen am Kreuzgelenk der Gelenkwelle zwischen den Hinterachsen können sich lösen."
+  ],
+  "code": "KBA-5820",
+  "date": "2016-02-24",
+  "name": "Lagerzapfen am Kreuzgelenk der Gelenkwelle zwischen den Hinterachsen können sich lösen. (Germany 5820)",
+  "notes": "German recall, with its text in German as published. It names ACTROS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen werden die Gelenkwellen getauscht sowie Abstandsbuchsen an den Dreieckslenkern der beiden Hinterachsen verbaut, um den Flanschwinkel zu erhöhen und somit den zulässigen Bereich des Neigungswinkels sicherzustellen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

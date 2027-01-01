@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "개발 과정에서의 문서 편차로 인해 파노라마 슬라이딩 선루프 컨트롤 유닛의 소프트웨어가 사양을 충족하지 않을 수 있습니다."
+  ],
+  "date": "2025-06-20",
+  "name": "Recall (Korea 2025-06-20-8c881f2f)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names AMG EQE 53 4MATIC, EQS 450 4MATIC, EQS 580 4MATIC and no body code. The vehicles named were built from 2022-10-25 to 2023-02-23.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

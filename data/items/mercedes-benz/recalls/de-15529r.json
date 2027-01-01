@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 541,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Lagerbuchse des Lenkgetriebes am Längsträger könnte abreißen. In der Folge können die 2 verbliebenen Befestigungspunkte unter erhöhter Last brechen und die Lenkung ausfallen. Zuvor ist bereits der Verlust von Öl aus der Lenkleitung möglich."
+  ],
+  "code": "KBA-15529R",
+  "date": "2025-10-15",
+  "name": "Lenkungsausfall (Germany 15529R)",
+  "notes": "German recall, with its text in German as published. It names UNIMOG and no body code.",
+  "remedy": "Bei den potenziell betroffenen Fahrzeugen müssen die Materialeigenschaften der Lagerbuchsen überprüft und das Bauteil bei Auffälligkeiten ausgetauscht werden.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2022-04-11",
+      "of": "items/mercedes-benz/unimog/built",
+      "to": "2025-07-22"
+    }
+  ]
+}

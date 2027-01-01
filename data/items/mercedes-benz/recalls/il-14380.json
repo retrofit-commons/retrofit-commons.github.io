@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "כריות אוויר: חשש לתקלה בכרית אוויר. חלקיקים עלולים להתפזר בחלל הרכב בעת הפעלתה."
+  ],
+  "code": "IL-14380",
+  "date": "2022",
+  "name": "Recall (Israel 14380)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names SPRINTER 906 and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2008-01-01",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2016-12-31"
+    }
+  ]
+}

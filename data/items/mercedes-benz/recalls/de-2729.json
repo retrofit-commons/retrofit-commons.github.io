@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch eine nicht erfolgte Fixierung des Kabelkanals für die Startergeneratorleitung kann sich der Kabelkanal bei einem Crash lösen, sodass es zu einem Kurzschluss kommen kann."
+  ],
+  "code": "KBA-2729",
+  "date": "2009-12-08",
+  "name": "Durch eine nicht erfolgte Fixierung des Kabelkanals für die Startergeneratorleitung kann sich der Kabelkanal bei einem Crash lösen, sodass es zu einem Kurzschluss kommen kann. (Germany 2729)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

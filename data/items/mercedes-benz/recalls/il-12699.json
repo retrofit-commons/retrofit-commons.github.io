@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: ייתכן שניתן לצמצם את חלק מכמות גזי הפליטה הנפלטים מהרכב"
+  ],
+  "code": "IL-12699",
+  "date": "2019",
+  "name": "Recall (Israel 12699)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names 166, 213, 292 and no body code. The vehicles named were built from 2016-01-01 to 2018-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

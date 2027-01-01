@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 457,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Sich lösende Motorraumabdichtung kann auf heiße Teile fallen und zum Brand führen."
+  ],
+  "code": "KBA-5440",
+  "date": "2015-08-11",
+  "name": "Sich lösende Motorraumabdichtung kann auf heiße Teile fallen und zum Brand führen. (Germany 5440)",
+  "notes": "German recall, with its text in German as published. It names CLS, E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der Kantenschutz und 4 Klammern an der Stirnwand werden erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

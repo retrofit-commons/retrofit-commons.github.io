@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 19866,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Software des ESP-Steuergerätes entspricht nicht der Spezifikation. In der Folge kann das System in bestimmten Situationen nicht entsprechend reagieren, wodurch es zu einer erhöhten Unfallgefahr kommen kann."
+  ],
+  "code": "KBA-10096",
+  "date": "2020-07-20",
+  "name": "Die Software des ESP-Steuergerätes entspricht nicht der Spezifikation. In der Folge kann das System in bestimmten Situationen nicht entsprechend reagieren, wodurch es zu einer erhöhten Unfallgefahr kommen kann. (Germany 10096)",
+  "notes": "German recall, with its text in German as published. It names AMG GT, C-KLASSE AMG, GLS AMG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An den betrofenen Fahrzeugen wird die Software des ESP-Steuergerätes aktualisiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/gls-x167"
+  ]
+}

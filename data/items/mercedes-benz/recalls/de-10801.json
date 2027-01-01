@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 21,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Es kann zu einer einseitigen Absenkung des Kraftstofftanks kommen. Dieser kann im Kontakt mit der Antriebswelle beschädigt werden, wodurch Kraftstoff austreten kann. Es besteht erhöhte Brandgefahr."
+  ],
+  "code": "KBA-10801",
+  "date": "2021-05-05",
+  "name": "Es kann zu einer einseitigen Absenkung des Kraftstofftanks kommen. Dieser kann im Kontakt mit der Antriebswelle beschädigt werden, wodurch Kraftstoff austreten kann. Es besteht erhöhte Brandgefahr. (Germany 10801)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Drehmoment der Verschraubung Tankspannband richtigstellen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund eines erhöhten Betriebsbremsdruckes kann es zu einer Überbeanspruchung des Bremssystems kommen, wodurch die Gefahr eines Bremsenausfalls besteht."
+  ],
+  "code": "KBA-10332",
+  "date": "2020-10-27",
+  "name": "Aufgrund eines erhöhten Betriebsbremsdruckes kann es zu einer Überbeanspruchung des Bremssystems kommen, wodurch die Gefahr eines Bremsenausfalls besteht. (Germany 10332)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, AROCS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Druckbegrenzungsventil wird nachgerüstet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

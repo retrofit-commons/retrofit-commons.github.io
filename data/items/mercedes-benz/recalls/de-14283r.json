@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 13,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Schweißnähte des Integralträgers entsprechen nicht der Spezifikation. Die Betriebsfestigkeit und damit die Fahrstabilität könnte eingeschränkt sein, wodurch sich das Unfallrisiko erhöht."
+  ],
+  "code": "KBA-14283R",
+  "date": "2024-09-19",
+  "name": "eingeschränkte Fahrstabilität (Germany 14283R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: GLC (BR 254): GLC 200 4MATIC, GLC 220 d 4MATIC, GLC 300, GLC 300 4MATIC, GLC 300 de 4MATIC, GLC 300 e 4MATIC, Mercedes-AMG GLC 43 4MATIC. It names GLC-KLASSE and no body code.",
+  "remedy": "Der Integralträger wird ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-01-18",
+      "of": "items/mercedes-benz/glc-x254/built",
+      "to": "2024-01-22"
+    }
+  ]
+}

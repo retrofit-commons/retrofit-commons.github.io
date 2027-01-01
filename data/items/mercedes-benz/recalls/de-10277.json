@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1910,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund unzureichender Abdichtung des Hochvoltbatteriegehäuses kann es bei Korrosion zu einem Feuchtigkeitseintritt kommen, wodurch ein Wiederstart des Fahrzeuges nicht möglich wäre. Darüber hinaus besteht erhöhte Brandgefahr."
+  ],
+  "code": "KBA-10277",
+  "date": "2021-01-13",
+  "name": "Aufgrund unzureichender Abdichtung des Hochvoltbatteriegehäuses kann es bei Korrosion zu einem Feuchtigkeitseintritt kommen, wodurch ein Wiederstart des Fahrzeuges nicht möglich wäre. Darüber hinaus besteht erhöhte Brandgefahr. (Germany 10277)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: eSprinter, eVito. It names SPRINTER, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Hochvoltbatterie wird geprüft, gereinigt, gewachst und ggf. ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907",
+    "items/mercedes-benz/vito-447"
+  ]
+}

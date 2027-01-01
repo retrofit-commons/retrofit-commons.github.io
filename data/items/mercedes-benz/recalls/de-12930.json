@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1998,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Beim manuellen Bremsen mit Retarder werden bei Verzögerungen von >1,3 m/s² die Bremsleuchten nicht aktiviert."
+  ],
+  "code": "KBA-12930",
+  "date": "2023-07-05",
+  "name": "Beim manuellen Bremsen mit Retarder werden bei Verzögerungen von >1,3 m/s² die Bremsleuchten nicht aktiviert. (Germany 12930)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, AROCS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Korrektur der CPC Parametrierung",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

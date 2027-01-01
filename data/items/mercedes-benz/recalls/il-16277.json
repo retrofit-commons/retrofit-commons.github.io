@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "חשמל אליקטרוניקה ומיזוג: בעקבות כשל תוכנתי, מנגנון הניטור של המערכת עלול לזהות בטעות כשל ברכיב של מחולל המתנע במתח גבוה. במקרה כזה, הפונקציות שלו"
+  ],
+  "code": "IL-16277",
+  "date": "2025",
+  "name": "Recall (Israel 16277)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names GLC254, GT 192, GT290, S 223, SL232 and no body code. The vehicles named were built from 2023-01-01 to 2024-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

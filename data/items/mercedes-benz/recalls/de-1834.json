@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch Korrosion kann die Hydraulikleitung (ABC-Verteilerleitung) der aktiven Fahrwerksregelung undicht werden. Betroffen sind nur Fahrzeuge mit 6- und 8-Zylinder Motorisierung."
+  ],
+  "code": "KBA-1834",
+  "date": "2008-01-01",
+  "name": "Durch Korrosion kann die Hydraulikleitung (ABC-Verteilerleitung) der aktiven Fahrwerksregelung undicht werden. Betroffen sind nur Fahrzeuge mit 6- und 8-Zylinder Motorisierung. (Germany 1834)",
+  "notes": "German recall, with its text in German as published. It names CL, CL AMG, S-KLASSE, S-KLASSE AMG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-220",
+    "items/mercedes-benz/s-class-221"
+  ]
+}

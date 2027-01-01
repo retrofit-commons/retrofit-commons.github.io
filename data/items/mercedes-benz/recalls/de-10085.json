@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 724,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Bei bestimmten Konfigurationen besteht die Möglichkeit, dass das Fahrzeug ohne den vorgesehenen Heckunterfahrschutz ausgeliefert wurde, wodurch es zu einer erhöhten Verletzungsgefahr bei Eintreten eines Unfalls kommen kann."
+  ],
+  "code": "KBA-10085",
+  "date": "2020-09-17",
+  "name": "Bei bestimmten Konfigurationen besteht die Möglichkeit, dass das Fahrzeug ohne den vorgesehenen Heckunterfahrschutz ausgeliefert wurde, wodurch es zu einer erhöhten Verletzungsgefahr bei Eintreten eines Unfalls kommen kann. (Germany 10085)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: VS30 Sprinter Fahrzeuge (Baureihe 907) mit der Aufbauart Kastenwagen, 5-Tonner (zGG), ohne Anhängerkupplung und mit Allrad (Code ZG1/ZG3) oder Supersinglebereifung (Code R9A/R9X).. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Nachrüstung eines Heckunterfahrschutzes.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

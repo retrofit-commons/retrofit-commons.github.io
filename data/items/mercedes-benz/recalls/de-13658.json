@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 18,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Verwendung eines nicht vorschriftenkonformen Klimaanlagenkältemittels."
+  ],
+  "code": "KBA-13658",
+  "date": "2024-04-02",
+  "name": "Verwendung eines nicht vorschriftenkonformen Klimaanlagenkältemittels. (Germany 13658)",
+  "notes": "German recall, with its text in German as published. It names AMG G 63, G-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Austausch des Klimaanlagenkältemittels.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

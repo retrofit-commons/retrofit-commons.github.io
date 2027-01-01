@@ -1,0 +1,36 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Verschmutzung im Kurbelwellensensor kann zum Leistungsverlust und zum Motorstillstand führen."
+  ],
+  "code": "KBA-2041",
+  "date": "2008-01-01",
+  "name": "Verschmutzung im Kurbelwellensensor kann zum Leistungsverlust und zum Motorstillstand führen. (Germany 2041)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, CLK, CLS, E-KLASSE, G-KLASSE, GL, ML, R-KLASSE, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/clk-208",
+    "items/mercedes-benz/clk-209",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-210",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/m-class-163",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/r-class-251",
+    "items/mercedes-benz/s-class-220",
+    "items/mercedes-benz/s-class-221"
+  ]
+}

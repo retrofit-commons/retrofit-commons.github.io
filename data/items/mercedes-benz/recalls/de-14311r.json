@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 53180,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Software zur Lambda-Regelung könnte im Falle eines unabhängigen Hardwarefehlers zur Erhöhung der Lambda-Regelung führen. In der Folge können Bauteile der Abgasanlage beschädigt werden, der Antrieb ausfallen und im schlimmsten Fall ein Brand entstehen."
+  ],
+  "code": "KBA-14311R",
+  "date": "2024-11-26",
+  "name": "Nichteinhaltung der Emissionsvorschriften / Antriebsausfall / Brandgefahr (Germany 14311R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: BR 223 mit 8-Zylinder Benzinmotor: Maybach S 580 4MA, Maybach S 580 4MATIC, Mercedes-Maybach S 580 4MATIC, S 580 4MATIC, S 580 4MATIC Limousine, S 580 4MATIC Limousine (langer Radstand). It names S-KLASSE and no body code. The vehicles named were built from 2020-06-30 to 2023-09-19.",
+  "remedy": "Software-Aktualisierung des Motorsteuergerätes.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

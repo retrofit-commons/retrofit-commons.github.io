@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 317,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht ausreichend befestigte Radzierblenden können sich vom Fahrzeug lösen."
+  ],
+  "code": "KBA-14910R",
+  "date": "2025-10-15",
+  "name": "Teile im Verkehrsraum (Germany 14910R)",
+  "notes": "German recall, with its text in German as published. It names EQE and no body code. The vehicles named were built from 2022-10-19 to 2024-05-28.",
+  "remedy": "Die Radzierblenden werden überprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295"
+  ]
+}

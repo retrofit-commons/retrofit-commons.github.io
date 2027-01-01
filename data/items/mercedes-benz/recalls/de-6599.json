@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 284,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Mangelhafte Verschraubung der Anhängerkupplung kann zur Zugtrennung führen."
+  ],
+  "code": "KBA-6599",
+  "date": "2017-01-10",
+  "name": "Mangelhafte Verschraubung der Anhängerkupplung kann zur Zugtrennung führen. (Germany 6599)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Schrauben der Anhängerkupplung werden erneuert und das Drehmoment richtiggestellt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906"
+  ]
+}

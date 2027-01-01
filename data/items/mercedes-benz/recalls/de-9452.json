@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 235105,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ein angelegter Sicherheitsgurt (vorne) könnte fälschlicherweise nicht erkannt werden. Bei Eintreten eines Unfalls führen die in der Folge in ihrer Funktion eingeschränkten Insassenschutzsysteme zu erhöhter Verletzungsgefahr."
+  ],
+  "code": "KBA-9452",
+  "date": "2019-11-11",
+  "name": "Ein angelegter Sicherheitsgurt (vorne) könnte fälschlicherweise nicht erkannt werden. Bei Eintreten eines Unfalls führen die in der Folge in ihrer Funktion eingeschränkten Insassenschutzsysteme zu erhöhter Verletzungsgefahr. (Germany 9452)",
+  "notes": "German recall, with its text in German as published. It names AMG GT, C-KLASSE, CLS, E-KLASSE, G-KLASSE, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Überprüfung und ggf. Austausch der vorderen Gurtschlösser.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

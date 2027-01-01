@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 53556,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Software des ESP-Steuergeräts kann zu Fehlfunktionen führen."
+  ],
+  "code": "KBA-8509",
+  "date": "2019-01-28",
+  "name": "Nicht der Spezifikation entsprechende Software des ESP-Steuergeräts kann zu Fehlfunktionen führen. (Germany 8509)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: GLC F-Cell. It names C-KLASSE, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der ESP-Software",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

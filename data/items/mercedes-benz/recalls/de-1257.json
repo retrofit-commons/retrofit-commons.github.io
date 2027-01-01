@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Scheibenwischerarme können brechen und sich vom Fahrzeug lösen. Betroffen sind Fahrzeuge A140, A160, A190, A210, A160 CDI, A170 CDI."
+  ],
+  "code": "KBA-1257",
+  "date": "2008-01-01",
+  "name": "Die Scheibenwischerarme können brechen und sich vom Fahrzeug lösen. Betroffen sind Fahrzeuge A140, A160, A190, A210, A160 CDI, A170 CDI. (Germany 1257)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168",
+    "items/mercedes-benz/a-class-w169"
+  ]
+}

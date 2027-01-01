@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 376,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "An einigen Rechtslenkerfahrzeugen wurde die Nebelschlussleuchte auf der rechten statt auf der linken Seite montiert."
+  ],
+  "code": "KBA-2933",
+  "date": "2010-07-07",
+  "name": "An einigen Rechtslenkerfahrzeugen wurde die Nebelschlussleuchte auf der rechten statt auf der linken Seite montiert. (Germany 2933)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Anbringung der Nebelschlussleuchte wird gemäß den zulassungsrechtlichen EU-Vorgaben korrigiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

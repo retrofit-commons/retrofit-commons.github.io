@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "חשמל אליקטרוניקה ומיזוג: : מוליך שאינו מחובר עלול ליצור מגע חשמלי עם רכיבים סמוכים בתא המנוע. דבר זה עלול להעלות את ההתנגדות החשמלית בנקודת החיבו"
+  ],
+  "code": "IL-16454",
+  "date": "2026",
+  "name": "Recall (Israel 16454)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names CLA 178 and no body code. The vehicles named were built from 2025-01-01 to 2025-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

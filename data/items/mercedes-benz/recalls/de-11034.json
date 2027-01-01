@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 362,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die mittlere Fondkopfstütze entspricht nicht der Spezifikation, wodurch erhöhte Verletzungsgefahr bei Unfalleintritt bestehen könnte."
+  ],
+  "code": "KBA-11034",
+  "date": "2021-07-28",
+  "name": "Die mittlere Fondkopfstütze entspricht nicht der Spezifikation, wodurch erhöhte Verletzungsgefahr bei Unfalleintritt bestehen könnte. (Germany 11034)",
+  "notes": "German recall, with its text in German as published. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An den betroffenen Fahrzeugen wird die mittlere Fondkopfstütze ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17641,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehler im Gasgenerator des Fahrer- und Beifahrerairbags kann bei Airbagauslösung zu unkontrollierter Entfaltung und zum Lösen von Metallfragmenten führen, die die Insassen verletzen können."
+  ],
+  "code": "KBA-12494",
+  "date": "2023-01-30",
+  "name": "Takata Gasgenerator, Überdruckreaktion bei Auslösung (Germany 12494)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Rechtslenker. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Fahrer- und Beifahrerairbag werden erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

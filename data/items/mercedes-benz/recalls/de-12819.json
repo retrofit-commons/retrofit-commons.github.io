@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 70230,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Überwachungssoftware des ESP kann zu eingeschränkter Funktion der Fahrdynamik-Regelsysteme führen. Zudem würde die Geschwindigkeit dauerhaft mit 0 km/h angezeigt werden."
+  ],
+  "code": "KBA-12819",
+  "date": "2023-06-22",
+  "name": "Nicht der Spezifikation entsprechende Überwachungssoftware des ESP kann zu eingeschränkter Funktion der Fahrdynamik-Regelsysteme führen. Zudem würde die Geschwindigkeit dauerhaft mit 0 km/h angezeigt werden. (Germany 12819)",
+  "notes": "German recall, with its text in German as published. It names EQS, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der Software des ESP-Steuergerätes.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

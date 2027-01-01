@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 528640,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Rückfallebene der Lenkungssoftware entspricht nicht der Spezifikation. Bei einem nicht-systematischen und unabhängigen Hardwarefehler könnte die Lenkkraftunterstützung beeinträchtigt und ein Verlust der Lenkfähigkeit nicht auszuschließen sein."
+  ],
+  "code": "KBA-13692",
+  "date": "2024-03-21",
+  "name": "Lenkungssoftware (Germany 13692)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: betrifft Rechtslenker-Fahrzeuge.. It names A-KLASSE, B-KLASSE, CLA, EQA, EQB, GLA, GLB and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Software der elektrischen Lenkung wird aktualisiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glb-x247"
+  ]
+}

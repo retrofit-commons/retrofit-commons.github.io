@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "חשמל אליקטרוניקה ומיזוג: ייתכן שהתוכנה של אלטרנטור-מתנע  48V לא עובדת כראוי ולכן לא שומרת קודי תקלות לצמיתות."
+  ],
+  "code": "IL-16806",
+  "date": "2026",
+  "name": "Recall (Israel 16806)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names 167, 213, 223, 238, 257, 290 and no body code. The vehicles named were built from 2019-01-01 to 2020-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/s-class-223"
+  ]
+}
