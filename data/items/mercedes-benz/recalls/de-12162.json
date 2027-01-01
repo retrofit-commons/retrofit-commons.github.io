@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 101,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation gefertigter Klemmkörper zur Befestigung der Getriebeölwanne könnte mit der vorderen Gelenkwelle kollidieren. In der Folge kann ein Bruch der Ölwanne oder des Getriebegehäuses nicht ausgeschlossen werden. Es besteht die Gefahr von Ölsaustritt sowie eines Antriebsverlustes mit Blockieren des Getriebes und der Räder."
+  ],
+  "code": "KBA-12162",
+  "date": "2022-10-10",
+  "name": "Mangelhaft gefertigte Klemmkörper zur Befestigung der Getriebeölwanne (Germany 12162)",
+  "notes": "German recall, with its text in German as published. It names G-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Getriebegehäuse wird nachgearbeitet und der Klemmkörper ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 181,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Airbag-Hinweisschilder fehlen möglicherweise auf der Innen- und Außenseite der Beifahrer-Sonnenblende. Es besteht somit ein mögliches erhöhtes Verletzungsrisiko für Kinder in nach hinten gerichteten Kinderrückhalteeinrichtungen."
+  ],
+  "code": "KBA-12501",
+  "date": "2023-01-31",
+  "name": "Airbag-Hinweisschilder fehlen möglicherweise auf der Innen- und Außenseite der Beifahrer-Sonnenblende. Es besteht somit ein mögliches erhöhtes Verletzungsrisiko für Kinder in nach hinten gerichteten Kinderrückhalteeinrichtungen. (Germany 12501)",
+  "notes": "German recall, with its text in German as published. It names CITAN and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Sonnenblende auf der Beifahrerseite wird ggf. erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415",
+    "items/mercedes-benz/citan-w420"
+  ]
+}

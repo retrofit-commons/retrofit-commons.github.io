@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 101445,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Wassereintritt kann zu Kurzschlüssen im Signalerfass- und Ansteuermodul führen, in der Folge können die Beleuchtung ausfallen, die Fondsitzlehnen unmotiviert entriegeln und/oder die Rückfahrkamera nicht zur Verfügung stehen. Eine Brandgefahr kann nicht ausgeschlossen werden."
+  ],
+  "code": "KBA-12144",
+  "date": "2022-09-20",
+  "name": "Kurzschlüsse im Signalerfass- und Ansteuermodul (Germany 12144)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird eine Abdeckung über dem Signalerfass- und Ansteuermodul nachgerüstet, um das mögliche Eindringen von Wasser zu verhindern.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 38650,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Isolation eines elektrischen Leitungssatzes kann aufscheuern, wodurch es in der Folge zu einem Kurzschluss  und Fahrzeugbrand kommen kann."
+  ],
+  "code": "KBA-11220",
+  "date": "2021-11-11",
+  "name": "Die Isolation eines elektrischen Leitungssatzes kann aufscheuern, wodurch es in der Folge zu einem Kurzschluss  und Fahrzeugbrand kommen kann. (Germany 11220)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Es wird ein Scheuerschutz an den betroffenen Bremsleitungen angebracht und - sofern erforderlich - der elektrische Leitungssatz bzw. die Bremsleitungen an der Vorderachse erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

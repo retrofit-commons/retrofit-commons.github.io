@@ -1,0 +1,44 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2712,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Radschrauben wurden nicht mit dem vorgesehenen Drehmoment angezogen. Im Fahrbetrieb könnten sich die Schrauben und im weiteren Verlauf der Radverbund lösen."
+  ],
+  "code": "KBA-16265R",
+  "date": "2026-05-18",
+  "name": "Beeinträchtigung Radbefestigung (Germany 16265R)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, A-KLASSE AMG, B-KLASSE, C-KLASSE, C-KLASSE AMG, CLA, CLA AMG, CLE, E-KLASSE, E-KLASSE AMG, EQA, EQB, EQE, EQE AMG, EQS, G-KLASSE, GLA, GLA AMG, GLB, GLB AMG, GLE, GLE AMG, S-KLASSE, SL, SL AMG and no body code. The vehicles named were built from 2022-11-17 to 2025-12-04.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird der Radverbund überprüft und ggfs. nachgearbeitet",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/glb-x247",
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/s-class-223",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

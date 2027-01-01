@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1015,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Verschweißung bedingt eindringende Feuchtigkeit in den Fahrzeuginnenraum, was zum Ausfall verschiedener elektronischer Systeme wie Beleuchtung und Scheibenwischer führen kann sowie zum Motorausfall."
+  ],
+  "code": "KBA-8984",
+  "date": "2019-07-30",
+  "name": "Fehlerhafte Verschweißung bedingt eindringende Feuchtigkeit in den Fahrzeuginnenraum, was zum Ausfall verschiedener elektronischer Systeme wie Beleuchtung und Scheibenwischer führen kann sowie zum Motorausfall. (Germany 8984)",
+  "notes": "German recall, with its text in German as published. It names GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Überprüfung und ggf. Abdichtung des betroffenen Schweißbolzens.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

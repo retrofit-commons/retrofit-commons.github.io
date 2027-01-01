@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 32,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Falsches Anzugsdrehmoment der Befestigung des Dämpferbeins am Achsschenkel kann zu Verschlechterung des Fahrverhaltens führen."
+  ],
+  "code": "KBA-3580",
+  "date": "2012-02-01",
+  "name": "Falsches Anzugsdrehmoment der Befestigung des Dämpferbeins am Achsschenkel kann zu Verschlechterung des Fahrverhaltens führen. (Germany 3580)",
+  "notes": "German recall, with its text in German as published. It names VIANO, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Schrauben zur Befestigung des Dämpferbeins am Achsschenkel der Vorderachse wird erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-639"
+  ]
+}

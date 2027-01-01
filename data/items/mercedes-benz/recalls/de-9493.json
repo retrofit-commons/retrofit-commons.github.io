@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 760,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhaft gefertigte Kopfstützen können bei Eintreten eines Unfalls zu einer erhöhten Verletzungsgefahr für die Insassen führen."
+  ],
+  "code": "KBA-9493",
+  "date": "2020-01-27",
+  "name": "Fehlerhaft gefertigte Kopfstützen können bei Eintreten eines Unfalls zu einer erhöhten Verletzungsgefahr für die Insassen führen. (Germany 9493)",
+  "notes": "German recall, with its text in German as published. It names V-KLASSE, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die betroffenen Kopfstützen werden überprüft und ggf. ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

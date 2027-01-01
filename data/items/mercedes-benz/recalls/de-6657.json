@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 369,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Verschweißung der Kontakte im Steuergerät kann zum Brand oder Ausfall der Servolenkung führen."
+  ],
+  "code": "KBA-6657",
+  "date": "2016-12-29",
+  "name": "Fehlerhafte Verschweißung der Kontakte im Steuergerät kann zum Brand oder Ausfall der Servolenkung führen. (Germany 6657)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, E-KLASSE, S-KLASSE, SL and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Erneuerung der Elektrolenkung.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/sl-r230",
+    "items/mercedes-benz/sl-r231"
+  ]
+}

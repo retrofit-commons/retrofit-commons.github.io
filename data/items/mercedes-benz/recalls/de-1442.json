@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Undichtigkeit an der Verbindungsstelle der Benzinvorlaufleitung mit der Kraftstoff-Verbindungsleitung zum Motor kann zum Motorausfall führen."
+  ],
+  "code": "KBA-1442",
+  "date": "2008-01-01",
+  "name": "Undichtigkeit an der Verbindungsstelle der Benzinvorlaufleitung mit der Kraftstoff-Verbindungsleitung zum Motor kann zum Motorausfall führen. (Germany 1442)",
+  "notes": "German recall, with its text in German as published. It names VIANO, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/v-class-638",
+    "items/mercedes-benz/vito-639"
+  ]
+}

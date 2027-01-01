@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "공급 업체 개발 공정 오류로 인해 ESP 컨트롤 유닛 소프트웨어에 잘못된 경고 메시지가 입력되었을 수 있습니다."
+  ],
+  "date": "2025-06-05",
+  "name": "Recall (Korea 2025-06-05-a6d47c3b)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names AMG G 63, G 450 d, G 580 and no body code. The vehicles named were built from 2024-01-10 to 2025-01-20.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

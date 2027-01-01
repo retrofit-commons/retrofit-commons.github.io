@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4944,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Austretender Kraftstoff aus den Hochdruck-Kraftstoffleitungen kann auch nach dem Abstellen des Fahrzeugs zum Brand führen."
+  ],
+  "code": "KBA-5738",
+  "date": "2015-12-18",
+  "name": "Austretender Kraftstoff aus den Hochdruck-Kraftstoffleitungen kann auch nach dem Abstellen des Fahrzeugs zum Brand führen. (Germany 5738)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen werden die Hochdruck-Kraftstoffleitungen erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906"
+  ]
+}

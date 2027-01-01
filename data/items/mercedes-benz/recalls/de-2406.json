@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Dauerhaltbarkeit des Radialgelenks der vorderen Federbeine entspricht nicht der Spezifikation des Herstellers. Dies kann die Lenkfähigkeit des Fahrzeugs beeinträchtigen."
+  ],
+  "code": "KBA-2406",
+  "date": "2008-12-04",
+  "name": "Die Dauerhaltbarkeit des Radialgelenks der vorderen Federbeine entspricht nicht der Spezifikation des Herstellers. Dies kann die Lenkfähigkeit des Fahrzeugs beeinträchtigen. (Germany 2406)",
+  "notes": "German recall, with its text in German as published. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-220",
+    "items/mercedes-benz/s-class-221"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "엔진 컨트롤 유닛 소프트웨어 개발 공정 오류로 인해 차량이 글라이딩 모드(타력 주행모드)로 주행하다가 글라이딩 모드 종료 시점에 엔진 컨트롤 유닛 소프트웨어가 정상적인 엔진 점화 상태를 오류로 잘못 감지할 수 있습니다. (글라이딩 모드: 연료 효율성을 높이기 위해 설계된 기능으로 운전자가 가속 페달에서 발을 뗄 때 엔진과 변속기가 자동으로 분리되어 타력 주행하는 모드)"
+  ],
+  "date": "2025-07-25",
+  "name": "Recall (Korea 2025-07-25-05adbce2)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names E 350 4MATIC and no body code. The vehicles named were built from 2021-02-02 to 2023-09-27.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

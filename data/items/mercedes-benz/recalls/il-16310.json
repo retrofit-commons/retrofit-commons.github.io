@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: ייתכן ובשילוב נסיעה לאחור התמונה ממצלמת נסיעה לאחור לא תופיע או יופיע מסך שחור."
+  ],
+  "code": "IL-16310",
+  "date": "2025",
+  "name": "Recall (Israel 16310)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names C CLASS 205 and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2020-01-01",
+      "of": "items/mercedes-benz/c-class-205/built",
+      "to": "2020-12-31"
+    }
+  ]
+}

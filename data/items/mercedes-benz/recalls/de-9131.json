@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7153,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund von Zunder kann es zu einem Bruch der Blattfedern kommen. Bruchstücke können in den Verkehrsraum gelangen."
+  ],
+  "code": "KBA-9131",
+  "date": "2019-10-25",
+  "name": "Aufgrund von Zunder kann es zu einem Bruch der Blattfedern kommen. Bruchstücke können in den Verkehrsraum gelangen. (Germany 9131)",
+  "notes": "German recall, with its text in German as published. It names ACTROS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Überprüfung und ggf. Austausch der Blattfedern der Vorderachsen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

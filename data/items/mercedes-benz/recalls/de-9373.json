@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund fehlerhafter Verschraubung kann das Handbediengerät sich vom Fahrzeug lösen, wodurch das Fahrzeug sich nicht kontrollieren lässt."
+  ],
+  "code": "KBA-9373",
+  "date": "2019-11-08",
+  "name": "Aufgrund fehlerhafter Verschraubung kann das Handbediengerät sich vom Fahrzeug lösen, wodurch das Fahrzeug sich nicht kontrollieren lässt. (Germany 9373)",
+  "notes": "German recall, with its text in German as published. It names CITAN, V-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Handbediengerät wird ersetzt und mit einer zusätzlichen Schraubensicherung versehen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415",
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

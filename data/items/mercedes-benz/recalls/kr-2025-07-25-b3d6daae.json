@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "고전압 배터리 관리 시스템의 소프트웨어 오류로 인해 다른 제어 장치들로부터 비정상적으로 많은 양의 데이터를 요청받을 경우, 배터리 관리 시스템에 과부하가 발생할 수 있습니다."
+  ],
+  "date": "2025-07-25",
+  "name": "Recall (Korea 2025-07-25-b3d6daae)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names AMG EQE 53 4MATIC, EQE 350 4MATIC, EQE 500 4MATIC, EQS 450 4MATIC, EQS 580 4MATIC and no body code. The vehicles named were built from 2023-02-15 to 2024-02-28.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

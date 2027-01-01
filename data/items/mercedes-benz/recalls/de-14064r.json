@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Mangelhafte Schraubverbindungen an der Instrumententafel kann die Rückhaltewirkung der Front-Airbags beeinträchtigen. Es könnten sich zudem Teile lösen und in den Innenraum geschleudert werden. Darüber hinaus kann eine Brandgefahr nicht ausgeschlossen werden."
+  ],
+  "code": "KBA-14064R",
+  "date": "2024-07-05",
+  "name": "Beeinträchtigung Airbagauslösung (Germany 14064R)",
+  "notes": "German recall, with its text in German as published. It names GLC and no body code.",
+  "remedy": "Bei den betroffenen Fahrzeugen werden die Verschraubungen überprüft.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-02-23",
+      "of": "items/mercedes-benz/glc-x254/built",
+      "to": "2023-06-19"
+    }
+  ]
+}

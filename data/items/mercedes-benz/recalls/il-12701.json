@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: ייתכן שבית נתיך למדחס מתלה אוויר יתחמם"
+  ],
+  "code": "IL-12701",
+  "date": "2019",
+  "name": "Recall (Israel 12701)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names SPRINTER and no body code. The vehicles named were built from 2011-01-01 to 2019-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

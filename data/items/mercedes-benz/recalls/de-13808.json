@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5257,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht den Spezifikationen entsprechende Schweißpunkte einer Verstärkung in der rechten B-Säule könnten sich über Zeit lösen und die Gurtkräfte nicht wie vorgesehen in die B-Säule einleiten. Es besteht erhöhte Verletzungsgefahr bei einem Unfall."
+  ],
+  "code": "KBA-13808",
+  "date": "2024-06-03",
+  "name": "Nicht den Spezifikationen entsprechende Schweißpunkte einer Verstärkung in der rechten B-Säule könnten sich über Zeit lösen und die Gurtkräfte nicht wie vorgesehen in die B-Säule einleiten. Es besteht erhöhte Verletzungsgefahr bei einem Unfall. (Germany 13808)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: auch eSprinter. It names SPRINTER and no body code.",
+  "remedy": "Die B-Säule wird nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-05-23",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2023-07-11"
+    }
+  ]
+}

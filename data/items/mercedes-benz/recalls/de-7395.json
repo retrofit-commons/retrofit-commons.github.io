@@ -1,0 +1,36 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 446059,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht ausreichende Erdung der Lenksäule in Verbindung mit einer Beschädigung der Leiterbahnen in der Wickelfederkassette kann zum Auslösen des Fahrerairbags führen."
+  ],
+  "code": "KBA-7395",
+  "date": "2017-11-27",
+  "name": "Nicht ausreichende Erdung der Lenksäule in Verbindung mit einer Beschädigung der Leiterbahnen in der Wickelfederkassette kann zum Auslösen des Fahrerairbags führen. (Germany 7395)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, B-KLASSE, C-KLASSE, CLA, E-KLASSE, GLA, GLC, GLK and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Herstellung einer ausreichenenden Erdung der Lenksäule.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glk-x204"
+  ]
+}

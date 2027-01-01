@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Falsche Unterbodenverkleidung erfüllt die Fußgängerschutzanforderungen nicht."
+  ],
+  "code": "KBA-7112",
+  "date": "2017-06-09",
+  "name": "Falsche Unterbodenverkleidung erfüllt die Fußgängerschutzanforderungen nicht. (Germany 7112)",
+  "notes": "German recall, with its text in German as published. It names CLS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Vordere, untere Motorraumverkleidung prüfen und ggf. erneuern.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cls-c218"
+  ]
+}

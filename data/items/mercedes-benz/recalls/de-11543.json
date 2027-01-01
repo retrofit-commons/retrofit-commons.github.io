@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1429,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Defekt an der Parksperre des Getriebes kann zum Wegrollen des Fahrzeugs führen."
+  ],
+  "code": "KBA-11543",
+  "date": "2022-02-01",
+  "name": "Defekt an der Parksperre des Getriebes kann zum Wegrollen des Fahrzeugs führen. (Germany 11543)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Derzeit wird mit Hochdruck eine geeignete Abhilfemaßnahme entwickelt. Sobald diese vorhanden ist, werden vom Rückruf betroffene Kunden erneut informiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "מערכת העברת כוח: ייתכן בלאי מוקדם לחלק המשלב מצב P בתיבת ההילוכים בעקבות אופי שימוש. כשהרכב חונה ולא מאובטח כנדרש, תיתכן התדרדרות וכתוצאה"
+  ],
+  "code": "IL-15700",
+  "date": "2024",
+  "name": "Recall (Israel 15700)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names SPRINTER and no body code. The vehicles named were built from 2018-01-01 to 2022-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

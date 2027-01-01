@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2616,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eisbildung in der Entlüftungsleitung des Lufttrockners kann zu starkem Druckanstieg und zum Bersten des Lufttrocknergehäuses führen."
+  ],
+  "code": "KBA-4436",
+  "date": "2014-01-20",
+  "name": "Eisbildung in der Entlüftungsleitung des Lufttrockners kann zu starkem Druckanstieg und zum Bersten des Lufttrocknergehäuses führen. (Germany 4436)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: U20, U300, U400, U500. It names UNIMOG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der Geräuschdämpfer für den Lufttrockner wird neu positioniert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

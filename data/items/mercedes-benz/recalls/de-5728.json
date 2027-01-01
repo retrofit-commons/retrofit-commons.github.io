@@ -1,0 +1,31 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 155,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhaftes Onboard Hochvolt-Batterieladegerät verwehrt einen externen Ladevorgang und kann auch zur Aktivierung der Parksperrenfunktion während der Fahrt führen."
+  ],
+  "code": "KBA-5728",
+  "date": "2015-12-15",
+  "name": "Fehlerhaftes Onboard Hochvolt-Batterieladegerät verwehrt einen externen Ladevorgang und kann auch zur Aktivierung der Parksperrenfunktion während der Fahrt führen. (Germany 5728)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, GLC, ML, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Batterieladegerät der Hochvoltbatterie wird erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

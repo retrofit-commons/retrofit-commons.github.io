@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 46112,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Kombiinstrument (Geschwindigkeit, Kraftstofffüllstand, Kontrollleuchten etc.) ohne Funktion."
+  ],
+  "code": "KBA-12659",
+  "date": "2023-04-20",
+  "name": "Kombiinstrument (Geschwindigkeit, Kraftstofffüllstand, Kontrollleuchten etc.) ohne Funktion. (Germany 12659)",
+  "notes": "German recall, with its text in German as published. It names E-SPRINTER, SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der Software des Kombiinstruments.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

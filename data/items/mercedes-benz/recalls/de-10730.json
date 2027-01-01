@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5508,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Radlaufabdeckungen der vorderen Kotflügel können sich vom Fahrzeug lösen und in den Verkehrsraum gelangen."
+  ],
+  "code": "KBA-10730",
+  "date": "2021-04-26",
+  "name": "Die Radlaufabdeckungen der vorderen Kotflügel können sich vom Fahrzeug lösen und in den Verkehrsraum gelangen. (Germany 10730)",
+  "notes": "German recall, with its text in German as published. It names GLB and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Befestigung der vorderen Radlaufabdeckungen wird überprüft und ggf. korrekt montiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 7,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Es kann zum Austritt von Getriebeöl und in der Folge erhöhter Brandgefahr kommen."
+  ],
+  "code": "KBA-11578",
+  "date": "2022-02-10",
+  "name": "Es kann zum Austritt von Getriebeöl und in der Folge erhöhter Brandgefahr kommen. (Germany 11578)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Baureihe 206- C 200, C 200 d, C 220 d, C 300 4MATIC, C 300 d. It names C-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der Getriebeölstand wird überprüft und ggf. angepasst.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

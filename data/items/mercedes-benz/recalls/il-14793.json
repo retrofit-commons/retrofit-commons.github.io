@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "בלמים: לאחר שימוש לאורך זמן ובחשיפה מרובה למים, יתכן וקורוזיה (חלודה) תיווצר על גוף מגבר הבלם. במקרה כזה עלול מגבר הבלם לדלוף ו"
+  ],
+  "code": "IL-14793",
+  "date": "2023",
+  "name": "Recall (Israel 14793)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names GL, ML, R-CLASS and no body code. The vehicles named were built from 2006-01-01 to 2007-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/r-class-251"
+  ]
+}

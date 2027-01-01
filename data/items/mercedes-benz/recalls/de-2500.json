@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch eine unzureichende Abdichtung der Heckleuchte kann Wasser in das Heckklappensteuergerät gelangen. Hierdurch kann es zum Kurzschluss und in der Folge zum Fahrzeugbrand kommen."
+  ],
+  "code": "KBA-2500",
+  "date": "2009-04-09",
+  "name": "Durch eine unzureichende Abdichtung der Heckleuchte kann Wasser in das Heckklappensteuergerät gelangen. Hierdurch kann es zum Kurzschluss und in der Folge zum Fahrzeugbrand kommen. (Germany 2500)",
+  "notes": "German recall, with its text in German as published. It names ML and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/m-class-163",
+    "items/mercedes-benz/m-class-164"
+  ]
+}

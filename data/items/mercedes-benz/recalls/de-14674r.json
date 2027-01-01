@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 127,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Verschweißung der Konsole des Hinterachsträgers kann zum Lösen der Sturz- und Schubstrebe führen. In der Folge ist die Fahrstabilität beeinträchtigt."
+  ],
+  "code": "KBA-14674R",
+  "date": "2025-01-20",
+  "name": "Beeinträchtigung Fahrstabilität (Germany 14674R)",
+  "notes": "German recall, with its text in German as published. It names E-KLASSE, GLC and no body code. The vehicles named were built from 2024-08-12 to 2024-12-02.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird der Hinterachsträger ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

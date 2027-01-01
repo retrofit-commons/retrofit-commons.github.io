@@ -1,0 +1,33 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 425913,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eine nicht der Spezifikation entsprechende Verklebung kann zum Ablösen des Glasschiebehebedachs führen."
+  ],
+  "code": "KBA-12412",
+  "date": "2023-01-10",
+  "name": "Eine nicht der Spezifikation entsprechende Verklebung kann zum Ablösen des Glasschiebehebedachs führen. (Germany 12412)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, CLK, CLS, E-KLASSE and no body code. The vehicles named were built from 2000-01-24 to 2010-12-23.",
+  "remedy": "Die Verklebung des Glasdeckels wird überprüft und ggf. das Schiebedach ausgetauscht. Mit dieser jetzigen Aktion sollen nur bereits überarbeitete Fzg. nochmals geprüft werden.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-202",
+    "items/mercedes-benz/c-class-203",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/clk-208",
+    "items/mercedes-benz/clk-209",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-210",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1231,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund einer fehlerhaften Dokumentation der Sicherungsbelegung kann es bei einer fehlerhaften Nachrüstung einer Sicherung sowie des Vorhandenseins einer Kabelbeschädigung zu erhöhtem Stromfluss und damit erhöhter Schmorbrandgefahr kommen."
+  ],
+  "code": "KBA-10276",
+  "date": "2021-02-15",
+  "name": "Aufgrund einer fehlerhaften Dokumentation der Sicherungsbelegung kann es bei einer fehlerhaften Nachrüstung einer Sicherung sowie des Vorhandenseins einer Kabelbeschädigung zu erhöhtem Stromfluss und damit erhöhter Schmorbrandgefahr kommen. (Germany 10276)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die aktuell verbaute Sicherungsstärke prüfen und ggf. ersetzen. Zusätzlich werden bei Bedarf die Kunden- und Serviceliteratur ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-907"
+  ]
+}

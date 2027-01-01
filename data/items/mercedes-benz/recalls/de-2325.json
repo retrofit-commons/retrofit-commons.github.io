@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund von Temperaturschwankungen im Härteprozess des Lieferanten können vereinzelt Sperrklinken der Gurtschlösser nicht ausreichend gehärtet worden sein. Im Einzelfall kann es unter ungünstigen Umständen bei einem Unfall zum Bruch der Sperrklinke und in der Folge zu einem Öffnen des Sicherheitsgurtes (Steckung) im Gurtschloss kommen."
+  ],
+  "code": "KBA-2325",
+  "date": "2008-09-08",
+  "name": "Temperaturschwankungen im Härteprozess der Gurtschlösser (Germany 2325)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, B-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w168",
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/b-class-w245"
+  ]
+}

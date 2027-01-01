@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 27,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der Haltegriff am Dachhimmel kann sich bei Zugbelastung lösen, wodurch es zu Verletzungen des Verwenders kommen kann."
+  ],
+  "code": "KBA-10710",
+  "date": "2021-03-29",
+  "name": "Der Haltegriff am Dachhimmel kann sich bei Zugbelastung lösen, wodurch es zu Verletzungen des Verwenders kommen kann. (Germany 10710)",
+  "notes": "German recall, with its text in German as published. It names E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Befestigung der Haltegriffe am Dachhimmel in Fahrtrichtung links werden überprüft und ggf. korrigiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

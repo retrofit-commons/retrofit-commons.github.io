@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1330714,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Überlasteter Startstrom-Begrenzer könnte umgebende Bauteile entzünden und einen Brand verursachen."
+  ],
+  "code": "KBA-6791",
+  "date": "2017-07-24",
+  "name": "Überlasteter Startstrom-Begrenzer könnte umgebende Bauteile entzünden und einen Brand verursachen. (Germany 6791)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, B-KLASSE, C-KLASSE, CLA, E-KLASSE, GLA, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Eine Sicherung an den Startstrom-Begrenzer wird nachträglich eingebaut.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

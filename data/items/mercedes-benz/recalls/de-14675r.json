@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 13,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Verschweißung der Gelenkwelle kann dazu führen, dass keine Kraftübertragung auf die Räder mehr erfolgt."
+  ],
+  "code": "KBA-14675R",
+  "date": "2025-05-20",
+  "name": "Antriebsausfall (Germany 14675R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Sprinter (BR 907): 317 KA 4X2 3, 317 KA 4X2 4, 319 KA 4X2 4, 419 KA 4X2 3, 515 KA 4X2 4, 519 KA 4X2 4. It names SPRINTER and no body code.",
+  "remedy": "Als Abhilfe wird über die Mercedes-Benz Serviceorganisation bei den betroffenen Fahrzeugen die Gelenkwelle ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-11-16",
+      "of": "items/mercedes-benz/sprinter-907/built",
+      "to": "2023-11-21"
+    }
+  ]
+}

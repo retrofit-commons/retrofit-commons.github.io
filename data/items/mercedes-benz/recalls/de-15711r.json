@@ -1,0 +1,35 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 139,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Leiterplatte des vorderen Nahbereichssensors führt zu fehlerhafter Objekterkennung und/oder Deaktivierung von Fahrerassistenzfunktionen."
+  ],
+  "code": "KBA-15711R",
+  "date": "2025-11-11",
+  "name": "Fehler Assistenzsystem (Germany 15711R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: auch eVito, eVito Tourer, Vito Tourer. It names A-KLASSE, C-KLASSE, EQA, EQE, EQV, G-KLASSE, GLA, GLC, SPRINTER, V-KLASSE, VITO and no body code. The vehicles named were built from 2025-04-16 to 2025-07-15.",
+  "remedy": "Austausch des Nahbereichssensors.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465",
+    "items/mercedes-benz/gla-h247",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/sprinter-907",
+    "items/mercedes-benz/vito-447"
+  ]
+}

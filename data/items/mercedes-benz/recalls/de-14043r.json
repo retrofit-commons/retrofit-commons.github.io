@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 30,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Falsches Drehmoment bei der Verschraubung des Fahrersitzes an der Bodenkonsole kann die sichere Verankerung des Sitzes beeinträchtigen."
+  ],
+  "code": "KBA-14043R",
+  "date": "2024-09-19",
+  "name": "Fehlerhafte Sitzbefestigung (Germany 14043R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: MB E 16 RHD, MB E 17 RHD, MB E 15 RHD, MB E 16/2 RHD. It names TOURISMO and no body code.",
+  "remedy": "Die Verschraubung des Fahrersitzes zur Bodenkonsole wird überprüft und ggf. korrigiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-12-12",
+      "of": "items/mercedes-benz/tourismo/built",
+      "to": "2024-02-13"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4783,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der Gurt des mittleren Fondsicherheitsgurtes ist nicht korrekt verschraubt, wodurch die Rückhaltewirkung eingeschränkt ist."
+  ],
+  "code": "KBA-9186",
+  "date": "2019-09-13",
+  "name": "Der Gurt des mittleren Fondsicherheitsgurtes ist nicht korrekt verschraubt, wodurch die Rückhaltewirkung eingeschränkt ist. (Germany 9186)",
+  "notes": "German recall, with its text in German as published. It names GLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Der mittlere Fondsicherheitsgurt wird geprüft und ggf. verschraubt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gla-x156"
+  ]
+}

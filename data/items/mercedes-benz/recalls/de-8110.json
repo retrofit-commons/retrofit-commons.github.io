@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 792,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Kalibrierung des Insassenklassifizierungssystems kann zu unwirksamer Deaktivierung des Beifahrerairbags bei Verwendung eines Kindersitzes führen."
+  ],
+  "code": "KBA-8110",
+  "date": "2018-09-10",
+  "name": "Fehlerhafte Kalibrierung des Insassenklassifizierungssystems kann zu unwirksamer Deaktivierung des Beifahrerairbags bei Verwendung eines Kindersitzes führen. (Germany 8110)",
+  "notes": "German recall, with its text in German as published. It names B-KLASSE, CLA and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Sitzkissen des Beifahrersitzes wird erneuert",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/cla-c117"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "מנוע ומערכותיו: ייתכן שמעגל ההדפסה של מערכת האלקטרוניקה להספק ביחידת ההנעה החשמלית האחורית ברכב אינו עומד במפרט הנדרש. במקרים כאלה עלול"
+  ],
+  "code": "IL-16799",
+  "date": "2026",
+  "name": "Recall (Israel 16799)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names CLA, GLB and no body code. The vehicles named were built from 2026-01-01 to 2026-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c178",
+    "items/mercedes-benz/glb-x247"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "공급업체의 생산 편차로 인해 전면 유리에 위치한 다목적 카메라 및/또는 내부 미러의 접착이 사양을 충족하지 못할 수 있습니다."
+  ],
+  "date": "2025-07-04",
+  "name": "Recall (Korea 2025-07-04-d7278a22)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names GLE 450 4MATIC, Mercedes-AMG GLE 53 4MATIC and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-08-31",
+      "of": "items/mercedes-benz/gle-w167/built",
+      "to": "2024-09-04"
+    }
+  ]
+}

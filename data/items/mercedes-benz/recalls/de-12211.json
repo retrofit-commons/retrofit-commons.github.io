@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 133816,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Sitzlehnenverriegelung der 3. Sitzreihe kann im Falle eines Unfalles versagen und die Verletzungsgefahr der Insassen erhöhen."
+  ],
+  "code": "KBA-12211",
+  "date": "2022-09-30",
+  "name": "Nicht der Spezifikation entsprechende Sitzlehnenverriegelung der 3. Sitzreihe kann im Falle eines Unfalles versagen und die Verletzungsgefahr der Insassen erhöhen. (Germany 12211)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: BR167, betroffener Produktionszeitraum: 27.11.2017 - 20.07.2022. It names GLS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Feder in der Sitzlehne der 3. Sitzreihe wird überprüft und ggf. wird die Sitzlehne ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/gls-x167"
+  ]
+}

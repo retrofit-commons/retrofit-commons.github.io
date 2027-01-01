@@ -1,0 +1,45 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 259775,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Defekte Befestigung des Kettenspanners führt zum Austritt von Motoröl."
+  ],
+  "code": "KBA-5001",
+  "date": "2015-01-07",
+  "name": "Defekte Befestigung des Kettenspanners führt zum Austritt von Motoröl. (Germany 5001)",
+  "notes": "German recall, with its text in German as published. It names A-KLASSE, B-KLASSE, C-KLASSE, CLA, CLS, E-KLASSE, GL, GLA, GLK, ML, S-KLASSE, SLK and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An den betroffenen Fahrzeugen wird der Dichtring des Kettenspanners durch einen härteren ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/b-class-w245",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/cla-c117",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c219",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glk-x204",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/slk-r171",
+    "items/mercedes-benz/slk-r172"
+  ]
+}

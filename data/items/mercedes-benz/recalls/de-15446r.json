@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 586,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Korrosion an der vorderen Blattfeder kann zu einem Bruch führen. Ein Bruch kann einen Kontrollverlust über das Fahrzeug verursachen."
+  ],
+  "code": "KBA-15446R",
+  "date": "2025-08-18",
+  "name": "Korrosion am Fahrwerk zu Kontrollverlust (Germany 15446R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Actros 963. It names ACTROS and no body code.",
+  "remedy": "Austausch der Blattfedern der Vorderachse.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2023-02-15",
+      "of": "items/mercedes-benz/actros/built",
+      "to": "2023-06-16"
+    }
+  ]
+}

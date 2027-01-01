@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "היגוי ומתלים: מחבר מוט הגה אינו נעול במלואו דבר העלול לגרום לרעשים ולהגבלת סיבוב ההגה."
+  ],
+  "code": "IL-11422",
+  "date": "2014",
+  "name": "Recall (Israel 11422)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names C CLASS and no body code. The vehicles named were built from 2014-03-02 to 2014-10-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

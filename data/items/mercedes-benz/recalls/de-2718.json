@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Im Falle einer Reparatur kann ein Außenspiegelglas mit zu kleinem Sichtfeld montiert worden sein, das nicht den Zulassungsvorschriften entspricht."
+  ],
+  "code": "KBA-2718",
+  "date": "2009-11-23",
+  "name": "Im Falle einer Reparatur kann ein Außenspiegelglas mit zu kleinem Sichtfeld montiert worden sein, das nicht den Zulassungsvorschriften entspricht. (Germany 2718)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/sprinter-first-generation-w901-to-w905"
+  ]
+}

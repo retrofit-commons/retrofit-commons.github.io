@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "חשמל אליקטרוניקה ומיזוג: ייתכן כי תוכנת מערכת ניהול הסוללה ברכב עשויה לגרום, לניתוק של מערכת המתח הגבוה במצבים ספציפיים. כתוצאה מכך, לא ניתן להבט"
+  ],
+  "code": "IL-16293",
+  "date": "2025",
+  "name": "Recall (Israel 16293)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names EQE, EQE SUV, EQS, EQS SUV and no body code. The vehicles named were built from 2023-01-01 to 2023-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

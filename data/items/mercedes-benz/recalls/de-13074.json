@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 25,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund fehlerhafter Verschweißung zwischen Einfüllrohr und Kraftstoffbehälter kann es zu Kraftstoffaustritt sowie erhöhter Brandgefahr im Falle eines Unfalls kommen. Ferner könnten gesetzliche Vorgaben zur Dichtheit der Kraftstoffanlage und zu Kraftstoff-Verdunstungsmengen im Fehlerfall nicht eingehalten werden."
+  ],
+  "code": "KBA-13074",
+  "date": "2023-08-23",
+  "name": "Fehlerhafte Verschweißung zwischen Einfüllrohr und Kraftstoffbehälter (Germany 13074)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird der Kraftstoffbehälter ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 23606,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Kraftstoffleitung kann an einem fehlerhaft verbauten Abschirmblech scheuern, Kraftstoff kann austreten"
+  ],
+  "code": "KBA-16925R",
+  "date": "2026-08-28",
+  "name": "Kraftstoffaustritt, Antriebsverlust (Germany 16925R)",
+  "notes": "German recall, with its text in German as published. It names GLE and no body code.",
+  "remedy": "Das Abschirmblech sowie die Kraftstoffleitung werden überprüft und ggf. nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2022-08-29",
+      "of": "items/mercedes-benz/gle-w167/built",
+      "to": "2025-09-03"
+    }
+  ]
+}

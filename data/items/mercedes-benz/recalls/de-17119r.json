@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 19,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der Gurtendbeschlag des linken Vordersitzes wurde nicht korrekt montiert. Im Falle einer starken Verzögerung oder eines Unfalls könnte sich der Gurt aus seiner Verankerung lösen und die Rückhaltewirkung nicht gewährleistet sein."
+  ],
+  "code": "KBA-17119R",
+  "date": "2026-10-05",
+  "name": "Beeinträchtigung/Verlust Rückhaltewirkung Sicherheitsgurt (Germany 17119R)",
+  "notes": "German recall, with its text in German as published. It names CLA and no body code.",
+  "remedy": "Die Montage des Gurtendbeschlags wird überprüft und ggf. nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2026-06-12",
+      "of": "items/mercedes-benz/cla-c178/built",
+      "to": "2026-06-16"
+    }
+  ]
+}

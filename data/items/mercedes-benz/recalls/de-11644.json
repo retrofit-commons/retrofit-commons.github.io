@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 40879,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Öl aus der Hinterachse könnte auf Grund eines undichten Radialwellendichtrings in die Trommelbremse laufen. In der Folge besteht eine verminderte Bremswirkung der Feststellbremse und ggf. der Betriebsbremse."
+  ],
+  "code": "KBA-11644",
+  "date": "2022-04-14",
+  "name": "Öl aus der Hinterachse könnte auf Grund eines undichten Radialwellendichtrings in die Trommelbremse laufen. In der Folge besteht eine verminderte Bremswirkung der Feststellbremse und ggf. der Betriebsbremse. (Germany 11644)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Produktionszeitraum: vom 20.08.2017 bis 06.05.2020. It names X-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Radialdichtringe links und rechts im Achstragrohr der Hinterachse werden erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/x-class-470"
+  ]
+}

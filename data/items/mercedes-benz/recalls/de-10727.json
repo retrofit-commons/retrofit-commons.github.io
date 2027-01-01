@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 188,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Es kann zu Einschränkungen der Parksensoren bzw. der Rückfahrkamera kommen."
+  ],
+  "code": "KBA-10727",
+  "date": "2021-04-27",
+  "name": "Es kann zu Einschränkungen der Parksensoren bzw. der Rückfahrkamera kommen. (Germany 10727)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: E-Klasse (Baureihe 213) und E-Klasse Coupé/Cabrio (Baureihe 238). Produktionszeitraum: 04.12.2019 bis 07.07.2020. It names E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das Parksteuergerät wird ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

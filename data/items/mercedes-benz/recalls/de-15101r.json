@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 148,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Gewindeflanken am Federbalgträger führen zu ungenügender Verschraubung mit dem Achskörper. Wenn sich alle vier Verschraubungen lösen, fehlt die Längsführung beim Bremsen. Es besteht erhöhte Unfallgefahr."
+  ],
+  "code": "KBA-15101R",
+  "date": "2025-05-26",
+  "name": "Beeinträchtigung Fahrstabilität (Germany 15101R)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, EACTROS and no body code.",
+  "remedy": "Die Federbalgträger rechts werden erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-11-12",
+      "of": "items/mercedes-benz/actros/built",
+      "to": "2025-02-20"
+    }
+  ]
+}

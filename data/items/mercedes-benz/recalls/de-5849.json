@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 226,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "An Fahrzeugen mit 2-Wege-Umbau kann durch intensiven Schieneneinsatz eine Schädigung der Bereifung eintreten, in der Folge kann dies zu Reifenplatzern bei Straßenfahrten führen."
+  ],
+  "code": "KBA-5849",
+  "date": "2016-02-23",
+  "name": "An Fahrzeugen mit 2-Wege-Umbau kann durch intensiven Schieneneinsatz eine Schädigung der Bereifung eintreten, in der Folge kann dies zu Reifenplatzern bei Straßenfahrten führen. (Germany 5849)",
+  "notes": "German recall, with its text in German as published. It names UNIMOG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Höchstgeschwindigkeit des Fahrzeugs wird temporär über einen variablen Parameterauf 65 km/ h begrenzt, sowie der Reifenluftdruck gemäß dem Einlegeblatt der FahrzeugBetriebsanleitungangepasst. Diese Maßnahmen können wieder aufgehoben werden, sobald die Bereifung des Fahrzeugs auf eine für den Einsatz optimierte Bereifung vollständig umgerüstet wurde.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/unimog"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: עקב תקלה בחומר הייצור,יתכן כי תפסים אשר מחזיקים את צינורות הדלק יכולים להשתחרר."
+  ],
+  "code": "IL-11726",
+  "date": "2016",
+  "name": "Recall (Israel 11726)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names CITARO and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2009-01-01",
+      "of": "items/mercedes-benz/citaro/built",
+      "to": "2012-12-31"
+    }
+  ]
+}

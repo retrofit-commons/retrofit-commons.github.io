@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1995,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Gasdruckfeder am Heckunterfahrschutz."
+  ],
+  "code": "KBA-14799R",
+  "date": "2025-10-15",
+  "name": "- (Germany 14799R)",
+  "notes": "German recall, with its text in German as published. It names AROCS and no body code.",
+  "remedy": "Überprüfung der Verschraubung. Ggf. Austausch oder Nacharbeitung.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2021-08-18",
+      "of": "items/mercedes-benz/arocs/built",
+      "to": "2024-12-11"
+    }
+  ]
+}

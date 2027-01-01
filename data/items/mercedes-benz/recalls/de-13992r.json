@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 65,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Software des Airbagsteuergerätes kann zum Versagen der PRE-SAFE Funktion und/oder der aktiven Motorhaube führen."
+  ],
+  "code": "KBA-13992R",
+  "date": "2024-09-19",
+  "name": "Ausfall Presafe / aktive Motorhaube (Germany 13992R)",
+  "notes": "German recall, with its text in German as published. It names CLS and no body code.",
+  "remedy": "Softwareaktualisierung des Airbagsteuergeräts",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2020-12-03",
+      "of": "items/mercedes-benz/cls-c257/built",
+      "to": "2021-08-02"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 103,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Mangelhafte Software des Airmatic Steuergerätes führt zu eingeschränkter Fahrstabilität durch erhöhtes Fahrniveau."
+  ],
+  "code": "KBA-5723",
+  "date": "2015-12-16",
+  "name": "Mangelhafte Software des Airmatic Steuergerätes führt zu eingeschränkter Fahrstabilität durch erhöhtes Fahrniveau. (Germany 5723)",
+  "notes": "German recall, with its text in German as published. It names ML and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Aktualisierung der Software des Airmatic Steuergerätes und ggf. Austausch des Steuergerätes.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

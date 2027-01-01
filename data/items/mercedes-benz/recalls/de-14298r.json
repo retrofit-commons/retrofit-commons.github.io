@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 109,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ein fehlender Dichtring könnte zum Austritt heißer ungefilterter Abgase zwischen Auspuffkrümmer und Abgasturbolader führen und umliegende Bauteile beschädigen. In der Folge kann Öl austreten und die Brandgefahr erhöhen."
+  ],
+  "code": "KBA-14298R",
+  "date": "2024-10-10",
+  "name": "Brandgefahr/Überschreitung Emissionsgrenzwerte (Germany 14298R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Fahrzeuge mit 4-Zylinder Dieselmotoren: CLA (BR 118): CLA 200 d, CLA 220 d, A-Klasse (BR 177): A 180 d, A 200 d, A 220 d, B-Klasse/GLA (BR 247): B 180 d, B 200 d, B 220 d, GLA 180 d, GLA 200 d, GLA 200 d 4MATIC. It names A-KLASSE, B-KLASSE, CLA-KLASSE, GLA and no body code. The vehicles named were built from 2024-05-11 to 2024-05-24.",
+  "remedy": "Der Dichtring wird nachgerüstet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/gla-h247"
+  ]
+}

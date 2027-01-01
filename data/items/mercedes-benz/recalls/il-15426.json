@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "חשמל אליקטרוניקה ומיזוג: ייתכן כי בית נתיכים פנימי אינו עומד במפרט כנדרש. במקרה זה, יחידות הבקרה עלולות לא לעבוד וכן ישנה סכנה לשריפה. לכן לא נית"
+  ],
+  "code": "IL-15426",
+  "date": "2024",
+  "name": "Recall (Israel 15426)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names CLE  GLC  SQE SUV, EQE   EQS SUV, GT  C  E  S  SL and no body code. The vehicles named were built from 2023-01-01 to 2024-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c192",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/sl-r232"
+  ]
+}

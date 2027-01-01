@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: ייתכן כי טבעת מיסב גלגל ימין ושמאל בסרן קדמי אינו מחובר כראוי."
+  ],
+  "code": "IL-12125",
+  "date": "2017",
+  "name": "Recall (Israel 12125)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names V-CLASS and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-01-01",
+      "of": "items/mercedes-benz/vito-447/built",
+      "to": "2017-12-31"
+    }
+  ]
+}

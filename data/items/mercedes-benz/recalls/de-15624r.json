@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3197,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhafte Software führt zu ungenügender Objekterkennung, Deaktivierung von Fahrerassistenzsystemen ohne entsprechende Warnmeldung und zum Ausbleiben von autonomen Teil- oder Vollbremsungen."
+  ],
+  "code": "KBA-15624R",
+  "date": "2025-09-26",
+  "name": "Fehlerhafte Assistenzsysteme (Germany 15624R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: CLA (BR 174): CLA 250+, CLA 300+ 4MATIC, CLA 350 4MATIC. It names CLA and no body code. The vehicles named were built from 2025-02-26 to 2025-09-01.",
+  "remedy": "Die Software der Fahrassistenzsysteme wird aktualisiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/cla-c178"
+  ]
+}

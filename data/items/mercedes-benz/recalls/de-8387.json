@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17567,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ein fehlerhafter Schalter im Gurtschloss kann dazu führen, dass ein korrekt eingerasteter Gurt fälschlicherweise vom Fahrzeug als nicht eingerastet erkannt wird. Im Falle eines Unfalls würde eine möglicherweise notwendige Aktivierung des Gurtstraffers ausbleiben."
+  ],
+  "code": "KBA-8387",
+  "date": "2019-01-07",
+  "name": "Fehlerhafter Schalter im Gurtschloss (Germany 8387)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, E-KLASSE, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die betroffenen Gurtschlösser werden erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/s-class-221",
+    "items/mercedes-benz/s-class-222"
+  ]
+}

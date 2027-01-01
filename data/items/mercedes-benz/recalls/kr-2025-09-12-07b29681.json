@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "생산 과정 편차로 인해 스티어링 커플링의 볼트가 의도한대로 체결되지 않았을 수 있습니다."
+  ],
+  "date": "2025-09-12",
+  "name": "Recall (Korea 2025-09-12-07b29681)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names AMG EQE 53 4MATIC+, AMG GLC 43 4MATIC, AMG GLC 43 4MATIC Coupe, C 200, EQE 300, EQE 350 4MATIC, EQE 350+, GLC 220 d 4MATIC, GLC 300 4MATIC, GLC 300 4MATIC Coupe and no body code. The vehicles named were built from 2022-04-29 to 2025-07-16.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqe-suv-x294",
+    "items/mercedes-benz/eqe-v295",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254",
+    "items/mercedes-benz/s-class-220"
+  ]
+}

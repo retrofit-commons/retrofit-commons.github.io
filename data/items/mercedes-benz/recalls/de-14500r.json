@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 542,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eingeschränkte Funktion der automatischen Feststellbremse führt zu einer Abweichung von der UN-ECE R13."
+  ],
+  "code": "KBA-14500R",
+  "date": "2024-12-03",
+  "name": "Funktion Feststellbremse (Germany 14500R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Actros 963, Acocs 964. It names ACTROS, AROCS, EACTROS and no body code. The vehicles named were built from 2024-04-01 to 2024-09-30.",
+  "remedy": "Parameter wird deaktiviert und ggf. Austausch des Steuergerätes",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

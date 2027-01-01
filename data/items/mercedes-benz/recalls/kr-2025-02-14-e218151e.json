@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "개발 공정 오류로 인하여 차량 루프 브래킷(bracket)이 날카로울 수 있습니다. 이로 인해 차량 충돌 시 윈도우 에어백이 전개될 때 에어백 쿠션이 손상될 수 있어 에어백이 제대로 팽창되지 않을 수 있습니다."
+  ],
+  "date": "2025-02-14",
+  "name": "Recall (Korea 2025-02-14-e218151e)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names EQS 450 4MATIC, EQS 580 4MATIC and no body code. The vehicles named were built from 2022-04-12 to 2022-04-21.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

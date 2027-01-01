@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 6495,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Unzulässige Abschalteinrichtung bzw. unzulässige Reduzierung der Wirksamkeit des Emissionskontrollsystems."
+  ],
+  "code": "KBA-10162",
+  "date": "2020-08-24",
+  "name": "Unzulässige Abschalteinrichtung bzw. unzulässige Reduzierung der Wirksamkeit des Emissionskontrollsystems. (Germany 10162)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Mercedes-Benz E-Klasse (Baureihe 212) Handschalter mit Motor OM651 NSG Euro 5. It names E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

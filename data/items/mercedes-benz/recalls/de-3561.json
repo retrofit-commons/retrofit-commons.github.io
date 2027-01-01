@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 220,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Unzulässige Ausrüstung von Sattelzugmaschinen mit einer Anhängevorrichtung und Stabilitätsregelung."
+  ],
+  "code": "KBA-3561",
+  "date": "2013-03-14",
+  "name": "Unzulässige Ausrüstung von Sattelzugmaschinen mit einer Anhängevorrichtung und Stabilitätsregelung. (Germany 3561)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, AXOR and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Hinweisschilder sollen nachgerüstet werden. Zusätzlich wird ein Rastschalter zur dauerhaften Abschaltung der Telligent Stabilitätsregelung nachgerüstet und das Einlegeblatt als ergänzende Information zur Bedienungsanleitung des Fahrzeugs beigefügt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/axor"
+  ]
+}

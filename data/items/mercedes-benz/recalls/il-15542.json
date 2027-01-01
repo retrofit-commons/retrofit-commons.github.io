@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "היגוי ומתלים: במקרה של תקלה בסליל גלגל ההגה והדלקת נורת SRS בלוח המחוונים, חשמל סטטי המצטבר בגלגל ההגה עלול לגרום להפעלת כרית האוויר ל"
+  ],
+  "code": "IL-15542",
+  "date": "2024",
+  "name": "Recall (Israel 15542)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names A176, B246, C 205, CLA117, GLA 156 and no body code. The vehicles named were built from 2014-01-01 to 2016-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/b-class-w246",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/gla-x156"
+  ]
+}

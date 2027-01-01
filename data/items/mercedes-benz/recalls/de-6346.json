@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 16,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch eine Leckage an der Kraftstoffpumpe kann Kraftstoff auf die Fahrbahn gelangen."
+  ],
+  "code": "KBA-6346",
+  "date": "2016-08-16",
+  "name": "Durch eine Leckage an der Kraftstoffpumpe kann Kraftstoff auf die Fahrbahn gelangen. (Germany 6346)",
+  "notes": "German recall, with its text in German as published. It names C-KLASSE, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Erneuerung der Hochdruckpumpe.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

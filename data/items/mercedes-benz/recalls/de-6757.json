@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 172,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Druckluftleitung der vorderen Radbremse kann durch das Lüfterrad beschädigt werden und ein Schiefziehen beim Bremsen verursachen."
+  ],
+  "code": "KBA-6757",
+  "date": "2017-02-15",
+  "name": "Die Druckluftleitung der vorderen Radbremse kann durch das Lüfterrad beschädigt werden und ein Schiefziehen beim Bremsen verursachen. (Germany 6757)",
+  "notes": "German recall, with its text in German as published. It names ATEGO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird die Verlegung der Bremsleitung auf einen Mindestabstand von 30 mm zum Lüfterrad des Verteilergetriebes überprüft und gegebenenfalls die Leitungsverlegung optimiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/atego"
+  ]
+}

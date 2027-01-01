@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 11,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Verschraubung der Befestigung der Blattfedern an der Vorderachse kann sich lösen. Dies kann zur Beeinträchtigung der Lenkbarkeit und der Fahrstabilität führen."
+  ],
+  "code": "KBA-7104",
+  "date": "2017-06-27",
+  "name": "Die Verschraubung der Befestigung der Blattfedern an der Vorderachse kann sich lösen. Dies kann zur Beeinträchtigung der Lenkbarkeit und der Fahrstabilität führen. (Germany 7104)",
+  "notes": "German recall, with its text in German as published. It names ACTROS, ANTOS, AROCS, ATROS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen werden die Schraubverbindungen am Lagerbock und der Längenausgleich der Vorderfeder überprüft. Gegebenenfalls wird die Schraubverbindung erneuert und  mit dem richtigen Drehmoment angezogen.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/antos",
+    "items/mercedes-benz/arocs"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 9772,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Aufgrund eines Materialfehlers im Bereich des Turboladers kann es zu Ölaustritt und in der Folge zum Brandrisiko kommen."
+  ],
+  "code": "KBA-9682",
+  "date": "2020-06-08",
+  "name": "Aufgrund eines Materialfehlers im Bereich des Turboladers kann es zu Ölaustritt und in der Folge zum Brandrisiko kommen. (Germany 9682)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: gilt nur für folgende Verkaufsbezeichnungen, Mercedes-AMG E 63 4MATIC+, Mercedes-AMG E 63 S 4MATIC+,\rMercedes-AMG G 63 4x4 2850, Mercedes-AMG GT 63 4 Matic+, Mercedes-AMG GT 63 S 4 MATIC+, Mercedes-AMG S 63, Mercedes-AMG S 63 4MATIC, Mercedes-AMG S 63 4MATIC+. It names AMG GT, E-KLASSE, G-KLASSE, S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird die Ölzulaufleitung für die Abgasturbolader erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-463-1990",
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

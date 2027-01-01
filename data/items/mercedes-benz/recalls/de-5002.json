@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 154637,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Defekte Befestigung des Kettenspanners führt zum Austritt von Motoröl."
+  ],
+  "code": "KBA-5002",
+  "date": "2014-12-15",
+  "name": "Defekte Befestigung des Kettenspanners führt zum Austritt von Motoröl. (Germany 5002)",
+  "notes": "German recall, with its text in German as published. It names SPRINTER, V-KLASSE, VIANO, VITO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An den betroffenen Fahrzeugen wird der Dichtring des Kettenspanners durch einen härteren ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/sprinter-906",
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 29,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation gefertigte Rückenlehne der Vordersitze kann während eines Unfalles zum Lösen von Teilen und in der Folge zur Beeinträchtigung und/oder Schädigung der hinteren Airbags führen."
+  ],
+  "code": "KBA-11760",
+  "date": "2022-08-17",
+  "name": "Nicht der Spezifikation gefertigte Rückenlehne der Vordersitze kann während eines Unfalles zum Lösen von Teilen und in der Folge zur Beeinträchtigung und/oder Schädigung der hinteren Airbags führen. (Germany 11760)",
+  "notes": "German recall, with its text in German as published. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen werden die entsprechenden Verkleidungsteile ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 656,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Mangelhafte Abdichtung kann zum Austritt von Kühlmittel in den Unterdruckkreislauf führen. In der Folge können die Abgasemissionen ansteigen und es besteht Brandgefahr wegen Überhitzung."
+  ],
+  "code": "KBA-16534R",
+  "date": "2026-06-03",
+  "name": "Vorschriftenabweichung Abgas, Brandgefahr (Germany 16534R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: E 200 d, E 220 d 4Matic, E 220 d. It names E-KLASSE and no body code.",
+  "remedy": "Es wird ein Softwareupdate der Kühlmittelpumpe durchgeführt sowie das elektrische Umschaltventil ausgetauscht.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2017-05-30",
+      "of": "items/mercedes-benz/e-class-213/built",
+      "to": "2022-01-18"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 17660,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Gesetzlich vorgesehene und erforderliche Warnmeldungen werden nicht zuverlässig im Kombiinstrument angezeigt."
+  ],
+  "code": "KBA-16797R",
+  "date": "2026-08-18",
+  "name": "Fehlerhafte Warnmeldungen (Germany 16797R)",
+  "notes": "German recall, with its text in German as published. It names CAPACITY, CITARO, CONECTO, ETOURISMO, ETRAVEGO, TOURISMO, TRAVEGO and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Softwareupdate",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citaro",
+    "items/mercedes-benz/tourismo",
+    "items/mercedes-benz/travego"
+  ]
+}

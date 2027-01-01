@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 144,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Wahl der Fahrstufe aufgrund einer möglichen Beschädigung einer Platine nicht mehr möglich."
+  ],
+  "code": "KBA-6789",
+  "date": "2017-02-14",
+  "name": "Wahl der Fahrstufe aufgrund einer möglichen Beschädigung einer Platine nicht mehr möglich. (Germany 6789)",
+  "notes": "German recall, with its text in German as published. It names E-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Mantelrohrschaltermodule werden erneuert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-212",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

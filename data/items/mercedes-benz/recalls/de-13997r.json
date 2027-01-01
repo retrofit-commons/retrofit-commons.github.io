@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 78638,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der Getriebeleitungssatz wurde nicht ordnungsgemäß verlegt, wodurch es zu Wassereintritt und in der Folge zu einer erhöhten Brandgefahr kommen kann."
+  ],
+  "code": "KBA-13997R",
+  "date": "2024-07-18",
+  "name": "Getriebeleitungssatz (Germany 13997R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: E-Klasse, E-Klasse Coupé/Cabriolet, AMG GT 4-Türer Coupé mit Allradantrieb. It names AMG GT, CLS, E-KLASSE and no body code. The vehicles named were built from 2017-06-07 to 2022-04-20.",
+  "remedy": "Der zweiteilige Leitungssatz einschließlich der Steckverbindung wird durch eine neue einteilige Variante ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/amg-gt-4-door-coupe-x290",
+    "items/mercedes-benz/amg-gt-c190",
+    "items/mercedes-benz/cls-c218",
+    "items/mercedes-benz/cls-c257",
+    "items/mercedes-benz/e-class-213"
+  ]
+}

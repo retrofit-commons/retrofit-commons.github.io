@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ein möglicher Fehler in der Pumpenmotorsteuerung der SBC-Steuereinheit führt zu verminderter Bremsleistung. Fahrzeuge der E-Klasse sind erst ab März 2002 betroffen."
+  ],
+  "code": "KBA-0853",
+  "date": "2008-01-01",
+  "name": "Ein möglicher Fehler in der Pumpenmotorsteuerung der SBC-Steuereinheit führt zu verminderter Bremsleistung. Fahrzeuge der E-Klasse sind erst ab März 2002 betroffen. (Germany 0853)",
+  "notes": "German recall, with its text in German as published. It names E-KLASSE, E-KLASSE AMG, SL, SL AMG and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-210",
+    "items/mercedes-benz/e-class-211",
+    "items/mercedes-benz/sl-r230"
+  ]
+}

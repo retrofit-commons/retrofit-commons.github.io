@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 3874,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Bei Abstellen des Fahrzeugs mit nicht eingelegter Parkstellung P schaltet das Getriebe nach Abziehen des Schlüssels automatisch in die Getriebestellung N. Dies könnte in der Folge zum Wegrollen des Fahrzeugs führen, da die im Kombiinstrument ausgegebene Warnung vor einer möglichen Wegrollgefahr möglicherweise unzureichend ist."
+  ],
+  "code": "KBA-8102",
+  "date": "2019-07-01",
+  "name": "Getriebe - Parkstellung P (Germany 8102)",
+  "notes": "German recall, with its text in German as published. It names CITAN and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/citan-w415"
+  ]
+}

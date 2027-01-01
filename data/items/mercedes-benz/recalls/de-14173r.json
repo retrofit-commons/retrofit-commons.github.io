@@ -1,0 +1,30 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 5750,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Die Pyrosicherung kann sich lösen, wodurch diese bei einem Unfall nicht zur Verfügung steht. Weiterhin kann es bei Hybrid-Fahrzeugen zu einem Vortriebsverlust kommen."
+  ],
+  "code": "KBA-14173R",
+  "date": "2024-08-29",
+  "name": "Pyrosicherung (Germany 14173R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Linkslenker. It names A-KLASSE, B-KLASSE, CLA, EQA, EQB, GLA and no body code. The vehicles named were built from 2024-06-18 to 2024-07-18.",
+  "remedy": "Die Pyrosicherung wird überprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/b-class-w247",
+    "items/mercedes-benz/cla-c118",
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243",
+    "items/mercedes-benz/gla-h247"
+  ]
+}

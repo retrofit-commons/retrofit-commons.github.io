@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 81,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlende Kindersicherung in der Fondtür rechts kann dazu führen, dass sich die Tür von innen öffnen lässt."
+  ],
+  "code": "KBA-11652",
+  "date": "2022-04-26",
+  "name": "Fehlende Kindersicherung in der Fondtür rechts kann dazu führen, dass sich die Tür von innen öffnen lässt. (Germany 11652)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: BR 205, BR 253, BR 293, Produktionszeitraum: 23.02.2021 bis 03.03.2021. It names C-KLASSE, EQC, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Das rechte Fondtürschloss wird geprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206",
+    "items/mercedes-benz/eqc-n293",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/glc-x254"
+  ]
+}

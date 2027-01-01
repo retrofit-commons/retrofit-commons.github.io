@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "אחר: יתכן כי צינורות לחץ גבוה המספקות דלק למזרקים אינם עומדים בתקן ויתכן מהן דליפת דלק."
+  ],
+  "code": "IL-11634",
+  "date": "2016",
+  "name": "Recall (Israel 11634)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names SPRINTER 906 and no body code.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2015-01-01",
+      "of": "items/mercedes-benz/sprinter-906/built",
+      "to": "2015-12-31"
+    }
+  ]
+}

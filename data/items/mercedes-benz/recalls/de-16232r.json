@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 4235,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Kupplungsdruckplatte führt dazu, dass die Kupplung nicht mehr getrennt werden kann."
+  ],
+  "code": "KBA-16232R",
+  "date": "2026-03-27",
+  "name": "Antriebsverlust (Germany 16232R)",
+  "notes": "German recall, with its text in German as published. It names CITAN, T-KLASSE and no body code.",
+  "remedy": "Ersatz der Kupplung.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-05-16",
+      "of": "items/mercedes-benz/citan-w420/built",
+      "to": "2025-01-23"
+    }
+  ]
+}

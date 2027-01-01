@@ -1,0 +1,28 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 94,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht korrekte Verschraubung der vorderen oberen Querlenker kann zu unsicheren Fahrzuständen führen."
+  ],
+  "code": "KBA-6781",
+  "date": "2017-02-10",
+  "name": "Nicht korrekte Verschraubung der vorderen oberen Querlenker kann zu unsicheren Fahrzuständen führen. (Germany 6781)",
+  "notes": "German recall, with its text in German as published. It names GL, GLE, ML and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Verschraubung prüfen und ggf. erneuern.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gl-class-x164",
+    "items/mercedes-benz/gl-class-x166",
+    "items/mercedes-benz/m-class-164",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

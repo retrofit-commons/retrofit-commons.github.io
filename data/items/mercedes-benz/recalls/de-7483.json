@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 27748,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Eine Fehlfunktion in der Software des Elektronischen Stabilitätsprogramms (ESP) kann dazu führen, dass die Kommunikation zwischen DISTRONIC PLUS und ESP im Fahrbetrieb mit aktivierter DISTRONIC PLUS ausfällt. Damit würde das eingestellte Antriebsmoment des Motors unabhängig vom Fahrerwunsch beibehalten werden. In der Folge könnte sich der Bremsweg verlängern und somit das Unfallrisiko erhöhen."
+  ],
+  "code": "KBA-7483",
+  "date": "2017-11-24",
+  "name": "Fehlfunktion in der Software des Elektronischen Stabilitätsprogramms (Germany 7483)",
+  "notes": "German recall, with its text in German as published. It names G-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Software des ESP-Steuergerätes wird aktualisiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463-1990"
+  ]
+}

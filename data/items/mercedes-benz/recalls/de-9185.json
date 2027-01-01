@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 41548,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Kondenswasser kann aus der Klimaanlage in den Fahrzeuginnenraum gelangen. In der Folge kann es zu Kurzschlüssen, Brandentstehung, Motor-Notlauf sowie einem Ausfall des eCall Notrufsystems und der Entriegelung kommen."
+  ],
+  "code": "KBA-9185",
+  "date": "2019-08-19",
+  "name": "Kondenswasser kann aus der Klimaanlage in den Fahrzeuginnenraum gelangen. In der Folge kann es zu Kurzschlüssen, Brandentstehung, Motor-Notlauf sowie einem Ausfall des eCall Notrufsystems und der Entriegelung kommen. (Germany 9185)",
+  "notes": "German recall, with its text in German as published. It names GLE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Kondenswasser-Ablaufschläuche der Klimaanlage werden geprüft und ggf. korrekt montiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/gle-w167",
+    "items/mercedes-benz/m-class-166"
+  ]
+}

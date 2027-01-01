@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 23430,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlerhaftes Material der Motorverschlussstopfen kann unter dynamischen Einsatzbedingungen zum Austritt von Motorenöl führen."
+  ],
+  "code": "KBA-9837",
+  "date": "2020-04-26",
+  "name": "Fehlerhaftes Material der Motorverschlussstopfen kann unter dynamischen Einsatzbedingungen zum Austritt von Motorenöl führen. (Germany 9837)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Fahrzeuge der S-Klasse (BR 222) und S-Klasse Coupé/Cabrio (BR 217) mit 4,0l 8-Zylinder Benzinmotor. Produktionszeitraum vom 08.03.2017 bis 03.05.2019.. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "An den betroffenen Fahrzeugen werden die beiden Verschlussstopfen am Motor nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

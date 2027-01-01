@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 35,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Nicht der Spezifikation entsprechende Verschraubung der hinteren Gurtschlösser kann zu eingeschränkter Schutzwirkung führen."
+  ],
+  "code": "KBA-12956",
+  "date": "2023-07-11",
+  "name": "Nicht der Spezifikation entsprechende Verschraubung der hinteren Gurtschlösser kann zu eingeschränkter Schutzwirkung führen. (Germany 12956)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: EQS 350, EQS 450 4MATIC, EQS 450+, EQS 580 4MATIC, Mercedes-AMG EQS 53 4MATIC+. It names EQS and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Verschraubung der Fondgurtschlösser wird überprüft und ggf. nachgearbeitet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqs-suv-x296",
+    "items/mercedes-benz/eqs-v297"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/korea-transportation-safety-authority",
+  "category": "recall",
+  "causes": [
+    "생산 공정 오류로 인해 48V 접지선의 연결 볼트가 정확히 고정되지 않았을 수 있습니다. 이러한 경우 접지선의 연결 단자와 볼트의 닿는 면적이 줄어들어 전기 저항이 증가할 수 있습니다."
+  ],
+  "date": "2025-05-09",
+  "name": "Recall (Korea 2025-05-09-bbed32ba)",
+  "notes": "South Korean recall, with its cause in Korean as published. It names E 200, E 220 d 4MATIC, E 300 4MATIC, E 450 4MATIC and no body code. The vehicles named were built from 2024-02-08 to 2024-05-22.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Korea Transportation Safety Authority vehicle defect recalls (data.go.kr)",
+      "url": "https://www.data.go.kr/data/3048950/fileData.do"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-214",
+    "items/mercedes-benz/s-class-220"
+  ]
+}

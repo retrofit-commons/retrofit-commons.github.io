@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/israel-ministry-of-transport",
+  "category": "recall",
+  "causes": [
+    "בלמים: ייתכן כי צינורות הבלמים של הציר האחורי עשויים לבוא במגע עם רכיבים סמוכים. במקרה זה, צינורות הבלם עלולים להישחק עם הזמן,"
+  ],
+  "code": "IL-16793",
+  "date": "2026",
+  "name": "Recall (Israel 16793)",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names G CLASS and no body code. The vehicles named were built from 2025-10-01 to 2026-12-31.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Israel Ministry of Transport recall notices (data.gov.il), CC BY",
+      "url": "https://data.gov.il/dataset/recall"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463",
+    "items/mercedes-benz/g-class-w465"
+  ]
+}

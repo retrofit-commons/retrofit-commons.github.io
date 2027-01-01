@@ -1,0 +1,29 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 816,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch fehlende Anschlagnieten an den Verstell-Schienen der Fondsitzreihe können diese über den definierten Endpunkt verschoben werden. Dabei ist die Festigkeit der Sitzanbindung nicht mehr gewährleistet."
+  ],
+  "code": "KBA-14905R",
+  "date": "2025-03-26",
+  "name": "Beeinträchtigung Sitzanbindung (Germany 14905R)",
+  "notes": "German recall, with its text in German as published. It names GLA and no body code.",
+  "remedy": "Die Fondsitzstruktur wird überprüft und ggf. ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    {
+      "from": "2024-10-17",
+      "of": "items/mercedes-benz/gla-h247/built",
+      "to": "2024-11-12"
+    }
+  ]
+}

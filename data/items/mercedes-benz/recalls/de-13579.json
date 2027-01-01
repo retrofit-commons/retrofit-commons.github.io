@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 45,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Ungenügende Befestigung der Radnabenabdeckung kann zum Verlust in den Verkehrsraum führen."
+  ],
+  "code": "KBA-13579",
+  "date": "2024-02-23",
+  "name": "Ungenügende Befestigung der Radnabenabdeckung kann zum Verlust in den Verkehrsraum führen. (Germany 13579)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: Mercedes-AMG S63E. It names S-KLASSE and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Felgen werden ersetzt.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/s-class-222",
+    "items/mercedes-benz/s-class-223"
+  ]
+}

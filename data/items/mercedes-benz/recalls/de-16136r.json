@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 51940,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Kurzschluss in der Hochvolt-Batterie kann zum Brand führen."
+  ],
+  "code": "KBA-16136R",
+  "date": "2026-02-06",
+  "name": "Brandgefahr (Germany 16136R)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: BR243. It names EQA, EQB and no body code. The vehicles named were built from 2021-02-20 to 2024-07-30.",
+  "remedy": "Austausch der Hochvolt-Batterie (sobald die Ersatzteile zur Verfügung stehen). Bis zum Austausch die Batterie nicht über 80% laden und das Fahrzeug ausschließlich im Freien parken.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/eqa-h243",
+    "items/mercedes-benz/eqb-x243"
+  ]
+}

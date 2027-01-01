@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 1077,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Der äußere Nothahn zum Ablassen der Druckluft für die Entriegelung der Türen kann außer Funktion sein, wodurch sich die Türen im Rettungsfall nicht von außen öffnen lassen."
+  ],
+  "code": "KBA-16110R",
+  "date": "2026-04-20",
+  "name": "Ausfall Außen-Notentriegelung Türen (Germany 16110R)",
+  "notes": "German recall, with its text in German as published. It names INOTURO, TOURISMO, TOURRIDER, TRAVEGO and no body code. The vehicles named were built from 2025-02-27 to 2025-08-19.",
+  "remedy": "Austausch der Türsteuerungsventile.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/tourismo",
+    "items/mercedes-benz/tourrider",
+    "items/mercedes-benz/travego"
+  ]
+}

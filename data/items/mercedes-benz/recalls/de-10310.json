@@ -1,0 +1,27 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 8,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch eine fehlerhafte Verschraubung des Querträgers der Anhängevorrichtung kann es zu einer Zugtrennung kommen."
+  ],
+  "code": "KBA-10310",
+  "date": "2020-10-19",
+  "name": "Durch eine fehlerhafte Verschraubung des Querträgers der Anhängevorrichtung kann es zu einer Zugtrennung kommen. (Germany 10310)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: -. It names A-KLASSE, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Die Verschraubung des Querträgers bzw. der Anhängevorrichtung wird überprüft und ggf. korrigiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

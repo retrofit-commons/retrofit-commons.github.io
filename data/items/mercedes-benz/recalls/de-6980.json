@@ -1,0 +1,25 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 2631,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Durch den Bruch einzelner Stahllitzen der Gurtpeitsche kann folglich die Rückhaltefunktion nicht mehr ausreichend gewährleistet sein. Dies kann die Verletzungsgefahr bei einem Unfall erhöhen."
+  ],
+  "code": "KBA-6980",
+  "date": "2017-05-18",
+  "name": "Durch den Bruch einzelner Stahllitzen der Gurtpeitsche kann folglich die Rückhaltefunktion nicht mehr ausreichend gewährleistet sein. Dies kann die Verletzungsgefahr bei einem Unfall erhöhen. (Germany 6980)",
+  "notes": "German recall, with its text in German as published. It names ECONIC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "remedy": "Bei den betroffenen Fahrzeugen wird die Gurtpeitsche überprüft und ggf. ausgetauscht und eine zusätzliche Abdeckung montiert.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/econic"
+  ]
+}

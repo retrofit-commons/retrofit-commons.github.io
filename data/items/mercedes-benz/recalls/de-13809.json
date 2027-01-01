@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "affected": 279,
+  "authority": "organisations/kraftfahrt-bundesamt",
+  "category": "recall",
+  "causes": [
+    "Fehlende Pluspol-Kappe kann im Falle eines Unfalls zu einem Kurzschluss mit Brandgefahr und/oder zum Ausfall der Post-Crash-Funktionen (SOS, Notentriegelung, Warnblinker) führen."
+  ],
+  "code": "KBA-13809",
+  "date": "2024-05-14",
+  "name": "Fehlende Pluspol-Kappe kann im Falle eines Unfalls zu einem Kurzschluss mit Brandgefahr und/oder zum Ausfall der Post-Crash-Funktionen (SOS, Notentriegelung, Warnblinker) führen. (Germany 13809)",
+  "notes": "German recall, with its text in German as published. The register narrows the models to: C 300 e, C 300 e Limousine / C 350 e Limousine, C 300 e T-Modell, C 350 e. It names C-KLASSE and no body code. The vehicles named were built from 2021-05-12 to 2022-05-11.",
+  "remedy": "Bei den Fahrzeugen wird überprüft, ob die Pluspolabdeckkappe verbaut ist  und diese wird ggf. nachgerüstet.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Kraftfahrt-Bundesamt recall database, dl-de/by-2-0",
+      "url": "https://www.kba-online.de/rrdb/buerger/api/rueckruf/export?format=csv&type=cars"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}
