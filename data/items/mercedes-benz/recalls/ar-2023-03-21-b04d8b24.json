@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "por la posibilidad que la bomba del líquido refrigerante pueda tener una fuga entre el circuito de líquido refrigerante y de depresión. Como resultado, el líquido refrigerante podría entrar en el circuito de depresión. Esto podría dañar varios componentes y provocar el cierre de la válvula de recirculación de gases de escape. las emisiones de gases de escape y el consumo de combustible podrían aumentar. Si la válvula de conmutación eléctrica de la recirculación de gases de escape o la bomba del líquido refrigerante se cargan con líquido refrigerante, no se puede descartar por completo un aumento continuo de la temperatura de los componentes hasta alcanzar un riesgo de incendio en casos particulares debido a una reacción electroquímica."
+  ],
+  "date": "2023-03-21",
+  "name": "Recall (Argentina 2023-03-21-b04d8b24)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names E 220 and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/e-class-213",
+    "items/mercedes-benz/e-class-214"
+  ]
+}

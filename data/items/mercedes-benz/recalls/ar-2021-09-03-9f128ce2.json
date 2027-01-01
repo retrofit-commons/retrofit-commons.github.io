@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Nos ha comunicado nuestro proveedor Gloria GmbH, en los extintores PSE6GA / PSE6G producidos por GLORIA GmbH podría no haberse montado la tuerca de seguridad del botón de impacto. Si se activa el extintor y no hay ninguna tuerca de seguridad montada, según GLORIA GmbH el conjunto de componentes del botón de impacto (con cuchilla perforadora integrada) podría salir disparado a presión del extintor. Al mismo tiempo, el agente propulsor y el polvo podrían escapar a través de la abertura expuesta de la cuchilla perforadora. Según la información de GLORIA GmbH, estas situaciones podrían provocar lesiones, además del no funcionamiento del extintor."
+  ],
+  "date": "2021-09-03",
+  "name": "Recall (Argentina 2021-09-03-9f128ce2)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Arocs, New Actros and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

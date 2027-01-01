@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Por la posibilidad de una no conformidad de los tornillos de fijación del soporte del depósito de combustible como consecuencia de desvíos en el proceso de producción. De producirse esta situación, un conjunto de variables podría ocasionar que los tornillos de fijación del soporte del depósito de combustible pierdan su fuerza de apriete, estos componentes podrían fatigarse al cabo de un tiempo, lo que podría causar una rotura prematura de los tornillos y el consiguiente aflojamiento del soporte del depósito de combustible. En situaciones extremas, esto podría ocasionar el desprendimiento del depósito de combustible pudiendo derramarse combustible en la vía de circulación. Estas circunstancias aumentarían el riesgo de accidentes y lesiones de carácter grave, incluso fatales, de los ocupantes del vehículo y/o terceros."
+  ],
+  "date": "2021-09-03",
+  "name": "Recall (Argentina 2021-09-03-4fc7c336)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Axor and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/axor"
+  ]
+}

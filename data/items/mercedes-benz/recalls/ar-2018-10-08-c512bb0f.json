@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado, aunque en casos aislados, la posibilidad de que el material de la carcasa del generador de gas del airbag del conductor no corresponde a la especificación. Si el material de la carcasa del generador de gas falla al activarse el airbag del conductor en caso de choque, es posible que el efecto de retención del sistema de airbag ya no funcione. Además, podría ser que algunas piezas salieran proyectadas al espacio interior del vehículo."
+  ],
+  "date": "2018-10-08",
+  "name": "Recall (Argentina 2018-10-08-c512bb0f)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clases A, GLA, GLC and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/a-class-w169",
+    "items/mercedes-benz/a-class-w176",
+    "items/mercedes-benz/a-class-w177",
+    "items/mercedes-benz/gla-x156",
+    "items/mercedes-benz/glc-x253"
+  ]
+}

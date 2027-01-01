@@ -8,7 +8,7 @@
   "code": "IL-16454",
   "date": "2026",
   "name": "Recall (Israel 16454)",
-  "notes": "Israeli recall, with its cause in Hebrew as published. It names CLA 178 and no body code. The vehicles named were built from 2025-01-01 to 2025-12-31.",
+  "notes": "Israeli recall, with its cause in Hebrew as published. It names CLA 178 and no body code.",
   "sources": [
     {
       "retrieved": "2027-01-01",
@@ -18,7 +18,10 @@
   ],
   "type": "issue",
   "when": [
-    "items/mercedes-benz/cla-c118",
-    "items/mercedes-benz/cla-c178"
+    {
+      "from": "2025-01-01",
+      "of": "items/mercedes-benz/cla-c178/built",
+      "to": "2025-12-31"
+    }
   ]
 }

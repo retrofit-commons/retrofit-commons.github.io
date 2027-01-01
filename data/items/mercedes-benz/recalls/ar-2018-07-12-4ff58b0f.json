@@ -1,0 +1,26 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado que si las fundas llegaran a romperse o quebrarse, el líquido contenido adentro de esas fundas puede llegar a causar alergia o irritación al entrar en contacto con la piel. Asimismo, también se ha advertido que el contacto prolongado con el líquido que contiene el producto puede causar quemaduras, todo ello representando riesgos para la seguridad de los consumidores."
+  ],
+  "date": "2018-07-12",
+  "name": "Recall (Argentina 2018-07-12-4ff58b0f)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clases C, GLC, Vito and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glc-x253",
+    "items/mercedes-benz/vito-447",
+    "items/mercedes-benz/vito-639"
+  ]
+}

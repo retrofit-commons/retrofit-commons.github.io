@@ -7,7 +7,7 @@
   ],
   "date": "2025-05-09",
   "name": "Recall (Korea 2025-05-09-bbed32ba)",
-  "notes": "South Korean recall, with its cause in Korean as published. It names E 200, E 220 d 4MATIC, E 300 4MATIC, E 450 4MATIC and no body code. The vehicles named were built from 2024-02-08 to 2024-05-22.",
+  "notes": "South Korean recall, with its cause in Korean as published. It names E 200, E 220 d 4MATIC, E 300 4MATIC, E 450 4MATIC and no body code.",
   "sources": [
     {
       "retrieved": "2027-01-01",
@@ -17,7 +17,10 @@
   ],
   "type": "issue",
   "when": [
-    "items/mercedes-benz/e-class-214",
-    "items/mercedes-benz/s-class-220"
+    {
+      "from": "2024-02-08",
+      "of": "items/mercedes-benz/e-class-214/built",
+      "to": "2024-05-22"
+    }
   ]
 }

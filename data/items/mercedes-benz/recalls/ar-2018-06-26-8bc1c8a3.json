@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Durante los controles de calidad, la firma ha detectado, aunque en casos aislados, la posibilidad que la tubería de depresión de freno no esté fabricada según lo especificado y, como consecuencia, la alimentación de depresión hacia el servofreno podría ser limitada. En tal caso, el conductor notaría cierta resistencia al accionar el pedal de freno lo que podría ocasionar la reducción de la potencia de frenado."
+  ],
+  "date": "2018-06-26",
+  "name": "Recall (Argentina 2018-06-26-8bc1c8a3)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clase G (Serie 463) and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/g-class-463"
+  ]
+}

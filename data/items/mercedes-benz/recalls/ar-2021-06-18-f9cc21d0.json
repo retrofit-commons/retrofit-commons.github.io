@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Bajo ciertas condiciones climáticas y a través del tiempo, pueden producirse cambios químicos en el propelente del generador de gas del airbag. En caso de producirse un accidente que requiera una activación del airbag, dichos cambios podrían conducir a una explosión del generador de gas. Si ello ocurriera, habría riesgo de lesiones o, en ciertos casos extremos, de muerte para los ocupantes del vehículo debido a los fragmentos del generador de gas que pudieran desprenderse."
+  ],
+  "date": "2021-06-18",
+  "name": "Recall (Argentina 2021-06-18-f9cc21d0)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names 2048, 2636, Actros 2042 and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado, aunque en casos aislados, la posibilidad que los cierres de los respaldos de los asientos delanteros izquierdo y derecho podrían no estar posicionados correctamente. De ocurrir esta circunstancia, y en caso que haya objetos sueltos en los asientos traseros y se produzca una desaceleración, los objetos podrían impactar en cualquiera de los asientos delanteros ocasionando que el/los respaldo/s se recline/n hacia adelante."
+  ],
+  "date": "2018-07-24",
+  "name": "Recall (Argentina 2018-07-24-3ac2154f)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clases C, E and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

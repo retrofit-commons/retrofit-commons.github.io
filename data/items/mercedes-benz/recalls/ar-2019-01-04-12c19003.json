@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado, aunque en casos aislados, la posibilidad de que los deflectores de aire ubicados a ambos lados (izquierda y derecha) frontales de la cabina de las unidades, podrían soltarse total o parcialmente. Esta situación se debe a que las sujeciones podrían aflojarse progresivamente como consecuencia de la acción del viento que se genera durante la marcha."
+  ],
+  "date": "2019-01-04",
+  "name": "Recall (Argentina 2019-01-04-12c19003)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Actros, Arocs and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/actros",
+    "items/mercedes-benz/arocs"
+  ]
+}

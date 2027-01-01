@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se ha detectado, aunque en casos aislados, la posibilidad que la conexión eléctrica a masa de la columna de dirección de los vehículos sea insuficiente y que el módulo de tubo envolvente presente una insuficiencia en los circuitos internos. De producirse esta situación, aparecerá un mensaje de advertencia de sistema de airbag."
+  ],
+  "date": "2019-01-03",
+  "name": "Recall (Argentina 2019-01-03-b5276faa)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clases C, E and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205"
+  ]
+}

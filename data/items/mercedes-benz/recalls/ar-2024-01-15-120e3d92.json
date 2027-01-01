@@ -1,0 +1,23 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Las uniones roscadas de los puntos de masa de 12V y 48V fueran diseñadas con par de apriete insuficiente. En este caso, los mazos de cables podrían no estar correctamente fijados y, por consiguiente, aumentaría la resistencia eléctrica de paso en ese punto de unión"
+  ],
+  "date": "2024-01-15",
+  "name": "Recall (Argentina 2024-01-15-120e3d92)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names CLASE C 300\r and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/c-class-206"
+  ]
+}

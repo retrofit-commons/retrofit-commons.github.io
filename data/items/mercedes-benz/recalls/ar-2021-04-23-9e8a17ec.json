@@ -1,0 +1,22 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Se detectó que en algunas unidades de los modelos informados, el inflador del sistema de retención suplementario (Airbag) del lado del conductor, producido por el proveedor Takata Corporation, podría presentar una expansión superior a la esperada, con la posibilidad de ruptura del cuerpo contenedor, o también podría expandirse por debajo de lo esperado, de modo que la bolsa del sistema no se despliegue de manera eficiente, lo que inhibe su funcionalidad. El sistema de sujeción suplementario del conductor (Airbag) se encuentra en el volante y tiene la función de proporcionar al ocupante respectivo protección adicional a los cinturones de seguridad en los casos en que se produzca una colisión frontal de intensidad moderada a severa."
+  ],
+  "date": "2021-04-23",
+  "name": "Recall (Argentina 2021-04-23-9e8a17ec)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clase GLB. and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/glb-x247"
+  ]
+}

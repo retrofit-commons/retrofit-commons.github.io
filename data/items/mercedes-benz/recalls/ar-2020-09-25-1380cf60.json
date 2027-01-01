@@ -1,0 +1,24 @@
+{
+  "$schema": "https://retrofit-commons.github.io/schema/issue.schema.json",
+  "authority": "organisations/argentina-consumer-protection",
+  "category": "recall",
+  "causes": [
+    "Las unidades mencionadas presentan un mal funcionamiento del airbag toda vez que, bajo ciertas condiciones climáticas, existe la posibilidad de desprendimiento de piezas del generador de gas en caso de activarse el airbag."
+  ],
+  "date": "2020-09-25",
+  "name": "Recall (Argentina 2020-09-25-1380cf60)",
+  "notes": "Argentine product alert, with its text in Spanish as published. It names Clase C, Clase GLK and no body code. The register states no build window, so this is placed on the vehicles of those lines in production in the 6 years up to publication, and may not concern each of them.",
+  "sources": [
+    {
+      "retrieved": "2027-01-01",
+      "title": "Argentine consumer protection product alerts, CC BY 4.0",
+      "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv"
+    }
+  ],
+  "type": "issue",
+  "when": [
+    "items/mercedes-benz/c-class-204",
+    "items/mercedes-benz/c-class-205",
+    "items/mercedes-benz/glk-x204"
+  ]
+}
